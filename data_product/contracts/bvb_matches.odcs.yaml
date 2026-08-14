@@ -1,0 +1,48 @@
+apiVersion: v3.2.0
+kind: DataContract
+id: urn:datacontract:bvb-prediction:bvb-matches
+name: bvb_matches
+version: 1.0.0
+status: active
+domain: football-analytics
+dataProduct: bvb-match-prediction
+tenant: messeb
+description:
+  purpose: >-
+    Borussia Dortmund's current season across Bundesliga, DFB-Pokal and Champions League from the
+    club's perspective: results, xG and shots where available, Elo of both sides and the ex-ante
+    win/draw/loss probabilities (out-of-sample for played matches, forecasts for fixtures) next to
+    the market's implied probabilities.
+  limitations: Probabilities and goals are for 90 minutes; cup ties also list extra time and penalties.
+  usage: Overview and BVB pages of the app.
+servers:
+  - {server: local, type: local, format: csv, path: data/curated/bvb_matches.csv}
+schema:
+  - name: bvb_matches
+    physicalName: data/curated/bvb_matches.csv
+    physicalType: file
+    logicalType: object
+    properties:
+      - {name: match_id, logicalType: string, required: true, unique: true, primaryKey: true}
+      - {name: kickoff_utc, logicalType: timestamp, required: true}
+      - {name: competition, logicalType: string, required: true, logicalTypeOptions: {enum: [BL1, DFB, UCL]}}
+      - {name: venue, logicalType: string, required: true, logicalTypeOptions: {enum: [H, A, N]}}
+      - {name: opponent, logicalType: string, required: true}
+      - {name: finished, logicalType: boolean, required: true}
+      - {name: goals_for, logicalType: integer, logicalTypeOptions: {minimum: 0}}
+      - {name: goals_against, logicalType: integer, logicalTypeOptions: {minimum: 0}}
+      - {name: result, logicalType: string, logicalTypeOptions: {enum: [W, D, L]}}
+      - {name: p_win, logicalType: number, logicalTypeOptions: {minimum: 0, maximum: 1}}
+      - {name: p_draw, logicalType: number, logicalTypeOptions: {minimum: 0, maximum: 1}}
+      - {name: p_loss, logicalType: number, logicalTypeOptions: {minimum: 0, maximum: 1}}
+    quality:
+      - {type: library, metric: rowCount, dimension: completeness, mustBeGreaterThan: 30}
+      - {type: library, metric: nullValues, dimension: completeness, arguments: {properties: [p_win, p_draw, p_loss]},
+         mustBe: 0, name: every BVB match has an ex-ante probability}
+slaProperties:
+  - {property: latency, value: 10, unit: d, element: bvb_matches.kickoff_utc}
+team:
+  name: bvb-prediction
+  members:
+    - {username: messeb, role: data product owner}
+contractCreatedTs: "2026-12-06T22:00:00Z"
