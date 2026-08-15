@@ -1,0 +1,312 @@
+"""Pipeline orchestration and CLI.
+
+    uv run bvb-predict run [--refresh] [--as-of 2026-12-06T23:00Z] [--sims 10000]
+    uv run bvb-predict quality
+    uv run bvb-predict sidecar [--port 8765]
+
+Steps: ingest -> transform -> features -> walk-forward Poisson -> backtest ->
+fixture predictions -> player shares & absences -> season simulation -> publish output ports -> contract checks.
+"""
+
+from __future__ import annotations
+
+import argparse
+import hashlib
+import json
+import logging
+import time
+import warnings
+from pathlib import Path
+
+import numpy as np
+import pandas as pd
+import yaml
+
+from . import metadb, players, quality
+from .config import CURATED_DIR, CURRENT_SEASON, FOCUS_TEAM, PRODUCT_DIR, ROOT, SIMULATIONS
+from .features import build_features, implied_probabilities
+from .modeling import backtest, predict_fixtures, walkforward_poisson
+from .models.poisson import team_leagues
+from .sources.openligadb import load_goals
+from .simulation import BL_ZONES, UCL_ZONES, points_distribution, simulate_table, summarise
+from .transform import build_matches, outcome
+
+log = logging.getLogger("bvb_predict")
+
+
+def product_version() -> str:
+    doc = yaml.safe_load((PRODUCT_DIR / "odps.yaml").read_text(encoding="utf-8"))
+    return str(doc.get("version", "0.0.0"))
+
+
+def _write(df: pd.DataFrame, name: str, run_id: str | None) -> Path:
+    CURATED_DIR.mkdir(parents=True, exist_ok=True)
+    path = CURATED_DIR / f"{name}.csv"
+    df.to_csv(path, index=False, float_format="%.8g")
+    if run_id:
+        sha = hashlib.sha256(path.read_bytes()).hexdigest()
+        metadb.record_dataset(run_id, name, path.relative_to(ROOT), len(df), sha)
+    return path
+
+
+class Steps:
+    def __init__(self):
+        self.items: list[dict] = []
+
+    def __call__(self, name: str):
+        steps = self
+
+        class _Ctx:
+            def __enter__(self_inner):
+                self_inner.t = time.time()
+                log.info("step %s ...", name)
+
+            def __exit__(self_inner, exc_type, exc, tb):
+                steps.items.append({"step": name, "seconds": round(time.time() - self_inner.t, 1),
+                                    "status": "failed" if exc_type else "ok"})
+                log.info("step %s done in %.1fs", name, time.time() - self_inner.t)
+                return False
+
+        return _Ctx()
+
+
+# ---------------------------------------------------------------------------------
+# Output builders
+# ---------------------------------------------------------------------------------
+def team_ratings(matches, feats, elo_hist, final_poisson, as_of) -> pd.DataFrame:
+    season = matches[matches.season == CURRENT_SEASON]
+    teams = sorted(set(season.home_team) | set(season.away_team))
+    latest = elo_hist.sort_values("kickoff_utc").groupby("team").tail(1).set_index("team")["elo"]
+    leagues = team_leagues(matches)
+    coef = final_poisson.glm_.coef_
+    nt, nl = len(final_poisson.teams_), len(final_poisson.leagues_)
+    att_t, def_t = coef[1:1 + nt], coef[1 + nt:1 + 2 * nt]
+    att_l, def_l = coef[1 + 2 * nt:1 + 2 * nt + nl], coef[1 + 2 * nt + nl:]
+    # Current Colley/PageRank: rating columns of each team's latest league match.
+    rows = []
+    for t in teams:
+        lg = leagues.get((CURRENT_SEASON, t), "OTHER")
+        ti, li = final_poisson.teams_.get(t), final_poisson.leagues_.get(lg)
+        att = np.exp((att_t[ti] if ti is not None else 0) + (att_l[li] if li is not None else 0))
+        dfn = np.exp((def_t[ti] if ti is not None else 0) + (def_l[li] if li is not None else 0))
+        rows.append({"team": t, "league": lg, "elo": latest.get(t, np.nan), "attack": att, "defence": dfn})
+    out = pd.DataFrame(rows)
+    # Colley / PageRank after the latest finished league match.
+    from .features import colley, pagerank
+    extra = []
+    for comp in ("BL1",):
+        done = season[(season.competition == comp) & season.finished]
+        tms = sorted(set(season[season.competition == comp].home_team) | set(season[season.competition == comp].away_team))
+        if len(done):
+            c, p = colley(done, tms), pagerank(done, tms)
+            extra += [{"team": t, "colley": c[t], "pagerank": p[t]} for t in tms]
+    if extra:
+        out = out.merge(pd.DataFrame(extra), on="team", how="left")
+    else:
+        out["colley"], out["pagerank"] = np.nan, np.nan
+    out["elo_rank"] = out["elo"].rank(ascending=False, method="min")
+    out["as_of"] = as_of.isoformat()
+    return out.sort_values("elo", ascending=False).reset_index(drop=True)
+
+
+def model_params(final_poisson, weights, matches) -> dict:
+    coef = final_poisson.glm_.coef_
+    nt, nl = len(final_poisson.teams_), len(final_poisson.leagues_)
+    teams, leagues_ix = list(final_poisson.teams_), list(final_poisson.leagues_)
+    lg = team_leagues(matches)
+    latest_league: dict[str, str] = {}
+    for (season, team), comp in sorted(lg.items()):
+        latest_league[team] = comp
+    return {
+        "poisson": {
+            "intercept": float(final_poisson.glm_.intercept_),
+            "home": float(coef[0]),
+            "rho": float(final_poisson.rho),
+            "attack": {t: float(coef[1 + i]) for i, t in enumerate(teams)},
+            "defence": {t: float(coef[1 + nt + i]) for i, t in enumerate(teams)},
+            "league_attack": {l: float(coef[1 + 2 * nt + i]) for i, l in enumerate(leagues_ix)},
+            "league_defence": {l: float(coef[1 + 2 * nt + nl + i]) for i, l in enumerate(leagues_ix)},
+            "team_league": {t: latest_league.get(t, "OTHER") for t in teams},
+            "fitted_on_matches": int(final_poisson.n_matches_),
+            "as_of": final_poisson.as_of_.isoformat(),
+        },
+        "ensemble_weights": weights,
+    }
+
+
+def bvb_matches(matches, feats, bt_preds, preds) -> pd.DataFrame:
+    season = feats[(feats.season == CURRENT_SEASON) & ((feats.home_team == FOCUS_TEAM) | (feats.away_team == FOCUS_TEAM))
+                   & feats.competition.isin(["BL1", "DFB", "UCL"])].copy()
+    season = season.merge(matches[["match_id", "home_xg", "away_xg", "home_shots", "away_shots",
+                                   "home_sot", "away_sot", "home_goals_aet", "away_goals_aet", "home_pens",
+                                   "away_pens"]], on="match_id", how="left")
+    home = season.home_team == FOCUS_TEAM
+    out = pd.DataFrame({
+        "match_id": season.match_id, "date": season.date, "kickoff_utc": season.kickoff_utc,
+        "competition": season.competition, "round": season["round"],
+        "venue": np.where(season.neutral, "N", np.where(home, "H", "A")),
+        "opponent": np.where(home, season.away_team, season.home_team),
+        "finished": season.finished,
+        "goals_for": np.where(home, season.home_goals, season.away_goals),
+        "goals_against": np.where(home, season.away_goals, season.home_goals),
+        "xg_for": np.where(home, season.home_xg, season.away_xg),
+        "xg_against": np.where(home, season.away_xg, season.home_xg),
+        "shots_for": np.where(home, season.home_shots, season.away_shots),
+        "shots_against": np.where(home, season.away_shots, season.home_shots),
+        "elo_bvb": np.where(home, season.elo_home, season.elo_away),
+        "elo_opponent": np.where(home, season.elo_away, season.elo_home),
+        "aet_for": np.where(home, season.home_goals_aet, season.away_goals_aet),
+        "aet_against": np.where(home, season.away_goals_aet, season.home_goals_aet),
+        "pens_for": np.where(home, season.home_pens, season.away_pens),
+        "pens_against": np.where(home, season.away_pens, season.home_pens),
+    })
+    gf, ga = out["goals_for"], out["goals_against"]
+    out["result"] = np.where(~out.finished, None, np.where(gf > ga, "W", np.where(gf == ga, "D", "L")))
+    out["points"] = np.where(out.result == "W", 3, np.where(out.result == "D", 1, np.where(out.result == "L", 0, np.nan)))
+    # Ex-ante probabilities from the out-of-sample backtest (finished) or forecasts (open).
+    src = pd.concat([
+        bt_preds[["match_id", "p_ensemble_home", "p_ensemble_draw", "p_ensemble_away"]].rename(
+            columns={"p_ensemble_home": "ph", "p_ensemble_draw": "pd", "p_ensemble_away": "pa"}),
+        preds[["match_id", "p_home", "p_draw", "p_away"]].rename(columns={"p_home": "ph", "p_draw": "pd", "p_away": "pa"}),
+    ]).drop_duplicates("match_id", keep="last")
+    out = out.merge(src, on="match_id", how="left")
+    is_home = season.set_index("match_id").loc[out.match_id, "home_team"].to_numpy() == FOCUS_TEAM
+    out["p_win"] = np.where(is_home, out.ph, out.pa)
+    out["p_draw"] = out["pd"]
+    out["p_loss"] = np.where(is_home, out.pa, out.ph)
+    odds = season.set_index("match_id").loc[out.match_id, ["odds_home", "odds_draw", "odds_away"]].to_numpy()
+    mk = implied_probabilities(odds[:, 0], odds[:, 1], odds[:, 2])
+    out["market_p_win"] = np.where(is_home, mk[:, 0], mk[:, 2])
+    out["market_p_draw"] = mk[:, 1]
+    out["market_p_loss"] = np.where(is_home, mk[:, 2], mk[:, 0])
+    return out.drop(columns=["ph", "pd", "pa"]).sort_values("kickoff_utc").reset_index(drop=True)
+
+
+# ---------------------------------------------------------------------------------
+# Main run
+# ---------------------------------------------------------------------------------
+def run(refresh: bool = False, as_of: str | None = None, sims: int = SIMULATIONS) -> dict:
+    warnings.filterwarnings("ignore", category=UserWarning)
+    as_of_ts = pd.Timestamp(as_of) if as_of else pd.Timestamp.now(tz="UTC")
+    if as_of_ts.tzinfo is None:
+        as_of_ts = as_of_ts.tz_localize("UTC")
+    version = product_version()
+    run_id = metadb.start_run(as_of_ts.isoformat(), version)
+    step = Steps()
+    try:
+        with step("ingest+transform"):
+            matches = build_matches(refresh=refresh)
+            # Results after the as-of instant are treated as unknown (reproducible backfills).
+            late = matches["kickoff_utc"] >= as_of_ts
+            matches.loc[late, ["home_goals", "away_goals", "home_goals_aet", "away_goals_aet", "home_pens",
+                               "away_pens"]] = np.nan
+            matches.loc[late, "finished"] = False
+            matches = matches[~(late & ~matches.competition.isin(["BL1", "BL2", "DFB", "UCL"]))]
+        with step("features"):
+            feats, elo_hist = build_features(matches)
+        with step("poisson walk-forward"):
+            pois, final_poisson = walkforward_poisson(matches, as_of_ts)
+            table = feats.merge(pois, on="match_id", how="left")
+        with step("backtest"):
+            bt = backtest(table)
+        with step("predict fixtures"):
+            preds = predict_fixtures(table, bt.weights, final_poisson)
+        with step("players & absences"):
+            goals = load_goals()
+            shares = players.scoring_shares(goals, matches, as_of_ts)
+            absences = players.load_absences()
+            preds = players.apply_absences(preds, absences, shares, as_of_ts)
+            pstats = players.player_stats(goals, matches, as_of_ts)
+            pfc = players.player_forecasts(preds, shares, absences, as_of_ts)
+            log.info("absences: %d entries, %d fixtures adjusted", len(absences),
+                     int(((preds.absence_factor_home != 1) | (preds.absence_factor_away != 1)).sum()))
+        with step("simulate"):
+            season = matches[matches.season == CURRENT_SEASON]
+            sims_out = {}
+            for comp, zones in (("BL1", BL_ZONES), ("UCL", UCL_ZONES)):
+                done = season[(season.competition == comp) & season.finished]
+                open_ = preds[(preds.competition == comp) & (preds.season == CURRENT_SEASON)]
+                if comp == "UCL":  # league phase only (36 teams, 8 matchdays)
+                    done = done[done["round"].str.contains("Spieltag", na=False)]
+                    open_ = open_[open_["round"].str.contains("Spieltag", na=False)]
+                sim = simulate_table(done, open_, n=sims)
+                sims_out[comp] = (summarise(sim, zones), sim)
+        with step("publish"):
+            _write(matches, "matches", run_id)
+            _write(team_ratings(matches, feats, elo_hist, final_poisson, as_of_ts), "team_ratings", run_id)
+            focus_teams = set(season.home_team) | set(season.away_team)
+            eh = elo_hist[elo_hist.team.isin(focus_teams)]
+            _write(eh, "elo_history", run_id)
+            _write(preds, "predictions", run_id)
+            _write(bt.metrics, "backtest_metrics", run_id)
+            btp = bt.predictions[bt.predictions.competition.isin(["BL1", "DFB", "UCL"])]
+            _write(btp, "backtest_predictions", run_id)
+            _write(bt.calibration, "calibration", run_id)
+            _write(bt.importance, "feature_importance", run_id)
+            _write(sims_out["BL1"][0], "sim_bundesliga", run_id)
+            _write(sims_out["UCL"][0], "sim_ucl", run_id)
+            pdist = pd.concat([points_distribution(sims_out["BL1"][1], FOCUS_TEAM).assign(competition="BL1"),
+                               points_distribution(sims_out["UCL"][1], FOCUS_TEAM).assign(competition="UCL")])
+            _write(pdist, "sim_points_distribution", run_id)
+            _write(bvb_matches(matches, feats, bt.predictions, preds), "bvb_matches", run_id)
+            _write(pstats, "player_stats", run_id)
+            _write(shares.assign(as_of=as_of_ts), "scoring_shares", run_id)
+            _write(pfc, "player_forecasts", run_id)
+            params = model_params(final_poisson, bt.weights, matches)
+            (CURATED_DIR / "model_params.json").write_text(json.dumps(params, indent=1, ensure_ascii=False),
+                                                           encoding="utf-8")
+        with step("quality"):
+            qres = quality.run_all(ROOT, as_of=as_of_ts.to_pydatetime())
+            metadb.record_quality(run_id, qres)
+        failed = [r for r in qres if r["status"] != "passed"]
+        status = "succeeded" if not failed else "succeeded_with_quality_issues"
+        manifest = {
+            "run_id": run_id, "as_of": as_of_ts.isoformat(), "product_version": version,
+            "status": status, "steps": step.items, "simulations": sims,
+            "ensemble_weights": bt.weights,
+            "quality": {"checks": len(qres), "passed": len(qres) - len(failed), "failed": failed},
+            "absences": {"entries": int(len(absences)),
+                         "file": str(players.ABSENCES_PATH.relative_to(ROOT))},
+            "sources": {"openligadb": "https://api.openligadb.de",
+                        "football-data": "https://www.football-data.co.uk"},
+            "generated_at": metadb.now(),
+        }
+        (CURATED_DIR / "run_manifest.json").write_text(json.dumps(manifest, indent=1, default=str), encoding="utf-8")
+        (CURATED_DIR / "quality_report.json").write_text(json.dumps(qres, indent=1, default=str), encoding="utf-8")
+        metadb.finish_run(run_id, status, step.items)
+        return manifest
+    except Exception as err:
+        metadb.finish_run(run_id, "failed", step.items, message=repr(err))
+        raise
+
+
+def main(argv: list[str] | None = None) -> None:
+    parser = argparse.ArgumentParser(prog="bvb-predict", description=__doc__,
+                                     formatter_class=argparse.RawDescriptionHelpFormatter)
+    sub = parser.add_subparsers(dest="cmd", required=True)
+    r = sub.add_parser("run", help="run the full pipeline")
+    r.add_argument("--refresh", action="store_true", help="re-download historical source files too")
+    r.add_argument("--as-of", default=None, help="treat results after this UTC timestamp as unknown")
+    r.add_argument("--sims", type=int, default=SIMULATIONS)
+    sub.add_parser("quality", help="run contract checks against the published datasets")
+    s = sub.add_parser("sidecar", help="serve the product's discovery/observability/control ports")
+    s.add_argument("--port", type=int, default=8765)
+    args = parser.parse_args(argv)
+    logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s")
+    if args.cmd == "run":
+        manifest = run(refresh=args.refresh, as_of=args.as_of, sims=args.sims)
+        print(json.dumps({k: manifest[k] for k in ("run_id", "status", "as_of", "quality")}, indent=1, default=str))
+    elif args.cmd == "quality":
+        res = quality.run_all(ROOT)
+        failed = [x for x in res if x["status"] != "passed"]
+        print(f"{len(res) - len(failed)}/{len(res)} checks passed")
+        for f in failed:
+            print("FAILED", f)
+        raise SystemExit(1 if failed else 0)
+    elif args.cmd == "sidecar":
+        from .sidecar import serve
+        serve(args.port)
+
+
+if __name__ == "__main__":
+    main()
