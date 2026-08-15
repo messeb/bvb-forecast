@@ -1,8 +1,8 @@
 """Pipeline orchestration and CLI.
 
-    python -m bvb_predict.pipeline run [--refresh] [--as-of 2026-12-06T23:00Z] [--sims 10000]
-    python -m bvb_predict.pipeline quality
-    python -m bvb_predict.pipeline sidecar [--port 8765]
+    uv run bvb-predict run [--refresh] [--as-of 2026-12-06T23:00Z] [--sims 10000]
+    uv run bvb-predict quality
+    uv run bvb-predict sidecar [--port 8765]
 
 Steps: ingest -> transform -> features -> walk-forward Poisson -> backtest ->
 fixture predictions -> player shares & absences -> season simulation -> publish output ports -> contract checks.

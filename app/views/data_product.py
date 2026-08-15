@@ -71,7 +71,7 @@ def render() -> None:
     st.markdown("**Input ports**")
     st.dataframe(pd.DataFrame(odps["inputPorts"])[["name", "version", "description"]], hide_index=True,
                  width="stretch")
-    st.markdown("**Management ports** (`python -m bvb_predict.pipeline sidecar`)")
+    st.markdown("**Management ports** (`uv run bvb-predict sidecar`)")
     st.dataframe(pd.DataFrame(odps["managementPorts"]), hide_index=True, width="stretch")
 
     st.subheader("Contracts (ODCS)")

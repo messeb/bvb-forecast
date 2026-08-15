@@ -1,6 +1,6 @@
 """BVB Match Prediction - Streamlit front end of the data product.
 
-    streamlit run app/streamlit_app.py
+    uv run streamlit run app/streamlit_app.py
 """
 
 from __future__ import annotations

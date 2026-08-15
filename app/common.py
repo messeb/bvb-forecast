@@ -55,7 +55,7 @@ def load_json(name: str) -> dict:
 
 def require_data() -> bool:
     if not (CURATED_DIR / "predictions.csv").exists():
-        st.error("No published data found. Run `python -m bvb_predict.pipeline run` first.")
+        st.error("No published data found. Run `uv run bvb-predict run` first.")
         return False
     return True
 

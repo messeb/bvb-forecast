@@ -54,7 +54,7 @@ def render() -> None:
     preds = load("predictions")
     manifest = load_json("run_manifest.json")
     if stats.empty or fc.empty:
-        st.error("No player outputs published yet. Run `python -m bvb_predict.pipeline run`.")
+        st.error("No player outputs published yet. Run `uv run bvb-predict run`.")
         return
     as_of = pd.Timestamp(manifest["as_of"])
     absences = pl.load_absences()
@@ -205,7 +205,7 @@ def render() -> None:
         else:
             pl.ABSENCES_PATH.parent.mkdir(parents=True, exist_ok=True)
             edited[pl.ABSENCE_COLUMNS].to_csv(pl.ABSENCES_PATH, index=False)
-            st.success("Saved. Rerun the pipeline (`python -m bvb_predict.pipeline run`, or POST /pipelines on the "
+            st.success("Saved. Rerun the pipeline (`uv run bvb-predict run`, or POST /pipelines on the "
                        "sidecar) to apply the absences to forecasts and season odds.")
     if not absences.empty:
         st.caption("Reasons: " + " · ".join(f"{REASON_ICON.get(k, '')} {k}" for k in pl.REASONS))
