@@ -80,7 +80,37 @@ def _distribution_sums_to_one(df: pd.DataFrame, group: str, column: str, toleran
     return float((np.abs(s - 1) > tolerance).sum())
 
 
+def _dates_parse(df: pd.DataFrame, columns: list[str]) -> float:
+    bad = 0
+    for col in columns:
+        vals = df[col].dropna().astype(str).str.strip()
+        vals = vals[vals != ""]
+        bad += int(pd.to_datetime(vals, errors="coerce", utc=True).isna().sum())
+    return float(bad)
+
+
+def _ordered_dates(df: pd.DataFrame, start: str, end: str) -> float:
+    a = pd.to_datetime(df[start], errors="coerce", utc=True)
+    b = pd.to_datetime(df[end], errors="coerce", utc=True)
+    return float((a.notna() & b.notna() & (b < a)).sum())
+
+
+def _group_sum_at_most(df: pd.DataFrame, group: list[str], column: str, limit_column: str | None = None,
+                       limit: float | None = None, tolerance: float = 1e-6) -> float:
+    """Groups whose sum of ``column`` exceeds a fixed ``limit`` or the group's ``limit_column``."""
+    if df.empty:
+        return 0.0
+    if limit_column:
+        g = df.groupby(group).agg(total=(column, "sum"), limit=(limit_column, "first"))
+    else:
+        g = df.groupby(group).agg(total=(column, "sum")).assign(limit=limit)
+    return float((g["total"] > g["limit"] + tolerance).sum())
+
+
 CUSTOM_CHECKS = {
+    "dates_parse": _dates_parse,
+    "ordered_dates": _ordered_dates,
+    "group_sum_at_most": _group_sum_at_most,
     "probabilities_sum_to_one": _probabilities_sum_to_one,
     "probabilities_in_unit_interval": _probabilities_in_unit_interval,
     "finished_have_scores": _finished_have_scores,

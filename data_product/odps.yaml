@@ -2,7 +2,7 @@ apiVersion: v1.1.0
 kind: DataProduct
 id: urn:dataproduct:bvb-match-prediction
 name: BVB Match Prediction
-version: 1.0.0
+version: 1.1.0
 status: active
 domain: football-analytics
 tenant: messeb
@@ -13,18 +13,19 @@ description:
     League: match probabilities and scorelines for every open fixture, a Monte Carlo projection of
     the final tables, and transparent model evaluation against the betting market.
   limitations: >-
-    Statistical estimates from results, shots, xG and odds only; no line-ups, injuries or
-    transfers. Not betting advice.
+    Statistical estimates from results, shots, xG, odds and goal scorers. Absences come from a
+    manually maintained file, not a live injury feed; no line-ups or minutes played. Not
+    betting advice.
   usage: >-
     Open the Streamlit app (streamlit run app/streamlit_app.py), read the CSV output ports in
     data/curated, or query the sidecar (python -m bvb_predict.pipeline sidecar).
-tags: [football, bundesliga, borussia-dortmund, machine-learning, poisson, elo, monte-carlo]
+tags: [football, bundesliga, borussia-dortmund, machine-learning, poisson, elo, monte-carlo, players, injuries]
 inputPorts:
   - name: openligadb
     version: "1.0.0"
     contractId: urn:datacontract:external:openligadb
     description: >-
-      Fixtures and results for BL1, BL2, DFB-Pokal and UCL (https://api.openligadb.de). Chosen over
+      Fixtures, results and goal scorers for BL1, BL2, DFB-Pokal and UCL (https://api.openligadb.de). Chosen over
       scraping kicker.de, which serves a captcha to automated clients; the results are the same.
   - name: football-data
     version: "1.0.0"
@@ -32,6 +33,13 @@ inputPorts:
     description: >-
       Results, shots, xG and 1X2 odds for the German and ten foreign top divisions
       (https://www.football-data.co.uk).
+  - name: absences
+    version: "1.0.0"
+    contractId: urn:datacontract:bvb-prediction:absences
+    description: >-
+      Manually maintained player absences (data/manual/absences.csv). No reachable source
+      publishes injuries: kicker.de serves a captcha, and injury sites are outside the
+      environment's network allowlist.
 outputPorts:
   - {name: matches, version: "1.0.0", type: file, contractId: "urn:datacontract:bvb-prediction:matches",
      description: Curated results and fixtures (all competitions).}
@@ -47,6 +55,8 @@ outputPorts:
      description: Backtest metrics, calibration and feature importance.}
   - {name: bvb_matches, version: "1.0.0", type: file, contractId: "urn:datacontract:bvb-prediction:bvb-matches",
      description: BVB's season from the club's perspective with ex-ante probabilities.}
+  - {name: players, version: "1.0.0", type: file, contractId: "urn:datacontract:bvb-prediction:players",
+     description: Player scoring records, scoring shares and anytime-scorer forecasts for BVB fixtures.}
 managementPorts:
   - {name: discovery, content: discoverability, type: rest, url: "http://localhost:8765/products",
      description: Product descriptor (this document) and contracts (/contracts).}

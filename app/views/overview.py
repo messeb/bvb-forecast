@@ -69,6 +69,15 @@ def render() -> None:
         k2[2].metric("BVB clean sheet", pct(bvb_cs))
         k2[3].metric("Most likely score", nxt.top_scores.split(" (")[0])
         st.markdown("**Most likely scores** (home first): " + nxt.top_scores)
+        fc = load("player_forecasts")
+        if not fc.empty:
+            mine = fc[(fc.match_id == nxt.match_id) & (fc.team == FOCUS_TEAM) & ~fc.absent].head(3)
+            if len(mine):
+                st.markdown("**Most likely BVB scorers:** " + "; ".join(
+                    f"{p} ({pct(q)})" for p, q in zip(mine.player, mine.p_score)))
+        ab = [f"{short(t)}: {x}" for t, x in ((nxt.home_team, nxt.get("absences_home")),
+                                               (nxt.away_team, nxt.get("absences_away"))) if isinstance(x, str) and x]
+        st.caption("Absences applied: " + (" · ".join(ab) if ab else "none on file (see Players & absences)"))
         models = pd.DataFrame([
             {"model": name, "p_win": nxt[f"p_{key}_home"] if nxt.home_team == FOCUS_TEAM else nxt[f"p_{key}_away"],
              "p_draw": nxt[f"p_{key}_draw"],

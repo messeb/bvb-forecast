@@ -1,0 +1,51 @@
+apiVersion: v3.2.0
+kind: DataContract
+id: urn:datacontract:bvb-prediction:absences
+name: absences
+version: 1.0.0
+status: active
+domain: football-analytics
+dataProduct: bvb-match-prediction
+tenant: messeb
+description:
+  purpose: >-
+    Manual input port for player absences (injury, suspension, illness, personal) that adjust the
+    match forecasts. One row per player and absence. Kept by hand until an injury feed is
+    connected; the reachable sources (OpenLigaDB, football-data.co.uk) publish no absence data.
+  limitations: >-
+    Only as complete as the person maintaining it. An empty file means "no absences known", not
+    "everybody fit". Rows without until_date count for the next 14 days after the pipeline's as-of.
+  usage: >-
+    Edit data/manual/absences.csv (or the editor on the app's Players page) and rerun the
+    pipeline. Team names may use any spelling the canonical team map knows. attack_impact /
+    defence_impact (0 to 0.3) override the default effect, which is half the player's scoring
+    share for attack and none for defence; set them for keepers and defenders.
+servers:
+  - {server: local, type: local, format: csv, path: data/manual/absences.csv}
+schema:
+  - name: absences
+    physicalName: data/manual/absences.csv
+    physicalType: file
+    logicalType: object
+    properties:
+      - {name: team, logicalType: string, required: true}
+      - {name: player, logicalType: string, required: true}
+      - {name: reason, logicalType: string, logicalTypeOptions: {enum: [injury, suspension, illness, personal, other]}}
+      - {name: from_date, logicalType: date}
+      - {name: until_date, logicalType: date}
+      - {name: attack_impact, logicalType: number, logicalTypeOptions: {minimum: 0, maximum: 0.3}}
+      - {name: defence_impact, logicalType: number, logicalTypeOptions: {minimum: 0, maximum: 0.3}}
+      - {name: source, logicalType: string, description: Where the information comes from (URL or outlet).}
+      - {name: note, logicalType: string}
+    quality:
+      - {type: library, metric: duplicateValues, dimension: uniqueness, arguments: {properties: [team, player, from_date]},
+         mustBe: 0, name: one row per player and absence start}
+      - {type: custom, engine: bvb_predict, implementation: dates_parse, dimension: validity,
+         name: dates are ISO dates, arguments: {columns: [from_date, until_date]}, mustBe: 0}
+      - {type: custom, engine: bvb_predict, implementation: ordered_dates, dimension: validity,
+         name: until_date not before from_date, arguments: {start: from_date, end: until_date}, mustBe: 0}
+team:
+  name: bvb-prediction
+  members:
+    - {username: messeb, role: data product owner}
+contractCreatedTs: "2026-12-07T00:00:00Z"

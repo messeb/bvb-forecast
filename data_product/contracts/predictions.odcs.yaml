@@ -47,10 +47,22 @@ schema:
       - {name: p_logreg_home, logicalType: number, required: true}
       - {name: p_forest_home, logicalType: number, required: true}
       - {name: p_gbm_home, logicalType: number, required: true}
+      - {name: p_home_no_absences, logicalType: number, required: true, logicalTypeOptions: {minimum: 0, maximum: 1},
+         description: Ensemble before the absence adjustment (equals p_home when no absences apply).}
+      - {name: p_draw_no_absences, logicalType: number, required: true, logicalTypeOptions: {minimum: 0, maximum: 1}}
+      - {name: p_away_no_absences, logicalType: number, required: true, logicalTypeOptions: {minimum: 0, maximum: 1}}
+      - {name: absences_home, logicalType: string, description: "Absent home players applied, e.g. 'S. Guirassy (injury)'."}
+      - {name: absences_away, logicalType: string}
+      - {name: absence_factor_home, logicalType: number, required: true, logicalTypeOptions: {minimum: 0.69, maximum: 1.31},
+         description: Multiplier on expected home goals from both sides' absences.}
+      - {name: absence_factor_away, logicalType: number, required: true, logicalTypeOptions: {minimum: 0.69, maximum: 1.31}}
     quality:
       - {type: library, metric: rowCount, dimension: completeness, mustBeGreaterThan: 0}
       - {type: custom, engine: bvb_predict, implementation: probabilities_sum_to_one, dimension: validity,
          name: ensemble 1X2 sums to 1, arguments: {columns: [p_home, p_draw, p_away], tolerance: 0.00001}, mustBe: 0}
+      - {type: custom, engine: bvb_predict, implementation: probabilities_sum_to_one, dimension: validity,
+         name: unadjusted ensemble sums to 1,
+         arguments: {columns: [p_home_no_absences, p_draw_no_absences, p_away_no_absences], tolerance: 0.00001}, mustBe: 0}
       - {type: custom, engine: bvb_predict, implementation: probabilities_sum_to_one, dimension: validity,
          name: poisson 1X2 sums to 1, arguments: {columns: [p_poisson_home, p_poisson_draw, p_poisson_away], tolerance: 0.001}, mustBe: 0}
       - {type: custom, engine: bvb_predict, implementation: probabilities_in_unit_interval, dimension: validity,
