@@ -27,6 +27,7 @@ from .config import CURATED_DIR, CURRENT_SEASON, FOCUS_TEAM, PRODUCT_DIR, ROOT, 
 from .features import build_features, implied_probabilities
 from .modeling import backtest, predict_fixtures, walkforward_poisson
 from .models.poisson import team_leagues
+from .sources import apifootball
 from .sources.openligadb import load_goals
 from .simulation import BL_ZONES, UCL_ZONES, points_distribution, simulate_table, summarise
 from .transform import build_matches, outcome
@@ -214,11 +215,14 @@ def run(refresh: bool = False, as_of: str | None = None, sims: int = SIMULATIONS
         with step("players & absences"):
             goals = load_goals()
             shares = players.scoring_shares(goals, matches, as_of_ts)
-            absences = players.load_absences()
+            manual = players.load_absences()
+            feed = apifootball.load(as_of_ts, set(matches.home_team) | set(matches.away_team))
+            absences = players.combine_absences(manual, feed)
             preds = players.apply_absences(preds, absences, shares, as_of_ts)
             pstats = players.player_stats(goals, matches, as_of_ts)
             pfc = players.player_forecasts(preds, shares, absences, as_of_ts)
-            log.info("absences: %d entries, %d fixtures adjusted", len(absences),
+            log.info("absences: %d manual + %d feed -> %d applied, %d fixtures adjusted", len(manual), len(feed),
+                     len(absences),
                      int(((preds.absence_factor_home != 1) | (preds.absence_factor_away != 1)).sum()))
         with step("simulate"):
             season = matches[matches.season == CURRENT_SEASON]
@@ -252,6 +256,10 @@ def run(refresh: bool = False, as_of: str | None = None, sims: int = SIMULATIONS
             _write(pstats, "player_stats", run_id)
             _write(shares.assign(as_of=as_of_ts), "scoring_shares", run_id)
             _write(pfc, "player_forecasts", run_id)
+            pub = absences.copy()
+            for col in ("from_date", "until_date"):
+                pub[col] = pd.to_datetime(pub[col], utc=True).dt.strftime("%Y-%m-%d").fillna("")
+            _write(pub[players.ABSENCE_COLUMNS + ["origin"]], "absences", run_id)
             params = model_params(final_poisson, bt.weights, matches)
             (CURATED_DIR / "model_params.json").write_text(json.dumps(params, indent=1, ensure_ascii=False),
                                                            encoding="utf-8")
@@ -265,10 +273,11 @@ def run(refresh: bool = False, as_of: str | None = None, sims: int = SIMULATIONS
             "status": status, "steps": step.items, "simulations": sims,
             "ensemble_weights": bt.weights,
             "quality": {"checks": len(qres), "passed": len(qres) - len(failed), "failed": failed},
-            "absences": {"entries": int(len(absences)),
+            "absences": {"applied": int(len(absences)), "manual": int(len(manual)), "feed": int(len(feed)),
                          "file": str(players.ABSENCES_PATH.relative_to(ROOT))},
             "sources": {"openligadb": "https://api.openligadb.de",
-                        "football-data": "https://www.football-data.co.uk"},
+                        "football-data": "https://www.football-data.co.uk",
+                        "api-football": "https://v3.football.api-sports.io/injuries"},
             "generated_at": metadb.now(),
         }
         (CURATED_DIR / "run_manifest.json").write_text(json.dumps(manifest, indent=1, default=str), encoding="utf-8")
