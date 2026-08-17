@@ -2,7 +2,7 @@ apiVersion: v3.2.0
 kind: DataContract
 id: urn:datacontract:bvb-prediction:season-simulation
 name: season_simulation
-version: 1.0.0
+version: 1.1.0
 status: active
 domain: football-analytics
 dataProduct: bvb-match-prediction
@@ -11,10 +11,13 @@ description:
   purpose: >-
     Monte Carlo projection of the final Bundesliga table and the Champions League league-phase
     table: expected points, position probabilities and zone probabilities (title, top 4,
-    relegation; UCL top 8, play-offs, elimination), plus BVB's final points distribution.
+    relegation; UCL top 8, play-offs, elimination), BVB's final points distribution, and the
+    Champions League knockout rounds (probability of reaching each stage up to the title).
   limitations: >-
     Ties are broken by goal difference, goals scored and then randomly (no head-to-head).
-    Strengths are frozen at the as-of date.
+    Strengths are frozen at the as-of date. Knockout ties use independent Poisson goals from the
+    published model parameters, 30 minutes of extra time and a 50/50 shoot-out; the draw within
+    seeded pairs is random.
   usage: Season page of the app.
 servers:
   - {server: local, type: local, format: csv, path: data/curated/}
@@ -46,6 +49,34 @@ schema:
       - {name: "p_Top 8 (direct to round of 16)", logicalType: number, required: true, logicalTypeOptions: {minimum: 0, maximum: 1}}
     quality:
       - {type: library, metric: rowCount, dimension: completeness, mustBe: 36}
+  - name: sim_ucl_knockout
+    physicalName: data/curated/sim_ucl_knockout.csv
+    physicalType: file
+    logicalType: object
+    properties:
+      - {name: team, logicalType: string, required: true, unique: true, primaryKey: true}
+      - {name: p_knockout_phase, logicalType: number, required: true, logicalTypeOptions: {minimum: 0, maximum: 1}}
+      - {name: p_round_of_16, logicalType: number, required: true, logicalTypeOptions: {minimum: 0, maximum: 1}}
+      - {name: p_quarter_final, logicalType: number, required: true, logicalTypeOptions: {minimum: 0, maximum: 1}}
+      - {name: p_semi_final, logicalType: number, required: true, logicalTypeOptions: {minimum: 0, maximum: 1}}
+      - {name: p_final, logicalType: number, required: true, logicalTypeOptions: {minimum: 0, maximum: 1}}
+      - {name: p_winner, logicalType: number, required: true, logicalTypeOptions: {minimum: 0, maximum: 1}}
+      - name: most_likely_exit
+        logicalType: string
+        required: true
+        logicalTypeOptions: {enum: [League phase, Knockout play-offs, Round of 16, Quarter-finals, Semi-finals, Final, Winner]}
+      - name: median_stage
+        logicalType: string
+        required: true
+        logicalTypeOptions: {enum: [League phase, Knockout play-offs, Round of 16, Quarter-finals, Semi-finals, Final, Winner]}
+    quality:
+      - {type: library, metric: rowCount, dimension: completeness, mustBe: 36}
+      - {type: custom, engine: bvb_predict, implementation: probabilities_sum_to_one, dimension: validity,
+         name: exit stages sum to 1 per team,
+         arguments: {columns: ["exit_League phase", "exit_Knockout play-offs", "exit_Round of 16", exit_Quarter-finals,
+                               exit_Semi-finals, exit_Final, exit_Winner], tolerance: 0.000001}, mustBe: 0}
+      - {type: custom, engine: bvb_predict, implementation: distribution_sums_to_one, dimension: validity,
+         name: exactly one winner per run, arguments: {column: p_winner, tolerance: 0.000001}, mustBe: 0}
   - name: sim_points_distribution
     physicalName: data/curated/sim_points_distribution.csv
     physicalType: file

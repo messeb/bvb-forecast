@@ -14,7 +14,7 @@ def _position_bar(row: pd.Series, n: int, title: str, highlight: tuple[int, int]
     fig = go.Figure(go.Bar(x=pos, y=probs, marker=dict(color=colors, cornerradius=4),
                            hovertemplate="Position %{x}: %{y:.1%}<extra></extra>"))
     fig.update_layout(title=dict(text=title, font=dict(size=14, color=INK2)), bargap=0.25)
-    fig.update_xaxes(dtick=1, title="final position")
+    fig.update_xaxes(dtick=1 if n <= 18 else 5, tick0=1 if n <= 18 else 0, title="final position")
     fig.update_yaxes(tickformat=".0%")
     return style(fig, 300, legend=False)
 
@@ -34,6 +34,55 @@ def _table(sim: pd.DataFrame, zones: list[str]) -> pd.DataFrame:
     out = t[["Team", "current_points", "exp_points", "points_p10", "points_p90", "exp_position", *[f"p_{z}" for z in zones]]]
     return out.rename(columns={"current_points": "Pts now", "exp_points": "Exp. pts", "points_p10": "P10",
                                "points_p90": "P90", "exp_position": "Exp. pos", **{f"p_{z}": z for z in zones}})
+
+
+KO_STAGES = {"p_knockout_phase": "Knockout phase", "p_round_of_16": "Round of 16",
+             "p_quarter_final": "Quarter-finals", "p_semi_final": "Semi-finals", "p_final": "Final",
+             "p_winner": "Winner"}
+
+
+def _knockout_bar(row: pd.Series) -> go.Figure:
+    labels, probs = list(KO_STAGES.values()), [row[c] for c in KO_STAGES]
+    fig = go.Figure(go.Bar(x=labels, y=probs, marker=dict(color=BLUE, cornerradius=4),
+                           text=[pct(p, 1) for p in probs], textposition="outside",
+                           hovertemplate="Reach %{x}: %{y:.1%}<extra></extra>"))
+    fig.update_layout(title=dict(text="BVB: probability of reaching each stage", font=dict(size=14, color=INK2)),
+                      bargap=0.3)
+    fig.update_yaxes(tickformat=".0%", range=[0, 1.12])
+    return style(fig, 300, legend=False)
+
+
+def _exit_bar(row: pd.Series) -> go.Figure:
+    labels = ["League phase", "Knockout play-offs", "Round of 16", "Quarter-finals", "Semi-finals", "Final", "Winner"]
+    probs = [row[f"exit_{x}"] for x in labels]
+    fig = go.Figure(go.Bar(x=["Wins it" if x == "Winner" else x for x in labels], y=probs,
+                           marker=dict(color=BLUE, cornerradius=4), text=[pct(p, 1) for p in probs],
+                           textposition="outside", hovertemplate="Out in %{x}: %{y:.1%}<extra></extra>"))
+    fig.update_layout(title=dict(text="BVB: last stage played", font=dict(size=14, color=INK2)), bargap=0.3)
+    fig.update_yaxes(tickformat=".0%", range=[0, max(probs) * 1.25])
+    return style(fig, 300, legend=False)
+
+
+def _knockout_section(ko: pd.DataFrame) -> None:
+    st.markdown("**Knockout rounds**")
+    st.caption("Each simulated league phase continues through the seeded bracket (9-24 play off, the winners meet "
+               "the top 8; two legs, the better-ranked team at home second, extra time and a 50/50 shoot-out; "
+               "neutral final). Probabilities are cumulative: reaching the quarter-finals includes going further.")
+    row = ko.set_index("team").loc[FOCUS_TEAM]
+    c = st.columns(4)
+    c[0].metric("Most likely exit", row.most_likely_exit)
+    c[1].metric("Round of 16", pct(row.p_round_of_16, 1))
+    c[2].metric("Quarter-finals", pct(row.p_quarter_final, 1))
+    c[3].metric("Title", pct(row.p_winner, 1))
+    a, b = st.columns(2)
+    a.plotly_chart(_knockout_bar(row), width="stretch")
+    b.plotly_chart(_exit_bar(row), width="stretch")
+    t = ko.copy()
+    t.insert(0, "Team", t.team.map(short))
+    t = t[["Team", *KO_STAGES]].rename(columns=KO_STAGES)
+    cfg = {v: st.column_config.ProgressColumn(v, format="percent", min_value=0, max_value=1, width="small")
+           for v in KO_STAGES.values()}
+    st.dataframe(t, hide_index=True, width="stretch", column_config=cfg, height=400)
 
 
 def render() -> None:
@@ -83,6 +132,9 @@ def render() -> None:
                     "Exp. pos": st.column_config.NumberColumn(format="%.1f")})
         st.markdown("**Projected league phase (36 teams)**")
         st.dataframe(_table(sim_ucl, zones), hide_index=True, width="stretch", column_config=cfg, height=500)
+        ko = load("sim_ucl_knockout")
+        if not ko.empty and FOCUS_TEAM in set(ko.team):
+            _knockout_section(ko)
 
     with tab_dfb:
         cup = bvb[bvb.competition == "DFB"].sort_values("kickoff_utc")
