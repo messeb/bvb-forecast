@@ -36,13 +36,13 @@ league phase through the seeded bracket ([how](docs/methods/season-simulation.md
 | ➖ | Tue 24 Nov | Champions League | Arsenal – **BVB** | 1:1 |
 | ✅ | Sat 21 Nov | Bundesliga | Gladbach – **BVB** | 0:1 |
 
-**Next three matches** (90 minutes, BVB perspective; 🟩 win · ⬜ draw · 🟥 loss, one square ≈ 10%)
+**Next three matches** (90 minutes, BVB perspective; 🟩 win · ⬜ draw · 🟥 loss, one square ≈ 10%; expected goals home : away)
 
-| Date | Match | | BVB win | Draw | BVB loss | Expected goals |
-|---|---|---|---:|---:|---:|---|
-| Wed 9 Dec | ⭐ **BVB** – Inter | 🟩🟩🟩🟩⬜⬜🟥🟥🟥🟥 | 36% | 21% | 42% | 1.49 : 1.63 |
-| Sat 12 Dec | 🇩🇪 **BVB** – Augsburg | 🟩🟩🟩🟩🟩🟩⬜⬜🟥🟥 | 58% | 22% | 20% | 2.00 : 1.09 |
-| Sat 19 Dec | 🇩🇪 RB Leipzig – **BVB** | 🟩🟩🟩⬜⬜⬜🟥🟥🟥🟥 | 33% | 26% | 41% | 1.75 : 1.54 |
+| Date | Match | BVB win · draw · loss | Expected goals |
+|---|---|---|---|
+| Wed&nbsp;9&nbsp;Dec | ⭐ **BVB** – Inter | 🟩⁠🟩⁠🟩⁠🟩⁠⬜⁠⬜⁠🟥⁠🟥⁠🟥⁠🟥<br>36% · 21% · 42% | 1.49&nbsp;:&nbsp;1.63 |
+| Sat&nbsp;12&nbsp;Dec | 🇩🇪 **BVB** – Augsburg | 🟩⁠🟩⁠🟩⁠🟩⁠🟩⁠🟩⁠⬜⁠⬜⁠🟥⁠🟥<br>58% · 22% · 20% | 2.00&nbsp;:&nbsp;1.09 |
+| Sat&nbsp;19&nbsp;Dec | 🇩🇪 RB Leipzig – **BVB** | 🟩⁠🟩⁠🟩⁠⬜⁠⬜⁠⬜⁠🟥⁠🟥⁠🟥⁠🟥<br>33% · 26% · 41% | 1.75&nbsp;:&nbsp;1.54 |
 
 🩹 Absences applied from the injury feed: Can, Konstantelias, Lerma, Karetsas and Inácio (BVB attack −4%).
 Most likely BVB scorer against Inter: Guirassy (32%), then Nmecha (19%) and Fabio Silva (18%).
