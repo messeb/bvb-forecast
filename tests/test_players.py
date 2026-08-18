@@ -191,3 +191,23 @@ def test_apifootball_keeps_each_teams_latest_report(tmp_path, monkeypatch):
     cur = af.load(AS_OF, {"Borussia Dortmund"}, refresh=False)
     assert list(cur.player) == ["E. Can"]          # Lerma recovered; the 20 Dec report is after as-of
     assert cur.loc[0, "from_date"] == "2026-12-06"
+
+
+def test_next_game_card_is_valid_svg(tmp_path):
+    import xml.dom.minidom
+
+    from bvb_predict.cards import round_label, write_next_game_card
+
+    preds = pd.DataFrame([{
+        "match_id": "BL1-2026-1", "competition": "BL1", "round": "13. Spieltag",
+        "kickoff_utc": "2026-12-12T14:30:00Z", "home_team": "Borussia Dortmund", "away_team": "FC Augsburg",
+        "lam_home": 2.0, "lam_away": 1.1, "rho": -0.05, "p_home": 0.58, "p_draw": 0.22, "p_away": 0.20,
+        "exp_home_goals": 2.0, "exp_away_goals": 1.09, "absences_home": "E. Can (injury); J. Lerma (injury)",
+        "absences_away": ""}])
+    preds.to_csv(tmp_path / "predictions.csv", index=False)
+    out = write_next_game_card(tmp_path, tmp_path / "card.svg", as_of=pd.Timestamp("2026-12-06T23:00Z"))
+    svg = out.read_text(encoding="utf-8")
+    xml.dom.minidom.parseString(svg)  # well-formed
+    assert "BVB" in svg and "AUGSBURG" in svg and "Matchday 13".upper() in svg
+    assert "2 BVB absences applied" in svg and "6 Dec 2026, 23:00 UTC" in svg
+    assert round_label("Achtelfinale") == "Round of 16"

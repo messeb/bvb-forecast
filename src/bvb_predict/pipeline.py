@@ -22,7 +22,7 @@ import numpy as np
 import pandas as pd
 import yaml
 
-from . import metadb, players, quality
+from . import cards, metadb, players, quality
 from .config import CURATED_DIR, CURRENT_SEASON, FOCUS_TEAM, PRODUCT_DIR, ROOT, SIMULATIONS
 from .features import build_features, implied_probabilities
 from .modeling import backtest, predict_fixtures, walkforward_poisson
@@ -285,6 +285,8 @@ def run(refresh: bool = False, as_of: str | None = None, sims: int = SIMULATIONS
         }
         (CURATED_DIR / "run_manifest.json").write_text(json.dumps(manifest, indent=1, default=str), encoding="utf-8")
         (CURATED_DIR / "quality_report.json").write_text(json.dumps(qres, indent=1, default=str), encoding="utf-8")
+        card = cards.write_next_game_card(CURATED_DIR, as_of=as_of_ts)
+        log.info("next-game card: %s", card.relative_to(ROOT) if card else "no open BVB fixture")
         metadb.finish_run(run_id, status, step.items)
         return manifest
     except Exception as err:
@@ -301,6 +303,7 @@ def main(argv: list[str] | None = None) -> None:
     r.add_argument("--as-of", default=None, help="treat results after this UTC timestamp as unknown")
     r.add_argument("--sims", type=int, default=SIMULATIONS)
     sub.add_parser("quality", help="run contract checks against the published datasets")
+    sub.add_parser("card", help="rebuild the README's next-game card from the published datasets")
     s = sub.add_parser("sidecar", help="serve the product's discovery/observability/control ports")
     s.add_argument("--port", type=int, default=8765)
     args = parser.parse_args(argv)
@@ -315,6 +318,9 @@ def main(argv: list[str] | None = None) -> None:
         for f in failed:
             print("FAILED", f)
         raise SystemExit(1 if failed else 0)
+    elif args.cmd == "card":
+        path = cards.write_next_game_card()
+        print(path.relative_to(ROOT) if path else "no open BVB fixture")
     elif args.cmd == "sidecar":
         from .sidecar import serve
         serve(args.port)
