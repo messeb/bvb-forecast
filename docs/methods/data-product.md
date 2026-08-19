@@ -30,8 +30,9 @@ The project is packaged as a data product following the Bitol standards: an **OD
 | absences | `absences.csv` (feed + manual, as applied) |
 
 Plus `model_params.json` (Poisson coefficients for the match explorer), `run_manifest.json` and
-`quality_report.json`. Each run also redraws the README's next-game card `docs/images/next-game.svg`
-from `predictions.csv` and `player_forecasts.csv` (`uv run bvb-predict card` does only this step).
+`quality_report.json`. Each run also redraws the README's SVG cards in `docs/images/`: the next-game card from `predictions.csv`
+and `player_forecasts.csv`, and the four season-outlook cards from the simulation outputs and
+`bvb_matches.csv` (`uv run bvb-predict card` does only this step).
 
 ## Operations
 

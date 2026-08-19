@@ -287,6 +287,7 @@ def run(refresh: bool = False, as_of: str | None = None, sims: int = SIMULATIONS
         (CURATED_DIR / "quality_report.json").write_text(json.dumps(qres, indent=1, default=str), encoding="utf-8")
         card = cards.write_next_game_card(CURATED_DIR, as_of=as_of_ts)
         log.info("next-game card: %s", card.relative_to(ROOT) if card else "no open BVB fixture")
+        log.info("outlook cards: %d written", len(cards.write_outlook_cards(CURATED_DIR)))
         metadb.finish_run(run_id, status, step.items)
         return manifest
     except Exception as err:
@@ -303,7 +304,7 @@ def main(argv: list[str] | None = None) -> None:
     r.add_argument("--as-of", default=None, help="treat results after this UTC timestamp as unknown")
     r.add_argument("--sims", type=int, default=SIMULATIONS)
     sub.add_parser("quality", help="run contract checks against the published datasets")
-    sub.add_parser("card", help="rebuild the README's next-game card from the published datasets")
+    sub.add_parser("card", help="rebuild the README's next-game and outlook cards from the published datasets")
     s = sub.add_parser("sidecar", help="serve the product's discovery/observability/control ports")
     s.add_argument("--port", type=int, default=8765)
     args = parser.parse_args(argv)
@@ -321,6 +322,8 @@ def main(argv: list[str] | None = None) -> None:
     elif args.cmd == "card":
         path = cards.write_next_game_card()
         print(path.relative_to(ROOT) if path else "no open BVB fixture")
+        for p in cards.write_outlook_cards():
+            print(p.relative_to(ROOT))
     elif args.cmd == "sidecar":
         from .sidecar import serve
         serve(args.port)

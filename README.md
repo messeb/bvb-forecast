@@ -24,15 +24,20 @@ redraws it from the published data). Probabilities are for 90 minutes and includ
 [![UCL knockouts](https://img.shields.io/badge/UCL%20knockouts-round%20of%2016-1F4E9C?style=for-the-badge&labelColor=111111)](#expected-outcome)
 [![DFB-Pokal](https://img.shields.io/badge/DFB--Pokal-out-DC3C3D?style=for-the-badge&labelColor=111111)](#expected-outcome)
 
-| | Expected | Details |
-|---|---|---|
-| 🇩🇪 **Bundesliga** | **3rd · 66 points** | Now 1st with 27 points from 12 matches (Bayern 26, Leverkusen 25). 80% range 58–73 points. Title **7%**, top 4 **87%**. Most likely final position: 2nd (34%). |
-| ⭐ **Champions League**, league phase | **12th · 14 points** | Now 10 points after 5 of 8 matchdays. Top 8 **31%**, play-offs (9–24) **68%**, out 0.5%. |
-| ⭐ **Champions League**, knockouts | **Round of 16** | Chance of reaching each stage: knockout phase 99.5% → round of 16 **72%** → quarter-finals **30%** → semi-finals 11% → final 3.8% → title 1.3%. The round of 16 is both the most likely exit (41%) and the median stage. |
-| 🏆 **DFB-Pokal** | **Out** | Lost 2:5 at Eintracht Frankfurt in the round of 16 (2 Dec 2026). |
+<table>
+  <tr>
+    <td><img src="docs/images/outlook-bundesliga.svg" width="400" alt="Bundesliga outlook: expected position and points, top-4 and title chances, final-position distribution"></td>
+    <td><img src="docs/images/outlook-ucl-league.svg" width="400" alt="Champions League league phase outlook: expected position and points, top-8, play-off and elimination chances, rank distribution"></td>
+  </tr>
+  <tr>
+    <td><img src="docs/images/outlook-ucl-knockout.svg" width="400" alt="Champions League knockout outlook: most likely exit round and the chance to reach each stage"></td>
+    <td><img src="docs/images/outlook-dfb.svg" width="400" alt="DFB-Pokal: status and BVB's cup results this season"></td>
+  </tr>
+</table>
 
-"Expected" position is the mean over all simulations, rounded. The knockout row continues every simulated
-league phase through the seeded bracket ([how](docs/methods/season-simulation.md#champions-league-knockout-rounds)).
+The cards are redrawn on every pipeline run. "Expected" position is the mean over all simulations, rounded.
+The knockout card continues every simulated league phase through the seeded bracket
+([how](docs/methods/season-simulation.md#champions-league-knockout-rounds)).
 
 ## Snapshot
 
@@ -138,7 +143,7 @@ src/bvb_predict/
   models/         poisson.py (Dixon-Coles), classifiers.py
   modeling.py     walk-forward Poisson, backtest, fixture predictions
   players.py      player stats, scoring shares, absences, anytime-scorer forecasts
-  cards.py        README next-game card (docs/images/next-game.svg)
+  cards.py        README cards: next game and season outlook (docs/images/*.svg)
   simulation.py   Monte Carlo tables and the UCL knockout bracket
   quality.py      ODCS contract checks
   metadb.py       embedded state
