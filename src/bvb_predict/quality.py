@@ -75,7 +75,11 @@ def _no_self_matches(df: pd.DataFrame) -> float:
     return float((df["home_team"] == df["away_team"]).sum())
 
 
-def _distribution_sums_to_one(df: pd.DataFrame, group: str, column: str, tolerance: float = 1e-6) -> float:
+def _distribution_sums_to_one(df: pd.DataFrame, column: str, group: str | None = None,
+                              tolerance: float = 1e-6) -> float:
+    """Groups (or, without ``group``, the whole column) whose ``column`` does not sum to 1."""
+    if group is None:
+        return float(abs(df[column].sum() - 1) > tolerance)
     s = df.groupby(group)[column].sum()
     return float((np.abs(s - 1) > tolerance).sum())
 

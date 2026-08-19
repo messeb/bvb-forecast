@@ -166,3 +166,30 @@ def test_openligadb_parse_handles_cup_extra_time_and_penalties():
     assert (row.home_goals, row.away_goals) == (1, 1)
     assert (row.home_pens, row.away_pens) == (3, 5)
     assert row.finished
+
+
+def test_foreign_match_id_parts_are_ascii_and_stable():
+    from bvb_predict.transform import _id_part
+    assert _id_part("Atlético Madrid") == "AtleticoMadrid"
+    assert _id_part("Fenerbahçe") == "Fenerbahce"
+    assert _id_part("Paris Saint-Germain") == "ParisSaintGermain"
+
+
+def test_ucl_knockout_bracket_is_consistent():
+    import numpy as np
+
+    from bvb_predict.simulation import UCL_STAGE_COLUMNS, simulate_ucl_knockout
+
+    teams = [f"T{i:02d}" for i in range(36)]
+    n = 2000
+    rng = np.random.default_rng(0)
+    pos = np.array([rng.permutation(36) + 1 for _ in range(n)]).T  # (teams, runs)
+    strength = {t: 0.4 - 0.02 * i for i, t in enumerate(teams)}
+    params = {"poisson": {"intercept": 0.2, "home": 0.2, "attack": strength,
+                          "defence": {t: -v for t, v in strength.items()}, "league_attack": {},
+                          "league_defence": {}, "team_league": {}}}
+    out = simulate_ucl_knockout({"teams": teams, "position": pos, "n": n}, params).set_index("team")
+    totals = out[UCL_STAGE_COLUMNS].sum()
+    assert np.allclose(totals.to_numpy(), [24, 16, 8, 4, 2, 1])
+    assert (out[UCL_STAGE_COLUMNS].diff(axis=1).iloc[:, 1:] <= 1e-12).all().all()  # stages are nested
+    assert out.loc["T00", "p_winner"] > out.loc["T35", "p_winner"]

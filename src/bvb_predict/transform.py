@@ -8,6 +8,8 @@ within a season. Foreign domestic leagues are appended as additional results.
 
 from __future__ import annotations
 
+import unicodedata
+
 import numpy as np
 import pandas as pd
 
@@ -41,6 +43,13 @@ def _is_final(round_name: str | None) -> bool:
         p in r for p in ("viertel", "halb", "achtel", "semi", "quarter")))
 
 
+def _id_part(name: str) -> str:
+    """ASCII letters and digits only, in pure Python so ids do not depend on the regex
+    engine of the installed pandas (pyarrow strings treat accented letters differently)."""
+    text = unicodedata.normalize("NFKD", str(name)).encode("ascii", "ignore").decode()
+    return "".join(ch for ch in text if ch.isalnum())
+
+
 def build_matches(refresh: bool = False, with_fixture_odds: bool = True) -> pd.DataFrame:
     old = openligadb.load(refresh=refresh)
     old["date"] = old["kickoff_utc"].dt.tz_convert("Europe/Berlin").dt.date
@@ -72,8 +81,7 @@ def build_matches(refresh: bool = False, with_fixture_odds: bool = True) -> pd.D
     foreign["competition"] = foreign["division"]
     foreign["match_id"] = (
         foreign["division"] + "-" + foreign["season"].astype(str) + "-"
-        + foreign["home_team"].str.replace(r"\W+", "", regex=True) + "-"
-        + foreign["away_team"].str.replace(r"\W+", "", regex=True)
+        + foreign["home_team"].map(_id_part) + "-" + foreign["away_team"].map(_id_part)
     )
     foreign["kickoff_utc"] = pd.to_datetime(foreign["date"]).dt.tz_localize("UTC") + pd.Timedelta(hours=15)
     foreign["finished"] = True

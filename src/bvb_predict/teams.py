@@ -137,7 +137,30 @@ _FOREIGN = {
     "Viking": "Viking",
 }
 
-ALIASES: dict[str, str] = {**_GERMAN, **_FOREIGN}
+# API-Football (injury feed) spellings that differ from both sources above. Anything
+# else is resolved by sources.apifootball.match_team (exact, then close match).
+_APIFOOTBALL = {
+    "SV Elversberg": "SV 07 Elversberg",
+    "Bayer Leverkusen": "Bayer 04 Leverkusen",
+    "Bayern München": "FC Bayern München",
+    "1899 Hoffenheim": "TSG Hoffenheim",
+    "FSV Mainz 05": "1. FSV Mainz 05",
+    "1.FC Köln": "1. FC Köln",
+    "Borussia Monchengladbach": "Borussia Mönchengladbach",
+    "Union Berlin": "1. FC Union Berlin",
+    "Werder Bremen": "SV Werder Bremen",
+    "FC Heidenheim": "1. FC Heidenheim 1846",
+    "Athletic Club": "Athletic Bilbao",
+    "Stade Brestois 29": "Stade Brest",
+    "Estac Troyes": "Troyes",
+    "GO Ahead Eagles": "Go Ahead Eagles",
+    "Beşiktaş": "Besiktas",
+    "Inter": "Inter",
+    "Bodo/Glimt": "Bodø/Glimt",
+    "Sabah FA": "Sabah",
+}
+
+ALIASES: dict[str, str] = {**_GERMAN, **_FOREIGN, **_APIFOOTBALL}
 
 # Short labels for charts and tables.
 SHORT_NAMES = {

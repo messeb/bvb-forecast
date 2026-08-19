@@ -1,0 +1,37 @@
+team,p_knockout_phase,p_round_of_16,p_quarter_final,p_semi_final,p_final,p_winner,exit_League phase,exit_Knockout play-offs,exit_Round of 16,exit_Quarter-finals,exit_Semi-finals,exit_Final,exit_Winner,most_likely_exit,median_stage
+Arsenal,1,0.9715,0.731,0.4873,0.3155,0.1883,0,0.0285,0.2405,0.2437,0.1718,0.1272,0.1883,Quarter-finals,Quarter-finals
+FC Bayern München,0.9973,0.9248,0.6825,0.4582,0.2877,0.166,0.0027,0.0725,0.2423,0.2243,0.1705,0.1217,0.166,Round of 16,Quarter-finals
+FC Barcelona,1,0.9831,0.7468,0.4684,0.2851,0.1574,0,0.0169,0.2363,0.2784,0.1833,0.1277,0.1574,Quarter-finals,Quarter-finals
+Paris Saint-Germain,1,0.9916,0.7022,0.4107,0.2176,0.1057,0,0.0084,0.2894,0.2915,0.1931,0.1119,0.1057,Quarter-finals,Quarter-finals
+Real Madrid,1,0.9993,0.7017,0.4075,0.205,0.0989,0,0.0007,0.2976,0.2942,0.2025,0.1061,0.0989,Round of 16,Quarter-finals
+Manchester City,0.9993,0.8717,0.5286,0.2864,0.146,0.0737,0.0007,0.1276,0.3431,0.2422,0.1404,0.0723,0.0737,Round of 16,Quarter-finals
+Liverpool,1,0.9582,0.6045,0.2948,0.1354,0.0584,0,0.0418,0.3537,0.3097,0.1594,0.077,0.0584,Round of 16,Quarter-finals
+Como,1,0.8645,0.4502,0.1992,0.08,0.0325,0,0.1355,0.4143,0.251,0.1192,0.0475,0.0325,Round of 16,Round of 16
+Inter,0.9968,0.8022,0.4086,0.18,0.0756,0.0323,0.0032,0.1946,0.3936,0.2286,0.1044,0.0433,0.0323,Round of 16,Round of 16
+Aston Villa,0.9928,0.7375,0.3275,0.127,0.0442,0.0162,0.0072,0.2553,0.41,0.2005,0.0828,0.028,0.0162,Round of 16,Round of 16
+Atlético Madrid,0.9137,0.5824,0.2395,0.0983,0.0385,0.0156,0.0863,0.3313,0.3429,0.1412,0.0598,0.0229,0.0156,Round of 16,Round of 16
+AS Roma,0.8292,0.5219,0.2122,0.0917,0.0351,0.0143,0.1708,0.3073,0.3097,0.1205,0.0566,0.0208,0.0143,Round of 16,Round of 16
+Borussia Dortmund,0.9953,0.7178,0.3034,0.1137,0.0383,0.0128,0.0047,0.2775,0.4144,0.1897,0.0754,0.0255,0.0128,Round of 16,Round of 16
+FC Porto,0.8635,0.4533,0.148,0.0519,0.0178,0.0058,0.1365,0.4102,0.3053,0.0961,0.0341,0.012,0.0058,Knockout play-offs,Knockout play-offs
+Sporting CP,0.9765,0.5256,0.1648,0.0535,0.0157,0.005,0.0235,0.4509,0.3608,0.1113,0.0378,0.0107,0.005,Knockout play-offs,Round of 16
+RB Leipzig,0.7653,0.3893,0.1214,0.0403,0.0109,0.0039,0.2347,0.376,0.2679,0.0811,0.0294,0.007,0.0039,Knockout play-offs,Knockout play-offs
+Real Betis,1,0.6298,0.1939,0.0536,0.0134,0.0032,0,0.3702,0.4359,0.1403,0.0402,0.0102,0.0032,Round of 16,Round of 16
+VfB Stuttgart,0.8198,0.3995,0.1114,0.0313,0.0081,0.0025,0.1802,0.4203,0.2881,0.0801,0.0232,0.0056,0.0025,Knockout play-offs,Knockout play-offs
+Manchester United,0.6921,0.3311,0.0954,0.0296,0.0077,0.0017,0.3079,0.361,0.2357,0.0658,0.0219,0.006,0.0017,Knockout play-offs,Knockout play-offs
+Galatasaray,0.9396,0.4437,0.1129,0.0267,0.0054,0.0015,0.0604,0.4959,0.3308,0.0862,0.0213,0.0039,0.0015,Knockout play-offs,Knockout play-offs
+Villarreal,0.7514,0.3106,0.0721,0.0176,0.0038,0.0012,0.2486,0.4408,0.2385,0.0545,0.0138,0.0026,0.0012,Knockout play-offs,Knockout play-offs
+Club Brugge,0.9418,0.4678,0.111,0.0211,0.0036,0.0008,0.0582,0.474,0.3568,0.0899,0.0175,0.0028,0.0008,Knockout play-offs,Knockout play-offs
+Napoli,0.6643,0.2581,0.0621,0.0159,0.0033,0.0007,0.3357,0.4062,0.196,0.0462,0.0126,0.0026,0.0007,Knockout play-offs,Knockout play-offs
+PSV Eindhoven,0.4342,0.1465,0.0331,0.0083,0.0019,0.0006,0.5658,0.2877,0.1134,0.0248,0.0064,0.0013,0.0006,League phase,League phase
+Fenerbahçe,0.8397,0.3343,0.0739,0.0161,0.0025,0.0005,0.1603,0.5054,0.2604,0.0578,0.0136,0.002,0.0005,Knockout play-offs,Knockout play-offs
+Lille,0.2917,0.1026,0.0253,0.0053,0.0014,0.0004,0.7083,0.1891,0.0773,0.02,0.0039,0.001,0.0004,League phase,League phase
+Bodø/Glimt,0.4961,0.1266,0.0173,0.0029,0.0004,0.0001,0.5039,0.3695,0.1093,0.0144,0.0025,0.0003,0.0001,League phase,League phase
+RC Lens,0.0314,0.0079,0.0017,0.0003,0.0001,0,0.9686,0.0235,0.0062,0.0014,0.0002,0.0001,0,League phase,League phase
+AEK Athens,0.0568,0.0139,0.0024,0.0002,0,0,0.9432,0.0429,0.0115,0.0022,0.0002,0,0,League phase,League phase
+Feyenoord,0.0773,0.017,0.0016,0.0002,0,0,0.9227,0.0603,0.0154,0.0014,0.0002,0,0,League phase,League phase
+LASK,0.309,0.055,0.0052,0.001,0,0,0.691,0.254,0.0498,0.0042,0.001,0,0,League phase,League phase
+Sabah,0.0071,0.0005,0,0,0,0,0.9929,0.0066,0.0005,0,0,0,0,League phase,League phase
+Shakhtar Donetsk,0.1353,0.0266,0.004,0.0007,0,0,0.8647,0.1087,0.0226,0.0033,0.0007,0,0,League phase,League phase
+Slavia Prague,0.0005,0.0001,0,0,0,0,0.9995,0.0004,0.0001,0,0,0,0,League phase,League phase
+Slovan Bratislava,0.0001,0,0,0,0,0,0.9999,0.0001,0,0,0,0,0,League phase,League phase
+Viking,0.1821,0.0337,0.0038,0.0003,0,0,0.8179,0.1484,0.0299,0.0035,0.0003,0,0,League phase,League phase

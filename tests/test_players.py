@@ -66,7 +66,7 @@ SHARES = pd.DataFrame({"team": ["Borussia Dortmund"] * 3, "player_key": ["s guir
 
 
 def _abs(player, **kw):
-    row = {"team": "Borussia Dortmund", "player": player, "reason": "injury", "from_date": pd.NaT,
+    row = {"team": "Borussia Dortmund", "player": player, "status": "out", "reason": "injury", "from_date": pd.NaT,
            "until_date": pd.NaT, "attack_impact": np.nan, "defence_impact": np.nan, "source": "", "note": "",
            "player_key": pl.player_key(player)}
     row.update(kw)
@@ -122,3 +122,112 @@ def test_scorer_probabilities_redistribute_and_respect_team_lambda():
     assert sp["exp_goals"].sum() <= lam + 1e-9
     full = pl.scorer_probabilities(lam, SHARES, set()).set_index("player_key")
     assert full.loc["s guirassy", "p_score"] == pytest.approx(1 - np.exp(-lam * 0.3))
+
+
+def test_doubtful_counts_half():
+    out = pl.team_adjustment(_abs("S. Guirassy"), SHARES)
+    doubt = pl.team_adjustment(_abs("S. Guirassy", status="doubtful"), SHARES)
+    assert 1 - doubt["attack"] == pytest.approx((1 - out["attack"]) / 2)
+    assert "doubtful" in doubt["players"][0]
+    sp = pl.scorer_probabilities(1.5, SHARES, set(), {"s guirassy"}).set_index("player_key")
+    full = pl.scorer_probabilities(1.5, SHARES, set()).set_index("player_key")
+    assert sp.loc["s guirassy", "exp_goals"] < full.loc["s guirassy", "exp_goals"]
+    assert sp.loc["f nmecha", "exp_goals"] > full.loc["f nmecha", "exp_goals"]
+
+
+def test_manual_rows_override_and_clear_feed_rows():
+    feed = pd.DataFrame({"team": ["Borussia Dortmund"] * 2, "player": ["S. Guirassy", "E. Can"],
+                         "status": ["out", "out"], "reason": ["injury", "injury"], "detail": ["Knee", "Calf"],
+                         "from_date": ["2026-12-06"] * 2, "source": ["api-football"] * 2})
+    manual = pd.concat([_abs("Serhou Guirassy", status="fit"), _abs("Emre Can", attack_impact=0.05),
+                        _abs("G. Kobel", defence_impact=0.08)])
+    comb = pl.combine_absences(manual, feed).set_index("player_key")
+    assert "s guirassy" not in comb.index                    # cleared by 'fit'
+    assert comb.loc["e can", "origin"] == "manual" and comb.loc["e can", "attack_impact"] == 0.05
+    assert comb.loc["g kobel", "origin"] == "manual"
+    only_feed = pl.combine_absences(manual.iloc[0:0], feed)
+    assert set(only_feed.origin) == {"feed"} and len(only_feed) == 2
+
+
+def test_apifootball_parse_maps_teams_reasons_and_skips_selection():
+    from bvb_predict.sources import apifootball as af
+    raw = {"response": [
+        {"team": {"name": "Borussia Dortmund"}, "fixture": {"id": 1, "date": "2026-12-06T14:30:00+00:00"},
+         "league": {"name": "Bundesliga"}, "player": {"id": 5, "name": "E. Can", "type": "Missing Fixture",
+                                                       "reason": "Knee Injury"}},
+        {"team": {"name": "SV Elversberg"}, "fixture": {"id": 2, "date": "2026-12-06T12:30:00+00:00"},
+         "league": {"name": "Bundesliga"}, "player": {"id": 6, "name": "X. Y", "type": "Questionable",
+                                                       "reason": "Red Card"}},
+        {"team": {"name": "Inter"}, "fixture": {"id": 3, "date": "2026-12-06T19:45:00+00:00"},
+         "league": {"name": "Serie A"}, "player": {"id": 7, "name": "A. B", "type": "Missing Fixture",
+                                                    "reason": "Coach's Decision"}},
+        {"team": {"name": "Unknown FC"}, "fixture": {"id": 4, "date": "2026-12-06T19:45:00+00:00"},
+         "league": {"name": "X"}, "player": {"id": 8, "name": "C. D", "type": "Missing Fixture",
+                                             "reason": "Illness"}},
+    ]}
+    known = {"Borussia Dortmund", "SV 07 Elversberg", "Inter"}
+    df = af.parse(raw, known).set_index("player")
+    assert list(df.index) == ["E. Can", "X. Y"]
+    assert df.loc["E. Can", "reason"] == "injury" and df.loc["E. Can", "status"] == "out"
+    assert df.loc["X. Y", "team"] == "SV 07 Elversberg"
+    assert df.loc["X. Y", "reason"] == "suspension" and df.loc["X. Y", "status"] == "doubtful"
+
+
+def test_apifootball_keeps_each_teams_latest_report(tmp_path, monkeypatch):
+    from bvb_predict.sources import apifootball as af
+    import json
+
+    def report(day, players):
+        return {"response": [{"team": {"name": "Borussia Dortmund"},
+                              "fixture": {"id": hash(day) % 1000, "date": f"{day}T14:30:00+00:00"},
+                              "league": {"name": "Bundesliga"},
+                              "player": {"id": i, "name": n, "type": "Missing Fixture", "reason": "Knee Injury"}}
+                             for i, n in enumerate(players)]}
+
+    (tmp_path / "injuries_2026-11-29.json").write_text(json.dumps(report("2026-11-29", ["E. Can", "J. Lerma"])))
+    (tmp_path / "injuries_2026-12-06.json").write_text(json.dumps(report("2026-12-06", ["E. Can"])))
+    (tmp_path / "injuries_2026-12-20.json").write_text(json.dumps(report("2026-12-20", ["Z. Late"])))
+    monkeypatch.setattr(af, "CACHE_DIR", tmp_path)
+    cur = af.load(AS_OF, {"Borussia Dortmund"}, refresh=False)
+    assert list(cur.player) == ["E. Can"]          # Lerma recovered; the 20 Dec report is after as-of
+    assert cur.loc[0, "from_date"] == "2026-12-06"
+
+
+def test_next_game_card_is_valid_svg(tmp_path):
+    import xml.dom.minidom
+
+    from bvb_predict.cards import round_label, write_next_game_card
+
+    preds = pd.DataFrame([{
+        "match_id": "BL1-2026-1", "competition": "BL1", "round": "13. Spieltag",
+        "kickoff_utc": "2026-12-12T14:30:00Z", "home_team": "Borussia Dortmund", "away_team": "FC Augsburg",
+        "lam_home": 2.0, "lam_away": 1.1, "rho": -0.05, "p_home": 0.58, "p_draw": 0.22, "p_away": 0.20,
+        "exp_home_goals": 2.0, "exp_away_goals": 1.09, "absences_home": "E. Can (injury); J. Lerma (injury)",
+        "absences_away": ""}])
+    preds.to_csv(tmp_path / "predictions.csv", index=False)
+    out = write_next_game_card(tmp_path, tmp_path / "card.svg", as_of=pd.Timestamp("2026-12-06T23:00Z"))
+    svg = out.read_text(encoding="utf-8")
+    xml.dom.minidom.parseString(svg)  # well-formed
+    assert "BVB" in svg and "AUGSBURG" in svg and "Matchday 13".upper() in svg
+    assert "2 BVB absences applied" in svg and "6 Dec 2026, 23:00 UTC" in svg
+    assert round_label("Achtelfinale") == "Round of 16"
+
+
+def test_outlook_cards_are_valid_svg():
+    import xml.dom.minidom
+
+    from bvb_predict.cards import ordinal, write_outlook_cards
+    from bvb_predict.config import CURATED_DIR
+
+    if not (CURATED_DIR / "sim_ucl_knockout.csv").exists():
+        pytest.skip("published datasets not present")
+    import tempfile
+    from pathlib import Path
+
+    with tempfile.TemporaryDirectory() as tmp:
+        paths = write_outlook_cards(CURATED_DIR, Path(tmp))
+        assert len(paths) == 4
+        for p in paths:
+            xml.dom.minidom.parse(str(p))
+    assert [ordinal(n) for n in (1, 2, 3, 4, 11, 12, 13, 21, 22)] == \
+        ["1st", "2nd", "3rd", "4th", "11th", "12th", "13th", "21st", "22nd"]

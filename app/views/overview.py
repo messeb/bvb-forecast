@@ -36,12 +36,18 @@ def render() -> None:
                 f"80% range {bl_row.points_p10:.0f}–{bl_row.points_p90:.0f}", delta_color="off")
     c[2].metric("Top 4 (UCL spot)", pct(bl_row["p_Top 4 (Champions League)"]),
                 f"title {pct(bl_row['p_Champion'])}", delta_color="off")
-    c[3].metric("UCL top 8", pct(ucl_row["p_Top 8 (direct to round of 16)"]),
-                f"play-offs {pct(ucl_row['p_Play-offs (9-24)'])} · out {pct(ucl_row['p_Eliminated (25-36)'], 1)}",
-                delta_color="off")
+    ko = load("sim_ucl_knockout")
+    ko_row = ko.set_index("team").loc[FOCUS_TEAM] if FOCUS_TEAM in set(ko.get("team", [])) else None
+    stage_short = {"League phase": "league phase", "Knockout play-offs": "play-offs", "Round of 16": "R16",
+                   "Quarter-finals": "QF", "Semi-finals": "SF", "Final": "final", "Winner": "title"}
+    ucl_delta = (f"likely exit {stage_short[ko_row.most_likely_exit]} · QF {pct(ko_row.p_quarter_final)}"
+                 if ko_row is not None
+                 else f"play-offs {pct(ucl_row['p_Play-offs (9-24)'])} · out {pct(ucl_row['p_Eliminated (25-36)'], 1)}")
+    c[3].metric("UCL top 8", pct(ucl_row["p_Top 8 (direct to round of 16)"]), ucl_delta, delta_color="off")
     if pokal is not None:
         c[4].metric("DFB-Pokal", "Eliminated" if pokal_out else "Still in",
-                    f"{pokal['round']}: {int(pokal.goals_for)}:{int(pokal.goals_against)} vs {short(pokal.opponent)}",
+                    f"{'lost' if pokal_out else 'won'} {int(pokal.goals_for)}:{int(pokal.goals_against)} vs "
+                    f"{short(pokal.opponent)}",
                     delta_color="off")
 
     # --- next match -------------------------------------------------------------------
@@ -78,11 +84,14 @@ def render() -> None:
         ab = [f"{short(t)}: {x}" for t, x in ((nxt.home_team, nxt.get("absences_home")),
                                                (nxt.away_team, nxt.get("absences_away"))) if isinstance(x, str) and x]
         st.caption("Absences applied: " + (" · ".join(ab) if ab else "none on file (see Players & absences)"))
-        models = pd.DataFrame([
+        final = {"model": "Final (with absences)",
+                 "p_win": nxt.p_home if nxt.home_team == FOCUS_TEAM else nxt.p_away, "p_draw": nxt.p_draw,
+                 "p_loss": nxt.p_away if nxt.home_team == FOCUS_TEAM else nxt.p_home}
+        models = pd.DataFrame([final] + [
             {"model": name, "p_win": nxt[f"p_{key}_home"] if nxt.home_team == FOCUS_TEAM else nxt[f"p_{key}_away"],
              "p_draw": nxt[f"p_{key}_draw"],
              "p_loss": nxt[f"p_{key}_away"] if nxt.home_team == FOCUS_TEAM else nxt[f"p_{key}_home"]}
-            for key, name in (("ensemble", "Ensemble"), ("poisson", "Poisson (Dixon-Coles)"), ("elo", "Elo"),
+            for key, name in (("ensemble", "Ensemble (before absences)"), ("poisson", "Poisson (Dixon-Coles)"), ("elo", "Elo"),
                               ("logreg", "Logistic regression"), ("forest", "Random forest"),
                               ("gbm", "Gradient boosting"))
         ])

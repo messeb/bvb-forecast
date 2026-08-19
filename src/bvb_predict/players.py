@@ -28,9 +28,11 @@ from .models.poisson import market_probs, outcome_probs, score_matrix, top_score
 from .teams import canonical
 
 ABSENCES_PATH = DATA_DIR / "manual" / "absences.csv"
-ABSENCE_COLUMNS = ["team", "player", "reason", "from_date", "until_date", "attack_impact", "defence_impact",
+ABSENCE_COLUMNS = ["team", "player", "status", "reason", "from_date", "until_date", "attack_impact", "defence_impact",
                    "source", "note"]
 REASONS = ("injury", "suspension", "illness", "personal", "other")
+STATUSES = ("out", "doubtful", "fit")  # 'fit' in the manual file clears a feed entry
+DOUBTFUL_WEIGHT = 0.5       # a doubtful player counts half
 
 REPLACEMENT_LOSS = 0.5      # share of an absent scorer's goals the team loses
 MAX_ADJUSTMENT = 0.30       # cap on the attack loss / defence gain per team and match
@@ -172,12 +174,39 @@ def load_absences(path: Path = ABSENCES_PATH) -> pd.DataFrame:
     df["team"] = df["team"].map(lambda t: canonical(t.strip()))
     df["player"] = df["player"].str.strip()
     df["reason"] = df["reason"].str.strip().str.lower().replace("", "other")
+    df["status"] = df["status"].str.strip().str.lower().replace("", "out")
     for col in ("from_date", "until_date"):
         df[col] = pd.to_datetime(df[col].replace("", None), errors="coerce", utc=True)
     for col in ("attack_impact", "defence_impact"):
         df[col] = pd.to_numeric(df[col].replace("", None), errors="coerce")
     df["player_key"] = df["player"].map(player_key)
     return df.reset_index(drop=True)
+
+
+def combine_absences(manual: pd.DataFrame, feed: pd.DataFrame) -> pd.DataFrame:
+    """Feed absences plus the manual file. A manual row for the same team and player
+    replaces the feed row (to set an impact, an end date, or 'fit' to clear it)."""
+    rows = []
+    if feed is not None and not feed.empty:
+        f = pd.DataFrame({
+            "team": feed["team"], "player": feed["player"], "status": feed["status"], "reason": feed["reason"],
+            "from_date": pd.to_datetime(feed["from_date"], utc=True, errors="coerce"), "until_date": pd.NaT,
+            "attack_impact": np.nan, "defence_impact": np.nan, "source": feed["source"],
+            "note": feed.get("detail", ""), "origin": "feed",
+        })
+        f["player_key"] = f["player"].map(player_key)
+        rows.append(f)
+    if manual is not None and not manual.empty:
+        rows.append(manual.assign(origin="manual"))
+    if not rows:
+        return pd.DataFrame(columns=ABSENCE_COLUMNS + ["player_key", "origin"])
+    allr = pd.concat(rows, ignore_index=True)
+    allr["until_date"] = pd.to_datetime(allr["until_date"], utc=True, errors="coerce")
+    allr["_pri"] = (allr["origin"] == "manual").astype(int)
+    allr["_k"] = allr["player_key"].fillna(allr["player"].str.lower())
+    allr = allr.sort_values("_pri").drop_duplicates(["team", "_k"], keep="last")
+    allr = allr[allr["status"] != "fit"]
+    return allr.drop(columns=["_pri", "_k"]).sort_values(["team", "player"]).reset_index(drop=True)
 
 
 def active_absences(absences: pd.DataFrame, team: str, when: pd.Timestamp, as_of: pd.Timestamp) -> pd.DataFrame:
@@ -197,14 +226,17 @@ def team_adjustment(active: pd.DataFrame, shares: pd.DataFrame) -> dict:
         return {"attack": 1.0, "defence": 1.0, "players": [], "keys": set(), "absent_share": 0.0}
     sh = shares[shares["team"].isin(active["team"])].set_index("player_key")["share"]
     attack = defence = absent_share = 0.0
+    labels = []
     for _, a in active.iterrows():
-        share = float(sh.get(a.player_key, 0.0)) if a.player_key else 0.0
-        absent_share += share
-        attack += a.attack_impact if pd.notna(a.attack_impact) else REPLACEMENT_LOSS * share
-        defence += a.defence_impact if pd.notna(a.defence_impact) else 0.0
+        w = DOUBTFUL_WEIGHT if a.get("status") == "doubtful" else 1.0
+        share = float(sh.get(a.player_key, 0.0)) if isinstance(a.player_key, str) else 0.0
+        absent_share += w * share
+        attack += w * (a.attack_impact if pd.notna(a.attack_impact) else REPLACEMENT_LOSS * share)
+        defence += w * (a.defence_impact if pd.notna(a.defence_impact) else 0.0)
+        labels.append(f"{a.player} ({a.reason}{', doubtful' if w < 1 else ''})")
     return {"attack": 1.0 - min(MAX_ADJUSTMENT, max(0.0, attack)),
             "defence": 1.0 + min(MAX_ADJUSTMENT, max(0.0, defence)),
-            "players": [f"{p} ({r})" for p, r in zip(active["player"], active["reason"])],
+            "players": labels,
             "keys": set(active["player_key"].dropna()), "absent_share": min(absent_share, 0.95)}
 
 
@@ -250,7 +282,8 @@ def apply_absences(preds: pd.DataFrame, absences: pd.DataFrame, shares: pd.DataF
 
 # --------------------------------------------------------------------------- scorer forecasts
 
-def scorer_probabilities(team_lambda: float, shares: pd.DataFrame, absent_keys: set[str]) -> pd.DataFrame:
+def scorer_probabilities(team_lambda: float, shares: pd.DataFrame, absent_keys: set[str],
+                         doubtful_keys: set[str] = frozenset()) -> pd.DataFrame:
     """Anytime / 2+ goal probabilities for a team's scorers in one match.
 
     Expected goals per player = team lambda x his share, rescaled over the available
@@ -260,8 +293,10 @@ def scorer_probabilities(team_lambda: float, shares: pd.DataFrame, absent_keys: 
     s["share"] = pd.to_numeric(s["share"], errors="coerce").fillna(0.0).astype(float)
     team_lambda = float(team_lambda)
     s["absent"] = s["player_key"].isin(absent_keys)
-    absent_share = min(float(s.loc[s["absent"], "share"].sum()), 0.95)
-    s["exp_goals"] = np.where(s["absent"].to_numpy(), 0.0, team_lambda * s["share"].to_numpy() / (1.0 - absent_share))
+    s["doubtful"] = s["player_key"].isin(doubtful_keys) & ~s["absent"]
+    avail = np.where(s["absent"], 0.0, np.where(s["doubtful"], DOUBTFUL_WEIGHT, 1.0))
+    missing_share = min(float((s["share"] * (1.0 - avail)).sum()), 0.95)
+    s["exp_goals"] = team_lambda * s["share"].to_numpy() * avail / (1.0 - missing_share)
     s["p_score"] = 1.0 - np.exp(-s["exp_goals"])
     s["p_two_plus"] = 1.0 - np.exp(-s["exp_goals"]) * (1.0 + s["exp_goals"])
     return s
@@ -278,19 +313,21 @@ def player_forecasts(preds: pd.DataFrame, shares: pd.DataFrame, absences: pd.Dat
             sh = shares[(shares["team"] == club) & (shares["share"] >= MIN_SHARE)]
             if sh.empty:
                 continue
-            absent = set(active_absences(absences, club, r.kickoff_utc, as_of)["player_key"].dropna()) \
-                if not absences.empty else set()
-            sp = scorer_probabilities(lam, shares[shares["team"] == club], absent)
+            act = active_absences(absences, club, r.kickoff_utc, as_of) if not absences.empty else absences
+            absent = set(act.loc[act.get("status", "out") != "doubtful", "player_key"].dropna()) if len(act) else set()
+            doubtful = set(act.loc[act["status"] == "doubtful", "player_key"].dropna()) if len(act) else set()
+            sp = scorer_probabilities(lam, shares[shares["team"] == club], absent, doubtful)
             sp = sp[sp["player_key"].isin(sh["player_key"])]
             for _, p in sp.iterrows():
                 rows.append({
                     "match_id": r.match_id, "kickoff_utc": r.kickoff_utc, "competition": r.competition,
                     "team": club, "opponent": opp, "venue": "N" if r.neutral else ("H" if side == "home" else "A"),
                     "player": p.player, "player_key": p.player_key, "share": p.share,
-                    "goals_window": int(p.goals_window), "absent": bool(p.absent), "team_lambda": lam,
+                    "goals_window": int(p.goals_window), "absent": bool(p.absent), "doubtful": bool(p.doubtful),
+                    "team_lambda": lam,
                     "exp_goals": p.exp_goals, "p_score": p.p_score, "p_two_plus": p.p_two_plus,
                 })
     cols = ["match_id", "kickoff_utc", "competition", "team", "opponent", "venue", "player", "player_key", "share",
-            "goals_window", "absent", "team_lambda", "exp_goals", "p_score", "p_two_plus"]
+            "goals_window", "absent", "doubtful", "team_lambda", "exp_goals", "p_score", "p_two_plus"]
     out = pd.DataFrame(rows, columns=cols)
     return out.sort_values(["kickoff_utc", "team", "p_score"], ascending=[True, True, False]).reset_index(drop=True)
