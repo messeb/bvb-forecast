@@ -192,10 +192,16 @@ def check_contract(contract: dict, root: Path = ROOT, as_of: datetime | None = N
             continue
         df = pd.read_csv(root / obj["physicalName"], low_memory=False)
         ts = pd.to_datetime(df[col], utc=True, errors="coerce")
+        now = pd.Timestamp(as_of)
         if "finished" in df.columns:
-            ts = ts[df["finished"].astype(str).str.lower().isin(["true", "1"])]
-        ts = ts[ts <= pd.Timestamp(as_of)]
-        age_days = (pd.Timestamp(as_of) - ts.max()).total_seconds() / 86400 if len(ts) else np.inf
+            # Result latency: how long the oldest past fixture has been waiting for its result
+            # (0 when every match that kicked off has one, e.g. during an international break).
+            done = df["finished"].astype(str).str.lower().isin(["true", "1"])
+            waiting = ts[~done & (ts <= now - pd.Timedelta(hours=3))]
+            age_days = (now - waiting.min()).total_seconds() / 86400 if len(waiting) else 0.0
+        else:
+            ts = ts[ts <= now]
+            age_days = (now - ts.max()).total_seconds() / 86400 if len(ts) else np.inf
         limit = float(sla["value"]) * (1 if sla.get("unit", "d") in ("d", "day", "days") else 1 / 24)
         results.append(_result(name, ds_name, f"freshness: {col} age <= {sla['value']}{sla.get('unit', 'd')}",
                                "timeliness", age_days <= limit, round(age_days, 2), f"<= {limit} days"))

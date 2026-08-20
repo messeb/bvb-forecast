@@ -231,3 +231,12 @@ def test_outlook_cards_are_valid_svg():
             xml.dom.minidom.parse(str(p))
     assert [ordinal(n) for n in (1, 2, 3, 4, 11, 12, 13, 21, 22)] == \
         ["1st", "2nd", "3rd", "4th", "11th", "12th", "13th", "21st", "22nd"]
+
+
+def test_readme_blocks_replace_only_marked_text():
+    from bvb_predict.readme import _bar, replace_block
+
+    text = "a\n<!-- generated:x -->\nold\n<!-- /generated:x -->\nb\n"
+    assert replace_block(text, "x", "new") == "a\n<!-- generated:x -->\nnew\n<!-- /generated:x -->\nb\n"
+    for probs in [(0.36, 0.21, 0.43), (0.65, 0.2, 0.15), (0.333, 0.333, 0.334)]:
+        assert _bar(*probs).count("🟩") + _bar(*probs).count("⬜") + _bar(*probs).count("🟥") == 10

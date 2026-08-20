@@ -123,6 +123,8 @@ def player_stats(goals: pd.DataFrame, matches: pd.DataFrame, as_of: pd.Timestamp
     cols = ["season", "competition", "team", "player", "player_key", "goals", "penalties", "goals_first_half",
             "goals_second_half", "goals_after_75", "matches_scored", "last_goal_utc", "team_goals", "team_matches",
             "share_of_team_goals", "goals_per_team_match"]
+    if not frames:  # no goal of the season before as_of (e.g. a run on day one)
+        return pd.DataFrame(columns=cols)
     out = pd.concat(frames, ignore_index=True).assign(season=season)
     out[["team_goals", "team_matches"]] = out[["team_goals", "team_matches"]].fillna(0).astype(int)
     return out[cols].sort_values(["competition", "team", "goals"], ascending=[True, True, False]).reset_index(

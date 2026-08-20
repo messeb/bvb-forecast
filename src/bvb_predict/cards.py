@@ -214,7 +214,8 @@ def bundesliga_card(sim: pd.DataFrame, bvb: pd.DataFrame) -> str:
                   11.5, "#C9D1D9", anchor="start"),
             *_histogram(probs, [YELLOW if k <= 4 else DARK_GREY for k in range(1, n + 1)], [1, 4, 8, 12, 16, 18]),
             *_legend([("final position: top 4", YELLOW), ("5th–18th", DARK_GREY)])]
-    return _card("Bundesliga", f"now {ordinal(now)} · {int(row.current_points)} pts · {played} played", body)
+    right = f"now {ordinal(now)} · {int(row.current_points)} pts · {played} played" if played else "before matchday 1"
+    return _card("Bundesliga", right, body)
 
 
 def ucl_league_card(sim: pd.DataFrame, bvb: pd.DataFrame) -> str:
@@ -256,10 +257,19 @@ def ucl_knockout_card(ko: pd.DataFrame) -> str:
     return _card("Champions League", "knockout rounds", body, accent="#1F4E9C")
 
 
+def cup_lost(r) -> bool:
+    """True if BVB went out in this knockout tie (after 90 minutes, extra time or penalties)."""
+    if pd.notna(r.pens_for):
+        return r.pens_for < r.pens_against
+    if pd.notna(r.aet_for):
+        return r.aet_for < r.aet_against
+    return r.result == "L"
+
+
 def dfb_card(bvb: pd.DataFrame) -> str:
     cup = bvb[bvb.competition == "DFB"].sort_values("kickoff_utc")
     done = cup[cup.finished.astype(bool)]
-    out_now = len(done) and done.iloc[-1].result == "L"
+    out_now = bool(len(done)) and cup_lost(done.iloc[-1])
     body: list[str] = []
     if out_now:
         last = done.iloc[-1]
@@ -267,17 +277,29 @@ def dfb_card(bvb: pd.DataFrame) -> str:
         body += [_text(20, 80, "OUT", 32, LOSS, "800", "start"),
                  _text(20, 100, f"{round_label(last['round'])} · {when:%a %-d %b %Y}", 11, MUTED, anchor="start")]
         right, right_fill = "eliminated", LOSS
+    elif len(cup) and done.empty:
+        nxt = cup.iloc[0]
+        when = pd.Timestamp(nxt.kickoff_utc).tz_convert(BERLIN)
+        body += [_text(20, 80, round_label(nxt["round"]).upper(), 32, "#FFFFFF", "800", "start"),
+                 _text(20, 100, f"first match: v {short(nxt.opponent)} · {when:%a %-d %b}", 11, MUTED,
+                       anchor="start")]
+        right, right_fill = "in the draw", WIN
     elif len(cup) > len(done):
         nxt = cup[~cup.finished.astype(bool)].iloc[0]
         body += [_text(20, 80, "STILL IN", 32, WIN, "800", "start"),
                  _text(20, 100, f"next: {round_label(nxt['round'])} v {short(nxt.opponent)}", 11, MUTED,
                        anchor="start")]
         right, right_fill = "in the draw", WIN
+    elif len(done):
+        body += [_text(20, 80, "STILL IN", 32, WIN, "800", "start"),
+                 _text(20, 100, "next round not drawn yet", 11, MUTED, anchor="start")]
+        right, right_fill = "awaiting the draw", WIN
     else:
         body += [_text(20, 80, "–", 32, "#FFFFFF", "800", "start")]
         right, right_fill = "no matches yet", MUTED
     y = 128
-    body.append(_text(20, y, "CUP RUN", 10, MUTED, "700", "start", 1.2))
+    if len(done):
+        body.append(_text(20, y, "CUP RUN", 10, MUTED, "700", "start", 1.2))
     for r in done.itertuples(index=False):
         y += 24
         home, away = ("BVB", short(r.opponent)) if r.venue == "H" else (short(r.opponent), "BVB")
@@ -287,9 +309,10 @@ def dfb_card(bvb: pd.DataFrame) -> str:
             extra = f" ({int(r.pens_for)}:{int(r.pens_against)} pens)"
         elif pd.notna(r.aet_for):
             extra = " (aet)"
-        color = {"W": WIN, "L": LOSS}.get(r.result, DRAW)
+        res = "L" if cup_lost(r) else "W"
+        color = {"W": WIN, "L": LOSS}[res]
         body += [f'<rect x="20" y="{y - 13}" width="18" height="18" rx="4" fill="{color}"/>',
-                 _text(29, y, r.result if r.result in "WL" else "D", 11, "#FFFFFF", "800"),
+                 _text(29, y, res, 11, "#FFFFFF", "800"),
                  _text(48, y, round_label(r.round), 11.5, MUTED, anchor="start"),
                  _text(150, y, f"{home} {int(gh)}:{int(ga)} {away}{extra}", 12, "#FFFFFF", "600", "start")]
     return _card("DFB-Pokal", right, body, accent=LOSS if out_now else WIN, right_fill=right_fill)

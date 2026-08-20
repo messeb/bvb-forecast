@@ -22,7 +22,7 @@ import numpy as np
 import pandas as pd
 import yaml
 
-from . import cards, metadb, players, quality
+from . import cards, metadb, players, quality, readme
 from .config import CURATED_DIR, CURRENT_SEASON, FOCUS_TEAM, PRODUCT_DIR, ROOT, SIMULATIONS
 from .features import build_features, implied_probabilities
 from .modeling import backtest, predict_fixtures, walkforward_poisson
@@ -79,6 +79,11 @@ def team_ratings(matches, feats, elo_hist, final_poisson, as_of) -> pd.DataFrame
     season = matches[matches.season == CURRENT_SEASON]
     teams = sorted(set(season.home_team) | set(season.away_team))
     latest = elo_hist.sort_values("kickoff_utc").groupby("team").tail(1).set_index("team")["elo"]
+    # Teams without a rated match yet (cup newcomers early in the season) keep the start rating the
+    # features gave them for their first fixture.
+    sides = [feats[["kickoff_utc", f"{s}_team", f"elo_{s}"]].set_axis(["kickoff_utc", "team", "elo"], axis=1)
+             for s in ("home", "away")]
+    start_elo = pd.concat(sides).sort_values("kickoff_utc").groupby("team")["elo"].first()
     leagues = team_leagues(matches)
     coef = final_poisson.glm_.coef_
     nt, nl = len(final_poisson.teams_), len(final_poisson.leagues_)
@@ -91,7 +96,8 @@ def team_ratings(matches, feats, elo_hist, final_poisson, as_of) -> pd.DataFrame
         ti, li = final_poisson.teams_.get(t), final_poisson.leagues_.get(lg)
         att = np.exp((att_t[ti] if ti is not None else 0) + (att_l[li] if li is not None else 0))
         dfn = np.exp((def_t[ti] if ti is not None else 0) + (def_l[li] if li is not None else 0))
-        rows.append({"team": t, "league": lg, "elo": latest.get(t, np.nan), "attack": att, "defence": dfn})
+        rows.append({"team": t, "league": lg, "elo": latest.get(t, start_elo.get(t, np.nan)), "attack": att,
+                     "defence": dfn})
     out = pd.DataFrame(rows)
     # Colley / PageRank after the latest finished league match.
     from .features import colley, pagerank
@@ -187,7 +193,33 @@ def bvb_matches(matches, feats, bt_preds, preds) -> pd.DataFrame:
 # ---------------------------------------------------------------------------------
 # Main run
 # ---------------------------------------------------------------------------------
-def run(refresh: bool = False, as_of: str | None = None, sims: int = SIMULATIONS) -> dict:
+def hide_undrawn_rounds(matches: pd.DataFrame, as_of: pd.Timestamp) -> pd.DataFrame:
+    """Drop current-season cup fixtures whose draw had not happened at ``as_of``.
+
+    A DFB-Pokal or Champions League knockout round counts as drawn once every match of the
+    previous round was played. The first round (and the whole UCL league phase) counts as
+    known from the start of the season. Without this a backfill would know future pairings.
+    """
+    keep = pd.Series(True, index=matches.index)
+    for comp in ("DFB", "UCL"):
+        cur = matches[(matches.competition == comp) & (matches.season == CURRENT_SEASON)]
+        if cur.empty:
+            continue
+        rnd = cur["round"].fillna("").astype(str)
+        if comp == "UCL":
+            rnd = rnd.where(~rnd.str.contains("Spieltag"), "league phase")
+        spans = cur.groupby(rnd)["kickoff_utc"].agg(["min", "max"]).sort_values("min")
+        known, prev_end = True, None
+        for name, span in spans.iterrows():
+            if prev_end is not None:
+                known = known and prev_end < as_of
+            if not known:
+                keep[rnd.index[rnd == name]] = False
+            prev_end = span["max"]
+    return matches[keep]
+
+
+def run(refresh: bool = False, as_of: str | None = None, sims: int = SIMULATIONS, fetch_feed: bool = True) -> dict:
     warnings.filterwarnings("ignore", category=UserWarning)
     as_of_ts = pd.Timestamp(as_of) if as_of else pd.Timestamp.now(tz="UTC")
     if as_of_ts.tzinfo is None:
@@ -204,6 +236,7 @@ def run(refresh: bool = False, as_of: str | None = None, sims: int = SIMULATIONS
                                "away_pens"]] = np.nan
             matches.loc[late, "finished"] = False
             matches = matches[~(late & ~matches.competition.isin(["BL1", "BL2", "DFB", "UCL"]))]
+            matches = hide_undrawn_rounds(matches, as_of_ts)
         with step("features"):
             feats, elo_hist = build_features(matches)
         with step("poisson walk-forward"):
@@ -217,7 +250,7 @@ def run(refresh: bool = False, as_of: str | None = None, sims: int = SIMULATIONS
             goals = load_goals()
             shares = players.scoring_shares(goals, matches, as_of_ts)
             manual = players.load_absences()
-            feed = apifootball.load(as_of_ts, set(matches.home_team) | set(matches.away_team))
+            feed = apifootball.load(as_of_ts, set(matches.home_team) | set(matches.away_team), refresh=fetch_feed)
             absences = players.combine_absences(manual, feed)
             preds = players.apply_absences(preds, absences, shares, as_of_ts)
             pstats = players.player_stats(goals, matches, as_of_ts)
@@ -288,6 +321,7 @@ def run(refresh: bool = False, as_of: str | None = None, sims: int = SIMULATIONS
         card = cards.write_next_game_card(CURATED_DIR, as_of=as_of_ts)
         log.info("next-game card: %s", card.relative_to(ROOT) if card else "no open BVB fixture")
         log.info("outlook cards: %d written", len(cards.write_outlook_cards(CURATED_DIR)))
+        log.info("README sections: %s", "rebuilt" if readme.write_readme(CURATED_DIR) else "no README")
         metadb.finish_run(run_id, status, step.items)
         return manifest
     except Exception as err:
@@ -303,17 +337,21 @@ def main(argv: list[str] | None = None) -> None:
     r.add_argument("--refresh", action="store_true", help="re-download historical source files too")
     r.add_argument("--as-of", default=None, help="treat results after this UTC timestamp as unknown")
     r.add_argument("--sims", type=int, default=SIMULATIONS)
+    r.add_argument("--no-feed-fetch", action="store_true",
+                   help="read the injury feed from the cache only (for backfills); no API requests")
     sub.add_parser("quality", help="run contract checks against the published datasets")
-    sub.add_parser("card", help="rebuild the README's next-game and outlook cards from the published datasets")
+    sub.add_parser("card", help="rebuild the README's cards and generated sections from the published datasets")
     s = sub.add_parser("sidecar", help="serve the product's discovery/observability/control ports")
     s.add_argument("--port", type=int, default=8765)
     args = parser.parse_args(argv)
     logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s")
     if args.cmd == "run":
-        manifest = run(refresh=args.refresh, as_of=args.as_of, sims=args.sims)
+        manifest = run(refresh=args.refresh, as_of=args.as_of, sims=args.sims, fetch_feed=not args.no_feed_fetch)
         print(json.dumps({k: manifest[k] for k in ("run_id", "status", "as_of", "quality")}, indent=1, default=str))
     elif args.cmd == "quality":
-        res = quality.run_all(ROOT)
+        manifest_path = CURATED_DIR / "run_manifest.json"
+        as_of = pd.Timestamp(json.loads(manifest_path.read_text())["as_of"]) if manifest_path.exists() else None
+        res = quality.run_all(ROOT, as_of=as_of)
         failed = [x for x in res if x["status"] != "passed"]
         print(f"{len(res) - len(failed)}/{len(res)} checks passed")
         for f in failed:
@@ -324,6 +362,8 @@ def main(argv: list[str] | None = None) -> None:
         print(path.relative_to(ROOT) if path else "no open BVB fixture")
         for p in cards.write_outlook_cards():
             print(p.relative_to(ROOT))
+        path = readme.write_readme()
+        print(path.relative_to(ROOT) if path else "no README")
     elif args.cmd == "sidecar":
         from .sidecar import serve
         serve(args.port)
