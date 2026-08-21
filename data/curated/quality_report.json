@@ -95,7 +95,7 @@
   "rule": "dataset exists",
   "dimension": "completeness",
   "status": "passed",
-  "observed": 191,
+  "observed": 0,
   "expected": "file present"
  },
  {
@@ -185,7 +185,7 @@
   "rule": "dataset exists",
   "dimension": "completeness",
   "status": "passed",
-  "observed": 45,
+  "observed": 43,
   "expected": "file present"
  },
  {
@@ -329,7 +329,7 @@
   "rule": "rowCount",
   "dimension": "completeness",
   "status": "passed",
-  "observed": 45,
+  "observed": 43,
   "expected": "mustBeGreaterThan 30"
  },
  {
@@ -347,7 +347,7 @@
   "rule": "freshness: kickoff_utc age <= 10d",
   "dimension": "timeliness",
   "status": "passed",
-  "observed": 0.35,
+  "observed": 0.0,
   "expected": "<= 10.0 days"
  },
  {
@@ -356,7 +356,7 @@
   "rule": "dataset exists",
   "dimension": "completeness",
   "status": "passed",
-  "observed": 13358,
+  "observed": 12261,
   "expected": "file present"
  },
  {
@@ -662,7 +662,7 @@
   "rule": "rowCount",
   "dimension": "completeness",
   "status": "passed",
-  "observed": 13358,
+  "observed": 12261,
   "expected": "mustBeGreaterThan 10000"
  },
  {
@@ -698,7 +698,7 @@
   "rule": "freshness: kickoff_utc age <= 10d",
   "dimension": "timeliness",
   "status": "passed",
-  "observed": 0.27,
+  "observed": 0.0,
   "expected": "<= 10.0 days"
  },
  {
@@ -707,7 +707,7 @@
   "rule": "dataset exists",
   "dimension": "completeness",
   "status": "passed",
-  "observed": 88,
+  "observed": 60,
   "expected": "file present"
  },
  {
@@ -842,7 +842,7 @@
   "rule": "dataset exists",
   "dimension": "completeness",
   "status": "passed",
-  "observed": 812,
+  "observed": 558,
   "expected": "file present"
  },
  {
@@ -1031,7 +1031,7 @@
   "rule": "dataset exists",
   "dimension": "completeness",
   "status": "passed",
-  "observed": 1005,
+  "observed": 0,
   "expected": "file present"
  },
  {
@@ -1138,8 +1138,8 @@
   "dataset": "player_stats",
   "rule": "rowCount",
   "dimension": "completeness",
-  "status": "passed",
-  "observed": 1005,
+  "status": "failed",
+  "observed": 0,
   "expected": "mustBeGreaterThan 100"
  },
  {
@@ -1157,7 +1157,7 @@
   "rule": "dataset exists",
   "dimension": "completeness",
   "status": "passed",
-  "observed": 991,
+  "observed": 868,
   "expected": "file present"
  },
  {
@@ -1229,7 +1229,7 @@
   "rule": "dataset exists",
   "dimension": "completeness",
   "status": "passed",
-  "observed": 566,
+  "observed": 983,
   "expected": "file present"
  },
  {
@@ -1346,7 +1346,7 @@
   "rule": "rowCount",
   "dimension": "completeness",
   "status": "passed",
-  "observed": 566,
+  "observed": 983,
   "expected": "mustBeGreaterThan 0"
  },
  {
@@ -1373,7 +1373,7 @@
   "rule": "dataset exists",
   "dimension": "completeness",
   "status": "passed",
-  "observed": 252,
+  "observed": 482,
   "expected": "file present"
  },
  {
@@ -1733,7 +1733,7 @@
   "rule": "rowCount",
   "dimension": "completeness",
   "status": "passed",
-  "observed": 252,
+  "observed": 482,
   "expected": "mustBeGreaterThan 0"
  },
  {
@@ -2183,7 +2183,7 @@
   "rule": "dataset exists",
   "dimension": "completeness",
   "status": "passed",
-  "observed": 52,
+  "observed": 77,
   "expected": "file present"
  },
  {
@@ -2264,7 +2264,7 @@
   "rule": "dataset exists",
   "dimension": "completeness",
   "status": "passed",
-  "observed": 247,
+  "observed": 183,
   "expected": "file present"
  },
  {
@@ -2399,7 +2399,7 @@
   "rule": "rowCount",
   "dimension": "completeness",
   "status": "passed",
-  "observed": 247,
+  "observed": 183,
   "expected": "mustBeGreaterThan 50"
  },
  {
@@ -2408,7 +2408,7 @@
   "rule": "dataset exists",
   "dimension": "completeness",
   "status": "passed",
-  "observed": 22087,
+  "observed": 13705,
   "expected": "file present"
  },
  {
