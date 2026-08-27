@@ -23,7 +23,7 @@ import pandas as pd
 import yaml
 
 from . import cards, metadb, players, quality, readme
-from .config import CURATED_DIR, CURRENT_SEASON, FOCUS_TEAM, PRODUCT_DIR, ROOT, SIMULATIONS
+from .config import CURATED_DIR, CURRENT_SEASON, FOCUS_TEAM, PRODUCT_DIR, RESULT_DELAY_HOURS, ROOT, SIMULATIONS
 from .features import build_features, implied_probabilities
 from .modeling import backtest, predict_fixtures, walkforward_poisson
 from .models.poisson import team_leagues
@@ -225,22 +225,24 @@ def run(refresh: bool = False, as_of: str | None = None, sims: int = SIMULATIONS
     if as_of_ts.tzinfo is None:
         as_of_ts = as_of_ts.tz_localize("UTC")
     version = product_version()
+    known_until = as_of_ts - pd.Timedelta(hours=RESULT_DELAY_HOURS)
     run_id = metadb.start_run(as_of_ts.isoformat(), version)
     step = Steps()
     try:
         with step("ingest+transform"):
             matches = build_matches(refresh=refresh)
-            # Results after the as-of instant are treated as unknown (reproducible backfills).
-            late = matches["kickoff_utc"] >= as_of_ts
+            # Results not final at the as-of instant are treated as unknown (reproducible backfills).
+            # A match still in play at as_of counts as open, so ``known_until`` lies one match length back.
+            late = matches["kickoff_utc"] >= known_until
             matches.loc[late, ["home_goals", "away_goals", "home_goals_aet", "away_goals_aet", "home_pens",
                                "away_pens"]] = np.nan
             matches.loc[late, "finished"] = False
             matches = matches[~(late & ~matches.competition.isin(["BL1", "BL2", "DFB", "UCL"]))]
-            matches = hide_undrawn_rounds(matches, as_of_ts)
+            matches = hide_undrawn_rounds(matches, known_until)
         with step("features"):
             feats, elo_hist = build_features(matches)
         with step("poisson walk-forward"):
-            pois, final_poisson = walkforward_poisson(matches, as_of_ts)
+            pois, final_poisson = walkforward_poisson(matches, known_until)
             table = feats.merge(pois, on="match_id", how="left")
         with step("backtest"):
             bt = backtest(table)
@@ -248,12 +250,12 @@ def run(refresh: bool = False, as_of: str | None = None, sims: int = SIMULATIONS
             preds = predict_fixtures(table, bt.weights, final_poisson)
         with step("players & absences"):
             goals = load_goals()
-            shares = players.scoring_shares(goals, matches, as_of_ts)
+            shares = players.scoring_shares(goals, matches, known_until)
             manual = players.load_absences()
             feed = apifootball.load(as_of_ts, set(matches.home_team) | set(matches.away_team), refresh=fetch_feed)
             absences = players.combine_absences(manual, feed)
             preds = players.apply_absences(preds, absences, shares, as_of_ts)
-            pstats = players.player_stats(goals, matches, as_of_ts)
+            pstats = players.player_stats(goals, matches, known_until)
             pfc = players.player_forecasts(preds, shares, absences, as_of_ts)
             log.info("absences: %d manual + %d feed -> %d applied, %d fixtures adjusted", len(manual), len(feed),
                      len(absences),
