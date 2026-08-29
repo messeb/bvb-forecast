@@ -11490,42 +11490,128 @@ SP1-2026-LaCoruna-Elche,SP1,LaLiga,2026,,,2026-08-17,2026-08-17 15:00:00+00:00,L
 T1-2026-Samsunspor-Goztep,T1,Süper Lig,2026,,,2026-08-17,2026-08-17 15:00:00+00:00,Samsunspor,Goztep,False,True,3,3,,,,,21,20,3,7,2.74,1.89,2.11,3.26,3.26,2.15,3.28,3.2,football-data
 SP1-2026-AtleticoMadrid-Malaga,SP1,LaLiga,2026,,,2026-08-19,2026-08-19 15:00:00+00:00,Atlético Madrid,Malaga,False,True,2,0,,,,,15,5,6,1,0.93,0.15,1.3,5.27,10.19,1.46,4.51,6.53,football-data
 SP1-2026-Vallecano-Alaves,SP1,LaLiga,2026,,,2026-08-20,2026-08-20 15:00:00+00:00,Vallecano,Alaves,False,True,1,1,,,,,8,15,3,3,0.42,2,2.23,2.99,3.52,2.42,3.07,3.07,football-data
-DFB-2026-81832,DFB,DFB-Pokal,2026,1. Runde,1,2026-08-21,2026-08-21 16:00:00+00:00,SC St. Tönis,Eintracht Frankfurt,False,False,,,,,,,,,,,,,,,,,,,openligadb
-DFB-2026-81848,DFB,DFB-Pokal,2026,1. Runde,1,2026-08-21,2026-08-21 16:00:00+00:00,Preußen Münster,Karlsruher SC,False,False,,,,,,,,,,,,,,,,,,,openligadb
-DFB-2026-81859,DFB,DFB-Pokal,2026,1. Runde,1,2026-08-21,2026-08-21 16:00:00+00:00,SV Waldhof Mannheim,1. FC Kaiserslautern,False,False,,,,,,,,,,,,,,,,,,,openligadb
-DFB-2026-81855,DFB,DFB-Pokal,2026,1. Runde,1,2026-08-21,2026-08-21 18:45:00+00:00,Hansa Rostock,VfB Stuttgart,False,False,,,,,,,,,,,,,,,,,,,openligadb
-DFB-2026-81842,DFB,DFB-Pokal,2026,1. Runde,1,2026-08-22,2026-08-22 11:00:00+00:00,SV Wehen Wiesbaden,Bayer 04 Leverkusen,False,False,,,,,,,,,,,,,,,,,,,openligadb
-DFB-2026-81844,DFB,DFB-Pokal,2026,1. Runde,1,2026-08-22,2026-08-22 11:00:00+00:00,Energie Cottbus,FC Augsburg,False,False,,,,,,,,,,,,,,,,,,,openligadb
-DFB-2026-81833,DFB,DFB-Pokal,2026,1. Runde,1,2026-08-22,2026-08-22 13:30:00+00:00,Erzgebirge Aue,TSG Hoffenheim,False,False,,,,,,,,,,,,,,,,,,,openligadb
-DFB-2026-81847,DFB,DFB-Pokal,2026,1. Runde,1,2026-08-22,2026-08-22 13:30:00+00:00,SV Hemelingen,Hannover 96,False,False,,,,,,,,,,,,,,,,,,,openligadb
-DFB-2026-81849,DFB,DFB-Pokal,2026,1. Runde,1,2026-08-22,2026-08-22 13:30:00+00:00,1. FC Saarbrücken,Hertha BSC,False,False,,,,,,,,,,,,,,,,,,,openligadb
-DFB-2026-81850,DFB,DFB-Pokal,2026,1. Runde,1,2026-08-22,2026-08-22 13:30:00+00:00,Viktoria Köln,1. FC Nürnberg,False,False,,,,,,,,,,,,,,,,,,,openligadb
-DFB-2026-81851,DFB,DFB-Pokal,2026,1. Runde,1,2026-08-22,2026-08-22 13:30:00+00:00,MSV Duisburg,SV 07 Elversberg,False,False,,,,,,,,,,,,,,,,,,,openligadb
-DFB-2026-81853,DFB,DFB-Pokal,2026,1. Runde,1,2026-08-22,2026-08-22 13:30:00+00:00,Lüneburger SK Hansa,SV Werder Bremen,False,False,,,,,,,,,,,,,,,,,,,openligadb
-DFB-2026-81835,DFB,DFB-Pokal,2026,1. Runde,1,2026-08-22,2026-08-22 16:00:00+00:00,Eintracht Trier,RB Leipzig,False,False,,,,,,,,,,,,,,,,,,,openligadb
-DFB-2026-81840,DFB,DFB-Pokal,2026,1. Runde,1,2026-08-22,2026-08-22 16:00:00+00:00,SG Sonnenhof Großaspach,DSC Arminia Bielefeld,False,False,,,,,,,,,,,,,,,,,,,openligadb
-DFB-2026-81858,DFB,DFB-Pokal,2026,1. Runde,1,2026-08-22,2026-08-22 16:00:00+00:00,TSV 1860 München,Holstein Kiel,False,False,,,,,,,,,,,,,,,,,,,openligadb
-DFB-2026-81841,DFB,DFB-Pokal,2026,1. Runde,1,2026-08-23,2026-08-23 11:00:00+00:00,SSV Jeddeloh II,1. FC Heidenheim 1846,False,False,,,,,,,,,,,,,,,,,,,openligadb
-DFB-2026-81846,DFB,DFB-Pokal,2026,1. Runde,1,2026-08-23,2026-08-23 11:00:00+00:00,SpVgg Greuther Fürth,VfL Bochum,False,False,,,,,,,,,,,,,,,,,,,openligadb
-DFB-2026-81834,DFB,DFB-Pokal,2026,1. Runde,1,2026-08-23,2026-08-23 13:30:00+00:00,Eintracht Braunschweig,1. FC Union Berlin,False,False,,,,,,,,,,,,,,,,,,,openligadb
-DFB-2026-81837,DFB,DFB-Pokal,2026,1. Runde,1,2026-08-23,2026-08-23 13:30:00+00:00,TSV Schott Mainz,Borussia Mönchengladbach,False,False,,,,,,,,,,,,,,,,,,,openligadb
-DFB-2026-81845,DFB,DFB-Pokal,2026,1. Runde,1,2026-08-23,2026-08-23 13:30:00+00:00,VfB 1921 Krieschow,1. FSV Mainz 05,False,False,,,,,,,,,,,,,,,,,,,openligadb
-DFB-2026-81856,DFB,DFB-Pokal,2026,1. Runde,1,2026-08-23,2026-08-23 13:30:00+00:00,FC Carl Zeiss Jena,SV Darmstadt 98,False,False,,,,,,,,,,,,,,,,,,,openligadb
-DFB-2026-81857,DFB,DFB-Pokal,2026,1. Runde,1,2026-08-23,2026-08-23 13:30:00+00:00,Bahlinger SC,1. FC Magdeburg,False,False,,,,,,,,,,,,,,,,,,,openligadb
-DFB-2026-81860,DFB,DFB-Pokal,2026,1. Runde,1,2026-08-23,2026-08-23 13:30:00+00:00,SV Westfalia Rhynern,Dynamo Dresden,False,False,,,,,,,,,,,,,,,,,,,openligadb
-DFB-2026-81838,DFB,DFB-Pokal,2026,1. Runde,1,2026-08-23,2026-08-23 16:00:00+00:00,Fortuna Düsseldorf,SC Freiburg,False,False,,,,,,,,,,,,,,,,,,,openligadb
-DFB-2026-81839,DFB,DFB-Pokal,2026,1. Runde,1,2026-08-23,2026-08-23 16:00:00+00:00,Rot-Weiss Essen,FC St. Pauli,False,False,,,,,,,,,,,,,,,,,,,openligadb
-DFB-2026-81861,DFB,DFB-Pokal,2026,1. Runde,1,2026-08-23,2026-08-23 16:00:00+00:00,1. FC Phönix Lübeck,SC Paderborn 07,False,False,,,,,,,,,,,,,,,,,,,openligadb
-DFB-2026-81854,DFB,DFB-Pokal,2026,1. Runde,1,2026-08-24,2026-08-24 16:00:00+00:00,SC Verl,Hamburger SV,False,False,,,,,,,,,,,,,,,,,,,openligadb
-DFB-2026-81862,DFB,DFB-Pokal,2026,1. Runde,1,2026-08-24,2026-08-24 16:00:00+00:00,VSG Altglienicke Berlin,VfL Wolfsburg,False,False,,,,,,,,,,,,,,,,,,,openligadb
-DFB-2026-81863,DFB,DFB-Pokal,2026,1. Runde,1,2026-08-24,2026-08-24 16:00:00+00:00,Würzburger Kickers,1. FC Köln,False,False,,,,,,,,,,,,,,,,,,,openligadb
-DFB-2026-81843,DFB,DFB-Pokal,2026,1. Runde,1,2026-08-24,2026-08-24 18:45:00+00:00,Hallescher FC,FC Schalke 04,False,False,,,,,,,,,,,,,,,,,,,openligadb
-BL2-2026-83543,BL2,2. Bundesliga,2026,3. Spieltag,3,2026-08-28,2026-08-28 16:30:00+00:00,VfL Bochum,VfL Osnabrück,False,False,,,,,,,20,8,1,2,1.36,0.52,1.75,3.72,4.17,1.84,3.66,3.76,openligadb
-BL2-2026-83546,BL2,2. Bundesliga,2026,3. Spieltag,3,2026-08-28,2026-08-28 16:30:00+00:00,Eintracht Braunschweig,Hertha BSC,False,False,,,,,,,17,26,9,6,2.59,3.6,2.72,3.44,2.37,2.69,3.46,2.37,openligadb
-BL1-2026-83156,BL1,Bundesliga,2026,1. Spieltag,1,2026-08-28,2026-08-28 18:30:00+00:00,FC Bayern München,VfB Stuttgart,False,False,,,,,,,21,11,9,4,4.06,0.78,1.2,7.38,10.37,1.21,7.37,9.88,openligadb
-BL2-2026-83540,BL2,2. Bundesliga,2026,3. Spieltag,3,2026-08-29,2026-08-29 11:00:00+00:00,1. FC Heidenheim 1846,Dynamo Dresden,False,False,,,,,,,27,17,10,8,3.24,1.52,2.29,3.6,2.71,2.14,3.58,2.99,openligadb
-BL2-2026-83544,BL2,2. Bundesliga,2026,3. Spieltag,3,2026-08-29,2026-08-29 11:00:00+00:00,Karlsruher SC,VfL Wolfsburg,False,False,,,,,,,18,27,5,11,1.59,3.08,3.2,3.7,2.01,2.93,3.55,2.18,openligadb
-BL2-2026-83547,BL2,2. Bundesliga,2026,3. Spieltag,3,2026-08-29,2026-08-29 11:00:00+00:00,Energie Cottbus,SpVgg Greuther Fürth,False,False,,,,,,,23,15,6,7,3.07,1.99,2.47,3.7,2.47,2.43,3.58,2.55,openligadb
+B1-2026-Standard-RAALLaLouviere,B1,Belgian Pro League,2026,,,2026-08-21,2026-08-21 15:00:00+00:00,Standard,RAAL La Louviere,False,True,2,0,,,,,11,13,4,5,1.15,1.07,1.92,3.37,3.79,1.84,3.38,4.09,football-data
+E0-2026-Arsenal-Coventry,E0,Premier League,2026,,,2026-08-21,2026-08-21 15:00:00+00:00,Arsenal,Coventry,False,True,3,0,,,,,20,4,6,1,1.88,0.2,1.19,6.77,14.19,1.2,6.72,14,football-data
+F1-2026-Marseille-Strasbourg,F1,Ligue 1,2026,,,2026-08-21,2026-08-21 15:00:00+00:00,Marseille,Strasbourg,False,True,4,0,,,,,14,5,8,2,1.86,0.19,1.72,4.05,4.28,1.73,4.02,4.25,football-data
+SP1-2026-RealBetis-RealSociedad,SP1,LaLiga,2026,,,2026-08-21,2026-08-21 15:00:00+00:00,Real Betis,Real Sociedad,False,True,1,0,,,,,18,9,7,3,1.24,1.36,2.05,3.51,3.48,2.11,3.43,3.38,football-data
+T1-2026-Erzurumspor-Galatasaray,T1,Süper Lig,2026,,,2026-08-21,2026-08-21 15:00:00+00:00,Erzurumspor,Galatasaray,False,True,0,4,,,,,12,10,4,4,0.48,3.08,5.95,4.19,1.46,5.71,4.08,1.51,football-data
+DFB-2026-81832,DFB,DFB-Pokal,2026,1. Runde,1,2026-08-21,2026-08-21 16:00:00+00:00,SC St. Tönis,Eintracht Frankfurt,False,True,0,11,,,,,,,,,,,,,,,,,openligadb
+DFB-2026-81848,DFB,DFB-Pokal,2026,1. Runde,1,2026-08-21,2026-08-21 16:00:00+00:00,Preußen Münster,Karlsruher SC,False,True,1,2,,,,,,,,,,,,,,,,,openligadb
+DFB-2026-81859,DFB,DFB-Pokal,2026,1. Runde,1,2026-08-21,2026-08-21 16:00:00+00:00,SV Waldhof Mannheim,1. FC Kaiserslautern,False,True,0,0,0.0,1.0,,,,,,,,,,,,,,,openligadb
+DFB-2026-81855,DFB,DFB-Pokal,2026,1. Runde,1,2026-08-21,2026-08-21 18:45:00+00:00,Hansa Rostock,VfB Stuttgart,False,True,0,4,,,,,,,,,,,,,,,,,openligadb
+DFB-2026-81842,DFB,DFB-Pokal,2026,1. Runde,1,2026-08-22,2026-08-22 11:00:00+00:00,SV Wehen Wiesbaden,Bayer 04 Leverkusen,False,True,0,4,,,,,,,,,,,,,,,,,openligadb
+DFB-2026-81844,DFB,DFB-Pokal,2026,1. Runde,1,2026-08-22,2026-08-22 11:00:00+00:00,Energie Cottbus,FC Augsburg,False,True,0,2,,,,,,,,,,,,,,,,,openligadb
+DFB-2026-81833,DFB,DFB-Pokal,2026,1. Runde,1,2026-08-22,2026-08-22 13:30:00+00:00,Erzgebirge Aue,TSG Hoffenheim,False,True,0,4,,,,,,,,,,,,,,,,,openligadb
+DFB-2026-81847,DFB,DFB-Pokal,2026,1. Runde,1,2026-08-22,2026-08-22 13:30:00+00:00,SV Hemelingen,Hannover 96,False,True,1,9,,,,,,,,,,,,,,,,,openligadb
+DFB-2026-81849,DFB,DFB-Pokal,2026,1. Runde,1,2026-08-22,2026-08-22 13:30:00+00:00,1. FC Saarbrücken,Hertha BSC,False,True,1,1,1.0,1.0,3.0,5.0,,,,,,,,,,,,,openligadb
+DFB-2026-81850,DFB,DFB-Pokal,2026,1. Runde,1,2026-08-22,2026-08-22 13:30:00+00:00,Viktoria Köln,1. FC Nürnberg,False,True,1,1,1.0,1.0,5.0,6.0,,,,,,,,,,,,,openligadb
+DFB-2026-81851,DFB,DFB-Pokal,2026,1. Runde,1,2026-08-22,2026-08-22 13:30:00+00:00,MSV Duisburg,SV 07 Elversberg,False,True,1,3,,,,,,,,,,,,,,,,,openligadb
+DFB-2026-81853,DFB,DFB-Pokal,2026,1. Runde,1,2026-08-22,2026-08-22 13:30:00+00:00,Lüneburger SK Hansa,SV Werder Bremen,False,True,0,3,,,,,,,,,,,,,,,,,openligadb
+B1-2026-Charleroi-Mechelen,B1,Belgian Pro League,2026,,,2026-08-22,2026-08-22 15:00:00+00:00,Charleroi,Mechelen,False,True,2,0,,,,,12,5,4,0,1.43,0.23,1.73,3.67,4.22,1.65,3.87,4.67,football-data
+B1-2026-RoyalAntwerp-Genk,B1,Belgian Pro League,2026,,,2026-08-22,2026-08-22 15:00:00+00:00,Royal Antwerp,Genk,False,True,4,4,,,,,15,11,6,7,1.86,1.3,3.15,3.38,2.13,3.41,3.55,1.97,football-data
+B1-2026-Waregem-Beveren,B1,Belgian Pro League,2026,,,2026-08-22,2026-08-22 15:00:00+00:00,Waregem,Beveren,False,True,4,0,,,,,17,10,7,3,2.62,0.78,2.03,3.46,3.29,2.01,3.57,3.27,football-data
+E0-2026-Brentford-TottenhamHotspur,E0,Premier League,2026,,,2026-08-22,2026-08-22 15:00:00+00:00,Brentford,Tottenham Hotspur,False,True,3,0,,,,,26,9,8,4,3.88,0.57,2.48,3.58,2.69,1.99,3.71,3.39,football-data
+E0-2026-Everton-CrystalPalace,E0,Premier League,2026,,,2026-08-22,2026-08-22 15:00:00+00:00,Everton,Crystal Palace,False,True,2,0,,,,,16,11,5,4,1.12,1.96,2.23,3.4,3.24,2.32,3.36,3.05,football-data
+E0-2026-Hull-ManchesterUnited,E0,Premier League,2026,,,2026-08-22,2026-08-22 15:00:00+00:00,Hull,Manchester United,False,True,2,0,,,,,8,21,4,5,1.01,1.83,8.37,4.93,1.36,8.49,5.11,1.34,football-data
+E0-2026-Ipswich-Sunderland,E0,Premier League,2026,,,2026-08-22,2026-08-22 15:00:00+00:00,Ipswich,Sunderland,False,True,2,1,,,,,10,11,3,4,1.8,0.66,2.69,3.29,2.6,2.83,3.22,2.52,football-data
+E0-2026-NottmForest-Leeds,E0,Premier League,2026,,,2026-08-22,2026-08-22 15:00:00+00:00,Nott'm Forest,Leeds,False,True,0,1,,,,,12,11,2,3,0.66,0.47,2.27,3.35,3.1,2.45,3.2,2.94,football-data
+F1-2026-LeMans-StadeBrest,F1,Ligue 1,2026,,,2026-08-22,2026-08-22 15:00:00+00:00,Le Mans,Stade Brest,False,True,2,2,,,,,8,26,5,7,0.67,2.73,2.51,3.39,2.69,2.5,3.32,2.76,football-data
+F1-2026-Nice-Lorient,F1,Ligue 1,2026,,,2026-08-22,2026-08-22 15:00:00+00:00,Nice,Lorient,False,True,0,0,,,,,14,10,1,2,1.05,1.27,2.1,3.49,3.29,2.33,3.23,3.1,football-data
+F1-2026-RCLens-Auxerre,F1,Ligue 1,2026,,,2026-08-22,2026-08-22 15:00:00+00:00,RC Lens,Auxerre,False,True,5,2,,,,,12,10,9,4,4.42,1.85,1.55,4.23,5.37,1.44,4.56,6.9,football-data
+F1-2026-Toulouse-Lyon,F1,Ligue 1,2026,,,2026-08-22,2026-08-22 15:00:00+00:00,Toulouse,Lyon,False,True,0,2,,,,,17,11,2,3,2.76,0.7,2.78,3.39,2.42,2.25,3.42,3.09,football-data
+F1-2026-Troyes-ParisFC,F1,Ligue 1,2026,,,2026-08-22,2026-08-22 15:00:00+00:00,Troyes,Paris FC,False,True,0,0,,,,,9,10,2,1,0.41,1.8,2.96,3.46,2.27,3.3,3.52,2.11,football-data
+G1-2026-AEKAthens-Iraklis,G1,Greek Super League,2026,,,2026-08-22,2026-08-22 15:00:00+00:00,AEK Athens,Iraklis,False,True,4,0,,,,,24,7,11,1,2.06,0.38,1.17,6.26,12.77,1.18,6,13.25,football-data
+G1-2026-Kalamata-Aris,G1,Greek Super League,2026,,,2026-08-22,2026-08-22 15:00:00+00:00,Kalamata,Aris,False,True,2,3,,,,,7,19,3,7,1.42,2.69,3.22,3.08,2.2,3.33,3,2.16,football-data
+G1-2026-Olympiacos-Atromitos,G1,Greek Super League,2026,,,2026-08-22,2026-08-22 15:00:00+00:00,Olympiacos,Atromitos,False,True,1,0,,,,,26,8,10,1,3.17,0.29,1.23,5.26,11,1.2,5.73,13.08,football-data
+I1-2026-Genoa-Napoli,I1,Serie A,2026,,,2026-08-22,2026-08-22 15:00:00+00:00,Genoa,Napoli,False,True,0,2,,,,,11,13,2,4,0.67,0.77,4.51,3.28,1.87,3.94,3.06,2.07,football-data
+I1-2026-Inter-Monza,I1,Serie A,2026,,,2026-08-22,2026-08-22 15:00:00+00:00,Inter,Monza,False,True,4,1,,,,,13,7,5,3,1.05,1.23,1.19,6.66,13.73,1.15,7.82,17.22,football-data
+I1-2026-Parma-Cagliari,I1,Serie A,2026,,,2026-08-22,2026-08-22 15:00:00+00:00,Parma,Cagliari,False,True,0,1,,,,,13,14,2,5,0.75,0.94,2.5,3,3.01,2.86,2.86,2.74,football-data
+I1-2026-Udinese-Como,I1,Serie A,2026,,,2026-08-22,2026-08-22 15:00:00+00:00,Udinese,Como,False,True,1,1,,,,,17,20,3,6,2.14,1.51,4.5,3.48,1.81,5,3.59,1.72,football-data
+N1-2026-ForSittard-AZAlkmaar,N1,Eredivisie,2026,,,2026-08-22,2026-08-22 15:00:00+00:00,For Sittard,AZ Alkmaar,False,True,0,2,,,,,4,26,2,11,0.44,4.35,4.75,4.28,1.59,4.97,4.31,1.57,football-data
+N1-2026-Heerenveen-Zwolle,N1,Eredivisie,2026,,,2026-08-22,2026-08-22 15:00:00+00:00,Heerenveen,Zwolle,False,True,0,2,,,,,18,20,5,7,0.85,1.55,1.56,4.37,4.92,1.47,4.65,5.7,football-data
+N1-2026-SpartaRotterdam-Utrecht,N1,Eredivisie,2026,,,2026-08-22,2026-08-22 15:00:00+00:00,Sparta Rotterdam,Utrecht,False,True,3,3,,,,,14,16,5,4,1.73,1.93,2.54,3.47,2.55,2.52,3.43,2.62,football-data
+P1-2026-Estoril-RioAve,P1,Primeira Liga,2026,,,2026-08-22,2026-08-22 15:00:00+00:00,Estoril,Rio Ave,False,True,0,2,,,,,18,3,6,3,1.16,0.71,1.9,3.57,3.72,1.95,3.46,3.62,football-data
+P1-2026-Maritimo-AcademicoViseu,P1,Primeira Liga,2026,,,2026-08-22,2026-08-22 15:00:00+00:00,Maritimo,Academico Viseu,False,True,2,2,,,,,11,13,4,7,1.28,1.84,2,3.28,3.65,2.01,3.21,3.77,football-data
+P1-2026-SportingCP-Alverca,P1,Primeira Liga,2026,,,2026-08-22,2026-08-22 15:00:00+00:00,Sporting CP,Alverca,False,True,3,1,,,,,15,10,7,3,2.12,0.41,1.2,6.25,11.23,1.22,6.34,11.06,football-data
+SC0-2026-DundeeUnited-Dundee,SC0,Scottish Premiership,2026,,,2026-08-22,2026-08-22 15:00:00+00:00,Dundee United,Dundee,False,True,0,2,,,,,24,14,5,4,1.24,1.68,2.18,3.33,3.14,1.99,3.53,3.52,football-data
+SP1-2026-AthleticBilbao-Sevilla,SP1,LaLiga,2026,,,2026-08-22,2026-08-22 15:00:00+00:00,Athletic Bilbao,Sevilla,False,True,1,3,,,,,18,7,8,4,1.25,0.41,1.7,3.56,5.13,1.75,3.57,4.79,football-data
+SP1-2026-Espanol-RealMadrid,SP1,LaLiga,2026,,,2026-08-22,2026-08-22 15:00:00+00:00,Espanol,Real Madrid,False,True,1,2,,,,,8,21,3,8,1.05,2.7,7.36,4.59,1.41,7.35,4.88,1.39,football-data
+SP1-2026-Valencia-Celta,SP1,LaLiga,2026,,,2026-08-22,2026-08-22 15:00:00+00:00,Valencia,Celta,False,True,0,0,,,,,8,7,2,3,0.58,0.66,2.33,3.21,3.13,2.42,3.12,3.04,football-data
+T1-2026-Corum-Kasimpasa,T1,Süper Lig,2026,,,2026-08-22,2026-08-22 15:00:00+00:00,Corum,Kasimpasa,False,True,0,1,,,,,16,6,2,1,1.1,0.31,2.21,3.36,2.96,1.97,3.32,3.7,football-data
+T1-2026-Fenerbahce-Konyaspor,T1,Süper Lig,2026,,,2026-08-22,2026-08-22 15:00:00+00:00,Fenerbahçe,Konyaspor,False,True,4,2,,,,,20,17,9,8,2.36,2.15,1.26,5.37,9.19,1.23,5.69,11.12,football-data
+T1-2026-Rizespor-Samsunspor,T1,Süper Lig,2026,,,2026-08-22,2026-08-22 15:00:00+00:00,Rizespor,Samsunspor,False,True,0,2,,,,,28,6,8,3,1.85,0.32,2.28,3.26,2.94,1.88,3.53,3.74,football-data
+DFB-2026-81835,DFB,DFB-Pokal,2026,1. Runde,1,2026-08-22,2026-08-22 16:00:00+00:00,Eintracht Trier,RB Leipzig,False,True,0,6,,,,,,,,,,,,,,,,,openligadb
+DFB-2026-81840,DFB,DFB-Pokal,2026,1. Runde,1,2026-08-22,2026-08-22 16:00:00+00:00,SG Sonnenhof Großaspach,DSC Arminia Bielefeld,False,True,2,2,2.0,2.0,5.0,2.0,,,,,,,,,,,,,openligadb
+DFB-2026-81858,DFB,DFB-Pokal,2026,1. Runde,1,2026-08-22,2026-08-22 16:00:00+00:00,TSV 1860 München,Holstein Kiel,False,True,0,2,,,,,,,,,,,,,,,,,openligadb
+DFB-2026-81841,DFB,DFB-Pokal,2026,1. Runde,1,2026-08-23,2026-08-23 11:00:00+00:00,SSV Jeddeloh II,1. FC Heidenheim 1846,False,True,5,2,,,,,,,,,,,,,,,,,openligadb
+DFB-2026-81846,DFB,DFB-Pokal,2026,1. Runde,1,2026-08-23,2026-08-23 11:00:00+00:00,SpVgg Greuther Fürth,VfL Bochum,False,True,1,2,,,,,,,,,,,,,,,,,openligadb
+DFB-2026-81834,DFB,DFB-Pokal,2026,1. Runde,1,2026-08-23,2026-08-23 13:30:00+00:00,Eintracht Braunschweig,1. FC Union Berlin,False,True,2,4,,,,,,,,,,,,,,,,,openligadb
+DFB-2026-81837,DFB,DFB-Pokal,2026,1. Runde,1,2026-08-23,2026-08-23 13:30:00+00:00,TSV Schott Mainz,Borussia Mönchengladbach,False,True,0,5,,,,,,,,,,,,,,,,,openligadb
+DFB-2026-81845,DFB,DFB-Pokal,2026,1. Runde,1,2026-08-23,2026-08-23 13:30:00+00:00,VfB 1921 Krieschow,1. FSV Mainz 05,False,True,0,9,,,,,,,,,,,,,,,,,openligadb
+DFB-2026-81856,DFB,DFB-Pokal,2026,1. Runde,1,2026-08-23,2026-08-23 13:30:00+00:00,FC Carl Zeiss Jena,SV Darmstadt 98,False,True,1,2,,,,,,,,,,,,,,,,,openligadb
+DFB-2026-81857,DFB,DFB-Pokal,2026,1. Runde,1,2026-08-23,2026-08-23 13:30:00+00:00,Bahlinger SC,1. FC Magdeburg,False,True,0,4,,,,,,,,,,,,,,,,,openligadb
+DFB-2026-81860,DFB,DFB-Pokal,2026,1. Runde,1,2026-08-23,2026-08-23 13:30:00+00:00,SV Westfalia Rhynern,Dynamo Dresden,False,True,0,6,,,,,,,,,,,,,,,,,openligadb
+B1-2026-ClubBrugge-CercleBrugge,B1,Belgian Pro League,2026,,,2026-08-23,2026-08-23 15:00:00+00:00,Club Brugge,Cercle Brugge,False,True,1,0,,,,,15,10,4,4,1.76,0.99,1.26,5.78,8.33,1.23,6.13,9.64,football-data
+B1-2026-LommelSK-Westerlo,B1,Belgian Pro League,2026,,,2026-08-23,2026-08-23 15:00:00+00:00,Lommel SK,Westerlo,False,True,4,0,,,,,13,17,6,4,1.34,0.66,2.53,3.4,2.51,2.9,3.58,2.19,football-data
+E0-2026-Brighton-AstonVilla,E0,Premier League,2026,,,2026-08-23,2026-08-23 15:00:00+00:00,Brighton,Aston Villa,False,True,4,0,,,,,21,6,6,0,3.77,0.28,2.19,3.54,3.08,2.07,3.41,3.52,football-data
+E0-2026-ManchesterCity-Bournemouth,E0,Premier League,2026,,,2026-08-23,2026-08-23 15:00:00+00:00,Manchester City,Bournemouth,False,True,2,1,,,,,13,5,6,4,2.36,0.63,1.45,4.72,5.93,1.44,4.78,6.36,football-data
+E0-2026-NewcastleUnited-Liverpool,E0,Premier League,2026,,,2026-08-23,2026-08-23 15:00:00+00:00,Newcastle United,Liverpool,False,True,2,2,,,,,13,27,4,7,1.57,2.98,3.57,3.85,1.92,3.66,3.82,1.92,football-data
+F1-2026-Angers-Lille,F1,Ligue 1,2026,,,2026-08-23,2026-08-23 15:00:00+00:00,Angers,Lille,False,True,0,2,,,,,20,11,2,8,1.99,1.24,4.88,3.69,1.69,4.67,3.58,1.76,football-data
+F1-2026-LeHavre-ASMonaco,F1,Ligue 1,2026,,,2026-08-23,2026-08-23 15:00:00+00:00,Le Havre,AS Monaco,False,True,0,1,,,,,15,15,4,7,0.6,1.39,3.64,3.82,1.87,3.89,3.5,1.92,football-data
+F1-2026-Rennes-ParisSaintGermain,F1,Ligue 1,2026,,,2026-08-23,2026-08-23 15:00:00+00:00,Rennes,Paris Saint-Germain,False,True,2,2,,,,,9,19,3,5,0.87,2.17,5.44,4.57,1.5,5.94,4.84,1.45,football-data
+G1-2026-OFICrete-VolosNFC,G1,Greek Super League,2026,,,2026-08-23,2026-08-23 15:00:00+00:00,OFI Crete,Volos NFC,False,True,2,0,,,,,9,10,2,1,1.4,0.91,2.07,3.29,3.26,2.5,3.04,2.74,football-data
+G1-2026-PAOK-Levadeiakos,G1,Greek Super League,2026,,,2026-08-23,2026-08-23 15:00:00+00:00,PAOK,Levadeiakos,False,True,4,0,,,,,13,8,5,1,2.16,0.57,1.35,4.56,7.64,1.34,4.58,8.04,football-data
+G1-2026-Panetolikos-AsterasTripolis,G1,Greek Super League,2026,,,2026-08-23,2026-08-23 15:00:00+00:00,Panetolikos,Asteras Tripolis,False,True,3,1,,,,,4,14,4,6,0.5,1.18,2.65,2.98,2.63,2.84,2.96,2.5,football-data
+I1-2026-Atalanta-Sassuolo,I1,Serie A,2026,,,2026-08-23,2026-08-23 15:00:00+00:00,Atalanta,Sassuolo,False,True,2,1,,,,,14,22,7,8,0.89,2.71,1.51,4.23,5.94,1.51,4.34,5.88,football-data
+I1-2026-Frosinone-Juventus,I1,Serie A,2026,,,2026-08-23,2026-08-23 15:00:00+00:00,Frosinone,Juventus,False,True,0,1,,,,,11,20,2,5,0.41,2.18,7.2,4.39,1.43,6.67,4.69,1.43,football-data
+I1-2026-Torino-ACMilan,I1,Serie A,2026,,,2026-08-23,2026-08-23 15:00:00+00:00,Torino,AC Milan,False,True,1,2,,,,,8,19,1,4,1.29,2.15,4.49,3.59,1.76,4.39,3.35,1.87,football-data
+I1-2026-Venezia-Lecce,I1,Serie A,2026,,,2026-08-23,2026-08-23 15:00:00+00:00,Venezia,Lecce,False,True,0,2,,,,,19,12,7,5,2.05,2.7,2.23,3.13,3.38,1.79,3.51,4.54,football-data
+N1-2026-Cambuur-Feyenoord,N1,Eredivisie,2026,,,2026-08-23,2026-08-23 15:00:00+00:00,Cambuur,Feyenoord,False,True,2,5,,,,,11,14,4,7,1.07,2.57,9.37,5.82,1.26,10.66,6.69,1.22,football-data
+N1-2026-GoAheadEagles-DenHaag,N1,Eredivisie,2026,,,2026-08-23,2026-08-23 15:00:00+00:00,Go Ahead Eagles,Den Haag,False,True,3,1,,,,,11,16,5,3,0.85,0.84,1.71,3.98,4.16,1.67,4.08,4.44,football-data
+N1-2026-PSVEindhoven-Groningen,N1,Eredivisie,2026,,,2026-08-23,2026-08-23 15:00:00+00:00,PSV Eindhoven,Groningen,False,True,5,1,,,,,24,7,12,4,4.41,1.08,1.33,5.41,7.24,1.27,6.22,8.42,football-data
+P1-2026-FCPorto-Arouca,P1,Primeira Liga,2026,,,2026-08-23,2026-08-23 15:00:00+00:00,FC Porto,Arouca,False,True,2,0,,,,,23,4,10,1,2.99,0.54,1.21,5.79,11.96,1.27,5.28,9.67,football-data
+P1-2026-Guimaraes-Nacional,P1,Primeira Liga,2026,,,2026-08-23,2026-08-23 15:00:00+00:00,Guimaraes,Nacional,False,True,1,0,,,,,23,7,5,0,3.14,0.42,1.68,3.71,4.68,1.59,3.86,5.4,football-data
+P1-2026-SantaClara-Famalicao,P1,Primeira Liga,2026,,,2026-08-23,2026-08-23 15:00:00+00:00,Santa Clara,Famalicao,False,True,1,0,,,,,12,9,2,3,1.36,1.05,2.61,2.95,2.78,2.79,2.94,2.64,football-data
+SP1-2026-AtleticoMadrid-Villarreal,SP1,LaLiga,2026,,,2026-08-23,2026-08-23 15:00:00+00:00,Atlético Madrid,Villarreal,False,True,2,2,,,,,19,13,4,6,0.78,3.6,1.85,3.57,3.98,1.78,3.83,4.15,football-data
+SP1-2026-Elche-FCBarcelona,SP1,LaLiga,2026,,,2026-08-23,2026-08-23 15:00:00+00:00,Elche,FC Barcelona,False,True,0,5,,,,,7,11,2,7,0.7,4.38,8.42,5.49,1.31,8.35,5.52,1.32,football-data
+SP1-2026-Getafe-Santander,SP1,LaLiga,2026,,,2026-08-23,2026-08-23 15:00:00+00:00,Getafe,Santander,False,True,1,0,,,,,12,6,1,3,1.24,1.3,2.16,2.92,3.77,2.27,3.07,3.42,football-data
+T1-2026-Alanyaspor-Besiktas,T1,Süper Lig,2026,,,2026-08-23,2026-08-23 15:00:00+00:00,Alanyaspor,Besiktas,False,True,1,0,,,,,9,14,3,6,0.54,0.74,3.62,3.58,1.88,4.69,3.45,1.72,football-data
+T1-2026-Eyupspor-Gaziantep,T1,Süper Lig,2026,,,2026-08-23,2026-08-23 15:00:00+00:00,Eyupspor,Gaziantep,False,True,0,1,,,,,12,9,1,2,0.49,1.16,2.79,3.18,2.4,2.87,3.25,2.34,football-data
+T1-2026-Goztep-Genclerbirligi,T1,Süper Lig,2026,,,2026-08-23,2026-08-23 15:00:00+00:00,Goztep,Genclerbirligi,False,True,0,1,,,,,16,10,6,2,1.92,1.56,1.62,3.74,4.85,1.94,3.31,3.73,football-data
+T1-2026-Trabzonspor-Buyuksehyr,T1,Süper Lig,2026,,,2026-08-23,2026-08-23 15:00:00+00:00,Trabzonspor,Buyuksehyr,False,True,2,1,,,,,19,12,8,4,2.27,1.95,2.05,3.54,3.14,1.86,3.72,3.62,football-data
+DFB-2026-81838,DFB,DFB-Pokal,2026,1. Runde,1,2026-08-23,2026-08-23 16:00:00+00:00,Fortuna Düsseldorf,SC Freiburg,False,True,1,5,,,,,,,,,,,,,,,,,openligadb
+DFB-2026-81839,DFB,DFB-Pokal,2026,1. Runde,1,2026-08-23,2026-08-23 16:00:00+00:00,Rot-Weiss Essen,FC St. Pauli,False,True,2,0,,,,,,,,,,,,,,,,,openligadb
+DFB-2026-81861,DFB,DFB-Pokal,2026,1. Runde,1,2026-08-23,2026-08-23 16:00:00+00:00,1. FC Phönix Lübeck,SC Paderborn 07,False,True,2,4,,,,,,,,,,,,,,,,,openligadb
+E0-2026-Fulham-Chelsea,E0,Premier League,2026,,,2026-08-24,2026-08-24 15:00:00+00:00,Fulham,Chelsea,False,True,2,3,,,,,14,18,6,6,1.35,1.7,3.66,3.76,1.89,3.57,3.5,2.02,football-data
+I1-2026-ASRoma-Fiorentina,I1,Serie A,2026,,,2026-08-24,2026-08-24 15:00:00+00:00,AS Roma,Fiorentina,False,True,4,0,,,,,17,9,8,4,2.83,0.28,1.57,3.95,5.76,1.71,3.73,4.81,football-data
+I1-2026-Bologna-Lazio,I1,Serie A,2026,,,2026-08-24,2026-08-24 15:00:00+00:00,Bologna,Lazio,False,True,0,1,,,,,14,10,5,3,1.78,0.63,2.2,3.21,3.35,2.46,3.03,3.07,football-data
+P1-2026-GilVicente-CasaPia,P1,Primeira Liga,2026,,,2026-08-24,2026-08-24 15:00:00+00:00,Gil Vicente,Casa Pia,False,True,2,0,,,,,8,13,4,2,1.74,0.76,1.68,3.43,5.08,1.75,3.34,4.88,football-data
+SP1-2026-Malaga-LaCoruna,SP1,LaLiga,2026,,,2026-08-24,2026-08-24 15:00:00+00:00,Malaga,La Coruna,False,True,1,1,,,,,13,6,2,4,1.97,1.11,2.48,2.99,3.01,2.36,3.05,3.2,football-data
+SP1-2026-Osasuna-Levante,SP1,LaLiga,2026,,,2026-08-24,2026-08-24 15:00:00+00:00,Osasuna,Levante,False,True,0,0,,,,,12,11,7,1,0.67,1.31,1.81,3.52,4.3,1.9,3.38,4.21,football-data
+T1-2026-Kocaelispor-Amedspor,T1,Süper Lig,2026,,,2026-08-24,2026-08-24 15:00:00+00:00,Kocaelispor,Amedspor,False,True,2,0,,,,,11,12,3,1,1.3,0.59,2.14,3.25,3.18,2.4,3,2.99,football-data
+DFB-2026-81854,DFB,DFB-Pokal,2026,1. Runde,1,2026-08-24,2026-08-24 16:00:00+00:00,SC Verl,Hamburger SV,False,True,0,3,,,,,,,,,,,,,,,,,openligadb
+DFB-2026-81862,DFB,DFB-Pokal,2026,1. Runde,1,2026-08-24,2026-08-24 16:00:00+00:00,VSG Altglienicke Berlin,VfL Wolfsburg,False,True,2,2,3.0,3.0,8.0,9.0,,,,,,,,,,,,,openligadb
+DFB-2026-81863,DFB,DFB-Pokal,2026,1. Runde,1,2026-08-24,2026-08-24 16:00:00+00:00,Würzburger Kickers,1. FC Köln,False,True,1,2,,,,,,,,,,,,,,,,,openligadb
+DFB-2026-81843,DFB,DFB-Pokal,2026,1. Runde,1,2026-08-24,2026-08-24 18:45:00+00:00,Hallescher FC,FC Schalke 04,False,True,2,2,2.0,5.0,,,,,,,,,,,,,,,openligadb
+SP1-2026-Valencia-RealBetis,SP1,LaLiga,2026,,,2026-08-25,2026-08-25 15:00:00+00:00,Valencia,Real Betis,False,True,0,1,,,,,16,15,3,3,1.12,0.71,2.77,3.24,2.56,2.61,3.23,2.72,football-data
+SP1-2026-RealMadrid-RealSociedad,SP1,LaLiga,2026,,,2026-08-26,2026-08-26 15:00:00+00:00,Real Madrid,Real Sociedad,False,True,4,1,,,,,20,10,11,3,3.14,0.56,1.31,5.65,8.33,1.18,7.37,12.96,football-data
+SP1-2026-Celta-Osasuna,SP1,LaLiga,2026,,,2026-08-27,2026-08-27 15:00:00+00:00,Celta,Osasuna,False,True,1,2,,,,,4,13,2,5,0.13,2.68,1.95,3.31,3.94,1.85,3.29,4.63,football-data
+SP1-2026-FCBarcelona-AthleticBilbao,SP1,LaLiga,2026,,,2026-08-27,2026-08-27 15:00:00+00:00,FC Barcelona,Athletic Bilbao,False,True,2,0,,,,,22,5,10,0,3.91,0.25,1.31,5.42,8.18,1.22,6.64,10.81,football-data
+B1-2026-Genk-Beveren,B1,Belgian Pro League,2026,,,2026-08-28,2026-08-28 15:00:00+00:00,Genk,Beveren,False,True,4,0,,,,,12,13,7,1,3.06,0.61,1.44,4.48,6.04,1.55,4.21,5.01,football-data
+E0-2026-CrystalPalace-ManchesterCity,E0,Premier League,2026,,,2026-08-28,2026-08-28 15:00:00+00:00,Crystal Palace,Manchester City,False,True,1,4,,,,,9,18,1,9,0.66,2.21,4.83,3.95,1.67,4.96,4.13,1.62,football-data
+F1-2026-Lille-ParisSaintGermain,F1,Ligue 1,2026,,,2026-08-28,2026-08-28 15:00:00+00:00,Lille,Paris Saint-Germain,False,True,2,2,,,,,9,18,4,4,1.27,1.44,4.81,3.86,1.69,4.46,3.85,1.73,football-data
+I1-2026-ACMilan-Venezia,I1,Serie A,2026,,,2026-08-28,2026-08-28 15:00:00+00:00,AC Milan,Venezia,False,True,2,0,,,,,16,9,5,2,2.21,0.8,1.46,4.42,6.7,1.48,4.44,6.36,football-data
+N1-2026-Groningen-ForSittard,N1,Eredivisie,2026,,,2026-08-28,2026-08-28 15:00:00+00:00,Groningen,For Sittard,False,True,2,3,,,,,22,9,2,5,1.6,0.88,1.46,4.63,5.8,1.47,4.53,5.87,football-data
+P1-2026-RioAve-SportingCP,P1,Primeira Liga,2026,,,2026-08-28,2026-08-28 15:00:00+00:00,Rio Ave,Sporting CP,False,True,0,4,,,,,6,14,0,7,0.47,1.66,8.75,5.28,1.29,8.15,5.24,1.32,football-data
+SP1-2026-Alaves-Villarreal,SP1,LaLiga,2026,,,2026-08-28,2026-08-28 15:00:00+00:00,Alaves,Villarreal,False,True,1,0,,,,,9,19,2,6,0.81,1.4,3.1,3.49,2.23,3.03,3.44,2.26,football-data
+SP1-2026-Santander-Elche,SP1,LaLiga,2026,,,2026-08-28,2026-08-28 15:00:00+00:00,Santander,Elche,False,True,3,2,,,,,13,18,6,7,1.72,1.04,2.04,3.54,3.51,1.95,3.58,3.75,football-data
+T1-2026-Genclerbirligi-Erzurumspor,T1,Süper Lig,2026,,,2026-08-28,2026-08-28 15:00:00+00:00,Genclerbirligi,Erzurumspor,False,True,1,1,,,,,16,9,5,4,0.76,0.86,2,3.14,3.78,2.21,2.97,3.43,football-data
+BL2-2026-83543,BL2,2. Bundesliga,2026,3. Spieltag,3,2026-08-28,2026-08-28 16:30:00+00:00,VfL Bochum,VfL Osnabrück,False,True,0,1,,,,,20,8,1,2,1.36,0.52,1.75,3.72,4.17,1.84,3.66,3.76,openligadb
+BL2-2026-83546,BL2,2. Bundesliga,2026,3. Spieltag,3,2026-08-28,2026-08-28 16:30:00+00:00,Eintracht Braunschweig,Hertha BSC,False,True,3,5,,,,,17,26,9,6,2.59,3.6,2.72,3.44,2.37,2.69,3.46,2.37,openligadb
+BL1-2026-83156,BL1,Bundesliga,2026,1. Spieltag,1,2026-08-28,2026-08-28 18:30:00+00:00,FC Bayern München,VfB Stuttgart,False,True,5,1,,,,,21,11,9,4,4.06,0.78,1.2,7.38,10.37,1.21,7.37,9.88,openligadb
+BL2-2026-83540,BL2,2. Bundesliga,2026,3. Spieltag,3,2026-08-29,2026-08-29 11:00:00+00:00,1. FC Heidenheim 1846,Dynamo Dresden,False,True,5,3,,,,,27,17,10,8,3.24,1.52,2.29,3.6,2.71,2.14,3.58,2.99,openligadb
+BL2-2026-83544,BL2,2. Bundesliga,2026,3. Spieltag,3,2026-08-29,2026-08-29 11:00:00+00:00,Karlsruher SC,VfL Wolfsburg,False,True,2,5,,,,,18,27,5,11,1.59,3.08,3.2,3.7,2.01,2.93,3.55,2.18,openligadb
+BL2-2026-83547,BL2,2. Bundesliga,2026,3. Spieltag,3,2026-08-29,2026-08-29 11:00:00+00:00,Energie Cottbus,SpVgg Greuther Fürth,False,True,3,4,,,,,23,15,6,7,3.07,1.99,2.47,3.7,2.47,2.43,3.58,2.55,openligadb
 BL1-2026-83158,BL1,Bundesliga,2026,1. Spieltag,1,2026-08-29,2026-08-29 13:30:00+00:00,RB Leipzig,Borussia Mönchengladbach,False,False,,,,,,,25,15,11,4,3.96,1.09,1.54,4.45,5.19,1.54,4.48,5.08,openligadb
 BL1-2026-83161,BL1,Bundesliga,2026,1. Spieltag,1,2026-08-29,2026-08-29 13:30:00+00:00,1. FSV Mainz 05,SC Paderborn 07,False,False,,,,,,,21,10,4,0,1.23,0.73,1.66,3.98,4.71,1.51,4.49,5.65,openligadb
 BL1-2026-83162,BL1,Bundesliga,2026,1. Spieltag,1,2026-08-29,2026-08-29 13:30:00+00:00,1. FC Union Berlin,Eintracht Frankfurt,False,False,,,,,,,19,12,10,3,1.84,1.46,2.55,3.57,2.52,2.61,3.65,2.48,openligadb

@@ -18,10 +18,10 @@ redraws it from the published data). Probabilities are for 90 minutes and includ
 ## Expected outcome
 
 <!-- generated:expected -->
-<sub>As of 21 Aug 2026, 00:00 UTC (before the first Bundesliga matchday) · 10,000 simulated seasons</sub>
+<sub>As of 29 Aug 2026, 14:30 UTC (before the first Bundesliga matchday) · 10,000 simulated seasons</sub>
 
-[![Bundesliga](https://img.shields.io/badge/Bundesliga-expected%203rd%20%C2%B7%2061%20pts-FDE100?style=for-the-badge&labelColor=111111)](#expected-outcome)
-[![UCL league phase](https://img.shields.io/badge/UCL%20league%20phase-expected%2015th%20%C2%B7%2012%20pts-1F4E9C?style=for-the-badge&labelColor=111111)](#expected-outcome)
+[![Bundesliga](https://img.shields.io/badge/Bundesliga-expected%204th%20%C2%B7%2060%20pts-FDE100?style=for-the-badge&labelColor=111111)](#expected-outcome)
+[![UCL league phase](https://img.shields.io/badge/UCL%20league%20phase-expected%2015th%20%C2%B7%2013%20pts-1F4E9C?style=for-the-badge&labelColor=111111)](#expected-outcome)
 [![UCL knockouts](https://img.shields.io/badge/UCL%20knockouts-likely%20exit%20round%20of%2016-1F4E9C?style=for-the-badge&labelColor=111111)](#expected-outcome)
 [![DFB-Pokal](https://img.shields.io/badge/DFB--Pokal-in%20the%20draw%20%C2%B7%20round%201%20next-0AAC23?style=for-the-badge&labelColor=111111)](#expected-outcome)
 <!-- /generated:expected -->
@@ -52,21 +52,23 @@ No competitive match played yet this season.
 
 | Date | Match | BVB win · draw · loss | Expected goals |
 |---|---|---|---|
-| Sat&nbsp;29&nbsp;Aug | 🇩🇪 **BVB** – HSV | 🟩⁠🟩⁠🟩⁠🟩⁠🟩⁠🟩⁠🟩⁠⬜⁠⬜⁠🟥<br>65% · 20% · 15% | 2.24&nbsp;:&nbsp;0.98 |
-| Tue&nbsp;1&nbsp;Sep | 🏆 Hamburg Eimsbütteler BC – **BVB** | 🟩⁠🟩⁠🟩⁠🟩⁠🟩⁠🟩⁠🟩⁠🟩⁠⬜⁠🟥<br>80% · 12% · 8% | 1.07&nbsp;:&nbsp;3.29 |
-| Sat&nbsp;5&nbsp;Sep | 🇩🇪 Hoffenheim – **BVB** | 🟩⁠🟩⁠🟩⁠🟩⁠⬜⁠⬜⁠⬜⁠🟥⁠🟥⁠🟥<br>42% · 27% · 31% | 1.54&nbsp;:&nbsp;1.84 |
+| Sat&nbsp;29&nbsp;Aug | 🇩🇪 **BVB** – HSV | 🟩⁠🟩⁠🟩⁠🟩⁠🟩⁠🟩⁠⬜⁠⬜⁠🟥⁠🟥<br>64% · 21% · 15% | 2.16&nbsp;:&nbsp;0.95 |
+| Tue&nbsp;1&nbsp;Sep | 🏆 Hamburg Eimsbütteler BC – **BVB** | 🟩⁠🟩⁠🟩⁠🟩⁠🟩⁠🟩⁠🟩⁠🟩⁠⬜⁠🟥<br>83% · 10% · 7% | 1.29&nbsp;:&nbsp;3.99 |
+| Sat&nbsp;5&nbsp;Sep | 🇩🇪 Hoffenheim – **BVB** | 🟩⁠🟩⁠🟩⁠🟩⁠⬜⁠⬜⁠⬜⁠🟥⁠🟥⁠🟥<br>42% · 27% · 31% | 1.53&nbsp;:&nbsp;1.79 |
 
 🩹 No BVB absences reported for the match against HSV.
-Most likely BVB scorer against HSV: Guirassy (40%), then Beier (22%) and Julian Brandt (21%).
+Most likely BVB scorer against HSV: Guirassy (39%), then Beier (21%) and Julian Brandt (21%).
 
 **How good are the forecasts?** Log loss on the 2026/27 test season so far (lower is better; never used for training or tuning):
 
 | Segment | Matches | Ensemble | Betting market | Base rates |
 |---|---:|---:|---:|---:|
-| All matches (incl. 10 foreign leagues) | 99 | 1.035 | **1.020** | 1.089 |
-| Matches with odds | 99 | 1.035 | **1.020** | 1.089 |
+| All matches (incl. 10 foreign leagues) | 221 | **0.954** | – | 1.091 |
+| Matches with odds | 191 | 0.978 | **0.953** | 1.068 |
+| 🇩🇪 Bundesliga | 1 | 0.273 | **0.246** | 0.777 |
+| 🏆 DFB-Pokal | 30 | **0.798** | – | 1.237 |
 
-The ensemble clearly beats the base rates. It comes within 0.015 of the bookmakers' average pre-match odds, which is what to expect from a model without line-up information. Only 99 test matches so far, so these numbers are still noisy.
+The ensemble clearly beats the base rates. It comes within 0.025 of the bookmakers' average pre-match odds, which is what to expect from a model without line-up information. Only 221 test matches so far, so these numbers are still noisy.
 <!-- /generated:snapshot -->
 
 ## Data sources
@@ -121,8 +123,8 @@ uv run pytest                             # unit and contract tests
 ```
 
 <!-- generated:quickstart -->
-The repository contains published outputs as of 21 Aug 2026, 00:00 UTC, so the app runs without a pipeline run.
-`uv run bvb-predict run --as-of 2026-08-21T00:00:00Z` reproduces them; without `--as-of` the run uses the
+The repository contains published outputs as of 29 Aug 2026, 14:30 UTC, so the app runs without a pipeline run.
+`uv run bvb-predict run --as-of 2026-08-29T14:30:00Z` reproduces them; without `--as-of` the run uses the
 current time.
 <!-- /generated:quickstart -->
 
