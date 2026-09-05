@@ -18,12 +18,12 @@ redraws it from the published data). Probabilities are for 90 minutes and includ
 ## Expected outcome
 
 <!-- generated:expected -->
-<sub>As of 1 Sep 2026, 16:45 UTC (after Bundesliga matchday 1) · 10,000 simulated seasons</sub>
+<sub>As of 5 Sep 2026, 11:30 UTC (after Bundesliga matchday 1) · 10,000 simulated seasons</sub>
 
 [![Bundesliga](https://img.shields.io/badge/Bundesliga-expected%203rd%20%C2%B7%2062%20pts-FDE100?style=for-the-badge&labelColor=111111)](#expected-outcome)
 [![UCL league phase](https://img.shields.io/badge/UCL%20league%20phase-expected%2014th%20%C2%B7%2013%20pts-1F4E9C?style=for-the-badge&labelColor=111111)](#expected-outcome)
 [![UCL knockouts](https://img.shields.io/badge/UCL%20knockouts-likely%20exit%20round%20of%2016-1F4E9C?style=for-the-badge&labelColor=111111)](#expected-outcome)
-[![DFB-Pokal](https://img.shields.io/badge/DFB--Pokal-in%20the%20draw%20%C2%B7%20round%201%20next-0AAC23?style=for-the-badge&labelColor=111111)](#expected-outcome)
+[![DFB-Pokal](https://img.shields.io/badge/DFB--Pokal-still%20in%20%C2%B7%20next%20round%202-0AAC23?style=for-the-badge&labelColor=111111)](#expected-outcome)
 <!-- /generated:expected -->
 
 <table>
@@ -48,28 +48,29 @@ The knockout card continues every simulated league phase through the seeded brac
 
 | | Date | Competition | Match | Score |
 |---|---|---|---|---|
+| ✅ | Tue 1 Sep | DFB-Pokal | Hamburg Eimsbütteler BC – **BVB** | 0:5 |
 | ✅ | Sat 29 Aug | Bundesliga | **BVB** – HSV | 2:0 |
 
 **Next three matches** (90 minutes, BVB perspective; 🟩 win · ⬜ draw · 🟥 loss, one square ≈ 10%; expected goals home : away)
 
 | Date | Match | BVB win · draw · loss | Expected goals |
 |---|---|---|---|
-| Tue&nbsp;1&nbsp;Sep | 🏆 Hamburg Eimsbütteler BC – **BVB** | 🟩⁠🟩⁠🟩⁠🟩⁠🟩⁠🟩⁠🟩⁠🟩⁠⬜⁠🟥<br>82% · 11% · 7% | 1.26&nbsp;:&nbsp;3.97 |
-| Sat&nbsp;5&nbsp;Sep | 🇩🇪 Hoffenheim – **BVB** | 🟩⁠🟩⁠🟩⁠🟩⁠⬜⁠⬜⁠⬜⁠🟥⁠🟥⁠🟥<br>44% · 26% · 29% | 1.48&nbsp;:&nbsp;1.85 |
-| Tue&nbsp;8&nbsp;Sep | ⭐ **BVB** – Villarreal | 🟩⁠🟩⁠🟩⁠🟩⁠🟩⁠🟩⁠⬜⁠⬜⁠🟥⁠🟥<br>58% · 21% · 21% | 2.14&nbsp;:&nbsp;1.21 |
+| Sat&nbsp;5&nbsp;Sep | 🇩🇪 Hoffenheim – **BVB** | 🟩⁠🟩⁠🟩⁠🟩⁠⬜⁠⬜⁠⬜⁠🟥⁠🟥⁠🟥<br>45% · 26% · 29% | 1.46&nbsp;:&nbsp;1.86 |
+| Tue&nbsp;8&nbsp;Sep | ⭐ **BVB** – Villarreal | 🟩⁠🟩⁠🟩⁠🟩⁠🟩⁠🟩⁠⬜⁠⬜⁠🟥⁠🟥<br>59% · 21% · 20% | 2.16&nbsp;:&nbsp;1.18 |
+| Sat&nbsp;12&nbsp;Sep | 🇩🇪 **BVB** – Paderborn | 🟩⁠🟩⁠🟩⁠🟩⁠🟩⁠🟩⁠⬜⁠⬜⁠🟥⁠🟥<br>63% · 20% · 16% | 2.15&nbsp;:&nbsp;1.01 |
 
-🩹 No BVB absences reported for the match against Hamburg Eimsbütteler BC.
-Most likely BVB scorer against Hamburg Eimsbütteler BC: Guirassy (62%), then Beier (34%) and Julian Brandt (33%).
+🩹 No BVB absences reported for the match against Hoffenheim.
+Most likely BVB scorer against Hoffenheim: Guirassy (33%), then Beier (16%) and Julian Brandt (15%).
 
 **How good are the forecasts?** Log loss on the 2026/27 test season so far (lower is better; never used for training or tuning):
 
 | Segment | Matches | Ensemble | Betting market | Base rates |
 |---|---:|---:|---:|---:|
-| All matches (incl. 10 foreign leagues) | 312 | **0.941** | – | 1.083 |
-| Matches with odds | 282 | 0.956 | **0.946** | 1.067 |
-| 🇩🇪 Bundesliga | 9 | **0.863** | 0.908 | 0.912 |
-| 🏆 DFB-Pokal | 30 | **0.798** | – | 1.237 |
-| BVB matches | 1 | 0.464 | **0.333** | 0.777 |
+| All matches (incl. 10 foreign leagues) | 337 | **0.933** | – | 1.086 |
+| Matches with odds | 305 | 0.951 | **0.940** | 1.070 |
+| 🇩🇪 Bundesliga | 10 | **0.828** | 0.861 | 0.898 |
+| 🏆 DFB-Pokal | 32 | **0.760** | – | 1.237 |
+| BVB matches | 2 | **0.333** | – | 1.007 |
 
 The ensemble clearly beats the base rates. It comes within 0.010 of the bookmakers' average pre-match odds, which is what to expect from a model without line-up information.
 <!-- /generated:snapshot -->
@@ -126,8 +127,8 @@ uv run pytest                             # unit and contract tests
 ```
 
 <!-- generated:quickstart -->
-The repository contains published outputs as of 1 Sep 2026, 16:45 UTC, so the app runs without a pipeline run.
-`uv run bvb-predict run --as-of 2026-09-01T16:45:00Z` reproduces them; without `--as-of` the run uses the
+The repository contains published outputs as of 5 Sep 2026, 11:30 UTC, so the app runs without a pipeline run.
+`uv run bvb-predict run --as-of 2026-09-05T11:30:00Z` reproduces them; without `--as-of` the run uses the
 current time.
 <!-- /generated:quickstart -->
 

@@ -2,9 +2,9 @@ season,competition,team,player,player_key,goals,penalties,goals_first_half,goals
 2026,ALL,1. FC Heidenheim 1846,M. Kaufmann,m kaufmann,1,0,0,1,1,1,2026-08-23 11:00:00+00:00,2,1,0.5,1
 2026,ALL,1. FC Heidenheim 1846,Wagner,wagner,1,0,1,0,0,1,2026-08-23 11:00:00+00:00,2,1,0.5,1
 2026,ALL,1. FC Kaiserslautern,Ibrahim Kanaté,i kanate,1,0,0,1,1,1,2026-08-21 16:00:00+00:00,1,1,1.0,1
-2026,ALL,1. FC Köln,Í. Jóhannesson,i johannesson,2,0,0,2,1,1,2026-08-24 16:00:00+00:00,5,2,0.4,1
-2026,ALL,1. FC Köln,Thijs Dallinga,t dallinga,2,0,0,2,1,1,2026-08-29 13:30:00+00:00,5,2,0.4,1
-2026,ALL,1. FC Köln,S. El Mala,s mala,1,0,0,1,0,1,2026-08-29 13:30:00+00:00,5,2,0.2,0.5
+2026,ALL,1. FC Köln,Í. Jóhannesson,i johannesson,2,0,0,2,1,1,2026-08-24 16:00:00+00:00,6,3,0.3333333333333333,0.66666667
+2026,ALL,1. FC Köln,Thijs Dallinga,t dallinga,2,0,0,2,1,1,2026-08-29 13:30:00+00:00,6,3,0.3333333333333333,0.66666667
+2026,ALL,1. FC Köln,S. El Mala,s mala,1,0,0,1,0,1,2026-08-29 13:30:00+00:00,6,3,0.16666666666666666,0.33333333
 2026,ALL,1. FC Magdeburg,F. Michel,f michel,2,0,1,1,1,1,2026-08-23 13:30:00+00:00,4,1,0.5,2
 2026,ALL,1. FC Magdeburg,M. Zukowski,m zukowski,2,0,2,0,0,1,2026-08-23 13:30:00+00:00,4,1,0.5,2
 2026,ALL,1. FC Nürnberg,P. Scobel,p scobel,1,0,0,1,0,1,2026-08-22 13:30:00+00:00,1,1,1.0,1
@@ -25,8 +25,11 @@ season,competition,team,player,player_key,goals,penalties,goals_first_half,goals
 2026,ALL,Bayer 04 Leverkusen,P. Schick,p schick,2,0,1,1,1,2,2026-08-29 13:30:00+00:00,6,2,0.3333333333333333,1
 2026,ALL,Bayer 04 Leverkusen,Lucas Vázquez,l vazquez,1,0,0,1,0,1,2026-08-22 11:00:00+00:00,6,2,0.16666666666666666,0.5
 2026,ALL,Bayer 04 Leverkusen,Nathan Tella,n tella,1,0,0,1,0,1,2026-08-22 11:00:00+00:00,6,2,0.16666666666666666,0.5
-2026,ALL,Borussia Dortmund,Giannis Konstantelias,g konstantelias,1,0,0,1,0,1,2026-08-29 16:30:00+00:00,2,1,0.5,1
-2026,ALL,Borussia Dortmund,S. Guirassy,s guirassy,1,0,1,0,0,1,2026-08-29 16:30:00+00:00,2,1,0.5,1
+2026,ALL,Borussia Dortmund,Samuele Inácio,s inacio,2,0,1,1,0,1,2026-09-01 18:45:00+00:00,7,2,0.2857142857142857,1
+2026,ALL,Borussia Dortmund,Daniel Svensson,d svensson,1,0,1,0,0,1,2026-09-01 18:45:00+00:00,7,2,0.14285714285714285,0.5
+2026,ALL,Borussia Dortmund,Fabio Silva,f silva,1,0,0,1,0,1,2026-09-01 18:45:00+00:00,7,2,0.14285714285714285,0.5
+2026,ALL,Borussia Dortmund,Giannis Konstantelias,g konstantelias,1,0,0,1,0,1,2026-08-29 16:30:00+00:00,7,2,0.14285714285714285,0.5
+2026,ALL,Borussia Dortmund,S. Guirassy,s guirassy,1,0,1,0,0,1,2026-08-29 16:30:00+00:00,7,2,0.14285714285714285,0.5
 2026,ALL,Borussia Mönchengladbach,H. Bolin,h bolin,2,0,1,1,0,1,2026-08-23 13:30:00+00:00,5,2,0.4,1
 2026,ALL,Borussia Mönchengladbach,Daiki Hashioka,d hashioka,1,0,1,0,0,1,2026-08-23 13:30:00+00:00,5,2,0.2,0.5
 2026,ALL,Borussia Mönchengladbach,Lukas Ullrich,l ullrich,1,0,0,1,0,1,2026-08-23 13:30:00+00:00,5,2,0.2,0.5
@@ -52,10 +55,12 @@ season,competition,team,player,player_key,goals,penalties,goals_first_half,goals
 2026,ALL,FC Augsburg,K. Jakic,k jakic,1,0,0,1,1,1,2026-08-22 11:00:00+00:00,5,2,0.2,0.5
 2026,ALL,FC Augsburg,Michael Gregoritsch,m gregoritsch,1,0,1,0,0,1,2026-08-30 15:30:00+00:00,5,2,0.2,0.5
 2026,ALL,FC Augsburg,Rodrigo Ribeiro,r ribeiro,1,0,0,1,1,1,2026-08-30 15:30:00+00:00,5,2,0.2,0.5
-2026,ALL,FC Bayern München,Aleksandar Pavlovic,a pavlovic,1,0,0,1,1,1,2026-08-28 18:30:00+00:00,5,1,0.2,1
-2026,ALL,FC Bayern München,Dayot Upamecano,d upamecano,1,0,1,0,0,1,2026-08-28 18:30:00+00:00,5,1,0.2,1
-2026,ALL,FC Bayern München,Luis Díaz,l diaz,1,0,0,1,1,1,2026-08-28 18:30:00+00:00,5,1,0.2,1
-2026,ALL,FC Bayern München,M. Olise,m olise,1,0,0,1,0,1,2026-08-28 18:30:00+00:00,5,1,0.2,1
+2026,ALL,FC Bayern München,H. Kane,h kane,2,1,1,1,1,1,2026-09-02 18:45:00+00:00,9,2,0.2222222222222222,1
+2026,ALL,FC Bayern München,M. Olise,m olise,2,0,0,2,0,2,2026-09-02 18:45:00+00:00,9,2,0.2222222222222222,1
+2026,ALL,FC Bayern München,Aleksandar Pavlovic,a pavlovic,1,0,0,1,1,1,2026-08-28 18:30:00+00:00,9,2,0.1111111111111111,0.5
+2026,ALL,FC Bayern München,Dayot Upamecano,d upamecano,1,0,1,0,0,1,2026-08-28 18:30:00+00:00,9,2,0.1111111111111111,0.5
+2026,ALL,FC Bayern München,Luis Díaz,l diaz,1,0,0,1,1,1,2026-08-28 18:30:00+00:00,9,2,0.1111111111111111,0.5
+2026,ALL,FC Bayern München,T. Bischof,t bischof,1,0,1,0,0,1,2026-09-02 18:45:00+00:00,9,2,0.1111111111111111,0.5
 2026,ALL,FC Carl Zeiss Jena,Elias Löder,e loder,1,0,1,0,0,1,2026-08-23 13:30:00+00:00,1,1,1.0,1
 2026,ALL,FC Schalke 04,Edin Dzeko,e dzeko,2,1,0,2,2,1,2026-08-24 18:45:00+00:00,5,2,0.4,1
 2026,ALL,FC Schalke 04,Dejan Ljubicic,d ljubicic,1,0,0,1,0,1,2026-08-24 18:45:00+00:00,5,2,0.2,0.5
@@ -69,7 +74,7 @@ season,competition,team,player,player_key,goals,penalties,goals_first_half,goals
 2026,ALL,Hannover 96,L. Gindorf,l gindorf,3,0,2,1,0,1,2026-08-22 13:30:00+00:00,9,1,0.3333333333333333,3
 2026,ALL,Hannover 96,Benedikt Pichler,b pichler,2,0,1,1,1,1,2026-08-22 13:30:00+00:00,9,1,0.2222222222222222,2
 2026,ALL,Hannover 96,Stefán Teitur Þórðarson,s orarson,2,0,2,0,0,1,2026-08-22 13:30:00+00:00,9,1,0.2222222222222222,2
-2026,ALL,Hannover 96,M. Hartel,m hartel,1,0,1,0,0,1,2026-08-22 13:30:00+00:00,9,1,0.1111111111111111,1
+2026,ALL,Hannover 96,Marcel Hartel,m hartel,1,0,1,0,0,1,2026-08-22 13:30:00+00:00,9,1,0.1111111111111111,1
 2026,ALL,Hannover 96,Taycan Etçibasi,t etcibasi,1,0,0,1,1,1,2026-08-22 13:30:00+00:00,9,1,0.1111111111111111,1
 2026,ALL,Hertha BSC,P. Seguin,p seguin,1,0,0,1,0,1,2026-08-22 13:30:00+00:00,1,1,1.0,1
 2026,ALL,Holstein Kiel,G. Balzi,g balzi,1,0,0,1,1,1,2026-08-22 16:00:00+00:00,2,1,0.5,1
@@ -122,17 +127,21 @@ season,competition,team,player,player_key,goals,penalties,goals_first_half,goals
 2026,ALL,VSG Altglienicke Berlin,Jonas Nietfeld,j nietfeld,1,0,1,0,0,1,2026-08-24 16:00:00+00:00,3,1,0.3333333333333333,1
 2026,ALL,VSG Altglienicke Berlin,Jonas Saliger,j saliger,1,0,0,1,0,1,2026-08-24 16:00:00+00:00,3,1,0.3333333333333333,1
 2026,ALL,VSG Altglienicke Berlin,M. Ibrahimi,m ibrahimi,1,0,0,1,1,1,2026-08-24 16:00:00+00:00,3,1,0.3333333333333333,1
-2026,ALL,VfB Stuttgart,Dženan Pejcinovic,d pejcinovic,3,0,2,1,1,1,2026-08-21 18:45:00+00:00,5,2,0.6,1.5
-2026,ALL,VfB Stuttgart,Josha Vagnoman,j vagnoman,1,0,0,1,0,1,2026-08-28 18:30:00+00:00,5,2,0.2,0.5
-2026,ALL,VfB Stuttgart,Tiago Tomás,t tomas,1,0,0,1,0,1,2026-08-21 18:45:00+00:00,5,2,0.2,0.5
+2026,ALL,VfB Stuttgart,Dženan Pejcinovic,d pejcinovic,3,0,2,1,1,1,2026-08-21 18:45:00+00:00,9,3,0.3333333333333333,1
+2026,ALL,VfB Stuttgart,Josha Vagnoman,j vagnoman,2,0,0,2,1,2,2026-09-04 18:30:00+00:00,9,3,0.2222222222222222,0.66666667
+2026,ALL,VfB Stuttgart,B. El Khannouss,b khannouss,1,0,1,0,0,1,2026-09-04 18:30:00+00:00,9,3,0.1111111111111111,0.33333333
+2026,ALL,VfB Stuttgart,Ermedin Demirovic,e demirovic,1,0,0,1,1,1,2026-09-04 18:30:00+00:00,9,3,0.1111111111111111,0.33333333
+2026,ALL,VfB Stuttgart,G. Prömel,g promel,1,0,0,1,0,1,2026-09-04 18:30:00+00:00,9,3,0.1111111111111111,0.33333333
+2026,ALL,VfB Stuttgart,Tiago Tomás,t tomas,1,0,0,1,0,1,2026-08-21 18:45:00+00:00,9,3,0.1111111111111111,0.33333333
 2026,ALL,VfL Bochum,C. Rasmussen,c rasmussen,1,0,1,0,0,1,2026-08-23 11:00:00+00:00,2,1,0.5,1
 2026,ALL,VfL Bochum,Philipp Hofmann,p hofmann,1,0,0,1,0,1,2026-08-23 11:00:00+00:00,2,1,0.5,1
+2026,ALL,VfL Osnabrück,R. Meißner,r meiner,1,0,1,0,0,1,2026-09-02 18:45:00+00:00,1,1,1.0,1
 2026,ALL,VfL Wolfsburg,Maximilian Arnold,m arnold,2,0,0,2,1,1,2026-08-24 16:00:00+00:00,3,1,0.6666666666666666,2
 2026,ALL,VfL Wolfsburg,Fabian Reese,f reese,1,0,0,1,1,1,2026-08-24 16:00:00+00:00,3,1,0.3333333333333333,1
 2026,ALL,Viktoria Köln,Meiko Sponsel,m sponsel,1,0,0,1,1,1,2026-08-22 13:30:00+00:00,1,1,1.0,1
 2026,ALL,Würzburger Kickers,D. Abrangao,d abrangao,1,0,1,0,0,1,2026-08-24 16:00:00+00:00,1,1,1.0,1
-2026,BL1,1. FC Köln,Thijs Dallinga,t dallinga,2,0,0,2,1,1,2026-08-29 13:30:00+00:00,3,1,0.6666666666666666,2
-2026,BL1,1. FC Köln,S. El Mala,s mala,1,0,0,1,0,1,2026-08-29 13:30:00+00:00,3,1,0.3333333333333333,1
+2026,BL1,1. FC Köln,Thijs Dallinga,t dallinga,2,0,0,2,1,1,2026-08-29 13:30:00+00:00,4,2,0.5,1
+2026,BL1,1. FC Köln,S. El Mala,s mala,1,0,0,1,0,1,2026-08-29 13:30:00+00:00,4,2,0.25,0.5
 2026,BL1,1. FC Union Berlin,Emmanuel Latte Lath,e lath,1,0,1,0,0,1,2026-08-29 13:30:00+00:00,3,1,0.3333333333333333,1
 2026,BL1,1. FC Union Berlin,Leopold Querfeld,l querfeld,1,0,0,1,1,1,2026-08-29 13:30:00+00:00,3,1,0.3333333333333333,1
 2026,BL1,1. FC Union Berlin,T. Skarke,t skarke,1,0,0,1,1,1,2026-08-29 13:30:00+00:00,3,1,0.3333333333333333,1
@@ -159,7 +168,10 @@ season,competition,team,player,player_key,goals,penalties,goals_first_half,goals
 2026,BL1,SV Werder Bremen,D. Stalmach,d stalmach,1,0,0,1,1,1,2026-08-30 13:30:00+00:00,1,1,1.0,1
 2026,BL1,TSG Hoffenheim,A. Daghim,a daghim,1,0,1,0,0,1,2026-08-29 13:30:00+00:00,2,1,0.5,1
 2026,BL1,TSG Hoffenheim,O. Kabak,o kabak,1,0,0,1,0,1,2026-08-29 13:30:00+00:00,2,1,0.5,1
-2026,BL1,VfB Stuttgart,Josha Vagnoman,j vagnoman,1,0,0,1,0,1,2026-08-28 18:30:00+00:00,1,1,1.0,1
+2026,BL1,VfB Stuttgart,Josha Vagnoman,j vagnoman,2,0,0,2,1,2,2026-09-04 18:30:00+00:00,5,2,0.4,1
+2026,BL1,VfB Stuttgart,B. El Khannouss,b khannouss,1,0,1,0,0,1,2026-09-04 18:30:00+00:00,5,2,0.2,0.5
+2026,BL1,VfB Stuttgart,Ermedin Demirovic,e demirovic,1,0,0,1,1,1,2026-09-04 18:30:00+00:00,5,2,0.2,0.5
+2026,BL1,VfB Stuttgart,G. Prömel,g promel,1,0,0,1,0,1,2026-09-04 18:30:00+00:00,5,2,0.2,0.5
 2026,DFB,1. FC Heidenheim 1846,M. Kaufmann,m kaufmann,1,0,0,1,1,1,2026-08-23 11:00:00+00:00,2,1,0.5,1
 2026,DFB,1. FC Heidenheim 1846,Wagner,wagner,1,0,1,0,0,1,2026-08-23 11:00:00+00:00,2,1,0.5,1
 2026,DFB,1. FC Kaiserslautern,Ibrahim Kanaté,i kanate,1,0,0,1,1,1,2026-08-21 16:00:00+00:00,1,1,1.0,1
@@ -181,6 +193,9 @@ season,competition,team,player,player_key,goals,penalties,goals_first_half,goals
 2026,DFB,Bayer 04 Leverkusen,Lucas Vázquez,l vazquez,1,0,0,1,0,1,2026-08-22 11:00:00+00:00,4,1,0.25,1
 2026,DFB,Bayer 04 Leverkusen,Nathan Tella,n tella,1,0,0,1,0,1,2026-08-22 11:00:00+00:00,4,1,0.25,1
 2026,DFB,Bayer 04 Leverkusen,P. Schick,p schick,1,0,1,0,0,1,2026-08-22 11:00:00+00:00,4,1,0.25,1
+2026,DFB,Borussia Dortmund,Samuele Inácio,s inacio,2,0,1,1,0,1,2026-09-01 18:45:00+00:00,5,1,0.4,2
+2026,DFB,Borussia Dortmund,Daniel Svensson,d svensson,1,0,1,0,0,1,2026-09-01 18:45:00+00:00,5,1,0.2,1
+2026,DFB,Borussia Dortmund,Fabio Silva,f silva,1,0,0,1,0,1,2026-09-01 18:45:00+00:00,5,1,0.2,1
 2026,DFB,Borussia Mönchengladbach,H. Bolin,h bolin,2,0,1,1,0,1,2026-08-23 13:30:00+00:00,5,1,0.4,2
 2026,DFB,Borussia Mönchengladbach,Daiki Hashioka,d hashioka,1,0,1,0,0,1,2026-08-23 13:30:00+00:00,5,1,0.2,1
 2026,DFB,Borussia Mönchengladbach,Lukas Ullrich,l ullrich,1,0,0,1,0,1,2026-08-23 13:30:00+00:00,5,1,0.2,1
@@ -204,6 +219,9 @@ season,competition,team,player,player_key,goals,penalties,goals_first_half,goals
 2026,DFB,Eintracht Frankfurt,Younes Ebnoutalib,y ebnoutalib,1,0,0,1,0,1,2026-08-21 16:00:00+00:00,11,1,0.09090909090909091,1
 2026,DFB,FC Augsburg,A. Kade,a kade,1,0,0,1,0,1,2026-08-22 11:00:00+00:00,2,1,0.5,1
 2026,DFB,FC Augsburg,K. Jakic,k jakic,1,0,0,1,1,1,2026-08-22 11:00:00+00:00,2,1,0.5,1
+2026,DFB,FC Bayern München,H. Kane,h kane,2,1,1,1,1,1,2026-09-02 18:45:00+00:00,4,1,0.5,2
+2026,DFB,FC Bayern München,M. Olise,m olise,1,0,0,1,0,1,2026-09-02 18:45:00+00:00,4,1,0.25,1
+2026,DFB,FC Bayern München,T. Bischof,t bischof,1,0,1,0,0,1,2026-09-02 18:45:00+00:00,4,1,0.25,1
 2026,DFB,FC Carl Zeiss Jena,Elias Löder,e loder,1,0,1,0,0,1,2026-08-23 13:30:00+00:00,1,1,1.0,1
 2026,DFB,FC Schalke 04,Edin Dzeko,e dzeko,2,1,0,2,2,1,2026-08-24 18:45:00+00:00,5,1,0.4,2
 2026,DFB,FC Schalke 04,Dejan Ljubicic,d ljubicic,1,0,0,1,0,1,2026-08-24 18:45:00+00:00,5,1,0.2,1
@@ -217,7 +235,7 @@ season,competition,team,player,player_key,goals,penalties,goals_first_half,goals
 2026,DFB,Hannover 96,L. Gindorf,l gindorf,3,0,2,1,0,1,2026-08-22 13:30:00+00:00,9,1,0.3333333333333333,3
 2026,DFB,Hannover 96,Benedikt Pichler,b pichler,2,0,1,1,1,1,2026-08-22 13:30:00+00:00,9,1,0.2222222222222222,2
 2026,DFB,Hannover 96,Stefán Teitur Þórðarson,s orarson,2,0,2,0,0,1,2026-08-22 13:30:00+00:00,9,1,0.2222222222222222,2
-2026,DFB,Hannover 96,M. Hartel,m hartel,1,0,1,0,0,1,2026-08-22 13:30:00+00:00,9,1,0.1111111111111111,1
+2026,DFB,Hannover 96,Marcel Hartel,m hartel,1,0,1,0,0,1,2026-08-22 13:30:00+00:00,9,1,0.1111111111111111,1
 2026,DFB,Hannover 96,Taycan Etçibasi,t etcibasi,1,0,0,1,1,1,2026-08-22 13:30:00+00:00,9,1,0.1111111111111111,1
 2026,DFB,Hertha BSC,P. Seguin,p seguin,1,0,0,1,0,1,2026-08-22 13:30:00+00:00,1,1,1.0,1
 2026,DFB,Holstein Kiel,G. Balzi,g balzi,1,0,0,1,1,1,2026-08-22 16:00:00+00:00,2,1,0.5,1
@@ -266,6 +284,7 @@ season,competition,team,player,player_key,goals,penalties,goals_first_half,goals
 2026,DFB,VfB Stuttgart,Tiago Tomás,t tomas,1,0,0,1,0,1,2026-08-21 18:45:00+00:00,4,1,0.25,1
 2026,DFB,VfL Bochum,C. Rasmussen,c rasmussen,1,0,1,0,0,1,2026-08-23 11:00:00+00:00,2,1,0.5,1
 2026,DFB,VfL Bochum,Philipp Hofmann,p hofmann,1,0,0,1,0,1,2026-08-23 11:00:00+00:00,2,1,0.5,1
+2026,DFB,VfL Osnabrück,R. Meißner,r meiner,1,0,1,0,0,1,2026-09-02 18:45:00+00:00,1,1,1.0,1
 2026,DFB,VfL Wolfsburg,Maximilian Arnold,m arnold,2,0,0,2,1,1,2026-08-24 16:00:00+00:00,3,1,0.6666666666666666,2
 2026,DFB,VfL Wolfsburg,Fabian Reese,f reese,1,0,0,1,1,1,2026-08-24 16:00:00+00:00,3,1,0.3333333333333333,1
 2026,DFB,Viktoria Köln,Meiko Sponsel,m sponsel,1,0,0,1,1,1,2026-08-22 13:30:00+00:00,1,1,1.0,1
