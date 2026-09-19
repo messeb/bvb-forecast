@@ -1,962 +1,967 @@
 team,player_key,player,goals_window,last_goal_utc,share,as_of
-1. FC Heidenheim 1846,b zivzivadze,B. Zivzivadze,8,2026-09-06 11:30:00+00:00,0.16130183,2026-09-12 11:30:00+00:00
-1. FC Heidenheim 1846,j schoppner,J. Schöppner,6,2026-08-29 11:00:00+00:00,0.13683204,2026-09-12 11:30:00+00:00
-1. FC Heidenheim 1846,m pieringer,M. Pieringer,5,2026-08-08 11:00:00+00:00,0.084036857,2026-09-12 11:30:00+00:00
-1. FC Heidenheim 1846,j niehues,J. Niehues,4,2026-08-29 11:00:00+00:00,0.069740363,2026-09-12 11:30:00+00:00
-1. FC Heidenheim 1846,s schimmer,S. Schimmer,5,2026-01-13 19:30:00+00:00,0.052257954,2026-09-12 11:30:00+00:00
-1. FC Heidenheim 1846,m kaufmann,M. Kaufmann,3,2026-08-23 11:00:00+00:00,0.044901734,2026-09-12 11:30:00+00:00
-1. FC Heidenheim 1846,m honsak,Mathias Honsak,3,2026-04-11 13:30:00+00:00,0.042347053,2026-09-12 11:30:00+00:00
-1. FC Heidenheim 1846,l kerber,Luca Kerber,2,2026-03-07 14:30:00+00:00,0.030845568,2026-09-12 11:30:00+00:00
-1. FC Heidenheim 1846,f muller,Friedrich Müller,1,2026-08-29 11:00:00+00:00,0.030240359,2026-09-12 11:30:00+00:00
-1. FC Heidenheim 1846,m breunig,M. Breunig,1,2026-08-29 11:00:00+00:00,0.030240359,2026-09-12 11:30:00+00:00
-1. FC Heidenheim 1846,o mhamdi,O. Mhamdi,1,2026-08-29 11:00:00+00:00,0.030240359,2026-09-12 11:30:00+00:00
-1. FC Heidenheim 1846,s conteh,S. Conteh,3,2026-02-22 18:30:00+00:00,0.0300312,2026-09-12 11:30:00+00:00
-1. FC Heidenheim 1846,wagner,Wagner,1,2026-08-23 11:00:00+00:00,0.029549668,2026-09-12 11:30:00+00:00
-1. FC Heidenheim 1846,p mainka,P. Mainka,2,2026-04-04 13:30:00+00:00,0.02803956,2026-09-12 11:30:00+00:00
-1. FC Heidenheim 1846,m costly,M. Costly,1,2026-08-08 11:00:00+00:00,0.027891173,2026-09-12 11:30:00+00:00
-1. FC Heidenheim 1846,l scienza,Léo Scienza,3,2025-08-23 13:30:00+00:00,0.021362733,2026-09-12 11:30:00+00:00
-1. FC Heidenheim 1846,m busch,M. Busch,1,2026-04-04 13:30:00+00:00,0.017175919,2026-09-12 11:30:00+00:00
-1. FC Heidenheim 1846,behrens,Behrens,1,2026-03-21 14:30:00+00:00,0.01627707,2026-09-12 11:30:00+00:00
-1. FC Heidenheim 1846,ibrahimovic,Ibrahimovic,1,2026-02-22 18:30:00+00:00,0.014679135,2026-09-12 11:30:00+00:00
-1. FC Heidenheim 1846,a beck,Adrian Beck,1,2026-01-17 14:30:00+00:00,0.01277073,2026-09-12 11:30:00+00:00
-1. FC Heidenheim 1846,j fohrenbach,J. Föhrenbach,1,2025-10-18 13:30:00+00:00,0.0089941196,2026-09-12 11:30:00+00:00
-1. FC Heidenheim 1846,a kolle,Adam Kölle,1,2025-09-20 13:30:00+00:00,0.0080747999,2026-09-12 11:30:00+00:00
-1. FC Kaiserslautern,m ritter,M. Ritter,8,2026-05-17 13:30:00+00:00,0.10511787,2026-09-12 11:30:00+00:00
-1. FC Kaiserslautern,n skytta,Naatan Skyttä,9,2025-12-06 12:00:00+00:00,0.095901555,2026-09-12 11:30:00+00:00
-1. FC Kaiserslautern,i prtajin,Ivan Prtajin,8,2025-10-18 11:00:00+00:00,0.075616542,2026-09-12 11:30:00+00:00
-1. FC Kaiserslautern,t tazemeta,Thierry Tazemeta,2,2026-09-05 11:00:00+00:00,0.070433346,2026-09-12 11:30:00+00:00
-1. FC Kaiserslautern,m berisha,M. Berisha,2,2026-09-05 11:00:00+00:00,0.053853823,2026-09-12 11:30:00+00:00
-1. FC Kaiserslautern,sahin,Sahin,2,2026-04-04 11:00:00+00:00,0.037918373,2026-09-12 11:30:00+00:00
-1. FC Kaiserslautern,m sauer,Mário Sauer,1,2026-09-05 11:00:00+00:00,0.035622081,2026-09-12 11:30:00+00:00
-1. FC Kaiserslautern,e yardimci,Erencan Yardimci,1,2026-08-30 11:30:00+00:00,0.034811265,2026-09-12 11:30:00+00:00
-1. FC Kaiserslautern,i kanate,Ibrahim Kanaté,1,2026-08-21 16:00:00+00:00,0.033649752,2026-09-12 11:30:00+00:00
-1. FC Kaiserslautern,d hanslik,D. Hanslik,3,2025-12-20 12:00:00+00:00,0.031897907,2026-09-12 11:30:00+00:00
-1. FC Kaiserslautern,m emreli,M. Emreli,2,2026-03-15 12:30:00+00:00,0.026354362,2026-09-12 11:30:00+00:00
-1. FC Kaiserslautern,m haas,M. Haas,2,2025-12-06 12:00:00+00:00,0.024296253,2026-09-12 11:30:00+00:00
-1. FC Kaiserslautern,berisha,Berisha,1,2026-04-11 11:00:00+00:00,0.020224516,2026-09-12 11:30:00+00:00
-1. FC Kaiserslautern,hanslik,Hanslik,1,2026-04-04 11:00:00+00:00,0.019686631,2026-09-12 11:30:00+00:00
-1. FC Kaiserslautern,rasmussen,Rasmussen,1,2026-04-04 11:00:00+00:00,0.019686631,2026-09-12 11:30:00+00:00
-1. FC Kaiserslautern,n bassett,Norman Bassett,1,2026-03-07 19:30:00+00:00,0.017698515,2026-09-12 11:30:00+00:00
-1. FC Kaiserslautern,k redondo,K. Prince Redondo,1,2026-02-28 12:00:00+00:00,0.017207092,2026-09-12 11:30:00+00:00
-1. FC Kaiserslautern,t raschl,T. Raschl,2,2025-08-31 11:30:00+00:00,0.016692412,2026-09-12 11:30:00+00:00
-1. FC Kaiserslautern,l sirch,Luca Sirch,1,2025-11-02 12:30:00+00:00,0.010924471,2026-09-12 11:30:00+00:00
-1. FC Kaiserslautern,p joly,Paul Joly,1,2025-10-04 11:00:00+00:00,0.0097677972,2026-09-12 11:30:00+00:00
-1. FC Kaiserslautern,f kunze,F. Kunze,1,2025-08-17 13:30:00+00:00,0.0081226207,2026-09-12 11:30:00+00:00
-1. FC Kaiserslautern,j kim,J. Kim,1,2025-08-17 13:30:00+00:00,0.0081226207,2026-09-12 11:30:00+00:00
-1. FC Köln,s mala,S. El Mala,14,2026-08-29 13:30:00+00:00,0.2440891,2026-09-12 11:30:00+00:00
-1. FC Köln,r ache,R. Ache,8,2026-04-12 13:30:00+00:00,0.12939971,2026-09-12 11:30:00+00:00
-1. FC Köln,j kaminski,Jakub Kaminski,7,2026-04-05 15:30:00+00:00,0.091867927,2026-09-12 11:30:00+00:00
-1. FC Köln,i johannesson,Í. Jóhannesson,4,2026-08-24 16:00:00+00:00,0.08962587,2026-09-12 11:30:00+00:00
-1. FC Köln,l waldschmidt,L. Waldschmidt,5,2026-04-25 13:30:00+00:00,0.07791867,2026-09-12 11:30:00+00:00
-1. FC Köln,m bulter,M. Bülter,5,2026-05-10 15:30:00+00:00,0.077090725,2026-09-12 11:30:00+00:00
-1. FC Köln,t dallinga,Thijs Dallinga,2,2026-08-29 13:30:00+00:00,0.072966807,2026-09-12 11:30:00+00:00
-1. FC Köln,j thielmann,J. Thielmann,3,2026-02-08 14:30:00+00:00,0.035527123,2026-09-12 11:30:00+00:00
-1. FC Köln,l maina,L. Maina,2,2026-01-30 19:30:00+00:00,0.031440998,2026-09-12 11:30:00+00:00
-1. FC Köln,e martel,E. Martel,2,2026-01-10 14:30:00+00:00,0.023534324,2026-09-12 11:30:00+00:00
-1. FC Köln,a montes,A. Castro-Montes,1,2026-04-05 15:30:00+00:00,0.020800125,2026-09-12 11:30:00+00:00
-1. FC Köln,f kainz,F. Kainz,1,2025-11-02 14:30:00+00:00,0.011493396,2026-09-12 11:30:00+00:00
-1. FC Magdeburg,m zukowski,M. Zukowski,14,2026-08-30 11:30:00+00:00,0.23547866,2026-09-12 11:30:00+00:00
-1. FC Magdeburg,f michel,F. Michel,3,2026-09-06 11:30:00+00:00,0.083719278,2026-09-12 11:30:00+00:00
-1. FC Magdeburg,b atik,Baris Atik,5,2026-04-04 11:00:00+00:00,0.061132307,2026-09-12 11:30:00+00:00
-1. FC Magdeburg,a nollenberg,A. Nollenberg,2,2026-08-15 11:00:00+00:00,0.053123108,2026-09-12 11:30:00+00:00
-1. FC Magdeburg,musonda,Musonda,2,2026-04-12 11:30:00+00:00,0.032330656,2026-09-12 11:30:00+00:00
-1. FC Magdeburg,r ghrieb,R. Ghrieb,4,2025-12-07 12:30:00+00:00,0.030072448,2026-09-12 11:30:00+00:00
-1. FC Magdeburg,l hyrylainen,Luka Hyryläinen,1,2026-08-30 11:30:00+00:00,0.028143244,2026-09-12 11:30:00+00:00
-1. FC Magdeburg,e iyoha,E. Iyoha,1,2026-08-15 11:00:00+00:00,0.026561554,2026-09-12 11:30:00+00:00
-1. FC Magdeburg,n pesch,Noah Pesch,3,2025-12-13 12:00:00+00:00,0.025973067,2026-09-12 11:30:00+00:00
-1. FC Magdeburg,a nollenberger,Alexander Nollenberger,2,2025-12-20 12:00:00+00:00,0.020730372,2026-09-12 11:30:00+00:00
-1. FC Magdeburg,bilbija,Bilbija,1,2026-04-12 11:30:00+00:00,0.016414955,2026-09-12 11:30:00+00:00
-1. FC Magdeburg,l ulrich,Laurentius Ulrich,1,2026-04-12 11:30:00+00:00,0.016414955,2026-09-12 11:30:00+00:00
-1. FC Magdeburg,r tachie,R. Tachie,1,2026-03-22 12:30:00+00:00,0.015142209,2026-09-12 11:30:00+00:00
-1. FC Magdeburg,a holmstrom,Alexander Ahl-Holmström,2,2025-08-31 11:30:00+00:00,0.013856534,2026-09-12 11:30:00+00:00
-1. FC Magdeburg,s gnaka,S. Gnaka,1,2025-12-02 20:00:00+00:00,0.0099254241,2026-09-12 11:30:00+00:00
-1. FC Magdeburg,c lenz,C. Lenz,1,2025-11-22 12:00:00+00:00,0.0095382285,2026-09-12 11:30:00+00:00
-1. FC Magdeburg,r knoche,R. Knoche,1,2025-10-26 12:30:00+00:00,0.0085970225,2026-09-12 11:30:00+00:00
-1. FC Magdeburg,j hugonet,Jean Hugonet,1,2025-08-09 11:00:00+00:00,0.0063649824,2026-09-12 11:30:00+00:00
-1. FC Nürnberg,m zoma,Mohamed Alì Zoma,12,2026-09-11 16:30:00+00:00,0.21317455,2026-09-12 11:30:00+00:00
-1. FC Nürnberg,p scobel,P. Scobel,4,2026-09-05 11:00:00+00:00,0.10421952,2026-09-12 11:30:00+00:00
-1. FC Nürnberg,j justvan,J. Justvan,5,2026-09-11 16:30:00+00:00,0.093499553,2026-09-12 11:30:00+00:00
-1. FC Nürnberg,a markhiyev,Adam Markhiyev,3,2026-09-05 11:00:00+00:00,0.081043371,2026-09-12 11:30:00+00:00
-1. FC Nürnberg,r lubach,Rafael Lubach,6,2026-04-26 11:30:00+00:00,0.058348256,2026-09-12 11:30:00+00:00
-1. FC Nürnberg,l lochoshvili,L. Lochoshvili,3,2026-05-17 13:30:00+00:00,0.046713623,2026-09-12 11:30:00+00:00
-1. FC Nürnberg,t janisch,Tim Janisch,2,2026-08-29 18:30:00+00:00,0.035379858,2026-09-12 11:30:00+00:00
-1. FC Nürnberg,f becker,Finn Becker,3,2025-11-23 12:30:00+00:00,0.025044777,2026-09-12 11:30:00+00:00
-1. FC Nürnberg,r nzingoula,R. Nzingoula,1,2026-04-05 11:30:00+00:00,0.01524683,2026-09-12 11:30:00+00:00
-1. FC Nürnberg,a markhiev,A. Markhiev,1,2026-03-21 12:00:00+00:00,0.014392246,2026-09-12 11:30:00+00:00
-1. FC Nürnberg,j lochoshvili,J. Lochoshvili,1,2025-12-07 12:30:00+00:00,0.0096435063,2026-09-12 11:30:00+00:00
-1. FC Nürnberg,d knoche,Dion Knoche,1,2025-10-26 12:30:00+00:00,0.0082034141,2026-09-12 11:30:00+00:00
-1. FC Nürnberg,a grimaldi,Adriano Grimaldi,1,2025-09-20 18:30:00+00:00,0.0071483652,2026-09-12 11:30:00+00:00
-1. FC Nürnberg,a stepanov,A. Stepanov,1,2025-08-16 13:30:00+00:00,0.0062420136,2026-09-12 11:30:00+00:00
-1. FC Phönix Lübeck,m kretzer,Moritz Kretzer,1,2026-08-23 16:00:00+00:00,0.5,2026-09-12 11:30:00+00:00
-1. FC Saarbrücken,p fahrner,Philip Fahrner,1,2026-08-22 13:30:00+00:00,0.80722878,2026-09-12 11:30:00+00:00
-1. FC Saarbrücken,t civeja,T. Civeja,1,2025-08-15 16:00:00+00:00,0.19277122,2026-09-12 11:30:00+00:00
-1. FC Schweinfurt 05,e shuranov,E. Shuranov,1,2025-08-18 16:00:00+00:00,0.5,2026-09-12 11:30:00+00:00
-1. FC Schweinfurt 05,m wintzheimer,M. Wintzheimer,1,2025-08-18 16:00:00+00:00,0.5,2026-09-12 11:30:00+00:00
-1. FC Union Berlin,l querfeld,Leopold Querfeld,8,2026-08-29 13:30:00+00:00,0.12595275,2026-09-12 11:30:00+00:00
-1. FC Union Berlin,a ilic,Andrej Ilic,6,2026-05-16 13:30:00+00:00,0.10911066,2026-09-12 11:30:00+00:00
-1. FC Union Berlin,d doekhi,D. Doekhi,8,2026-04-24 18:30:00+00:00,0.093885267,2026-09-12 11:30:00+00:00
-1. FC Union Berlin,o burke,Oliver Burke,6,2026-05-10 17:30:00+00:00,0.081109715,2026-09-12 11:30:00+00:00
-1. FC Union Berlin,t skarke,T. Skarke,3,2026-09-11 18:30:00+00:00,0.080994351,2026-09-12 11:30:00+00:00
-1. FC Union Berlin,m ljubicic,Marin Ljubicic,3,2026-08-23 13:30:00+00:00,0.079441026,2026-09-12 11:30:00+00:00
-1. FC Union Berlin,w jeong,W. Jeong,5,2026-05-16 13:30:00+00:00,0.075656252,2026-09-12 11:30:00+00:00
-1. FC Union Berlin,r khedira,R. Khedira,5,2026-02-21 14:30:00+00:00,0.064133241,2026-09-12 11:30:00+00:00
-1. FC Union Berlin,t rothe,Tom Rothe,3,2026-08-23 13:30:00+00:00,0.062566195,2026-09-12 11:30:00+00:00
-1. FC Union Berlin,i ansah,I. Ansah,5,2025-12-12 19:30:00+00:00,0.046013752,2026-09-12 11:30:00+00:00
-1. FC Union Berlin,a schafer,A. Schäfer,2,2026-05-16 13:30:00+00:00,0.03502251,2026-09-12 11:30:00+00:00
-1. FC Union Berlin,e lath,Emmanuel Latte Lath,1,2026-08-29 13:30:00+00:00,0.033469208,2026-09-12 11:30:00+00:00
-1. FC Union Berlin,z bosch,Zeno van den Bosch,1,2026-08-23 13:30:00+00:00,0.03270477,2026-09-12 11:30:00+00:00
-1. FC Union Berlin,j juranovic,J.Juranovic,1,2026-05-10 17:30:00+00:00,0.021841829,2026-09-12 11:30:00+00:00
-1. FC Union Berlin,l burcu,Livan Burcu,1,2026-05-02 13:30:00+00:00,0.021165628,2026-09-12 11:30:00+00:00
-1. FC Union Berlin,d kohn,D. Köhn,1,2026-03-08 16:30:00+00:00,0.017134002,2026-09-12 11:30:00+00:00
-1. FC Union Berlin,s nsoki,S. Nsoki,1,2025-12-06 14:30:00+00:00,0.012018761,2026-09-12 11:30:00+00:00
-1. FC Union Berlin,r skov,R. Skov,1,2025-08-15 16:00:00+00:00,0.0077800836,2026-09-12 11:30:00+00:00
-1. FSV Mainz 05,p tietz,P. Tietz,11,2026-09-06 13:30:00+00:00,0.25820016,2026-09-12 11:30:00+00:00
-1. FSV Mainz 05,n amiri,Nadiem Amiri,15,2026-08-23 13:30:00+00:00,0.21645727,2026-09-12 11:30:00+00:00
-1. FSV Mainz 05,s becker,S. Becker,5,2026-09-06 13:30:00+00:00,0.11016532,2026-09-12 11:30:00+00:00
-1. FSV Mainz 05,p nebel,P. Nebel,5,2026-04-25 13:30:00+00:00,0.072661962,2026-09-12 11:30:00+00:00
-1. FSV Mainz 05,r konigsdorffer,Ransford-Yeboah Königsdörffer,2,2026-09-06 13:30:00+00:00,0.058645508,2026-09-12 11:30:00+00:00
-1. FSV Mainz 05,l sung,Lee Jae-sung,4,2026-03-15 14:30:00+00:00,0.049735659,2026-09-12 11:30:00+00:00
-1. FSV Mainz 05,p mwene,P. Mwene,2,2026-09-06 13:30:00+00:00,0.048649692,2026-09-12 11:30:00+00:00
-1. FSV Mainz 05,w bving,William Bøving,1,2026-08-23 13:30:00+00:00,0.02853253,2026-09-12 11:30:00+00:00
-1. FSV Mainz 05,d kohr,D. Kohr,2,2026-04-25 13:30:00+00:00,0.025768095,2026-09-12 11:30:00+00:00
-1. FSV Mainz 05,d costa,Danny da Costa,2,2026-03-07 14:30:00+00:00,0.02479087,2026-09-12 11:30:00+00:00
-1. FSV Mainz 05,s widmer,S. Widmer,2,2026-01-13 19:30:00+00:00,0.021310902,2026-09-12 11:30:00+00:00
-1. FSV Mainz 05,a sieb,A. Sieb,2,2025-10-18 13:30:00+00:00,0.016474775,2026-09-12 11:30:00+00:00
-1. FSV Mainz 05,s mvumpa,S. Katompa Mvumpa,1,2026-01-31 14:30:00+00:00,0.013008962,2026-09-12 11:30:00+00:00
-1. FSV Mainz 05,bell,Bell,1,2026-01-24 14:30:00+00:00,0.01266298,2026-09-12 11:30:00+00:00
-1. FSV Mainz 05,s bell,Stefan Bell,1,2026-01-17 14:30:00+00:00,0.012326199,2026-09-12 11:30:00+00:00
-1. FSV Mainz 05,b hollerbach,Benedict Hollerbach,1,2026-01-10 14:30:00+00:00,0.011998376,2026-09-12 11:30:00+00:00
-1. FSV Mainz 05,k potulski,K. Potulski,1,2025-12-14 16:30:00+00:00,0.010817012,2026-09-12 11:30:00+00:00
-1. FSV Mainz 05,k sano,Kaishu Sano,1,2025-09-20 13:30:00+00:00,0.0077937277,2026-09-12 11:30:00+00:00
-AEK Athens,r marin,Razvan Marin,1,2026-09-08 16:45:00+00:00,0.9,2026-09-12 11:30:00+00:00
-AS Monaco,f balogun,Folarin Balogun,5,2026-02-17 20:00:00+00:00,0.39210257,2026-09-12 11:30:00+00:00
-AS Monaco,j teze,J. Teze,3,2026-02-25 20:00:00+00:00,0.23715848,2026-09-12 11:30:00+00:00
-AS Monaco,m akliouche,M. Akliouche,1,2026-02-25 20:00:00+00:00,0.097267386,2026-09-12 11:30:00+00:00
-AS Monaco,t minamino,Takumi Minamino,1,2025-11-26 17:45:00+00:00,0.068489354,2026-09-12 11:30:00+00:00
-AS Monaco,e dier,Eric Dier,1,2025-10-01 19:00:00+00:00,0.055214914,2026-09-12 11:30:00+00:00
-AS Monaco,a fati,Ansu Fati,1,2025-09-18 16:45:00+00:00,0.05249991,2026-09-12 11:30:00+00:00
-AS Roma,b cristante,B. Cristante,1,2026-09-10 16:45:00+00:00,0.9,2026-09-12 11:30:00+00:00
-Ajax,guruzeta,Guruzeta,5,2026-01-28 20:00:00+00:00,0.27339266,2026-09-12 11:30:00+00:00
-Ajax,o gloukh,Oscar Gloukh,3,2026-01-20 20:00:00+00:00,0.18049418,2026-09-12 11:30:00+00:00
-Ajax,k dolberg,K. Dolberg,2,2026-01-28 20:00:00+00:00,0.12566787,2026-09-12 11:30:00+00:00
-Ajax,r navarro,Roberto Navarro,2,2026-01-21 20:00:00+00:00,0.11404526,2026-09-12 11:30:00+00:00
-Ajax,o sancet,O. Sancet,1,2026-01-28 20:00:00+00:00,0.068755718,2026-09-12 11:30:00+00:00
-Ajax,n serrano,Nico Serrano,1,2026-01-21 20:00:00+00:00,0.066927114,2026-09-12 11:30:00+00:00
-Ajax,o edvardsen,Oliver Edvardsen,1,2026-01-20 20:00:00+00:00,0.066669885,2026-09-12 11:30:00+00:00
-Ajax,a gaaei,Anton Gaaei,1,2025-12-10 17:45:00+00:00,0.056912148,2026-09-12 11:30:00+00:00
-Ajax,w weghorst,Wout Weghorst,1,2025-10-22 19:00:00+00:00,0.047135164,2026-09-12 11:30:00+00:00
-Arsenal,k havertz,Kai Havertz,4,2026-05-30 16:00:00+00:00,0.17026858,2026-09-12 11:30:00+00:00
-Arsenal,v gyokeres,Viktor Gyökeres,5,2026-04-29 19:00:00+00:00,0.15943842,2026-09-12 11:30:00+00:00
-Arsenal,g martinelli,G. Martinelli,6,2026-01-28 20:00:00+00:00,0.15170906,2026-09-12 11:30:00+00:00
-Arsenal,b saka,B. Saka,3,2026-05-05 19:00:00+00:00,0.094071899,2026-09-12 11:30:00+00:00
-Arsenal,n madueke,Noni Madueke,3,2025-12-10 20:00:00+00:00,0.081838623,2026-09-12 11:30:00+00:00
-Arsenal,m degaard,M. Ødegaard,1,2026-09-09 19:00:00+00:00,0.079431839,2026-09-12 11:30:00+00:00
-Arsenal,m merino,Mikel Merino,2,2025-11-04 17:45:00+00:00,0.04832472,2026-09-12 11:30:00+00:00
-Arsenal,d rice,D. Rice,1,2026-03-17 20:00:00+00:00,0.040338882,2026-09-12 11:30:00+00:00
-Arsenal,e eze,Eberechi Eze,1,2026-03-17 20:00:00+00:00,0.040338882,2026-09-12 11:30:00+00:00
-Arsenal,j timber,J. Timber,1,2025-11-26 20:00:00+00:00,0.026308052,2026-09-12 11:30:00+00:00
-Arsenal,gabriel,Gabriel,1,2025-10-21 19:00:00+00:00,0.022898815,2026-09-12 11:30:00+00:00
-Arsenal,t l,Trossard L.,1,2025-09-16 16:45:00+00:00,0.020004266,2026-09-12 11:30:00+00:00
-Aston Villa,e buendia,Emiliano Buendía,1,2026-09-08 16:45:00+00:00,0.33333333,2026-09-12 11:30:00+00:00
-Aston Villa,j mcginn,John McGinn,1,2026-09-08 16:45:00+00:00,0.33333333,2026-09-12 11:30:00+00:00
-Aston Villa,n jackson,Nicolas Jackson,1,2026-09-08 16:45:00+00:00,0.33333333,2026-09-12 11:30:00+00:00
-Atalanta,l samardzic,Lazar Samardžic,4,2026-03-18 20:00:00+00:00,0.24884624,2026-09-12 11:30:00+00:00
-Atalanta,m pasalic,M. Pasalic,3,2026-03-10 20:00:00+00:00,0.19735712,2026-09-12 11:30:00+00:00
-Atalanta,g scamacca,Gianluca Scamacca,3,2026-02-25 17:45:00+00:00,0.19719479,2026-09-12 11:30:00+00:00
-Atalanta,c ketelaere,Charles De Ketelaere,2,2025-12-09 20:00:00+00:00,0.10899909,2026-09-12 11:30:00+00:00
-Atalanta,d zappacosta,D. Zappacosta,1,2026-02-25 17:45:00+00:00,0.075407912,2026-09-12 11:30:00+00:00
-Atalanta,n krstovic,Nikola Krstovic,1,2026-01-21 20:00:00+00:00,0.065923475,2026-09-12 11:30:00+00:00
-Atalanta,ederson,Ederson,1,2025-11-26 20:00:00+00:00,0.053135689,2026-09-12 11:30:00+00:00
-Atlas Delmenhorst,l urban,L. Urban,1,2025-08-17 13:30:00+00:00,0.5,2026-09-12 11:30:00+00:00
-Atlas Delmenhorst,s rohwedder,S. Rohwedder,1,2025-08-17 13:30:00+00:00,0.5,2026-09-12 11:30:00+00:00
-Atlético Madrid,j alvarez,J. Alvarez,10,2026-04-29 19:00:00+00:00,0.28489718,2026-09-12 11:30:00+00:00
-Atlético Madrid,a sorloth,A. Sorloth,5,2026-04-08 19:00:00+00:00,0.15073322,2026-09-12 11:30:00+00:00
-Atlético Madrid,m llorente,M. Llorente,4,2026-09-09 19:00:00+00:00,0.13412795,2026-09-12 11:30:00+00:00
-Atlético Madrid,a lookman,Ademola Lookman,2,2026-04-14 19:00:00+00:00,0.066900083,2026-09-12 11:30:00+00:00
-Atlético Madrid,d hancko,D. Hancko,2,2026-03-18 20:00:00+00:00,0.056095764,2026-09-12 11:30:00+00:00
-Atlético Madrid,a griezmann,A. Griezmann,2,2026-03-10 20:00:00+00:00,0.049702783,2026-09-12 11:30:00+00:00
-Atlético Madrid,r normand,R. Le Normand,2,2026-03-10 20:00:00+00:00,0.049702783,2026-09-12 11:30:00+00:00
-Atlético Madrid,g simeone,G. Simeone,2,2026-01-21 17:45:00+00:00,0.044238817,2026-09-12 11:30:00+00:00
-Atlético Madrid,j cardoso,Johnny Cardoso,1,2026-02-24 17:45:00+00:00,0.03061198,2026-09-12 11:30:00+00:00
-Atlético Madrid,srloth,Sørloth,1,2026-01-28 20:00:00+00:00,0.027599023,2026-09-12 11:30:00+00:00
-Atlético Madrid,j gimenez,José María Giménez,1,2025-11-26 20:00:00+00:00,0.021653754,2026-09-12 11:30:00+00:00
-Atlético Madrid,c gallagher,Conor Gallagher,1,2025-11-04 20:00:00+00:00,0.019894849,2026-09-12 11:30:00+00:00
-Atlético Madrid,g raspadori,G. Raspadori,1,2025-09-30 19:00:00+00:00,0.017383505,2026-09-12 11:30:00+00:00
-Atlético Madrid,c lenglet,C. Lenglet,1,2025-09-17 19:00:00+00:00,0.016534699,2026-09-12 11:30:00+00:00
-BFC Dynamo,j shcherbakovski,J. Shcherbakovski,1,2025-08-16 11:00:00+00:00,0.9,2026-09-12 11:30:00+00:00
-Bayer 04 Leverkusen,p schick,P. Schick,25,2026-09-05 13:30:00+00:00,0.26819305,2026-09-12 11:30:00+00:00
-Bayer 04 Leverkusen,a grimaldo,A. Grimaldo,15,2026-04-04 13:30:00+00:00,0.11700297,2026-09-12 11:30:00+00:00
-Bayer 04 Leverkusen,c kofane,C. Kofane,9,2026-08-29 13:30:00+00:00,0.091889465,2026-09-12 11:30:00+00:00
-Bayer 04 Leverkusen,m tillman,M. Tillman,8,2026-04-04 13:30:00+00:00,0.068233657,2026-09-12 11:30:00+00:00
-Bayer 04 Leverkusen,i maza,Ibrahim Maza,5,2026-09-05 13:30:00+00:00,0.053837589,2026-09-12 11:30:00+00:00
-Bayer 04 Leverkusen,a garcia,Aleix García,5,2026-05-09 13:30:00+00:00,0.046099187,2026-09-12 11:30:00+00:00
-Bayer 04 Leverkusen,e poku,E. Poku,5,2026-02-14 14:30:00+00:00,0.034354915,2026-09-12 11:30:00+00:00
-Bayer 04 Leverkusen,n tella,Nathan Tella,2,2026-08-22 11:00:00+00:00,0.033328712,2026-09-12 11:30:00+00:00
-Bayer 04 Leverkusen,m terrier,M. Terrier,4,2026-02-03 19:45:00+00:00,0.031064817,2026-09-12 11:30:00+00:00
-Bayer 04 Leverkusen,e tapsoba,E. Tapsoba,4,2026-04-04 13:30:00+00:00,0.0309034,2026-09-12 11:30:00+00:00
-Bayer 04 Leverkusen,l vazquez,Lucas Vázquez,2,2026-08-22 11:00:00+00:00,0.029197703,2026-09-12 11:30:00+00:00
-Bayer 04 Leverkusen,r andrich,Robert Andrich,3,2026-03-11 17:45:00+00:00,0.025988412,2026-09-12 11:30:00+00:00
-Bayer 04 Leverkusen,j hofmann,Jonas Hofmann,3,2026-02-03 19:45:00+00:00,0.02311687,2026-09-12 11:30:00+00:00
-Bayer 04 Leverkusen,j quansah,J. Quansah,3,2026-02-28 14:30:00+00:00,0.021715632,2026-09-12 11:30:00+00:00
-Bayer 04 Leverkusen,e fernandez,E. Fernández,1,2026-09-05 13:30:00+00:00,0.02132349,2026-09-12 11:30:00+00:00
-Bayer 04 Leverkusen,f medina,Facundo Medina,1,2026-09-05 13:30:00+00:00,0.02132349,2026-09-12 11:30:00+00:00
-Bayer 04 Leverkusen,arthur,Arthur,2,2026-01-31 14:30:00+00:00,0.014072322,2026-09-12 11:30:00+00:00
-Bayer 04 Leverkusen,andrich,Andrich,1,2026-04-11 13:30:00+00:00,0.012106458,2026-09-12 11:30:00+00:00
-Bayer 04 Leverkusen,e tabsoba,E. Tabsoba,1,2026-02-14 14:30:00+00:00,0.0097596226,2026-09-12 11:30:00+00:00
-Bayer 04 Leverkusen,vasilj,Vasilj,1,2026-02-14 14:30:00+00:00,0.0097596226,2026-09-12 11:30:00+00:00
-Bayer 04 Leverkusen,m culbreath,Montrell Culbreath,1,2025-12-20 17:30:00+00:00,0.0078702458,2026-09-12 11:30:00+00:00
-Benfica,a schjelderup,A. Schjelderup,2,2026-01-28 20:00:00+00:00,0.20994921,2026-09-12 11:30:00+00:00
-Benfica,l barreiro,L. Barreiro,2,2025-12-10 20:00:00+00:00,0.16893874,2026-09-12 11:30:00+00:00
-Benfica,r silva,Rafa Silva,1,2026-02-25 20:00:00+00:00,0.11692601,2026-09-12 11:30:00+00:00
-Benfica,a trubin,Anatoliy Trubin,1,2026-01-28 20:00:00+00:00,0.1049746,2026-09-12 11:30:00+00:00
-Benfica,v pavlidis,Vangelis Pavlidis,1,2026-01-28 20:00:00+00:00,0.1049746,2026-09-12 11:30:00+00:00
-Benfica,r rios,R. Ríos,1,2025-12-10 20:00:00+00:00,0.086923498,2026-09-12 11:30:00+00:00
-Benfica,s dahl,Samuel Dahl,1,2025-11-25 17:45:00+00:00,0.082015243,2026-09-12 11:30:00+00:00
-Benfica,e barrenechea,E. Barrenechea,1,2025-09-16 19:00:00+00:00,0.062649045,2026-09-12 11:30:00+00:00
-Benfica,e pavlidis,E. Pavlidis,1,2025-09-16 19:00:00+00:00,0.062649045,2026-09-12 11:30:00+00:00
-Bodø/Glimt,k hgh,Kasper Høgh,5,2026-03-11 20:00:00+00:00,0.25647787,2026-09-12 11:30:00+00:00
-Bodø/Glimt,j hauge,Jens Petter Hauge,5,2026-02-24 20:00:00+00:00,0.22799074,2026-09-12 11:30:00+00:00
-Bodø/Glimt,s fet,S. Brunstad Fet,4,2026-03-11 20:00:00+00:00,0.17960116,2026-09-12 11:30:00+00:00
-Bodø/Glimt,o blomberg,O. Didrik Blomberg,1,2026-03-11 20:00:00+00:00,0.057998992,2026-09-12 11:30:00+00:00
-Bodø/Glimt,h evjen,H. Evjen,1,2026-02-24 20:00:00+00:00,0.054743759,2026-09-12 11:30:00+00:00
-Bodø/Glimt,f sjvold,Fredrik Sjøvold,1,2026-01-28 20:00:00+00:00,0.049337838,2026-09-12 11:30:00+00:00
-Bodø/Glimt,h aleesami,Haitam Aleesami,1,2025-12-10 20:00:00+00:00,0.040853857,2026-09-12 11:30:00+00:00
-Bodø/Glimt,a helmersen,Andreas Helmersen,1,2025-10-22 16:45:00+00:00,0.033811118,2026-09-12 11:30:00+00:00
-Bodø/Glimt,d bassi,D. Bassi,1,2025-09-17 16:45:00+00:00,0.029547853,2026-09-12 11:30:00+00:00
-Borussia Dortmund,s guirassy,S. Guirassy,25,2026-09-08 19:00:00+00:00,0.25063021,2026-09-12 11:30:00+00:00
-Borussia Dortmund,m beier,M. Beier,10,2026-04-26 15:30:00+00:00,0.081966717,2026-09-12 11:30:00+00:00
-Borussia Dortmund,j brandt,Julian Brandt,11,2026-04-04 16:30:00+00:00,0.078869179,2026-09-12 11:30:00+00:00
-Borussia Dortmund,f silva,Fabio Silva,6,2026-09-05 13:30:00+00:00,0.077682311,2026-09-12 11:30:00+00:00
-Borussia Dortmund,s inacio,Samuele Inácio,3,2026-09-01 18:45:00+00:00,0.052157886,2026-09-12 11:30:00+00:00
-Borussia Dortmund,r bensebaini,R. Bensebaini,6,2026-04-26 15:30:00+00:00,0.051309555,2026-09-12 11:30:00+00:00
-Borussia Dortmund,d svensson,Daniel Svensson,5,2026-09-01 18:45:00+00:00,0.046961739,2026-09-12 11:30:00+00:00
-Borussia Dortmund,n schlotterbeck,N. Schlotterbeck,5,2026-05-08 18:30:00+00:00,0.045952707,2026-09-12 11:30:00+00:00
-Borussia Dortmund,f nmecha,F. Nmecha,5,2026-01-09 19:30:00+00:00,0.029702186,2026-09-12 11:30:00+00:00
-Borussia Dortmund,y couto,Yan Couto,3,2026-05-16 13:30:00+00:00,0.023656402,2026-09-12 11:30:00+00:00
-Borussia Dortmund,e can,Emre Can,3,2026-01-24 17:30:00+00:00,0.023345853,2026-09-12 11:30:00+00:00
-Borussia Dortmund,c chukwuemeka,Carney Chukwuemeka,3,2026-01-09 19:30:00+00:00,0.01972557,2026-09-12 11:30:00+00:00
-Borussia Dortmund,w anton,W. Anton,3,2026-02-01 16:30:00+00:00,0.019634621,2026-09-12 11:30:00+00:00
-Borussia Dortmund,g konstantelias,Giannis Konstantelias,1,2026-08-29 16:30:00+00:00,0.019524919,2026-09-12 11:30:00+00:00
-Borussia Dortmund,h tabakovic,H. Tabakovic,1,2026-05-03 15:30:00+00:00,0.012393035,2026-09-12 11:30:00+00:00
-Borussia Dortmund,l reggiani,L. Reggiani,1,2026-03-14 14:30:00+00:00,0.010220886,2026-09-12 11:30:00+00:00
-Borussia Dortmund,m sabitzer,Marcel Sabitzer,1,2026-01-13 19:30:00+00:00,0.0081188334,2026-09-12 11:30:00+00:00
-Borussia Dortmund,a anselmino,Aarón Anselmino,1,2025-11-29 17:30:00+00:00,0.0068249075,2026-09-12 11:30:00+00:00
-Borussia Mönchengladbach,h tabakovic,H. Tabakovic,15,2026-05-16 13:30:00+00:00,0.22009304,2026-09-12 11:30:00+00:00
-Borussia Mönchengladbach,h bolin,H. Bolin,5,2026-09-05 13:30:00+00:00,0.16469126,2026-09-12 11:30:00+00:00
-Borussia Mönchengladbach,j scally,J. Scally,4,2026-09-05 13:30:00+00:00,0.081343849,2026-09-12 11:30:00+00:00
-Borussia Mönchengladbach,w mohya,W. Mohya,3,2026-08-23 13:30:00+00:00,0.072307552,2026-09-12 11:30:00+00:00
-Borussia Mönchengladbach,k diks,K. Diks,4,2026-02-28 14:30:00+00:00,0.055346,2026-09-12 11:30:00+00:00
-Borussia Mönchengladbach,s machino,S. Machino,4,2026-01-14 19:30:00+00:00,0.048634869,2026-09-12 11:30:00+00:00
-Borussia Mönchengladbach,j castrop,J. Castrop,3,2026-03-21 14:30:00+00:00,0.047558598,2026-09-12 11:30:00+00:00
-Borussia Mönchengladbach,r hack,R. Hack,3,2026-05-16 13:30:00+00:00,0.039997962,2026-09-12 11:30:00+00:00
-Borussia Mönchengladbach,f honorat,F. Honorat,2,2026-04-04 13:30:00+00:00,0.03838333,2026-09-12 11:30:00+00:00
-Borussia Mönchengladbach,d hashioka,Daiki Hashioka,1,2026-08-23 13:30:00+00:00,0.034413275,2026-09-12 11:30:00+00:00
-Borussia Mönchengladbach,l ullrich,Lukas Ullrich,1,2026-08-23 13:30:00+00:00,0.034413275,2026-09-12 11:30:00+00:00
-Borussia Mönchengladbach,p sander,Philipp Sander,2,2026-03-21 14:30:00+00:00,0.03030796,2026-09-12 11:30:00+00:00
-Borussia Mönchengladbach,y engelhardt,Y. Engelhardt,2,2026-02-07 17:30:00+00:00,0.025788197,2026-09-12 11:30:00+00:00
-Borussia Mönchengladbach,g reyna,G. Reyna,1,2026-05-09 13:30:00+00:00,0.022879829,2026-09-12 11:30:00+00:00
-Borussia Mönchengladbach,n elvedi,N. Elvedi,2,2025-10-28 19:45:00+00:00,0.019138742,2026-09-12 11:30:00+00:00
-Borussia Mönchengladbach,k stoger,K. Stöger,1,2026-03-13 19:30:00+00:00,0.018388433,2026-09-12 11:30:00+00:00
-Borussia Mönchengladbach,a olsen,A. Hanche-Olsen,1,2025-12-05 19:30:00+00:00,0.012608128,2026-09-12 11:30:00+00:00
-Borussia Mönchengladbach,o fraulo,Oscar Fraulo,1,2025-11-01 14:30:00+00:00,0.011052002,2026-09-12 11:30:00+00:00
-Borussia Mönchengladbach,g ranos,G. Ranos,1,2025-09-27 16:30:00+00:00,0.0096615482,2026-09-12 11:30:00+00:00
-Chelsea,j pedro,João Pedro,3,2026-01-28 20:00:00+00:00,0.19316475,2026-09-12 11:30:00+00:00
-Chelsea,estevao,Estêvão,3,2025-11-25 20:00:00+00:00,0.14978614,2026-09-12 11:30:00+00:00
-Chelsea,m gusto,M. Gusto,1,2026-03-11 20:00:00+00:00,0.080384291,2026-09-12 11:30:00+00:00
-Chelsea,l delap,L. Delap,1,2025-11-25 20:00:00+00:00,0.053443878,2026-09-12 11:30:00+00:00
-Chelsea,a garnacho,Alejandro Garnacho,1,2025-11-05 17:45:00+00:00,0.049464475,2026-09-12 11:30:00+00:00
-Chelsea,m caicedo,M. Caicedo,1,2025-10-22 19:00:00+00:00,0.046877783,2026-09-12 11:30:00+00:00
-Chelsea,m guiu,M. Guiu,1,2025-10-22 19:00:00+00:00,0.046877783,2026-09-12 11:30:00+00:00
-Chelsea,t george,T. George,1,2025-10-22 19:00:00+00:00,0.046877783,2026-09-12 11:30:00+00:00
-Chelsea,c palmer,C. Palmer,1,2025-09-17 19:00:00+00:00,0.040966933,2026-09-12 11:30:00+00:00
-Club Brugge,n tresoldi,N. Tresoldi,4,2026-09-08 16:45:00+00:00,0.27584506,2026-09-12 11:30:00+00:00
-Club Brugge,h vetlesen,Hugo Vetlesen,1,2026-09-08 16:45:00+00:00,0.13647261,2026-09-12 11:30:00+00:00
-Club Brugge,c tzolis,C. Tzolis,2,2026-02-18 20:00:00+00:00,0.099152653,2026-09-12 11:30:00+00:00
-Club Brugge,r onyedika,R. Onyedika,2,2026-02-18 20:00:00+00:00,0.097507695,2026-09-12 11:30:00+00:00
-Club Brugge,m diakhon,M. Diakhon,2,2026-01-28 20:00:00+00:00,0.09263488,2026-09-12 11:30:00+00:00
-Club Brugge,c forbs,Carlos Forbs,2,2025-11-05 20:00:00+00:00,0.083729517,2026-09-12 11:30:00+00:00
-Club Brugge,j ordonez,Joel Ordoñez,1,2026-02-24 17:45:00+00:00,0.06416925,2026-09-12 11:30:00+00:00
-Club Brugge,a stankovic,Aleksandar Stankovic,1,2026-01-28 20:00:00+00:00,0.057853449,2026-09-12 11:30:00+00:00
-Club Brugge,r vermant,Romeo Vermant,1,2026-01-28 20:00:00+00:00,0.057853449,2026-09-12 11:30:00+00:00
-Club Brugge,h vanaken,H. Vanaken,1,2025-09-18 16:45:00+00:00,0.034781432,2026-09-12 11:30:00+00:00
-Como,a diao,Assane Diao,1,2026-09-10 19:00:00+00:00,0.25,2026-09-12 11:30:00+00:00
-Como,a douvikas,A. Douvikas,1,2026-09-10 19:00:00+00:00,0.25,2026-09-12 11:30:00+00:00
-Como,m baturina,M. Baturina,1,2026-09-10 19:00:00+00:00,0.25,2026-09-12 11:30:00+00:00
-Como,m perrone,M. Perrone,1,2026-09-10 19:00:00+00:00,0.25,2026-09-12 11:30:00+00:00
-DSC Arminia Bielefeld,j grodowski,Joel Grodowski,12,2026-09-04 16:30:00+00:00,0.24612547,2026-09-12 11:30:00+00:00
-DSC Arminia Bielefeld,m momuluh,Monju Momuluh,6,2026-05-17 13:30:00+00:00,0.081043909,2026-09-12 11:30:00+00:00
-DSC Arminia Bielefeld,m worl,M. Wörl,3,2026-09-11 16:30:00+00:00,0.074054183,2026-09-12 11:30:00+00:00
-DSC Arminia Bielefeld,s russo,Stefano Russo,2,2026-08-22 16:00:00+00:00,0.052499958,2026-09-12 11:30:00+00:00
-DSC Arminia Bielefeld,j rochelt,Jannik Rochelt,2,2026-09-04 16:30:00+00:00,0.050826428,2026-09-12 11:30:00+00:00
-DSC Arminia Bielefeld,r uldrikis,R. Uldrikis,2,2026-05-17 13:30:00+00:00,0.041051027,2026-09-12 11:30:00+00:00
-DSC Arminia Bielefeld,t handwerker,Tim Handwerker,3,2026-02-01 12:30:00+00:00,0.031048442,2026-09-12 11:30:00+00:00
-DSC Arminia Bielefeld,m mehlem,M. Mehlem,1,2026-08-08 11:00:00+00:00,0.029445456,2026-09-12 11:30:00+00:00
-DSC Arminia Bielefeld,n bazee,Noah Sarenren Bazee,3,2025-11-08 12:00:00+00:00,0.027600954,2026-09-12 11:30:00+00:00
-DSC Arminia Bielefeld,corboz,Corboz,1,2026-04-25 11:00:00+00:00,0.019652484,2026-09-12 11:30:00+00:00
-DSC Arminia Bielefeld,m groer,M. Großer,2,2025-11-01 19:30:00+00:00,0.019059736,2026-09-12 11:30:00+00:00
-DSC Arminia Bielefeld,c lannert,C. Lannert,1,2026-03-21 12:00:00+00:00,0.017177245,2026-09-12 11:30:00+00:00
-DSC Arminia Bielefeld,i young,Isaiah Young,2,2025-08-30 11:00:00+00:00,0.015286899,2026-09-12 11:30:00+00:00
-DSC Arminia Bielefeld,russo,Russo,1,2025-12-19 17:30:00+00:00,0.012063602,2026-09-12 11:30:00+00:00
-Dynamo Dresden,v vermeij,Vincent Vermeij,12,2026-08-29 11:00:00+00:00,0.21182521,2026-09-12 11:30:00+00:00
-Dynamo Dresden,b bobzien,Ben Bobzien,6,2026-09-05 18:30:00+00:00,0.12436084,2026-09-12 11:30:00+00:00
-Dynamo Dresden,n hauptmann,Niklas Hauptmann,6,2026-08-23 13:30:00+00:00,0.098623708,2026-09-12 11:30:00+00:00
-Dynamo Dresden,j sterner,J. Sterner,3,2026-08-29 11:00:00+00:00,0.087707169,2026-09-12 11:30:00+00:00
-Dynamo Dresden,c daferner,Christoph Daferner,6,2026-02-27 17:30:00+00:00,0.060414069,2026-09-12 11:30:00+00:00
-Dynamo Dresden,r wagner,R. Wagner,2,2026-08-29 11:00:00+00:00,0.059220665,2026-09-12 11:30:00+00:00
-Dynamo Dresden,j lemmer,J. Lemmer,4,2026-04-24 16:30:00+00:00,0.045390503,2026-09-12 11:30:00+00:00
-Dynamo Dresden,a rossipal,A. Rossipal,3,2025-11-30 12:30:00+00:00,0.029571244,2026-09-12 11:30:00+00:00
-Dynamo Dresden,k inanoglu,Kaan Inanoglu,1,2026-08-23 13:30:00+00:00,0.029274214,2026-09-12 11:30:00+00:00
-Dynamo Dresden,h koudossou,Henri Koudossou,1,2026-04-11 11:00:00+00:00,0.017466703,2026-09-12 11:30:00+00:00
-Dynamo Dresden,n froling,N. Fröling,2,2025-10-04 18:30:00+00:00,0.016470616,2026-09-12 11:30:00+00:00
-Dynamo Dresden,j ceka,J. Ceka,1,2026-03-15 12:30:00+00:00,0.015745663,2026-09-12 11:30:00+00:00
-Dynamo Dresden,k amoako,Kofi Amoako,1,2026-01-24 19:30:00+00:00,0.013002573,2026-09-12 11:30:00+00:00
-Dynamo Dresden,t keller,Thomas Keller,1,2026-01-24 19:30:00+00:00,0.013002573,2026-09-12 11:30:00+00:00
-Dynamo Dresden,d kother,Dominik Kother,1,2025-11-07 17:30:00+00:00,0.0096259497,2026-09-12 11:30:00+00:00
-Dynamo Dresden,l bunning,L. Bünning,1,2025-10-18 11:00:00+00:00,0.0089031332,2026-09-12 11:30:00+00:00
-Dynamo Dresden,b tomiak,Boris Tomiak,1,2025-09-21 11:30:00+00:00,0.0080245967,2026-09-12 11:30:00+00:00
-Dynamo Dresden,l herrmann,Luca Herrmann,1,2025-08-24 11:30:00+00:00,0.0072043753,2026-09-12 11:30:00+00:00
-Eintracht Braunschweig,j urbich,J. Urbich,3,2026-08-28 16:30:00+00:00,0.10649266,2026-09-12 11:30:00+00:00
-Eintracht Braunschweig,m marie,Max Marie,4,2026-08-23 13:30:00+00:00,0.097476255,2026-09-12 11:30:00+00:00
-Eintracht Braunschweig,y sturm,Y. Sturm,2,2026-09-06 11:30:00+00:00,0.076015278,2026-09-12 11:30:00+00:00
-Eintracht Braunschweig,k ehlers,Kevin Ehlers,3,2026-08-28 16:30:00+00:00,0.065820925,2026-09-12 11:30:00+00:00
-Eintracht Braunschweig,m aydin,Mehmet Can Aydin,3,2026-08-08 11:00:00+00:00,0.062333294,2026-09-12 11:30:00+00:00
-Eintracht Braunschweig,a opoku,A. Opoku,1,2026-08-08 11:00:00+00:00,0.034564167,2026-09-12 11:30:00+00:00
-Eintracht Braunschweig,f flick,F. Flick,1,2026-08-08 11:00:00+00:00,0.034564167,2026-09-12 11:30:00+00:00
-Eintracht Braunschweig,s benedetto,Samuele Di Benedetto,1,2026-08-08 11:00:00+00:00,0.034564167,2026-09-12 11:30:00+00:00
-Eintracht Braunschweig,f alidou,F. Alidou,1,2026-04-24 16:30:00+00:00,0.023000439,2026-09-12 11:30:00+00:00
-Eintracht Braunschweig,l tempelmann,Lino Tempelmann,1,2026-04-12 11:30:00+00:00,0.021944165,2026-09-12 11:30:00+00:00
-Eintracht Braunschweig,j mijatovic,J. Mijatovic,1,2026-04-05 11:30:00+00:00,0.021360545,2026-09-12 11:30:00+00:00
-Eintracht Braunschweig,c conteh,Christian Conteh,2,2025-10-17 16:30:00+00:00,0.020334125,2026-09-12 11:30:00+00:00
-Eintracht Braunschweig,f sanchez,F. Di Michele Sanchez,2,2025-08-26 18:45:00+00:00,0.018191864,2026-09-12 11:30:00+00:00
-Eintracht Braunschweig,s sane,Sidi Sané,1,2025-12-21 12:30:00+00:00,0.014258741,2026-09-12 11:30:00+00:00
-Eintracht Braunschweig,l szabo,L. Szabó,1,2025-10-03 16:30:00+00:00,0.010525463,2026-09-12 11:30:00+00:00
-Eintracht Braunschweig,s kohler,S. Köhler,1,2025-08-26 18:45:00+00:00,0.009095932,2026-09-12 11:30:00+00:00
-Eintracht Braunschweig,l frenkert,Lukas Frenkert,1,2025-08-09 11:00:00+00:00,0.0085089614,2026-09-12 11:30:00+00:00
-Eintracht Braunschweig,s polter,Sebastian Polter,1,2025-08-09 11:00:00+00:00,0.0085089614,2026-09-12 11:30:00+00:00
-Eintracht Frankfurt,j burkardt,Jonathan Burkardt,19,2026-09-06 15:30:00+00:00,0.22667187,2026-09-12 11:30:00+00:00
-Eintracht Frankfurt,c uzun,C. Uzun,13,2026-08-21 16:00:00+00:00,0.13391378,2026-09-12 11:30:00+00:00
-Eintracht Frankfurt,y ebnoutalib,Younes Ebnoutalib,5,2026-08-29 13:30:00+00:00,0.099763867,2026-09-12 11:30:00+00:00
-Eintracht Frankfurt,a kalimuendo,Arnaud Kalimuendo,6,2026-04-11 13:30:00+00:00,0.068670565,2026-09-12 11:30:00+00:00
-Eintracht Frankfurt,f chaibi,F. Chaïbi,5,2026-08-21 16:00:00+00:00,0.05550521,2026-09-12 11:30:00+00:00
-Eintracht Frankfurt,a knauff,A. Knauff,7,2026-02-14 14:30:00+00:00,0.05336773,2026-09-12 11:30:00+00:00
-Eintracht Frankfurt,r doan,Ritsu Doan,7,2026-04-25 13:30:00+00:00,0.051680497,2026-09-12 11:30:00+00:00
-Eintracht Frankfurt,a echghouyab,A. Amaimouni-Echghouyab,3,2026-08-21 16:00:00+00:00,0.042280258,2026-09-12 11:30:00+00:00
-Eintracht Frankfurt,n brown,N. Brown,3,2026-03-22 14:30:00+00:00,0.033407499,2026-09-12 11:30:00+00:00
-Eintracht Frankfurt,r koch,Robin Koch,2,2026-08-21 16:00:00+00:00,0.032244819,2026-09-12 11:30:00+00:00
-Eintracht Frankfurt,j bahoya,J. Bahoya,4,2026-03-01 16:30:00+00:00,0.027599623,2026-09-12 11:30:00+00:00
-Eintracht Frankfurt,r kristensen,R. Kristensen,3,2026-01-13 17:30:00+00:00,0.023505021,2026-09-12 11:30:00+00:00
-Eintracht Frankfurt,e baum,Elias Baum,1,2026-08-21 16:00:00+00:00,0.022096463,2026-09-12 11:30:00+00:00
-Eintracht Frankfurt,m gotze,Mario Götze,1,2026-08-21 16:00:00+00:00,0.022096463,2026-09-12 11:30:00+00:00
-Eintracht Frankfurt,m dahoud,M. Dahoud,2,2026-01-09 19:30:00+00:00,0.017085711,2026-09-12 11:30:00+00:00
-Eintracht Frankfurt,larsson,Larsson,1,2026-04-18 16:30:00+00:00,0.013655544,2026-09-12 11:30:00+00:00
-Eintracht Frankfurt,o hojlund,Oscar Höjlund,1,2026-04-11 13:30:00+00:00,0.013285969,2026-09-12 11:30:00+00:00
-Eintracht Frankfurt,k robin,"Koch, Robin",2,2025-09-27 16:30:00+00:00,0.012498102,2026-09-12 11:30:00+00:00
-Eintracht Frankfurt,n collins,Nnamdi Collins,1,2026-01-16 19:30:00+00:00,0.0095864602,2026-09-12 11:30:00+00:00
-Eintracht Frankfurt,h larsson,Hugo Larsson,1,2025-12-20 14:30:00+00:00,0.0086328732,2026-09-12 11:30:00+00:00
-Eintracht Frankfurt,m batshuayi,M. Batshuayi,1,2025-11-30 16:30:00+00:00,0.0079955243,2026-09-12 11:30:00+00:00
-Eintracht Frankfurt,a theate,Arthur Theate,1,2025-11-22 17:30:00+00:00,0.0077542093,2026-09-12 11:30:00+00:00
-Eintracht Frankfurt,e wahi,E. Wahi,1,2025-08-17 11:00:00+00:00,0.0053316651,2026-09-12 11:30:00+00:00
-Eintracht Frankfurt,p aaronson,P. Aaronson,1,2025-08-17 11:00:00+00:00,0.0053316651,2026-09-12 11:30:00+00:00
-Energie Cottbus,t cigerci,Tolcay Cigerci,5,2026-09-05 11:00:00+00:00,0.3943116,2026-09-12 11:30:00+00:00
-Energie Cottbus,d bogdanov,Dmytro Bogdanov,2,2026-09-05 11:00:00+00:00,0.19437434,2026-09-12 11:30:00+00:00
-Energie Cottbus,k manu,King Manu,1,2026-09-05 11:00:00+00:00,0.098496966,2026-09-12 11:30:00+00:00
-Energie Cottbus,l erlein,Luca Erlein,1,2026-09-05 11:00:00+00:00,0.098496966,2026-09-12 11:30:00+00:00
-Energie Cottbus,l copado,Lucas Copado,1,2026-08-29 11:00:00+00:00,0.095877375,2026-09-12 11:30:00+00:00
-Energie Cottbus,j butler,J. Butler,1,2026-08-09 11:30:00+00:00,0.088777558,2026-09-12 11:30:00+00:00
-Energie Cottbus,e engelhardt,E. Engelhardt,1,2025-10-28 19:45:00+00:00,0.029665198,2026-09-12 11:30:00+00:00
-FC Augsburg,a kade,A. Kade,8,2026-08-30 15:30:00+00:00,0.17377599,2026-09-12 11:30:00+00:00
-FC Augsburg,m gregoritsch,Michael Gregoritsch,7,2026-08-30 15:30:00+00:00,0.14519832,2026-09-12 11:30:00+00:00
-FC Augsburg,f rieder,F. Rieder,7,2026-09-06 15:30:00+00:00,0.12451329,2026-09-12 11:30:00+00:00
-FC Augsburg,a maurice,Alexis Claude-Maurice,6,2026-09-06 15:30:00+00:00,0.11669436,2026-09-12 11:30:00+00:00
-FC Augsburg,r fellhauer,R. Fellhauer,4,2026-09-06 15:30:00+00:00,0.084300636,2026-09-12 11:30:00+00:00
-FC Augsburg,r ribeiro,Rodrigo Ribeiro,3,2026-08-30 15:30:00+00:00,0.067567662,2026-09-12 11:30:00+00:00
-FC Augsburg,k jakic,K. Jakic,3,2026-08-22 11:00:00+00:00,0.063127027,2026-09-12 11:30:00+00:00
-FC Augsburg,a ibrahimovic,A. Ibrahimovic,1,2026-09-06 15:30:00+00:00,0.035169214,2026-09-12 11:30:00+00:00
-FC Augsburg,a chaves,A. Chaves,2,2026-04-04 13:30:00+00:00,0.0341399,2026-09-12 11:30:00+00:00
-FC Augsburg,d giannoulis,Dimitrios Giannoulis,2,2025-12-06 14:30:00+00:00,0.020411529,2026-09-12 11:30:00+00:00
-FC Augsburg,m komur,Mert Kömür,2,2025-10-04 13:30:00+00:00,0.018000076,2026-09-12 11:30:00+00:00
-FC Augsburg,s essende,S. Essende,2,2025-09-20 13:30:00+00:00,0.017085415,2026-09-12 11:30:00+00:00
-FC Augsburg,e rexhbiecaj,E. Rexhbiecaj,1,2026-02-21 14:30:00+00:00,0.016467678,2026-09-12 11:30:00+00:00
-FC Augsburg,h massengo,Han-Noah Massengo,1,2026-01-24 14:30:00+00:00,0.014784461,2026-09-12 11:30:00+00:00
-FC Augsburg,e rexhbecaj,Elvis Rexhbecaj,1,2026-01-18 16:30:00+00:00,0.01445142,2026-09-12 11:30:00+00:00
-FC Augsburg,m massengo,M.Massengo,1,2025-11-09 16:30:00+00:00,0.011036803,2026-09-12 11:30:00+00:00
-FC Augsburg,n banks,N. Banks,1,2025-10-04 13:30:00+00:00,0.0096034715,2026-09-12 11:30:00+00:00
-FC Augsburg,c conteh,C. Conteh,1,2025-09-27 13:30:00+00:00,0.0093480608,2026-09-12 11:30:00+00:00
-FC Augsburg,c matsima,Chrislain Matsima,1,2025-08-23 13:30:00+00:00,0.0081693578,2026-09-12 11:30:00+00:00
-FC Augsburg,m wolf,M. Wolf,1,2025-08-23 13:30:00+00:00,0.0081693578,2026-09-12 11:30:00+00:00
-FC Augsburg,s mounie,Steve Mounié,1,2025-08-17 16:00:00+00:00,0.0079859722,2026-09-12 11:30:00+00:00
-FC Barcelona,l yamal,Lamine Yamal,7,2026-09-09 16:45:00+00:00,0.2032313,2026-09-12 11:30:00+00:00
-FC Barcelona,raphinha,Raphinha,5,2026-09-09 16:45:00+00:00,0.19505084,2026-09-12 11:30:00+00:00
-FC Barcelona,f lopez,F. Lopez,6,2026-03-18 17:45:00+00:00,0.12449003,2026-09-12 11:30:00+00:00
-FC Barcelona,r lewandowski,Robert Lewandowski,4,2026-03-18 17:45:00+00:00,0.10500619,2026-09-12 11:30:00+00:00
-FC Barcelona,m rashford,Marcus Rashford,5,2026-01-28 20:00:00+00:00,0.085389786,2026-09-12 11:30:00+00:00
-FC Barcelona,g jesus,Gabriel Jesus,1,2026-09-09 16:45:00+00:00,0.05666961,2026-09-12 11:30:00+00:00
-FC Barcelona,k adeyemi,K. Adeyemi,1,2026-09-09 16:45:00+00:00,0.05666961,2026-09-12 11:30:00+00:00
-FC Barcelona,j kounde,J. Koundé,2,2025-12-09 20:00:00+00:00,0.039479545,2026-09-12 11:30:00+00:00
-FC Barcelona,m bernal,M. Bernal,1,2026-03-18 17:45:00+00:00,0.028890287,2026-09-12 11:30:00+00:00
-FC Barcelona,d olmo,Dani Olmo,1,2026-01-21 20:00:00+00:00,0.023294579,2026-09-12 11:30:00+00:00
-FC Bayern München,h kane,H. Kane,63,2026-09-10 19:00:00+00:00,0.30815756,2026-09-12 11:30:00+00:00
-FC Bayern München,m olise,M. Olise,25,2026-09-10 19:00:00+00:00,0.14019419,2026-09-12 11:30:00+00:00
-FC Bayern München,l diaz,Luis Díaz,26,2026-08-28 18:30:00+00:00,0.12244435,2026-09-12 11:30:00+00:00
-FC Bayern München,s gnabry,S. Gnabry,10,2026-03-21 14:30:00+00:00,0.042173669,2026-09-12 11:30:00+00:00
-FC Bayern München,j musiala,Jamal Musiala,6,2026-09-10 19:00:00+00:00,0.040324467,2026-09-12 11:30:00+00:00
-FC Bayern München,l karl,Lennart Karl,8,2026-04-04 13:30:00+00:00,0.034484239,2026-09-12 11:30:00+00:00
-FC Bayern München,t bischof,T. Bischof,4,2026-09-02 18:45:00+00:00,0.030622233,2026-09-12 11:30:00+00:00
-FC Bayern München,l goretzka,Leon Goretzka,5,2026-05-02 13:30:00+00:00,0.029664806,2026-09-12 11:30:00+00:00
-FC Bayern München,r guerreiro,R. Guerreiro,6,2026-04-19 15:30:00+00:00,0.027485259,2026-09-12 11:30:00+00:00
-FC Bayern München,a pavlovic,Aleksandar Pavlovic,4,2026-08-28 18:30:00+00:00,0.027101778,2026-09-12 11:30:00+00:00
-FC Bayern München,d upamecano,Dayot Upamecano,3,2026-08-28 18:30:00+00:00,0.021294046,2026-09-12 11:30:00+00:00
-FC Bayern München,a davies,Alphonso Davies,2,2026-09-10 19:00:00+00:00,0.017920873,2026-09-12 11:30:00+00:00
-FC Bayern München,j stanisic,Josip Stanišic,3,2026-03-10 20:00:00+00:00,0.01364063,2026-09-12 11:30:00+00:00
-FC Bayern München,k laimer,Konrad Laimer,3,2026-03-06 19:30:00+00:00,0.012390093,2026-09-12 11:30:00+00:00
-FC Bayern München,j tah,J. Tah,3,2026-01-17 17:30:00+00:00,0.01150436,2026-09-12 11:30:00+00:00
-FC Bayern München,j kimmich,J. Kimmich,2,2026-02-28 17:30:00+00:00,0.0087100229,2026-09-12 11:30:00+00:00
-FC Bayern München,h ito,H. Ito,1,2026-01-24 14:30:00+00:00,0.0047103855,2026-09-12 11:30:00+00:00
-FC Bayern München,m kim,Minjae Kim,1,2026-01-14 19:30:00+00:00,0.0045360828,2026-09-12 11:30:00+00:00
-FC Bayern München,karl,Karl,1,2025-12-14 16:30:00+00:00,0.0040237211,2026-09-12 11:30:00+00:00
-FC Bayern München,pavlovic,Pavlovic,1,2025-09-13 16:30:00+00:00,0.0028233719,2026-09-12 11:30:00+00:00
-FC Carl Zeiss Jena,e loder,Elias Löder,1,2026-08-23 13:30:00+00:00,0.9,2026-09-12 11:30:00+00:00
-FC Copenhagen,j larsson,J. Larsson,3,2026-01-20 20:00:00+00:00,0.25124372,2026-09-12 11:30:00+00:00
-FC Copenhagen,v daason,Viktor Daðason,2,2026-01-28 20:00:00+00:00,0.19034538,2026-09-12 11:30:00+00:00
-FC Copenhagen,a cornelius,Andreas Cornelius,1,2025-12-10 17:45:00+00:00,0.088301971,2026-09-12 11:30:00+00:00
-FC Copenhagen,e achouri,Elias Achouri,1,2025-12-10 17:45:00+00:00,0.088301971,2026-09-12 11:30:00+00:00
-FC Copenhagen,elyounoussi,Elyounoussi,1,2025-12-10 17:45:00+00:00,0.088301971,2026-09-12 11:30:00+00:00
-FC Copenhagen,robert,Robert,1,2025-11-26 17:45:00+00:00,0.083667531,2026-09-12 11:30:00+00:00
-FC Copenhagen,v dadason,V. Dadason,1,2025-10-21 19:00:00+00:00,0.072851427,2026-09-12 11:30:00+00:00
-FC Schalke 04,k karaman,K. Karaman,8,2026-04-05 11:30:00+00:00,0.098390657,2026-09-12 11:30:00+00:00
-FC Schalke 04,d ljubicic,Dejan Ljubicic,4,2026-08-24 18:45:00+00:00,0.092204922,2026-09-12 11:30:00+00:00
-FC Schalke 04,e dzeko,Edin Dzeko,3,2026-08-24 18:45:00+00:00,0.08456732,2026-09-12 11:30:00+00:00
-FC Schalke 04,m sylla,M. Sylla,5,2026-08-24 18:45:00+00:00,0.083717535,2026-09-12 11:30:00+00:00
-FC Schalke 04,a aouchiche,A. Aouchiche,3,2026-09-11 18:30:00+00:00,0.079499117,2026-09-12 11:30:00+00:00
-FC Schalke 04,m wober,M. Wöber,1,2026-09-11 18:30:00+00:00,0.03574788,2026-09-12 11:30:00+00:00
-FC Schalke 04,r gosens,R. Gosens,1,2026-09-11 18:30:00+00:00,0.03574788,2026-09-12 11:30:00+00:00
-FC Schalke 04,j adamu,Junior Adamu,1,2026-08-24 18:45:00+00:00,0.033355289,2026-09-12 11:30:00+00:00
-FC Schalke 04,s faouzi,Soufiane El-Faouzi,2,2026-04-12 11:30:00+00:00,0.032808304,2026-09-12 11:30:00+00:00
-FC Schalke 04,h kurucay,H. Kuruçay,3,2025-11-08 12:00:00+00:00,0.028701594,2026-09-12 11:30:00+00:00
-FC Schalke 04,b lasme,B. Lasme,3,2025-11-28 17:30:00+00:00,0.027939588,2026-09-12 11:30:00+00:00
-FC Schalke 04,v becker,Vitalie Becker,2,2025-12-14 12:30:00+00:00,0.024737482,2026-09-12 11:30:00+00:00
-FC Schalke 04,sylla,Sylla,1,2026-03-21 19:30:00+00:00,0.018294659,2026-09-12 11:30:00+00:00
-FC Schalke 04,c gomis,C. Gomis,1,2025-10-17 16:30:00+00:00,0.010066882,2026-09-12 11:30:00+00:00
-FC Schalke 04,c adjei,Christopher Antwi-Adjei,1,2025-10-05 11:30:00+00:00,0.0096045696,2026-09-12 11:30:00+00:00
-FC Schalke 04,f porath,Finn Porath,1,2025-09-26 16:30:00+00:00,0.0092848485,2026-09-12 11:30:00+00:00
-FC St. Pauli,a ceesay,A. Ceesay,5,2026-09-04 16:30:00+00:00,0.21114971,2026-09-12 11:30:00+00:00
-FC St. Pauli,m kaars,M. Kaars,5,2026-08-14 16:30:00+00:00,0.13132587,2026-09-12 11:30:00+00:00
-FC St. Pauli,t hara,Taichi Hara,2,2026-09-04 16:30:00+00:00,0.10443582,2026-09-12 11:30:00+00:00
-FC St. Pauli,d sinani,D. Sinani,5,2026-03-22 16:30:00+00:00,0.1031556,2026-09-12 11:30:00+00:00
-FC St. Pauli,a hountondji,Andréas Hountondji,4,2025-11-29 14:30:00+00:00,0.058131334,2026-09-12 11:30:00+00:00
-FC St. Pauli,m lage,M. Pereira Lage,2,2026-04-05 13:30:00+00:00,0.056573676,2026-09-12 11:30:00+00:00
-FC St. Pauli,m mathisen,M. Mathisen,1,2026-08-09 11:30:00+00:00,0.049112738,2026-09-12 11:30:00+00:00
-FC St. Pauli,r jones,R.-J. Jones,2,2026-01-17 14:30:00+00:00,0.041453784,2026-09-12 11:30:00+00:00
-FC St. Pauli,l oppie,L. Oppie,2,2025-12-02 17:00:00+00:00,0.035943485,2026-09-12 11:30:00+00:00
-FC St. Pauli,e smith,E. Smith,2,2026-01-14 17:30:00+00:00,0.034874131,2026-09-12 11:30:00+00:00
-FC St. Pauli,k mets,K. Mets,1,2026-04-17 18:30:00+00:00,0.031697835,2026-09-12 11:30:00+00:00
-FC St. Pauli,j fujita,J. Chima Fujita,1,2026-02-22 16:30:00+00:00,0.025738381,2026-09-12 11:30:00+00:00
-FC St. Pauli,m saliakas,M. Saliakas,1,2026-02-07 14:30:00+00:00,0.024286002,2026-09-12 11:30:00+00:00
-FC St. Pauli,j sands,J. Sands,1,2026-01-17 14:30:00+00:00,0.022399373,2026-09-12 11:30:00+00:00
-FC St. Pauli,a dzwigala,A. Dzwigala,1,2025-08-29 18:30:00+00:00,0.013022902,2026-09-12 11:30:00+00:00
-FK Pirmasens,y grie,Y. Grieß,1,2025-08-16 11:00:00+00:00,0.9,2026-09-12 11:30:00+00:00
-FV Illertissen,d milic,D. Milic,1,2025-08-16 13:30:00+00:00,0.33333333,2026-09-12 11:30:00+00:00
-FV Illertissen,t ruhle,T. Rühle,1,2025-08-16 13:30:00+00:00,0.33333333,2026-09-12 11:30:00+00:00
-FV Illertissen,y glessing,Y. Glessing,1,2025-08-16 13:30:00+00:00,0.33333333,2026-09-12 11:30:00+00:00
-Fenerbahçe,a brown,A. Brown,1,2026-09-10 16:45:00+00:00,0.9,2026-09-12 11:30:00+00:00
-Feyenoord,s steijn,S. Steijn,1,2026-09-09 16:45:00+00:00,0.9,2026-09-12 11:30:00+00:00
-Fortuna Düsseldorf,c itten,Cedric Itten,9,2026-04-24 16:30:00+00:00,0.21071529,2026-09-12 11:30:00+00:00
-Fortuna Düsseldorf,f muslija,Florent Muslija,4,2025-12-20 12:00:00+00:00,0.069157518,2026-09-12 11:30:00+00:00
-Fortuna Düsseldorf,f schleusener,F. Schleusener,1,2026-08-23 16:00:00+00:00,0.060672467,2026-09-12 11:30:00+00:00
-Fortuna Düsseldorf,s appelkamp,S. Appelkamp,3,2026-02-01 12:30:00+00:00,0.056939598,2026-09-12 11:30:00+00:00
-Fortuna Düsseldorf,l raimund,L. Raimund,1,2026-04-24 16:30:00+00:00,0.038077414,2026-09-12 11:30:00+00:00
-Fortuna Düsseldorf,a azzouzi,A. El Azzouzi,2,2025-10-29 19:45:00+00:00,0.036694961,2026-09-12 11:30:00+00:00
-Fortuna Düsseldorf,e egouli,Elias Egouli,1,2026-01-24 12:00:00+00:00,0.026905364,2026-09-12 11:30:00+00:00
-Fortuna Düsseldorf,suso,Suso,1,2025-11-02 12:30:00+00:00,0.01954634,2026-09-12 11:30:00+00:00
-Fortuna Düsseldorf,k schmidt,Kenneth Schmidt,1,2025-10-17 16:30:00+00:00,0.018390179,2026-09-12 11:30:00+00:00
-Fortuna Düsseldorf,t oberdorf,T. Oberdorf,1,2025-09-27 18:30:00+00:00,0.017032466,2026-09-12 11:30:00+00:00
-Galatasaray,v osimhen,Victor Osimhen,7,2026-02-25 20:00:00+00:00,0.30035272,2026-09-12 11:30:00+00:00
-Galatasaray,l torreira,Lucas Torreira,1,2026-09-09 19:00:00+00:00,0.13462161,2026-09-12 11:30:00+00:00
-Galatasaray,n lang,Noa Lang,2,2026-02-17 17:45:00+00:00,0.12271293,2026-09-12 11:30:00+00:00
-Galatasaray,y akgun,Y. Akgün,2,2025-10-22 16:45:00+00:00,0.073122555,2026-09-12 11:30:00+00:00
-Galatasaray,m lemina,M. Lemina,1,2026-03-10 17:45:00+00:00,0.06652433,2026-09-12 11:30:00+00:00
-Galatasaray,b yilmaz,Baris Yilmaz,1,2026-02-25 20:00:00+00:00,0.063298911,2026-09-12 11:30:00+00:00
-Galatasaray,d sanchez,Davinson Sánchez,1,2026-02-17 17:45:00+00:00,0.061356467,2026-09-12 11:30:00+00:00
-Galatasaray,g sara,G. Sara,1,2026-02-17 17:45:00+00:00,0.061356467,2026-09-12 11:30:00+00:00
-Galatasaray,s boey,S. Boey,1,2026-02-17 17:45:00+00:00,0.061356467,2026-09-12 11:30:00+00:00
-Hallescher FC,n stierlin,Niclas Stierlin,1,2026-08-24 18:45:00+00:00,0.5,2026-09-12 11:30:00+00:00
-Hallescher FC,v kastull,V. Kastull,1,2026-08-24 18:45:00+00:00,0.5,2026-09-12 11:30:00+00:00
-Hamburger SV,f vieira,Fábio Vieira,7,2026-05-16 13:30:00+00:00,0.16287264,2026-09-12 11:30:00+00:00
-Hamburger SV,l vuskovic,Luka Vuškovic,6,2026-05-10 13:30:00+00:00,0.11969645,2026-09-12 11:30:00+00:00
-Hamburger SV,a grnbk,A. Grønbæk,2,2026-08-24 16:00:00+00:00,0.08878303,2026-09-12 11:30:00+00:00
-Hamburger SV,a lokonga,A. Sambi Lokonga,5,2026-03-21 17:30:00+00:00,0.084046985,2026-09-12 11:30:00+00:00
-Hamburger SV,r philippe,R. Philippe,5,2026-02-07 14:30:00+00:00,0.075059305,2026-09-12 11:30:00+00:00
-Hamburger SV,j dompe,J. Dompé,3,2026-03-07 14:30:00+00:00,0.050108717,2026-09-12 11:30:00+00:00
-Hamburger SV,b jatta,Bakery Jatta,2,2026-05-10 13:30:00+00:00,0.045573359,2026-09-12 11:30:00+00:00
-Hamburger SV,l lemke,L. Lemke,1,2026-08-24 16:00:00+00:00,0.044391515,2026-09-12 11:30:00+00:00
-Hamburger SV,a balde,A. Balde,1,2026-05-10 13:30:00+00:00,0.029502074,2026-09-12 11:30:00+00:00
-Hamburger SV,a gronbeak,A. Gronbeak,1,2026-05-02 13:30:00+00:00,0.028607073,2026-09-12 11:30:00+00:00
-Hamburger SV,p otele,P. Otele,1,2026-03-21 17:30:00+00:00,0.024350721,2026-09-12 11:30:00+00:00
-Hamburger SV,n capaldo,N. Capaldo,1,2026-02-14 14:30:00+00:00,0.021270082,2026-09-12 11:30:00+00:00
-Hamburger SV,p yussuf,"Poulsen, Yussuf",1,2025-12-07 14:30:00+00:00,0.01630701,2026-09-12 11:30:00+00:00
-Hamburger SV,g ramos,G. Ramos,1,2025-08-16 11:00:00+00:00,0.010547524,2026-09-12 11:30:00+00:00
-Hannover 96,l gindorf,L. Gindorf,6,2026-09-11 16:30:00+00:00,0.15502602,2026-09-12 11:30:00+00:00
-Hannover 96,b kallman,Benjamin Källman,11,2026-01-24 12:00:00+00:00,0.089414999,2026-09-12 11:30:00+00:00
-Hannover 96,b pichler,Benedikt Pichler,4,2026-08-22 13:30:00+00:00,0.066228948,2026-09-12 11:30:00+00:00
-Hannover 96,d yokota,Daisuke Yokota,5,2026-04-25 11:00:00+00:00,0.055744409,2026-09-12 11:30:00+00:00
-Hannover 96,m neubauer,M. Neubauer,3,2026-08-09 11:30:00+00:00,0.052220466,2026-09-12 11:30:00+00:00
-Hannover 96,m hartel,Marcel Hartel,2,2026-09-04 16:30:00+00:00,0.0516095,2026-09-12 11:30:00+00:00
-Hannover 96,s orarson,Stefán Teitur Þórðarson,2,2026-08-22 13:30:00+00:00,0.050305555,2026-09-12 11:30:00+00:00
-Hannover 96,k oudenne,Kolja Oudenne,3,2026-05-17 13:30:00+00:00,0.04154002,2026-09-12 11:30:00+00:00
-Hannover 96,m nawrocki,Maik Nawrocki,2,2026-03-20 17:30:00+00:00,0.02743728,2026-09-12 11:30:00+00:00
-Hannover 96,t etcibasi,Taycan Etçibasi,1,2026-08-22 13:30:00+00:00,0.025152777,2026-09-12 11:30:00+00:00
-Hannover 96,m bundu,Mustapha Bundu,2,2026-04-25 11:00:00+00:00,0.024901968,2026-09-12 11:30:00+00:00
-Hannover 96,e leopold,Enzo Leopold,2,2026-02-28 12:00:00+00:00,0.024291334,2026-09-12 11:30:00+00:00
-Hannover 96,h matsuda,Hayate Matsuda,3,2025-10-05 11:30:00+00:00,0.020604966,2026-09-12 11:30:00+00:00
-Hannover 96,w taibi,W. Taibi,1,2026-05-17 13:30:00+00:00,0.017312677,2026-09-12 11:30:00+00:00
-Hannover 96,h chakroun,Husseyn Chakroun,2,2025-11-28 17:30:00+00:00,0.016112503,2026-09-12 11:30:00+00:00
-Hannover 96,m rohr,M. Rohr,1,2026-04-05 11:30:00+00:00,0.014722601,2026-09-12 11:30:00+00:00
-Hannover 96,i okon,Ime Okon,2,2025-11-08 12:00:00+00:00,0.014516925,2026-09-12 11:30:00+00:00
-Hannover 96,v ghita,Virgil Ghita,2,2025-10-31 17:30:00+00:00,0.014440543,2026-09-12 11:30:00+00:00
-Hannover 96,b tomiak,Boris Tomiak,2,2025-09-28 11:30:00+00:00,0.012975287,2026-09-12 11:30:00+00:00
-Hannover 96,n nkili,Noel Aseko Nkili,1,2025-09-21 11:30:00+00:00,0.0069214377,2026-09-12 11:30:00+00:00
-Hertha BSC,m winkler,M. Winkler,8,2026-08-15 11:00:00+00:00,0.10721668,2026-09-12 11:30:00+00:00
-Hertha BSC,j brekalo,J. Brekalo,3,2026-09-06 11:30:00+00:00,0.085441856,2026-09-12 11:30:00+00:00
-Hertha BSC,o adewumi,Oluwaseun Victor Adewumi,3,2026-09-06 11:30:00+00:00,0.084043354,2026-09-12 11:30:00+00:00
-Hertha BSC,l schuler,L. Schuler,6,2026-03-22 12:30:00+00:00,0.060111734,2026-09-12 11:30:00+00:00
-Hertha BSC,d kownacki,D. Kownacki,5,2026-03-22 12:30:00+00:00,0.050241423,2026-09-12 11:30:00+00:00
-Hertha BSC,s gronning,Sebastian Grönning,3,2026-08-07 18:30:00+00:00,0.041889329,2026-09-12 11:30:00+00:00
-Hertha BSC,p seguin,P. Seguin,2,2026-08-22 13:30:00+00:00,0.038172443,2026-09-12 11:30:00+00:00
-Hertha BSC,s grnning,S. Grønning,2,2026-08-15 11:00:00+00:00,0.035493787,2026-09-12 11:30:00+00:00
-Hertha BSC,j thorsteinsson,Jón Dagur Thorsteinsson,1,2026-08-28 16:30:00+00:00,0.028157421,2026-09-12 11:30:00+00:00
-Hertha BSC,d zeefuik,D. Zeefuik,1,2026-08-15 11:00:00+00:00,0.026758919,2026-09-12 11:30:00+00:00
-Hertha BSC,m cuisance,M. Cuisance,3,2025-11-01 12:00:00+00:00,0.025371893,2026-09-12 11:30:00+00:00
-Hertha BSC,l gechter,L. Gechter,1,2026-05-17 13:30:00+00:00,0.018929005,2026-09-12 11:30:00+00:00
-Hertha BSC,j eitschberger,J. Eitschberger,1,2026-02-01 12:30:00+00:00,0.012631568,2026-09-12 11:30:00+00:00
-Hertha BSC,j dudziak,Jeremy Dudziak,1,2026-01-24 12:00:00+00:00,0.012247383,2026-09-12 11:30:00+00:00
-Hertha BSC,k eichhorn,Kennet Eichhorn,1,2025-12-02 17:00:00+00:00,0.0099943629,2026-09-12 11:30:00+00:00
-Hertha BSC,j orsteinsson,J. Þorsteinsson,1,2025-10-28 17:30:00+00:00,0.008734868,2026-09-12 11:30:00+00:00
-Holstein Kiel,p harres,Phil Harres,13,2026-09-05 11:00:00+00:00,0.2962762,2026-09-12 11:30:00+00:00
-Holstein Kiel,j therkelsen,J. Therkelsen,5,2026-08-14 16:30:00+00:00,0.10263674,2026-09-12 11:30:00+00:00
-Holstein Kiel,g balzi,G. Balzi,2,2026-08-22 16:00:00+00:00,0.068605226,2026-09-12 11:30:00+00:00
-Holstein Kiel,d zec,D. Zec,5,2026-04-17 16:30:00+00:00,0.068185849,2026-09-12 11:30:00+00:00
-Holstein Kiel,a kapralik,Adrián Kaprálik,3,2026-09-05 11:00:00+00:00,0.058175189,2026-09-12 11:30:00+00:00
-Holstein Kiel,k davidsen,Kasper Davidsen,2,2026-03-22 12:30:00+00:00,0.031248503,2026-09-12 11:30:00+00:00
-Holstein Kiel,u tohumcu,U. Tohumcu,1,2026-04-17 16:30:00+00:00,0.021611609,2026-09-12 11:30:00+00:00
-Holstein Kiel,j tolkin,J. Tolkin,2,2025-08-24 11:30:00+00:00,0.0171801,2026-09-12 11:30:00+00:00
-Holstein Kiel,j meffert,J. Meffert,1,2026-01-31 12:00:00+00:00,0.016116546,2026-09-12 11:30:00+00:00
-Holstein Kiel,i nekic,I. Nekic,1,2025-12-20 19:30:00+00:00,0.013726324,2026-09-12 11:30:00+00:00
-Holstein Kiel,s skrzybski,Steven Skrzybski,1,2025-12-13 12:00:00+00:00,0.013345195,2026-09-12 11:30:00+00:00
-Holstein Kiel,n niehoff,N. Niehoff,1,2025-12-07 12:30:00+00:00,0.013041436,2026-09-12 11:30:00+00:00
-Holstein Kiel,l koster,Louis Köster,1,2025-10-25 11:00:00+00:00,0.011048624,2026-09-12 11:30:00+00:00
-Holstein Kiel,c johansson,Carl Johansson,1,2025-10-19 11:30:00+00:00,0.010797139,2026-09-12 11:30:00+00:00
-Inter,c augusto,Carlos Augusto,2,2026-09-08 19:00:00+00:00,0.19797854,2026-09-12 11:30:00+00:00
-Inter,f esposito,F. Esposito,2,2026-02-18 20:00:00+00:00,0.11346329,2026-09-12 11:30:00+00:00
-Inter,d dumfries,D. Dumfries,2,2025-10-21 19:00:00+00:00,0.084289538,2026-09-12 11:30:00+00:00
-Inter,m thuram,Marcus Thuram,2,2025-09-17 19:00:00+00:00,0.076933878,2026-09-12 11:30:00+00:00
-Inter,a bastoni,A. Bastoni,1,2026-02-24 20:00:00+00:00,0.071242562,2026-09-12 11:30:00+00:00
-Inter,a diouf,Andy Diouf,1,2026-01-28 20:00:00+00:00,0.064207392,2026-09-12 11:30:00+00:00
-Inter,f dimarco,Federico Dimarco,1,2026-01-28 20:00:00+00:00,0.064207392,2026-09-12 11:30:00+00:00
-Inter,p sucic,Petar Sucic,1,2026-01-20 20:00:00+00:00,0.062259542,2026-09-12 11:30:00+00:00
-Inter,p zielinski,Piotr Zielinski,1,2025-11-26 20:00:00+00:00,0.050376099,2026-09-12 11:30:00+00:00
-Inter,h calhanoglu,Hakan Çalhanoglu,1,2025-10-21 19:00:00+00:00,0.043847905,2026-09-12 11:30:00+00:00
-Jahn Regensburg,b bauer,B. Bauer,1,2025-08-17 13:30:00+00:00,0.9,2026-09-12 11:30:00+00:00
-Juventus,mckennie,McKennie,3,2026-01-21 20:00:00+00:00,0.16326367,2026-09-12 11:30:00+00:00
-Juventus,t koopmeiners,T. Koopmeiners,2,2026-02-17 17:45:00+00:00,0.13648453,2026-09-12 11:30:00+00:00
-Juventus,d vlahovic,D. Vlahovic,3,2025-11-04 20:00:00+00:00,0.12100634,2026-09-12 11:30:00+00:00
-Juventus,j david,Jonathan David,2,2025-12-10 20:00:00+00:00,0.10173809,2026-09-12 11:30:00+00:00
-Juventus,f gatti,F. Gatti,1,2026-02-25 20:00:00+00:00,0.070402702,2026-09-12 11:30:00+00:00
-Juventus,m locatelli,M. Locatelli,1,2026-02-25 20:00:00+00:00,0.070402702,2026-09-12 11:30:00+00:00
-Juventus,w mckennie,W. McKennie,1,2026-02-25 20:00:00+00:00,0.070402702,2026-09-12 11:30:00+00:00
-Juventus,k thuram,Khéphren Thuram,1,2026-01-21 20:00:00+00:00,0.06152558,2026-09-12 11:30:00+00:00
-Juventus,l openda,L. Openda,1,2025-11-25 20:00:00+00:00,0.049400296,2026-09-12 11:30:00+00:00
-Juventus,f conceicao,Francisco Conceição,1,2025-10-01 19:00:00+00:00,0.039964877,2026-09-12 11:30:00+00:00
-Juventus,f getti,F. Getti,1,2025-10-01 19:00:00+00:00,0.039964877,2026-09-12 11:30:00+00:00
-Juventus,k yildiz,K. Yildiz,1,2025-09-16 19:00:00+00:00,0.037721821,2026-09-12 11:30:00+00:00
-Juventus,l kelly,L. Kelly,1,2025-09-16 19:00:00+00:00,0.037721821,2026-09-12 11:30:00+00:00
-Kairat Almaty,jorginho,Jorginho,1,2026-01-28 20:00:00+00:00,0.20434635,2026-09-12 11:30:00+00:00
-Kairat Almaty,ricardinho,Ricardinho,1,2026-01-28 20:00:00+00:00,0.20434635,2026-09-12 11:30:00+00:00
-Kairat Almaty,d satpayev,Dastan Satpayev,1,2025-11-26 17:45:00+00:00,0.16026902,2026-09-12 11:30:00+00:00
-Kairat Almaty,o baibek,Olzhas Baibek,1,2025-11-26 17:45:00+00:00,0.16026902,2026-09-12 11:30:00+00:00
-Kairat Almaty,o arad,Ofri Arad,1,2025-11-05 20:00:00+00:00,0.14787209,2026-09-12 11:30:00+00:00
-Kairat Almaty,e santos,Edmilson Santos,1,2025-09-18 19:00:00+00:00,0.12289717,2026-09-12 11:30:00+00:00
-Karlsruher SC,m wanitzek,Marvin Wanitzek,7,2026-08-29 11:00:00+00:00,0.12870301,2026-09-12 11:30:00+00:00
-Karlsruher SC,s fukuda,Shio Fukuda,5,2026-09-04 16:30:00+00:00,0.11667613,2026-09-12 11:30:00+00:00
-Karlsruher SC,m broschinski,M. Broschinski,2,2026-08-08 11:00:00+00:00,0.059619375,2026-09-12 11:30:00+00:00
-Karlsruher SC,r simic,Roko Šimic,4,2026-03-08 12:30:00+00:00,0.04636778,2026-09-12 11:30:00+00:00
-Karlsruher SC,s jung,Sebastian Jung,2,2026-08-21 16:00:00+00:00,0.045381593,2026-09-12 11:30:00+00:00
-Karlsruher SC,l egloff,Lilian Egloff,4,2025-10-24 16:30:00+00:00,0.036137861,2026-09-12 11:30:00+00:00
-Karlsruher SC,r pedrosa,R. Pedrosa,1,2026-09-04 16:30:00+00:00,0.033105121,2026-09-12 11:30:00+00:00
-Karlsruher SC,m beifus,M. Beifus,2,2025-11-01 12:00:00+00:00,0.019258388,2026-09-12 11:30:00+00:00
-Karlsruher SC,p pedrosa,Pinto Pedrosa,1,2026-03-20 17:30:00+00:00,0.017338181,2026-09-12 11:30:00+00:00
-Karlsruher SC,c kobald,C. Kobald,2,2025-09-27 11:00:00+00:00,0.016433612,2026-09-12 11:30:00+00:00
-Karlsruher SC,n rapp,N. Rapp,1,2025-08-17 13:30:00+00:00,0.0075711385,2026-09-12 11:30:00+00:00
-Lille,a ueda,A. Ueda,1,2026-09-08 19:00:00+00:00,0.5,2026-09-12 11:30:00+00:00
-Lille,alexsandro,Alexsandro,1,2026-09-08 19:00:00+00:00,0.5,2026-09-12 11:30:00+00:00
-Liverpool,d szoboszlai,D. Szoboszlai,5,2026-09-09 19:00:00+00:00,0.25391812,2026-09-12 11:30:00+00:00
-Liverpool,a allister,A. Mac Allister,4,2026-09-09 19:00:00+00:00,0.22010865,2026-09-12 11:30:00+00:00
-Liverpool,h ekitike,Hugo Ekitiké,3,2026-03-18 20:00:00+00:00,0.12511841,2026-09-12 11:30:00+00:00
-Liverpool,m salah,Mohamed Salah,3,2026-03-18 20:00:00+00:00,0.12138023,2026-09-12 11:30:00+00:00
-Liverpool,v dijk,Virgil van Dijk,2,2025-10-22 19:00:00+00:00,0.055555333,2026-09-12 11:30:00+00:00
-Liverpool,r gravenberch,R. Gravenberch,1,2026-03-18 20:00:00+00:00,0.052226152,2026-09-12 11:30:00+00:00
-Liverpool,f chiesa,F. Chiesa,1,2026-01-28 20:00:00+00:00,0.043245505,2026-09-12 11:30:00+00:00
-Liverpool,f wirtz,Florian Wirtz,1,2026-01-28 20:00:00+00:00,0.043245505,2026-09-12 11:30:00+00:00
-Liverpool,c gakpo,Cody Gakpo,1,2025-10-22 19:00:00+00:00,0.029646756,2026-09-12 11:30:00+00:00
-Liverpool,i konate,Ibrahima Konaté,1,2025-10-22 19:00:00+00:00,0.029646756,2026-09-12 11:30:00+00:00
-Liverpool,a robertson,A. Robertson,1,2025-09-17 19:00:00+00:00,0.025908577,2026-09-12 11:30:00+00:00
-MSV Duisburg,l lobinger,L. Lobinger,1,2026-08-22 13:30:00+00:00,0.9,2026-09-12 11:30:00+00:00
-Manchester City,e haaland,E. Haaland,10,2026-09-08 19:00:00+00:00,0.63807193,2026-09-12 11:30:00+00:00
-Manchester City,r cherki,Rayan Cherki,3,2026-01-28 20:00:00+00:00,0.15588003,2026-09-12 11:30:00+00:00
-Manchester City,p foden,Phil Foden,2,2025-11-05 20:00:00+00:00,0.083774506,2026-09-12 11:30:00+00:00
-Manchester City,n oreilly,Nico O’Reilly,1,2025-12-10 20:00:00+00:00,0.04793089,2026-09-12 11:30:00+00:00
-Manchester City,b silva,Bernardo Silva,1,2025-10-21 19:00:00+00:00,0.039529959,2026-09-12 11:30:00+00:00
-Manchester City,j doku,J. Doku,1,2025-09-18 19:00:00+00:00,0.034812686,2026-09-12 11:30:00+00:00
-Manchester United,b fernandes,B. Fernandes,1,2026-09-10 19:00:00+00:00,0.25,2026-09-12 11:30:00+00:00
-Manchester United,b sesko,B. Šeško,1,2026-09-10 19:00:00+00:00,0.25,2026-09-12 11:30:00+00:00
-Manchester United,l martinez,L. Martínez,1,2026-09-10 19:00:00+00:00,0.25,2026-09-12 11:30:00+00:00
-Manchester United,m cunha,M. Cunha,1,2026-09-10 19:00:00+00:00,0.25,2026-09-12 11:30:00+00:00
-Marseille,i paixao,Igor Paixao,4,2025-12-09 20:00:00+00:00,0.3533546,2026-09-12 11:30:00+00:00
-Marseille,m greenwood,M. Greenwood,3,2025-12-09 20:00:00+00:00,0.29078123,2026-09-12 11:30:00+00:00
-Marseille,p aubameyang,Pierre-Emerick Aubameyang,2,2025-11-25 20:00:00+00:00,0.19939236,2026-09-12 11:30:00+00:00
-Marseille,aubameyang,Aubameyang,1,2025-09-30 19:00:00+00:00,0.080344298,2026-09-12 11:30:00+00:00
-Marseille,t weah,T. Weah,1,2025-09-16 19:00:00+00:00,0.076127508,2026-09-12 11:30:00+00:00
-Napoli,s mctominay,Scott McTominay,4,2026-01-20 20:00:00+00:00,0.43514806,2026-09-12 11:30:00+00:00
-Napoli,r hojlund,R. Hojlund,2,2025-10-01 19:00:00+00:00,0.17653829,2026-09-12 11:30:00+00:00
-Napoli,a vergara,Antonio Vergara,1,2026-01-28 20:00:00+00:00,0.1396024,2026-09-12 11:30:00+00:00
-Napoli,hjlund,Højlund,1,2026-01-28 20:00:00+00:00,0.1396024,2026-09-12 11:30:00+00:00
-Newcastle United,a gordon,A. Gordon,10,2026-02-18 17:45:00+00:00,0.32897706,2026-09-12 11:30:00+00:00
-Newcastle United,h barnes,H. Barnes,6,2026-03-10 20:00:00+00:00,0.18650556,2026-09-12 11:30:00+00:00
-Newcastle United,a elanga,A. Elanga,2,2026-03-18 17:45:00+00:00,0.091454297,2026-09-12 11:30:00+00:00
-Newcastle United,joelinton,Joelinton,2,2026-02-24 20:00:00+00:00,0.069437595,2026-09-12 11:30:00+00:00
-Newcastle United,s botman,S. Botman,1,2026-02-24 20:00:00+00:00,0.042027964,2026-09-12 11:30:00+00:00
-Newcastle United,s tonali,S. Tonali,1,2026-02-24 20:00:00+00:00,0.042027964,2026-09-12 11:30:00+00:00
-Newcastle United,j murphy,Jacob Murphy,1,2026-02-18 17:45:00+00:00,0.04105322,2026-09-12 11:30:00+00:00
-Newcastle United,m thiaw,M. Thiaw,1,2026-02-18 17:45:00+00:00,0.04105322,2026-09-12 11:30:00+00:00
-Newcastle United,j willock,Joe Willock,1,2026-01-28 20:00:00+00:00,0.037877722,2026-09-12 11:30:00+00:00
-Newcastle United,y wissa,Yoane Wissa,1,2026-01-21 20:00:00+00:00,0.036870339,2026-09-12 11:30:00+00:00
-Newcastle United,l miley,Lewis Miley,1,2025-12-10 20:00:00+00:00,0.031364386,2026-09-12 11:30:00+00:00
-Newcastle United,d burn,Dan Burn,1,2025-11-05 20:00:00+00:00,0.027409631,2026-09-12 11:30:00+00:00
-Newcastle United,n woltemade,N. Woltemade,1,2025-10-01 16:45:00+00:00,0.023941045,2026-09-12 11:30:00+00:00
-Olympiacos,g martins,Gelson Martins,3,2026-01-28 20:00:00+00:00,0.29869265,2026-09-12 11:30:00+00:00
-Olympiacos,m taremi,Mehdi Taremi,2,2026-01-20 20:00:00+00:00,0.20587675,2026-09-12 11:30:00+00:00
-Olympiacos,s hezze,Santiago Hezze,1,2026-01-28 20:00:00+00:00,0.11735903,2026-09-12 11:30:00+00:00
-Olympiacos,costinha,Costinha,1,2026-01-20 20:00:00+00:00,0.11379872,2026-09-12 11:30:00+00:00
-Olympiacos,a kaabi,Ayoub El Kaabi,1,2025-11-26 20:00:00+00:00,0.092078028,2026-09-12 11:30:00+00:00
-Olympiacos,chiquinho,Chiquinho,1,2025-11-26 20:00:00+00:00,0.092078028,2026-09-12 11:30:00+00:00
-Olympiacos,e kaabi,El Kaabi,1,2025-10-21 16:45:00+00:00,0.08011679,2026-09-12 11:30:00+00:00
-PSV Eindhoven,s dest,S. Dest,1,2026-09-10 16:45:00+00:00,0.16726029,2026-09-12 11:30:00+00:00
-PSV Eindhoven,i saibari,I. Saibari,3,2026-01-28 20:00:00+00:00,0.16289973,2026-09-12 11:30:00+00:00
-PSV Eindhoven,c driouech,C. Driouech,3,2025-11-26 20:00:00+00:00,0.15845845,2026-09-12 11:30:00+00:00
-PSV Eindhoven,r pepi,R. Pepi,3,2025-12-09 20:00:00+00:00,0.15680819,2026-09-12 11:30:00+00:00
-PSV Eindhoven,g til,Guus Til,2,2025-12-09 20:00:00+00:00,0.11324209,2026-09-12 11:30:00+00:00
-PSV Eindhoven,d man,Dennis Man,2,2025-10-21 19:00:00+00:00,0.096100498,2026-09-12 11:30:00+00:00
-PSV Eindhoven,i perisic,Ivan Perisic,1,2025-11-26 20:00:00+00:00,0.055204099,2026-09-12 11:30:00+00:00
-PSV Eindhoven,r bommel,Ruben van Bommel,1,2025-09-16 16:45:00+00:00,0.041976406,2026-09-12 11:30:00+00:00
-Pafos,anderson,Anderson,2,2026-01-28 20:00:00+00:00,0.28894073,2026-09-12 11:30:00+00:00
-Pafos,bruno,Bruno,1,2026-01-28 20:00:00+00:00,0.14447037,2026-09-12 11:30:00+00:00
-Pafos,v dragomir,Vlad Dragomir,1,2026-01-28 20:00:00+00:00,0.14447037,2026-09-12 11:30:00+00:00
-Pafos,d luiz,David Luiz,1,2025-11-26 17:45:00+00:00,0.11330824,2026-09-12 11:30:00+00:00
-Pafos,d luckassen,Derrick Luckassen,1,2025-11-05 17:45:00+00:00,0.10450602,2026-09-12 11:30:00+00:00
-Pafos,m orsic,M. Orsic,1,2025-09-30 19:00:00+00:00,0.090996027,2026-09-12 11:30:00+00:00
-Paris Saint-Germain,o dembele,O. Dembélé,10,2026-09-09 19:00:00+00:00,0.2541703,2026-09-12 11:30:00+00:00
-Paris Saint-Germain,k kvaratskhelia,Khvicha Kvaratskhelia,10,2026-04-28 19:00:00+00:00,0.1853688,2026-09-12 11:30:00+00:00
-Paris Saint-Germain,f torres,F. Torres,3,2026-09-09 19:00:00+00:00,0.11914449,2026-09-12 11:30:00+00:00
-Paris Saint-Germain,vitinha,Vitinha,6,2026-03-11 20:00:00+00:00,0.087383463,2026-09-12 11:30:00+00:00
-Paris Saint-Germain,d doue,D. Doué,5,2026-04-08 19:00:00+00:00,0.0810614,2026-09-12 11:30:00+00:00
-Paris Saint-Germain,b barcola,Bradley Barcola,2,2026-03-17 20:00:00+00:00,0.039877117,2026-09-12 11:30:00+00:00
-Paris Saint-Germain,fabian,Fabian,1,2026-09-09 19:00:00+00:00,0.03971483,2026-09-12 11:30:00+00:00
-Paris Saint-Germain,j neves,João Neves,2,2026-04-28 19:00:00+00:00,0.035790901,2026-09-12 11:30:00+00:00
-Paris Saint-Germain,s mayulu,Senny Mayulu,2,2026-03-17 20:00:00+00:00,0.030769314,2026-09-12 11:30:00+00:00
-Paris Saint-Germain,marquinhos,Marquinhos,2,2026-02-25 20:00:00+00:00,0.028717937,2026-09-12 11:30:00+00:00
-Paris Saint-Germain,w pacho,W. Pacho,2,2025-11-26 20:00:00+00:00,0.024602759,2026-09-12 11:30:00+00:00
-Paris Saint-Germain,n mendes,Nuno Mendes,2,2025-10-21 19:00:00+00:00,0.021493167,2026-09-12 11:30:00+00:00
-Paris Saint-Germain,g ramos,G. Ramos,2,2025-10-01 19:00:00+00:00,0.0206445,2026-09-12 11:30:00+00:00
-Paris Saint-Germain,a hakimi,A. Hakimi,1,2026-02-17 20:00:00+00:00,0.018107357,2026-09-12 11:30:00+00:00
-Paris Saint-Germain,f ruiz,Fabián Ruiz,1,2025-11-26 20:00:00+00:00,0.013153665,2026-09-12 11:30:00+00:00
-Preußen Münster,o meier,Oliver Batista Meier,5,2025-12-05 17:30:00+00:00,0.098692423,2026-09-12 11:30:00+00:00
-Preußen Münster,e amenyido,E. Amenyido,3,2026-03-22 12:30:00+00:00,0.077250971,2026-09-12 11:30:00+00:00
-Preußen Münster,m ndikom,Montell Ndikom,1,2026-08-21 16:00:00+00:00,0.062351325,2026-09-12 11:30:00+00:00
-Preußen Münster,y bouchama,Yassine Bouchama,2,2026-04-25 11:00:00+00:00,0.059654135,2026-09-12 11:30:00+00:00
-Preußen Münster,j hendrix,J. Hendrix,2,2026-01-30 17:30:00+00:00,0.047641868,2026-09-12 11:30:00+00:00
-Preußen Münster,o vilhelmsson,O. Vilhelmsson,2,2025-09-28 11:30:00+00:00,0.03478577,2026-09-12 11:30:00+00:00
-Preußen Münster,j heuer,J. Heuer,1,2026-03-08 12:30:00+00:00,0.032884046,2026-09-12 11:30:00+00:00
-Preußen Münster,j mees,Joshua Mees,2,2025-08-30 11:00:00+00:00,0.031634198,2026-09-12 11:30:00+00:00
-Preußen Münster,z sertdemir,Zidan Sertdemir,1,2025-12-05 17:30:00+00:00,0.023003901,2026-09-12 11:30:00+00:00
-Preußen Münster,amenyido,Amenyido,1,2025-09-28 11:30:00+00:00,0.017687276,2026-09-12 11:30:00+00:00
-Preußen Münster,s scherder,Simon Scherder,1,2025-09-14 11:30:00+00:00,0.016758977,2026-09-12 11:30:00+00:00
-Preußen Münster,m schulz,Marvin Schulz,1,2025-08-22 16:30:00+00:00,0.015350799,2026-09-12 11:30:00+00:00
-Qarabağ,c duran,Camilo Duran,5,2026-02-24 20:00:00+00:00,0.34293897,2026-09-12 11:30:00+00:00
-Qarabağ,l andrade,Leandro Andrade,3,2025-11-05 17:45:00+00:00,0.15350913,2026-09-12 11:30:00+00:00
-Qarabağ,e cafarquliyev,E. Cafarquliyev,1,2026-02-24 20:00:00+00:00,0.084932095,2026-09-12 11:30:00+00:00
-Qarabağ,e jafarguliyev,Elvin Jafarguliyev,1,2026-02-18 17:45:00+00:00,0.082962288,2026-09-12 11:30:00+00:00
-Qarabağ,b mustafazade,Bahlul Mustafazade,1,2026-01-21 17:45:00+00:00,0.074482429,2026-09-12 11:30:00+00:00
-Qarabağ,m silva,Matheus Silva,1,2025-12-10 17:45:00+00:00,0.063359756,2026-09-12 11:30:00+00:00
-Qarabağ,m jankovic,Marko Jankovic,1,2025-11-05 17:45:00+00:00,0.055370684,2026-09-12 11:30:00+00:00
-Qarabağ,a zoubir,A. Zoubir,1,2025-10-01 16:45:00+00:00,0.048381196,2026-09-12 11:30:00+00:00
-Qarabağ,e addai,E. Addai,1,2025-10-01 16:45:00+00:00,0.048381196,2026-09-12 11:30:00+00:00
-Qarabağ,o kashchuk,O. Kashchuk,1,2025-09-16 19:00:00+00:00,0.045682257,2026-09-12 11:30:00+00:00
-RB Leipzig,c baumgartner,C. Baumgartner,17,2026-05-02 16:30:00+00:00,0.15788254,2026-09-12 11:30:00+00:00
-RB Leipzig,y diomande,Y. Diomande,13,2026-04-18 16:30:00+00:00,0.12610167,2026-09-12 11:30:00+00:00
-RB Leipzig,a nusa,A. Nusa,7,2026-08-29 13:30:00+00:00,0.099705697,2026-09-12 11:30:00+00:00
-RB Leipzig,r baku,R. Baku,5,2026-09-05 13:30:00+00:00,0.095335854,2026-09-12 11:30:00+00:00
-RB Leipzig,romulo,Romulo,9,2026-04-24 18:30:00+00:00,0.086007639,2026-09-12 11:30:00+00:00
-RB Leipzig,b gruda,B. Gruda,4,2026-08-22 16:00:00+00:00,0.059313166,2026-09-12 11:30:00+00:00
-RB Leipzig,c harder,C. Harder,4,2026-08-22 16:00:00+00:00,0.056000168,2026-09-12 11:30:00+00:00
-RB Leipzig,w orban,W. Orbán,4,2026-08-22 16:00:00+00:00,0.053557484,2026-09-12 11:30:00+00:00
-RB Leipzig,a ouedraogo,A. Ouedraogo,4,2026-05-16 13:30:00+00:00,0.037240831,2026-09-12 11:30:00+00:00
-RB Leipzig,e banzuzi,E. Banzuzi,3,2026-08-22 16:00:00+00:00,0.035707473,2026-09-12 11:30:00+00:00
-RB Leipzig,x schlager,X. Schlager,3,2026-05-09 13:30:00+00:00,0.032271038,2026-09-12 11:30:00+00:00
-RB Leipzig,d raum,D. Raum,3,2026-01-24 14:30:00+00:00,0.02496109,2026-09-12 11:30:00+00:00
-RB Leipzig,a maksimovic,A. Maksimovic,1,2026-09-10 19:00:00+00:00,0.024683991,2026-09-12 11:30:00+00:00
-RB Leipzig,r reitz,R. Reitz,1,2026-08-29 13:30:00+00:00,0.023548511,2026-09-12 11:30:00+00:00
-RB Leipzig,m finkgrafe,M. Finkgräfe,1,2026-04-24 18:30:00+00:00,0.014451685,2026-09-12 11:30:00+00:00
-RB Leipzig,b henrichs,B. Henrichs,1,2026-03-20 19:30:00+00:00,0.012631489,2026-09-12 11:30:00+00:00
-RB Leipzig,bakayoko,Bakayoko,2,2025-09-27 13:30:00+00:00,0.012575401,2026-09-12 11:30:00+00:00
-RB Leipzig,gomis,Gomis,1,2025-12-12 19:30:00+00:00,0.0086608486,2026-09-12 11:30:00+00:00
-RB Leipzig,j bakayoko,J. Bakayoko,1,2025-10-28 19:45:00+00:00,0.0072831687,2026-09-12 11:30:00+00:00
-RB Leipzig,c lukeba,C. Lukeba,1,2025-10-25 13:30:00+00:00,0.0071922982,2026-09-12 11:30:00+00:00
-RC Lens,a sima,A. Sima,1,2026-09-10 19:00:00+00:00,0.33333333,2026-09-12 11:30:00+00:00
-RC Lens,f thauvin,F. Thauvin,1,2026-09-10 19:00:00+00:00,0.33333333,2026-09-12 11:30:00+00:00
-RC Lens,r aguilar,R. Aguilar,1,2026-09-10 19:00:00+00:00,0.33333333,2026-09-12 11:30:00+00:00
-Real Betis,m bartra,M. Bartra,2,2026-09-08 19:00:00+00:00,0.66666667,2026-09-12 11:30:00+00:00
-Real Betis,t parrott,T. Parrott,1,2026-09-08 19:00:00+00:00,0.33333333,2026-09-12 11:30:00+00:00
-Real Madrid,k mbappe,Kylian Mbappé,16,2026-09-08 19:00:00+00:00,0.42007075,2026-09-12 11:30:00+00:00
-Real Madrid,f valverde,F. Valverde,4,2026-09-08 19:00:00+00:00,0.16301086,2026-09-12 11:30:00+00:00
-Real Madrid,v junior,Vinicius Junior,5,2026-03-17 20:00:00+00:00,0.15423759,2026-09-12 11:30:00+00:00
-Real Madrid,a guler,A. Güler,2,2026-04-15 19:00:00+00:00,0.074490117,2026-09-12 11:30:00+00:00
-Real Madrid,j bellingham,Jude Bellingham,2,2026-01-20 20:00:00+00:00,0.045837098,2026-09-12 11:30:00+00:00
-Real Madrid,a tchouameni,A. Tchouaméni,1,2026-02-25 20:00:00+00:00,0.030845463,2026-09-12 11:30:00+00:00
-Real Madrid,f mastantuono,Franco Mastantuono,1,2026-01-20 20:00:00+00:00,0.026852535,2026-09-12 11:30:00+00:00
-Real Madrid,rodrygo,Rodrygo,1,2025-12-10 20:00:00+00:00,0.022930702,2026-09-12 11:30:00+00:00
-Real Madrid,b diaz,Brahim Díaz,1,2025-09-30 16:45:00+00:00,0.017436177,2026-09-12 11:30:00+00:00
-Real Madrid,e camavinga,E. Camavinga,1,2025-09-30 16:45:00+00:00,0.017436177,2026-09-12 11:30:00+00:00
-Rot-Weiss Essen,m janssen,M. Janssen,1,2026-08-23 16:00:00+00:00,0.5,2026-09-12 11:30:00+00:00
-Rot-Weiss Essen,s telalovic,S. Telalovic,1,2026-08-23 16:00:00+00:00,0.5,2026-09-12 11:30:00+00:00
-SC Freiburg,i matanovic,I. Matanovic,15,2026-08-30 13:30:00+00:00,0.24462294,2026-09-12 11:30:00+00:00
-SC Freiburg,y suzuki,Y. Suzuki,8,2026-08-30 13:30:00+00:00,0.1443435,2026-09-12 11:30:00+00:00
-SC Freiburg,v grifo,V. Grifo,9,2026-03-07 14:30:00+00:00,0.088821945,2026-09-12 11:30:00+00:00
-SC Freiburg,l holer,L. Höler,6,2026-08-23 16:00:00+00:00,0.087927991,2026-09-12 11:30:00+00:00
-SC Freiburg,m eggestein,Maximilian Eggestein,5,2026-09-05 13:30:00+00:00,0.079992467,2026-09-12 11:30:00+00:00
-SC Freiburg,d scherhant,D. Scherhant,6,2026-05-16 13:30:00+00:00,0.066888933,2026-09-12 11:30:00+00:00
-SC Freiburg,j manzambi,J. Manzambi,5,2026-04-19 13:30:00+00:00,0.063164172,2026-09-12 11:30:00+00:00
-SC Freiburg,m ginter,M. Ginter,3,2026-05-16 13:30:00+00:00,0.047297085,2026-09-12 11:30:00+00:00
-SC Freiburg,l kubler,L. Kübler,3,2026-08-23 16:00:00+00:00,0.045641172,2026-09-12 11:30:00+00:00
-SC Freiburg,j beste,J. Beste,2,2026-05-16 13:30:00+00:00,0.032015871,2026-09-12 11:30:00+00:00
-SC Freiburg,j makengo,J. Makengo,1,2026-08-23 16:00:00+00:00,0.02781691,2026-09-12 11:30:00+00:00
-SC Freiburg,p lienhart,P. Lienhart,1,2026-05-03 17:30:00+00:00,0.018076147,2026-09-12 11:30:00+00:00
-SC Freiburg,p treu,Philipp Treu,1,2025-12-20 14:30:00+00:00,0.010784418,2026-09-12 11:30:00+00:00
-SC Freiburg,p osterhage,P. Osterhage,1,2025-11-30 18:30:00+00:00,0.0099914303,2026-09-12 11:30:00+00:00
-SC Paderborn 07,f bilbija,Filip Bilbija,14,2026-04-12 11:30:00+00:00,0.18724912,2026-09-12 11:30:00+00:00
-SC Paderborn 07,s marino,S. Marino,4,2026-08-23 16:00:00+00:00,0.094006888,2026-09-12 11:30:00+00:00
-SC Paderborn 07,l curda,L. Curda,6,2026-04-26 11:30:00+00:00,0.076022146,2026-09-12 11:30:00+00:00
-SC Paderborn 07,s tigges,S. Tigges,4,2026-03-21 12:00:00+00:00,0.055375592,2026-09-12 11:30:00+00:00
-SC Paderborn 07,s michel,S. Michel,2,2026-05-17 13:30:00+00:00,0.032506674,2026-09-12 11:30:00+00:00
-SC Paderborn 07,m baur,M. Baur,3,2025-12-19 17:30:00+00:00,0.032502197,2026-09-12 11:30:00+00:00
-SC Paderborn 07,g vidovic,G. Vidovic,1,2026-08-23 16:00:00+00:00,0.032414396,2026-09-12 11:30:00+00:00
-SC Paderborn 07,j horst,Jano ter Horst,1,2026-08-23 16:00:00+00:00,0.032414396,2026-09-12 11:30:00+00:00
-SC Paderborn 07,s castaneda,S. Castañeda,1,2026-08-23 16:00:00+00:00,0.032414396,2026-09-12 11:30:00+00:00
-SC Paderborn 07,c brackelmann,Calvin Brackelmann,1,2026-02-28 12:00:00+00:00,0.016448215,2026-09-12 11:30:00+00:00
-SC Paderborn 07,a grimaldi,Adriano Grimaldi,2,2025-08-17 11:00:00+00:00,0.015522556,2026-09-12 11:30:00+00:00
-SC Paderborn 07,k okpala,K. Okpala,1,2026-02-01 12:30:00+00:00,0.01482515,2026-09-12 11:30:00+00:00
-SC Paderborn 07,klaas,Klaas,1,2025-12-19 17:30:00+00:00,0.012524558,2026-09-12 11:30:00+00:00
-SC Paderborn 07,r obermair,R. Obermair,1,2025-12-13 12:00:00+00:00,0.012227701,2026-09-12 11:30:00+00:00
-SC Paderborn 07,t scheller,T. Scheller,1,2025-12-13 12:00:00+00:00,0.012227701,2026-09-12 11:30:00+00:00
-SC Paderborn 07,s klaas,S. Klaas,1,2025-11-09 12:30:00+00:00,0.010727992,2026-09-12 11:30:00+00:00
-SC Paderborn 07,batzner,Bätzner,1,2025-08-23 11:00:00+00:00,0.0079426895,2026-09-12 11:30:00+00:00
-SC Paderborn 07,l engelns,Luis Engelns,1,2025-08-08 16:30:00+00:00,0.0075035193,2026-09-12 11:30:00+00:00
-SG Sonnenhof Großaspach,e rahn,Elias Rahn,1,2026-08-22 16:00:00+00:00,0.5,2026-09-12 11:30:00+00:00
-SG Sonnenhof Großaspach,f eisele,Fabian Eisele,1,2026-08-22 16:00:00+00:00,0.5,2026-09-12 11:30:00+00:00
-SSV Jeddeloh II,hyseni,Hyseni,2,2026-08-23 11:00:00+00:00,0.4,2026-09-12 11:30:00+00:00
-SSV Jeddeloh II,krasniqi,Krasniqi,1,2026-08-23 11:00:00+00:00,0.2,2026-09-12 11:30:00+00:00
-SSV Jeddeloh II,t janen,T. Janßen,1,2026-08-23 11:00:00+00:00,0.2,2026-09-12 11:30:00+00:00
-SV 07 Elversberg,l petkov,L. Petkov,8,2026-08-29 13:30:00+00:00,0.11665654,2026-09-12 11:30:00+00:00
-SV 07 Elversberg,d mokwa,D. Mokwa,5,2026-09-05 13:30:00+00:00,0.08851024,2026-09-12 11:30:00+00:00
-SV 07 Elversberg,m krattenmacher,M. Krattenmacher,2,2026-09-05 13:30:00+00:00,0.054954415,2026-09-12 11:30:00+00:00
-SV 07 Elversberg,f onyeka,Francis Onyeka,2,2026-08-22 13:30:00+00:00,0.052070188,2026-09-12 11:30:00+00:00
-SV 07 Elversberg,l schnellbacher,Luca Schnellbacher,3,2026-08-22 13:30:00+00:00,0.044348477,2026-09-12 11:30:00+00:00
-SV 07 Elversberg,f keidel,F. Keidel,3,2026-09-05 13:30:00+00:00,0.042875328,2026-09-12 11:30:00+00:00
-SV 07 Elversberg,b conte,B. Conté,4,2026-05-17 13:30:00+00:00,0.041826253,2026-09-12 11:30:00+00:00
-SV 07 Elversberg,t zimmerschied,Tom Zimmerschied,3,2026-04-25 18:30:00+00:00,0.04001121,2026-09-12 11:30:00+00:00
-SV 07 Elversberg,i pherai,I. Pherai,2,2026-04-17 16:30:00+00:00,0.031945141,2026-09-12 11:30:00+00:00
-SV 07 Elversberg,c campbell,Cole Campbell,1,2026-08-29 13:30:00+00:00,0.026746433,2026-09-12 11:30:00+00:00
-SV 07 Elversberg,d ntusu,David Mokwa Ntusu,1,2026-08-29 13:30:00+00:00,0.026746433,2026-09-12 11:30:00+00:00
-SV 07 Elversberg,o stange,O. Stange,3,2025-12-14 12:30:00+00:00,0.024794093,2026-09-12 11:30:00+00:00
-SV 07 Elversberg,f schmahl,Frederik Schmahl,3,2025-12-06 12:00:00+00:00,0.023124615,2026-09-12 11:30:00+00:00
-SV 07 Elversberg,m rohr,Maximilian Rohr,1,2026-04-25 18:30:00+00:00,0.016477575,2026-09-12 11:30:00+00:00
-SV 07 Elversberg,schnellbacher,Schnellbacher,1,2026-04-12 11:30:00+00:00,0.01565541,2026-09-12 11:30:00+00:00
-SV 07 Elversberg,a conde,A. Condé,1,2026-03-21 12:00:00+00:00,0.014384896,2026-09-12 11:30:00+00:00
-SV 07 Elversberg,f joncour,F. Le Joncour,1,2025-10-19 11:30:00+00:00,0.0079798808,2026-09-12 11:30:00+00:00
-SV 07 Elversberg,j malanga,J. Malanga,1,2025-10-05 11:30:00+00:00,0.0075610648,2026-09-12 11:30:00+00:00
-SV 07 Elversberg,j gyamerah,J. Gyamerah,1,2025-09-20 11:00:00+00:00,0.0071361223,2026-09-12 11:30:00+00:00
-SV Darmstadt 98,f hornby,Fraser Hornby,10,2026-04-25 18:30:00+00:00,0.13286875,2026-09-12 11:30:00+00:00
-SV Darmstadt 98,i lidberg,Isaac Lidberg,8,2026-03-21 19:30:00+00:00,0.088461963,2026-09-12 11:30:00+00:00
-SV Darmstadt 98,m smit,Milan Smit,2,2026-09-11 16:30:00+00:00,0.068449084,2026-09-12 11:30:00+00:00
-SV Darmstadt 98,h lee,Ho-jae Lee,2,2026-09-11 16:30:00+00:00,0.066586431,2026-09-12 11:30:00+00:00
-SV Darmstadt 98,k corredor,Killian Corredor,5,2025-12-19 17:30:00+00:00,0.05460915,2026-09-12 11:30:00+00:00
-SV Darmstadt 98,m maglica,M. Maglica,4,2026-04-04 11:00:00+00:00,0.049615964,2026-09-12 11:30:00+00:00
-SV Darmstadt 98,l duijvestijn,Lance Duijvestijn,1,2026-08-23 13:30:00+00:00,0.032964846,2026-09-12 11:30:00+00:00
-SV Darmstadt 98,a vukotic,A. Vukotic,1,2026-08-08 11:00:00+00:00,0.031102193,2026-09-12 11:30:00+00:00
-SV Darmstadt 98,h akiyama,Hiroki Akiyama,3,2025-11-08 12:00:00+00:00,0.030382044,2026-09-12 11:30:00+00:00
-SV Darmstadt 98,p pfeiffer,P. Pfeiffer,1,2026-04-25 18:30:00+00:00,0.020783218,2026-09-12 11:30:00+00:00
-SV Darmstadt 98,y furukawa,Y. Furukawa,1,2026-02-27 17:30:00+00:00,0.016684644,2026-09-12 11:30:00+00:00
-SV Darmstadt 98,m richter,Marco Richter,1,2025-12-19 17:30:00+00:00,0.012742356,2026-09-12 11:30:00+00:00
-SV Darmstadt 98,m papela,M. Papela,1,2025-11-22 19:30:00+00:00,0.01148774,2026-09-12 11:30:00+00:00
-SV Darmstadt 98,b bialek,B. Bialek,1,2025-10-29 19:45:00+00:00,0.010474051,2026-09-12 11:30:00+00:00
-SV Darmstadt 98,f nurnberger,F. Nürnberger,1,2025-09-21 11:30:00+00:00,0.0090362664,2026-09-12 11:30:00+00:00
-SV Hemelingen,l fikaj,Ledjon Fikaj,1,2026-08-22 13:30:00+00:00,0.9,2026-09-12 11:30:00+00:00
-SV Sandhausen,j herrmann,J. Herrmann,1,2025-08-16 13:30:00+00:00,0.5,2026-09-12 11:30:00+00:00
-SV Sandhausen,l ampadu,L. Ampadu,1,2025-08-16 13:30:00+00:00,0.5,2026-09-12 11:30:00+00:00
-SV Wehen Wiesbaden,f kaya,F. Kaya,2,2025-08-27 18:45:00+00:00,0.9,2026-09-12 11:30:00+00:00
-SV Werder Bremen,j stage,Jens Stage,11,2026-08-22 13:30:00+00:00,0.23758864,2026-09-12 11:30:00+00:00
-SV Werder Bremen,m grull,M. Grüll,4,2026-09-05 13:30:00+00:00,0.096407397,2026-09-12 11:30:00+00:00
-SV Werder Bremen,n fullkrug,N. Füllkrug,2,2026-09-05 13:30:00+00:00,0.090088801,2026-09-12 11:30:00+00:00
-SV Werder Bremen,j njinmah,Justin Njinmah,5,2026-03-21 14:30:00+00:00,0.081947012,2026-09-12 11:30:00+00:00
-SV Werder Bremen,r schmid,Romano Schmid,4,2026-05-02 13:30:00+00:00,0.077672721,2026-09-12 11:30:00+00:00
-SV Werder Bremen,j milosevic,Jovan Miloševic,3,2026-02-28 14:30:00+00:00,0.063136597,2026-09-12 11:30:00+00:00
-SV Werder Bremen,e dinkci,E. Dinkçi,1,2026-09-05 13:30:00+00:00,0.046258311,2026-09-12 11:30:00+00:00
-SV Werder Bremen,d stalmach,D. Stalmach,1,2026-08-30 13:30:00+00:00,0.04520177,2026-09-12 11:30:00+00:00
-SV Werder Bremen,l reis,L. Reis,1,2026-08-22 13:30:00+00:00,0.04383049,2026-09-12 11:30:00+00:00
-SV Werder Bremen,s mbangula,S. Mbangula,3,2025-11-07 19:30:00+00:00,0.038904772,2026-09-12 11:30:00+00:00
-SV Werder Bremen,c puertas,C. Puertas,1,2026-04-18 13:30:00+00:00,0.026980832,2026-09-12 11:30:00+00:00
-SV Werder Bremen,s musah,S. Musah,1,2026-04-04 13:30:00+00:00,0.02556477,2026-09-12 11:30:00+00:00
-SV Werder Bremen,o deman,O. Deman,1,2026-03-08 16:30:00+00:00,0.023051354,2026-09-12 11:30:00+00:00
-SV Werder Bremen,p covic,P. Covic,1,2026-03-08 16:30:00+00:00,0.023051354,2026-09-12 11:30:00+00:00
-SV Werder Bremen,k topp,K. Topp,1,2026-01-31 14:30:00+00:00,0.02006093,2026-09-12 11:30:00+00:00
-SV Werder Bremen,m friedl,Marco Friedl,1,2025-11-29 14:30:00+00:00,0.015739487,2026-09-12 11:30:00+00:00
-SV Werder Bremen,i schmidt,Isaac Schmidt,1,2025-08-30 13:30:00+00:00,0.011084944,2026-09-12 11:30:00+00:00
-SV Werder Bremen,k coulibaly,Karim Coulibaly,1,2025-08-30 13:30:00+00:00,0.011084944,2026-09-12 11:30:00+00:00
-Shakhtar Donetsk,g mendoza,G. Mendoza,1,2026-09-10 16:45:00+00:00,0.9,2026-09-12 11:30:00+00:00
-Slavia Prague,d sturm,D. Sturm,2,2026-09-10 19:00:00+00:00,0.5343503,2026-09-12 11:30:00+00:00
-Slavia Prague,y mbodji,Y. Mbodji,2,2025-09-17 16:45:00+00:00,0.1345718,2026-09-12 11:30:00+00:00
-Slavia Prague,s chaloupek,Štepán Chaloupek,1,2026-01-28 20:00:00+00:00,0.11235134,2026-09-12 11:30:00+00:00
-Slavia Prague,r lewandowski,Robert Lewandowski,1,2026-01-21 20:00:00+00:00,0.10936328,2026-09-12 11:30:00+00:00
-Slavia Prague,v kusej,Vasil Kušej,1,2026-01-21 20:00:00+00:00,0.10936328,2026-09-12 11:30:00+00:00
-Slovan Bratislava,a camara,Anthony Camara,1,2026-09-09 19:00:00+00:00,0.9,2026-09-12 11:30:00+00:00
-SpVgg Greuther Fürth,f klaus,Felix Klaus,11,2026-08-29 11:00:00+00:00,0.24737031,2026-09-12 11:30:00+00:00
-SpVgg Greuther Fürth,n futkeu,Noel Futkeu,12,2026-05-17 13:30:00+00:00,0.17670799,2026-09-12 11:30:00+00:00
-SpVgg Greuther Fürth,f doumbia,Fousseny Doumbia,1,2026-08-29 11:00:00+00:00,0.036169312,2026-09-12 11:30:00+00:00
-SpVgg Greuther Fürth,o pohlmann,O. Pohlmann,1,2026-08-29 11:00:00+00:00,0.036169312,2026-09-12 11:30:00+00:00
-SpVgg Greuther Fürth,m dal,Maxim Dal,1,2026-08-23 11:00:00+00:00,0.035343203,2026-09-12 11:30:00+00:00
-SpVgg Greuther Fürth,j dehm,J. Dehm,2,2026-03-08 12:30:00+00:00,0.030138038,2026-09-12 11:30:00+00:00
-SpVgg Greuther Fürth,a keller,Aaron Keller,2,2026-01-31 12:00:00+00:00,0.029153705,2026-09-12 11:30:00+00:00
-SpVgg Greuther Fürth,m john,M. John,2,2025-09-19 16:30:00+00:00,0.01856465,2026-09-12 11:30:00+00:00
-SpVgg Greuther Fürth,d srbeny,D. Srbeny,1,2026-02-28 19:30:00+00:00,0.017970401,2026-09-12 11:30:00+00:00
-SpVgg Greuther Fürth,o sillah,Omar Sillah,1,2025-11-02 12:30:00+00:00,0.011395362,2026-09-12 11:30:00+00:00
-SpVgg Greuther Fürth,b hrgota,Branimir Hrgota,1,2025-10-24 16:30:00+00:00,0.01101426,2026-09-12 11:30:00+00:00
-SpVgg Greuther Fürth,m olesen,M. Olesen,1,2025-08-17 13:30:00+00:00,0.0084727394,2026-09-12 11:30:00+00:00
-SpVgg Greuther Fürth,n konig,N. König,1,2025-08-17 13:30:00+00:00,0.0084727394,2026-09-12 11:30:00+00:00
-SpVgg Greuther Fürth,f higl,Felix Higl,1,2025-08-09 11:00:00+00:00,0.0082124082,2026-09-12 11:30:00+00:00
-Sporting CP,l suarez,Luis Suárez,5,2026-09-09 19:00:00+00:00,0.23875879,2026-09-12 11:30:00+00:00
-Sporting CP,g catamo,G. Catamo,2,2026-09-09 19:00:00+00:00,0.11584247,2026-09-12 11:30:00+00:00
-Sporting CP,trincao,Trincão,4,2026-01-28 20:00:00+00:00,0.11330059,2026-09-12 11:30:00+00:00
-Sporting CP,r zalazar,R. Zalazar,1,2026-09-09 19:00:00+00:00,0.089842509,2026-09-12 11:30:00+00:00
-Sporting CP,a santos,Alisson Santos,3,2026-01-28 20:00:00+00:00,0.08673518,2026-09-12 11:30:00+00:00
-Sporting CP,m araujo,Maximiliano Araújo,2,2026-03-17 17:45:00+00:00,0.072948445,2026-09-12 11:30:00+00:00
-Sporting CP,g quenda,G. Quenda,2,2025-11-26 20:00:00+00:00,0.052565369,2026-09-12 11:30:00+00:00
-Sporting CP,g inacio,G. Inacio,1,2026-03-17 17:45:00+00:00,0.045609397,2026-09-12 11:30:00+00:00
-Sporting CP,p goncalves,Pedro Gonçalves,1,2026-03-17 17:45:00+00:00,0.045609397,2026-09-12 11:30:00+00:00
-Sporting CP,r nel,R. Nel,1,2026-03-17 17:45:00+00:00,0.045609397,2026-09-12 11:30:00+00:00
-Sporting CP,o diomande,Ousmane Diomande,1,2026-01-28 20:00:00+00:00,0.037925948,2026-09-12 11:30:00+00:00
-Sporting CP,l charris,Luis Javier Suárez Charris,1,2025-10-01 19:00:00+00:00,0.023980183,2026-09-12 11:30:00+00:00
-TSG Hoffenheim,a kramaric,A. Kramaric,14,2026-05-02 13:30:00+00:00,0.17707967,2026-09-12 11:30:00+00:00
-TSG Hoffenheim,f asllani,F. Asllani,11,2026-04-25 16:30:00+00:00,0.11336075,2026-09-12 11:30:00+00:00
-TSG Hoffenheim,t lemperle,T. Lemperle,9,2026-09-05 13:30:00+00:00,0.11228541,2026-09-12 11:30:00+00:00
-TSG Hoffenheim,o kabak,O. Kabak,5,2026-08-29 13:30:00+00:00,0.076089226,2026-09-12 11:30:00+00:00
-TSG Hoffenheim,w burger,Wouter Burger,6,2026-08-22 13:30:00+00:00,0.072024611,2026-09-12 11:30:00+00:00
-TSG Hoffenheim,b toure,B. Toure,5,2026-05-09 13:30:00+00:00,0.069347231,2026-09-12 11:30:00+00:00
-TSG Hoffenheim,m moerstedt,M. Moerstedt,5,2026-08-22 13:30:00+00:00,0.06326121,2026-09-12 11:30:00+00:00
-TSG Hoffenheim,p wimmer,P. Wimmer,2,2026-08-22 13:30:00+00:00,0.053751987,2026-09-12 11:30:00+00:00
-TSG Hoffenheim,a prass,A. Prass,3,2026-03-07 14:30:00+00:00,0.040274252,2026-09-12 11:30:00+00:00
-TSG Hoffenheim,l avdullahu,L. Avdullahu,1,2026-09-05 13:30:00+00:00,0.028364685,2026-09-12 11:30:00+00:00
-TSG Hoffenheim,a daghim,A. Daghim,1,2026-08-29 13:30:00+00:00,0.027610308,2026-09-12 11:30:00+00:00
-TSG Hoffenheim,hranac,Hranac,1,2026-04-10 18:30:00+00:00,0.016055093,2026-09-12 11:30:00+00:00
-TSG Hoffenheim,v gendrey,V. Gendrey,1,2026-02-14 14:30:00+00:00,0.012982332,2026-09-12 11:30:00+00:00
-TSG Hoffenheim,d leite,D. Leite,1,2026-01-31 14:30:00+00:00,0.012300967,2026-09-12 11:30:00+00:00
-TSG Hoffenheim,a amenda,Aurèle Amenda,1,2026-01-24 14:30:00+00:00,0.011973815,2026-09-12 11:30:00+00:00
-TSG Hoffenheim,c zesiger,Cédric Zesiger,1,2025-11-29 14:30:00+00:00,0.0096511434,2026-09-12 11:30:00+00:00
-TSG Hoffenheim,a olsen,A. Hanche-Olsen,1,2025-11-21 19:30:00+00:00,0.0093658689,2026-09-12 11:30:00+00:00
-TSG Hoffenheim,a hajdari,A. Hajdari,1,2025-11-08 14:30:00+00:00,0.0089014059,2026-09-12 11:30:00+00:00
-TSG Hoffenheim,v coufal,Vladimir Coufal,1,2025-09-20 13:30:00+00:00,0.0073695652,2026-09-12 11:30:00+00:00
-Tottenham Hotspur,r muani,Randal Kolo Muani,4,2026-03-18 20:00:00+00:00,0.19395583,2026-09-12 11:30:00+00:00
-Tottenham Hotspur,x simons,X. Simons,3,2026-03-18 20:00:00+00:00,0.16639713,2026-09-12 11:30:00+00:00
-Tottenham Hotspur,d solanke,D. Solanke,3,2026-03-10 20:00:00+00:00,0.16128736,2026-09-12 11:30:00+00:00
-Tottenham Hotspur,richarlison,Richarlison,2,2025-11-26 20:00:00+00:00,0.07263743,2026-09-12 11:30:00+00:00
-Tottenham Hotspur,m ven,M. van de Ven,2,2025-11-04 20:00:00+00:00,0.069364599,2026-09-12 11:30:00+00:00
-Tottenham Hotspur,p porro,P. Porro,1,2026-03-10 20:00:00+00:00,0.060137143,2026-09-12 11:30:00+00:00
-Tottenham Hotspur,c romero,Cristian Romero,1,2026-01-20 20:00:00+00:00,0.049796147,2026-09-12 11:30:00+00:00
-Tottenham Hotspur,m kudus,M. Kudus,1,2025-12-09 20:00:00+00:00,0.042359947,2026-09-12 11:30:00+00:00
-Tottenham Hotspur,b johnson,B. Johnson,1,2025-11-04 20:00:00+00:00,0.037018754,2026-09-12 11:30:00+00:00
-Tottenham Hotspur,j palhinha,João Palhinha,1,2025-11-04 20:00:00+00:00,0.037018754,2026-09-12 11:30:00+00:00
-Tottenham Hotspur,w odobert,W. Odobert,1,2025-11-04 20:00:00+00:00,0.037018754,2026-09-12 11:30:00+00:00
-Union Saint-Gilloise,a khalaili,A. Khalaili,3,2026-01-28 20:00:00+00:00,0.44595934,2026-09-12 11:30:00+00:00
-Union Saint-Gilloise,p david,Promise David,1,2025-11-25 17:45:00+00:00,0.13149384,2026-09-12 11:30:00+00:00
-Union Saint-Gilloise,r sykes,Ross Sykes,1,2025-11-04 20:00:00+00:00,0.12132269,2026-09-12 11:30:00+00:00
-Union Saint-Gilloise,a hadj,Anouar Ait El Hadj,1,2025-09-16 16:45:00+00:00,0.10040804,2026-09-12 11:30:00+00:00
-Union Saint-Gilloise,d p,David P.,1,2025-09-16 16:45:00+00:00,0.10040804,2026-09-12 11:30:00+00:00
-VSG Altglienicke Berlin,j nietfeld,Jonas Nietfeld,1,2026-08-24 16:00:00+00:00,0.33333333,2026-09-12 11:30:00+00:00
-VSG Altglienicke Berlin,j saliger,Jonas Saliger,1,2026-08-24 16:00:00+00:00,0.33333333,2026-09-12 11:30:00+00:00
-VSG Altglienicke Berlin,m ibrahimi,M. Ibrahimi,1,2026-08-24 16:00:00+00:00,0.33333333,2026-09-12 11:30:00+00:00
-VfB Lübeck,p becken,P. Becken,1,2025-08-16 16:00:00+00:00,0.9,2026-09-12 11:30:00+00:00
-VfB Stuttgart,e demirovic,Ermedin Demirovic,18,2026-09-09 16:45:00+00:00,0.2119232,2026-09-12 11:30:00+00:00
-VfB Stuttgart,d undav,D. Undav,22,2026-05-09 13:30:00+00:00,0.19949425,2026-09-12 11:30:00+00:00
-VfB Stuttgart,c fuhrich,C. Führich,8,2026-05-02 13:30:00+00:00,0.080204465,2026-09-12 11:30:00+00:00
-VfB Stuttgart,j leweling,J. Leweling,7,2026-03-01 14:30:00+00:00,0.06405971,2026-09-12 11:30:00+00:00
-VfB Stuttgart,t tomas,Tiago Tomás,6,2026-08-21 18:45:00+00:00,0.062229529,2026-09-12 11:30:00+00:00
-VfB Stuttgart,d pejcinovic,Dženan Pejcinovic,3,2026-08-21 18:45:00+00:00,0.060511784,2026-09-12 11:30:00+00:00
-VfB Stuttgart,b khannouss,B. El Khannouss,5,2026-09-04 18:30:00+00:00,0.052570474,2026-09-12 11:30:00+00:00
-VfB Stuttgart,j vagnoman,Josha Vagnoman,3,2026-09-04 18:30:00+00:00,0.047730849,2026-09-12 11:30:00+00:00
-VfB Stuttgart,n nartey,Nikolas Nartey,4,2026-05-16 13:30:00+00:00,0.044102424,2026-09-12 11:30:00+00:00
-VfB Stuttgart,m maximilian,"Mittelstädt, Maximilian",5,2026-04-12 15:30:00+00:00,0.043710623,2026-09-12 11:30:00+00:00
-VfB Stuttgart,c andres,Chema Andres,3,2026-05-16 13:30:00+00:00,0.031494289,2026-09-12 11:30:00+00:00
-VfB Stuttgart,g promel,G. Prömel,1,2026-09-04 18:30:00+00:00,0.021287013,2026-09-12 11:30:00+00:00
-VfB Stuttgart,a stiller,A. Stiller,2,2026-04-12 15:30:00+00:00,0.018352488,2026-09-12 11:30:00+00:00
-VfB Stuttgart,a karazor,Atakan Karazor,2,2026-02-04 19:45:00+00:00,0.015861573,2026-09-12 11:30:00+00:00
-VfB Stuttgart,m mittelstadt,M. Mittelstädt,1,2026-05-09 13:30:00+00:00,0.013502818,2026-09-12 11:30:00+00:00
-VfB Stuttgart,l jaquez,L. Jaquez,1,2025-10-29 17:00:00+00:00,0.0064501476,2026-09-12 11:30:00+00:00
-VfB Stuttgart,n woltemade,N. Woltemade,1,2025-08-26 18:45:00+00:00,0.0050426487,2026-09-12 11:30:00+00:00
-VfL Bochum,p hofmann,Philipp Hofmann,9,2026-08-23 11:00:00+00:00,0.18601672,2026-09-12 11:30:00+00:00
-VfL Bochum,k miyoshi,Koji Miyoshi,4,2026-09-05 18:30:00+00:00,0.11586333,2026-09-12 11:30:00+00:00
-VfL Bochum,g holtmann,G. Holtmann,6,2026-04-12 11:30:00+00:00,0.073520123,2026-09-12 11:30:00+00:00
-VfL Bochum,k watjen,Kjell Wätjen,3,2026-05-17 13:30:00+00:00,0.047536064,2026-09-12 11:30:00+00:00
-VfL Bochum,i sissoko,Ibrahima Sissoko,4,2025-11-29 12:00:00+00:00,0.044807109,2026-09-12 11:30:00+00:00
-VfL Bochum,hofmann,Hofmann,2,2026-04-12 11:30:00+00:00,0.043270111,2026-09-12 11:30:00+00:00
-VfL Bochum,c rasmussen,C. Rasmussen,1,2026-08-23 11:00:00+00:00,0.03666115,2026-09-12 11:30:00+00:00
-VfL Bochum,p hoffmann,P. Hoffmann,1,2026-08-14 16:30:00+00:00,0.035443601,2026-09-12 11:30:00+00:00
-VfL Bochum,m kwarteng,M. Kwarteng,1,2026-05-17 13:30:00+00:00,0.025147,2026-09-12 11:30:00+00:00
-VfL Bochum,c lenz,C. Lenz,2,2025-11-21 17:30:00+00:00,0.024871015,2026-09-12 11:30:00+00:00
-VfL Bochum,ruperecht,Ruperecht,1,2026-04-12 11:30:00+00:00,0.021969147,2026-09-12 11:30:00+00:00
-VfL Bochum,b marshall,Benjamin Marshall,1,2026-03-07 19:30:00+00:00,0.019149819,2026-09-12 11:30:00+00:00
-VfL Bochum,m pannewig,Mats Pannewig,1,2026-03-07 19:30:00+00:00,0.019149819,2026-09-12 11:30:00+00:00
-VfL Bochum,m bero,M. Bero,1,2025-08-16 11:00:00+00:00,0.0087513977,2026-09-12 11:30:00+00:00
-VfL Bochum,n loosli,N. Loosli,1,2025-08-16 11:00:00+00:00,0.0087513977,2026-09-12 11:30:00+00:00
-VfL Bochum,s bamba,S. Bamba,1,2025-08-16 11:00:00+00:00,0.0087513977,2026-09-12 11:30:00+00:00
-VfL Osnabrück,r meiner,R. Meißner,3,2026-09-06 11:30:00+00:00,0.37720856,2026-09-12 11:30:00+00:00
-VfL Osnabrück,b jacobsen,B. Jacobsen,1,2026-09-06 11:30:00+00:00,0.1309695,2026-09-12 11:30:00+00:00
-VfL Osnabrück,d kyereh,D. Kyereh,1,2026-09-06 11:30:00+00:00,0.1309695,2026-09-12 11:30:00+00:00
-VfL Osnabrück,i badjie,I. Badjie,1,2026-08-28 16:30:00+00:00,0.12660973,2026-09-12 11:30:00+00:00
-VfL Osnabrück,d kopacz,D. Kopacz,1,2026-08-08 11:00:00+00:00,0.11712135,2026-09-12 11:30:00+00:00
-VfL Osnabrück,n wiemann,N. Wiemann,1,2026-08-08 11:00:00+00:00,0.11712135,2026-09-12 11:30:00+00:00
-VfL Wolfsburg,f reese,Fabian Reese,4,2026-08-29 11:00:00+00:00,0.11554814,2026-09-12 11:30:00+00:00
-VfL Wolfsburg,m amoura,M. Amoura,8,2026-02-15 16:30:00+00:00,0.081224168,2026-09-12 11:30:00+00:00
-VfL Wolfsburg,m svanberg,M. Svanberg,6,2026-09-05 11:00:00+00:00,0.074260801,2026-09-12 11:30:00+00:00
-VfL Wolfsburg,k koulierakis,K. Koulierakis,4,2026-05-16 13:30:00+00:00,0.067131897,2026-09-12 11:30:00+00:00
-VfL Wolfsburg,m arnold,Maximilian Arnold,3,2026-08-24 16:00:00+00:00,0.065320784,2026-09-12 11:30:00+00:00
-VfL Wolfsburg,r glatzel,R. Glatzel,2,2026-09-05 11:00:00+00:00,0.060364212,2026-09-12 11:30:00+00:00
-VfL Wolfsburg,v souza,Vinicius Souza,2,2026-09-05 11:00:00+00:00,0.059561499,2026-09-12 11:30:00+00:00
-VfL Wolfsburg,a bernhardsson,A. Bernhardsson,1,2026-08-29 11:00:00+00:00,0.029379393,2026-09-12 11:30:00+00:00
-VfL Wolfsburg,h wahl,H. Wahl,1,2026-08-29 11:00:00+00:00,0.029379393,2026-09-12 11:30:00+00:00
-VfL Wolfsburg,c eriksen,Christian Eriksen,2,2026-04-04 13:30:00+00:00,0.028957442,2026-09-12 11:30:00+00:00
-VfL Wolfsburg,l majer,Lovro Majer,3,2025-12-06 14:30:00+00:00,0.025046344,2026-09-12 11:30:00+00:00
-VfL Wolfsburg,a zehnter,Aaron Zehnter,2,2025-11-30 16:30:00+00:00,0.017579992,2026-09-12 11:30:00+00:00
-VfL Wolfsburg,j mhle,J. Mæhle,1,2026-04-04 13:30:00+00:00,0.016686908,2026-09-12 11:30:00+00:00
-VfL Wolfsburg,j wind,J. Wind,1,2026-04-04 13:30:00+00:00,0.016686908,2026-09-12 11:30:00+00:00
-VfL Wolfsburg,eriksen,Eriksen,1,2026-03-07 14:30:00+00:00,0.014983686,2026-09-12 11:30:00+00:00
-VfL Wolfsburg,k shiogai,K. Shiogai,1,2026-02-21 14:30:00+00:00,0.014197282,2026-09-12 11:30:00+00:00
-VfL Wolfsburg,y gerhardt,Y. Gerhardt,1,2026-02-21 14:30:00+00:00,0.014197282,2026-09-12 11:30:00+00:00
-VfL Wolfsburg,d vavro,D. Vavro,1,2025-11-22 14:30:00+00:00,0.010000411,2026-09-12 11:30:00+00:00
-VfL Wolfsburg,m jenz,M. Jenz,1,2025-08-16 13:30:00+00:00,0.0068557352,2026-09-12 11:30:00+00:00
-VfL Wolfsburg,v cerny,V. Cerný,1,2025-08-16 13:30:00+00:00,0.0068557352,2026-09-12 11:30:00+00:00
-Viking,z tripic,Z. Tripic,1,2026-09-09 16:45:00+00:00,0.9,2026-09-12 11:30:00+00:00
-Viktoria Köln,m sponsel,Meiko Sponsel,1,2026-08-22 13:30:00+00:00,0.80615289,2026-09-12 11:30:00+00:00
-Viktoria Köln,d otto,D. Otto,1,2025-08-17 11:00:00+00:00,0.19384711,2026-09-12 11:30:00+00:00
-Villarreal,s mourino,S. Mouriño,1,2026-09-08 19:00:00+00:00,0.27409734,2026-09-12 11:30:00+00:00
-Villarreal,t oluwaseyi,Tani Oluwaseyi,2,2026-01-20 20:00:00+00:00,0.20877491,2026-09-12 11:30:00+00:00
-Villarreal,s comesana,Santiago Comesana,1,2025-12-10 17:45:00+00:00,0.096145276,2026-09-12 11:30:00+00:00
-Villarreal,g mikautadze,Georges Mikautadze,1,2025-10-01 19:00:00+00:00,0.073442564,2026-09-12 11:30:00+00:00
-Villarreal,veiga,Veiga,1,2025-10-01 19:00:00+00:00,0.073442564,2026-09-12 11:30:00+00:00
-Würzburger Kickers,d abrangao,D. Abrangao,1,2026-08-24 16:00:00+00:00,0.9,2026-09-12 11:30:00+00:00
+1. FC Heidenheim 1846,b zivzivadze,B. Zivzivadze,8,2026-09-06 11:30:00+00:00,0.156294,2026-09-19 14:30:00+00:00
+1. FC Heidenheim 1846,j schoppner,J. Schöppner,6,2026-08-29 11:00:00+00:00,0.1325839,2026-09-19 14:30:00+00:00
+1. FC Heidenheim 1846,m pieringer,M. Pieringer,5,2026-08-08 11:00:00+00:00,0.081427819,2026-09-19 14:30:00+00:00
+1. FC Heidenheim 1846,j niehues,J. Niehues,4,2026-08-29 11:00:00+00:00,0.067575179,2026-09-19 14:30:00+00:00
+1. FC Heidenheim 1846,s schimmer,S. Schimmer,5,2026-01-13 19:30:00+00:00,0.050635535,2026-09-19 14:30:00+00:00
+1. FC Heidenheim 1846,m kaufmann,M. Kaufmann,3,2026-08-23 11:00:00+00:00,0.043507699,2026-09-19 14:30:00+00:00
+1. FC Heidenheim 1846,m honsak,Mathias Honsak,3,2026-04-11 13:30:00+00:00,0.041032332,2026-09-19 14:30:00+00:00
+1. FC Heidenheim 1846,j fohrenbach,J. Föhrenbach,2,2026-09-13 11:30:00+00:00,0.03976124,2026-09-19 14:30:00+00:00
+1. FC Heidenheim 1846,l kerber,Luca Kerber,2,2026-03-07 14:30:00+00:00,0.029887926,2026-09-19 14:30:00+00:00
+1. FC Heidenheim 1846,f muller,Friedrich Müller,1,2026-08-29 11:00:00+00:00,0.029301506,2026-09-19 14:30:00+00:00
+1. FC Heidenheim 1846,m breunig,M. Breunig,1,2026-08-29 11:00:00+00:00,0.029301506,2026-09-19 14:30:00+00:00
+1. FC Heidenheim 1846,o mhamdi,O. Mhamdi,1,2026-08-29 11:00:00+00:00,0.029301506,2026-09-19 14:30:00+00:00
+1. FC Heidenheim 1846,s conteh,S. Conteh,3,2026-02-22 18:30:00+00:00,0.029098841,2026-09-19 14:30:00+00:00
+1. FC Heidenheim 1846,wagner,Wagner,1,2026-08-23 11:00:00+00:00,0.028632259,2026-09-19 14:30:00+00:00
+1. FC Heidenheim 1846,p mainka,P. Mainka,2,2026-04-04 13:30:00+00:00,0.027169034,2026-09-19 14:30:00+00:00
+1. FC Heidenheim 1846,m costly,M. Costly,1,2026-08-08 11:00:00+00:00,0.027025254,2026-09-19 14:30:00+00:00
+1. FC Heidenheim 1846,l scienza,Léo Scienza,3,2025-08-23 13:30:00+00:00,0.020699498,2026-09-19 14:30:00+00:00
+1. FC Heidenheim 1846,m busch,M. Busch,1,2026-04-04 13:30:00+00:00,0.016642669,2026-09-19 14:30:00+00:00
+1. FC Heidenheim 1846,behrens,Behrens,1,2026-03-21 14:30:00+00:00,0.015771726,2026-09-19 14:30:00+00:00
+1. FC Heidenheim 1846,ibrahimovic,Ibrahimovic,1,2026-02-22 18:30:00+00:00,0.014223401,2026-09-19 14:30:00+00:00
+1. FC Heidenheim 1846,a beck,Adrian Beck,1,2026-01-17 14:30:00+00:00,0.012374246,2026-09-19 14:30:00+00:00
+1. FC Heidenheim 1846,a kolle,Adam Kölle,1,2025-09-20 13:30:00+00:00,0.0078241068,2026-09-19 14:30:00+00:00
+1. FC Kaiserslautern,m ritter,M. Ritter,7,2026-05-17 13:30:00+00:00,0.09442958,2026-09-19 14:30:00+00:00
+1. FC Kaiserslautern,n skytta,Naatan Skyttä,9,2025-12-06 12:00:00+00:00,0.093134284,2026-09-19 14:30:00+00:00
+1. FC Kaiserslautern,i prtajin,Ivan Prtajin,8,2025-10-18 11:00:00+00:00,0.073434602,2026-09-19 14:30:00+00:00
+1. FC Kaiserslautern,e yardimci,Erencan Yardimci,2,2026-09-19 11:00:00+00:00,0.07031718,2026-09-19 14:30:00+00:00
+1. FC Kaiserslautern,t tazemeta,Thierry Tazemeta,2,2026-09-05 11:00:00+00:00,0.068400968,2026-09-19 14:30:00+00:00
+1. FC Kaiserslautern,m berisha,M. Berisha,2,2026-09-05 11:00:00+00:00,0.052299853,2026-09-19 14:30:00+00:00
+1. FC Kaiserslautern,sahin,Sahin,2,2026-04-04 11:00:00+00:00,0.036824225,2026-09-19 14:30:00+00:00
+1. FC Kaiserslautern,m sauer,Mário Sauer,1,2026-09-05 11:00:00+00:00,0.034594194,2026-09-19 14:30:00+00:00
+1. FC Kaiserslautern,i kanate,Ibrahim Kanaté,1,2026-08-21 16:00:00+00:00,0.032678778,2026-09-19 14:30:00+00:00
+1. FC Kaiserslautern,d hanslik,D. Hanslik,3,2025-12-20 12:00:00+00:00,0.030977482,2026-09-19 14:30:00+00:00
+1. FC Kaiserslautern,m emreli,M. Emreli,2,2026-03-15 12:30:00+00:00,0.025593898,2026-09-19 14:30:00+00:00
+1. FC Kaiserslautern,m haas,M. Haas,2,2025-12-06 12:00:00+00:00,0.023595176,2026-09-19 14:30:00+00:00
+1. FC Kaiserslautern,berisha,Berisha,1,2026-04-11 11:00:00+00:00,0.01964093,2026-09-19 14:30:00+00:00
+1. FC Kaiserslautern,hanslik,Hanslik,1,2026-04-04 11:00:00+00:00,0.019118567,2026-09-19 14:30:00+00:00
+1. FC Kaiserslautern,rasmussen,Rasmussen,1,2026-04-04 11:00:00+00:00,0.019118567,2026-09-19 14:30:00+00:00
+1. FC Kaiserslautern,n bassett,Norman Bassett,1,2026-03-07 19:30:00+00:00,0.017187818,2026-09-19 14:30:00+00:00
+1. FC Kaiserslautern,k redondo,K. Prince Redondo,1,2026-02-28 12:00:00+00:00,0.016710576,2026-09-19 14:30:00+00:00
+1. FC Kaiserslautern,t raschl,T. Raschl,2,2025-08-31 11:30:00+00:00,0.016210747,2026-09-19 14:30:00+00:00
+1. FC Kaiserslautern,l sirch,Luca Sirch,1,2025-11-02 12:30:00+00:00,0.010609242,2026-09-19 14:30:00+00:00
+1. FC Kaiserslautern,p joly,Paul Joly,1,2025-10-04 11:00:00+00:00,0.0094859441,2026-09-19 14:30:00+00:00
+1. FC Kaiserslautern,f kunze,F. Kunze,1,2025-08-17 13:30:00+00:00,0.0078882398,2026-09-19 14:30:00+00:00
+1. FC Kaiserslautern,j kim,J. Kim,1,2025-08-17 13:30:00+00:00,0.0078882398,2026-09-19 14:30:00+00:00
+1. FC Köln,s mala,S. El Mala,14,2026-08-29 13:30:00+00:00,0.23503489,2026-09-19 14:30:00+00:00
+1. FC Köln,r ache,R. Ache,8,2026-04-12 13:30:00+00:00,0.12459978,2026-09-19 14:30:00+00:00
+1. FC Köln,j kaminski,Jakub Kaminski,7,2026-04-05 15:30:00+00:00,0.088460193,2026-09-19 14:30:00+00:00
+1. FC Köln,i johannesson,Í. Jóhannesson,4,2026-08-24 16:00:00+00:00,0.086301303,2026-09-19 14:30:00+00:00
+1. FC Köln,l waldschmidt,L. Waldschmidt,5,2026-04-25 13:30:00+00:00,0.075028367,2026-09-19 14:30:00+00:00
+1. FC Köln,m bulter,M. Bülter,5,2026-05-10 15:30:00+00:00,0.074231134,2026-09-19 14:30:00+00:00
+1. FC Köln,t dallinga,Thijs Dallinga,2,2026-08-29 13:30:00+00:00,0.070260188,2026-09-19 14:30:00+00:00
+1. FC Köln,l maina,L. Maina,3,2026-09-12 16:30:00+00:00,0.067368572,2026-09-19 14:30:00+00:00
+1. FC Köln,j thielmann,J. Thielmann,3,2026-02-08 14:30:00+00:00,0.034209286,2026-09-19 14:30:00+00:00
+1. FC Köln,e martel,E. Martel,2,2026-01-10 14:30:00+00:00,0.022661345,2026-09-19 14:30:00+00:00
+1. FC Köln,a montes,A. Castro-Montes,1,2026-04-05 15:30:00+00:00,0.020028568,2026-09-19 14:30:00+00:00
+1. FC Köln,f kainz,F. Kainz,1,2025-11-02 14:30:00+00:00,0.011067062,2026-09-19 14:30:00+00:00
+1. FC Magdeburg,m zukowski,M. Zukowski,14,2026-08-30 11:30:00+00:00,0.21284654,2026-09-19 14:30:00+00:00
+1. FC Magdeburg,e iyoha,E. Iyoha,4,2026-09-18 16:30:00+00:00,0.1048842,2026-09-19 14:30:00+00:00
+1. FC Magdeburg,f michel,F. Michel,3,2026-09-06 11:30:00+00:00,0.075672924,2026-09-19 14:30:00+00:00
+1. FC Magdeburg,b atik,Baris Atik,5,2026-04-04 11:00:00+00:00,0.055256812,2026-09-19 14:30:00+00:00
+1. FC Magdeburg,a nollenberg,A. Nollenberg,2,2026-08-15 11:00:00+00:00,0.048017386,2026-09-19 14:30:00+00:00
+1. FC Magdeburg,a nollenberger,Alexander Nollenberger,3,2026-09-12 11:00:00+00:00,0.045480046,2026-09-19 14:30:00+00:00
+1. FC Magdeburg,musonda,Musonda,2,2026-04-12 11:30:00+00:00,0.02922332,2026-09-19 14:30:00+00:00
+1. FC Magdeburg,r ghrieb,R. Ghrieb,4,2025-12-07 12:30:00+00:00,0.027182151,2026-09-19 14:30:00+00:00
+1. FC Magdeburg,l hyrylainen,Luka Hyryläinen,1,2026-08-30 11:30:00+00:00,0.025438365,2026-09-19 14:30:00+00:00
+1. FC Magdeburg,n pesch,Noah Pesch,3,2025-12-13 12:00:00+00:00,0.023476766,2026-09-19 14:30:00+00:00
+1. FC Magdeburg,bilbija,Bilbija,1,2026-04-12 11:30:00+00:00,0.014837296,2026-09-19 14:30:00+00:00
+1. FC Magdeburg,l ulrich,Laurentius Ulrich,1,2026-04-12 11:30:00+00:00,0.014837296,2026-09-19 14:30:00+00:00
+1. FC Magdeburg,r tachie,R. Tachie,1,2026-03-22 12:30:00+00:00,0.013686874,2026-09-19 14:30:00+00:00
+1. FC Magdeburg,a holmstrom,Alexander Ahl-Holmström,2,2025-08-31 11:30:00+00:00,0.012524767,2026-09-19 14:30:00+00:00
+1. FC Magdeburg,s gnaka,S. Gnaka,1,2025-12-02 20:00:00+00:00,0.0089714804,2026-09-19 14:30:00+00:00
+1. FC Magdeburg,c lenz,C. Lenz,1,2025-11-22 12:00:00+00:00,0.0086214986,2026-09-19 14:30:00+00:00
+1. FC Magdeburg,r knoche,R. Knoche,1,2025-10-26 12:30:00+00:00,0.007770753,2026-09-19 14:30:00+00:00
+1. FC Nürnberg,m zoma,Mohamed Alì Zoma,13,2026-09-19 11:00:00+00:00,0.23535119,2026-09-19 14:30:00+00:00
+1. FC Nürnberg,p scobel,P. Scobel,4,2026-09-05 11:00:00+00:00,0.1012821,2026-09-19 14:30:00+00:00
+1. FC Nürnberg,j justvan,J. Justvan,5,2026-09-11 16:30:00+00:00,0.090864273,2026-09-19 14:30:00+00:00
+1. FC Nürnberg,a markhiyev,Adam Markhiyev,3,2026-09-05 11:00:00+00:00,0.078759167,2026-09-19 14:30:00+00:00
+1. FC Nürnberg,r lubach,Rafael Lubach,6,2026-04-26 11:30:00+00:00,0.056703714,2026-09-19 14:30:00+00:00
+1. FC Nürnberg,l lochoshvili,L. Lochoshvili,3,2026-05-17 13:30:00+00:00,0.045397002,2026-09-19 14:30:00+00:00
+1. FC Nürnberg,t janisch,Tim Janisch,2,2026-08-29 18:30:00+00:00,0.034382678,2026-09-19 14:30:00+00:00
+1. FC Nürnberg,f becker,Finn Becker,3,2025-11-23 12:30:00+00:00,0.024338891,2026-09-19 14:30:00+00:00
+1. FC Nürnberg,r nzingoula,R. Nzingoula,1,2026-04-05 11:30:00+00:00,0.014817099,2026-09-19 14:30:00+00:00
+1. FC Nürnberg,a markhiev,A. Markhiev,1,2026-03-21 12:00:00+00:00,0.013986601,2026-09-19 14:30:00+00:00
+1. FC Nürnberg,j lochoshvili,J. Lochoshvili,1,2025-12-07 12:30:00+00:00,0.0093717045,2026-09-19 14:30:00+00:00
+1. FC Nürnberg,d knoche,Dion Knoche,1,2025-10-26 12:30:00+00:00,0.0079722013,2026-09-19 14:30:00+00:00
+1. FC Nürnberg,a grimaldi,Adriano Grimaldi,1,2025-09-20 18:30:00+00:00,0.0069468889,2026-09-19 14:30:00+00:00
+1. FC Nürnberg,a stepanov,A. Stepanov,1,2025-08-16 13:30:00+00:00,0.0060660827,2026-09-19 14:30:00+00:00
+1. FC Phönix Lübeck,m kretzer,Moritz Kretzer,1,2026-08-23 16:00:00+00:00,0.5,2026-09-19 14:30:00+00:00
+1. FC Saarbrücken,p fahrner,Philip Fahrner,1,2026-08-22 13:30:00+00:00,0.80722878,2026-09-19 14:30:00+00:00
+1. FC Saarbrücken,t civeja,T. Civeja,1,2025-08-15 16:00:00+00:00,0.19277122,2026-09-19 14:30:00+00:00
+1. FC Schweinfurt 05,e shuranov,E. Shuranov,1,2025-08-18 16:00:00+00:00,0.5,2026-09-19 14:30:00+00:00
+1. FC Schweinfurt 05,m wintzheimer,M. Wintzheimer,1,2025-08-18 16:00:00+00:00,0.5,2026-09-19 14:30:00+00:00
+1. FC Union Berlin,l querfeld,Leopold Querfeld,8,2026-08-29 13:30:00+00:00,0.12595275,2026-09-19 14:30:00+00:00
+1. FC Union Berlin,a ilic,Andrej Ilic,6,2026-05-16 13:30:00+00:00,0.10911066,2026-09-19 14:30:00+00:00
+1. FC Union Berlin,d doekhi,D. Doekhi,8,2026-04-24 18:30:00+00:00,0.093885267,2026-09-19 14:30:00+00:00
+1. FC Union Berlin,o burke,Oliver Burke,6,2026-05-10 17:30:00+00:00,0.081109715,2026-09-19 14:30:00+00:00
+1. FC Union Berlin,t skarke,T. Skarke,3,2026-09-11 18:30:00+00:00,0.080994351,2026-09-19 14:30:00+00:00
+1. FC Union Berlin,m ljubicic,Marin Ljubicic,3,2026-08-23 13:30:00+00:00,0.079441026,2026-09-19 14:30:00+00:00
+1. FC Union Berlin,w jeong,W. Jeong,5,2026-05-16 13:30:00+00:00,0.075656252,2026-09-19 14:30:00+00:00
+1. FC Union Berlin,r khedira,R. Khedira,5,2026-02-21 14:30:00+00:00,0.064133241,2026-09-19 14:30:00+00:00
+1. FC Union Berlin,t rothe,Tom Rothe,3,2026-08-23 13:30:00+00:00,0.062566195,2026-09-19 14:30:00+00:00
+1. FC Union Berlin,i ansah,I. Ansah,5,2025-12-12 19:30:00+00:00,0.046013752,2026-09-19 14:30:00+00:00
+1. FC Union Berlin,a schafer,A. Schäfer,2,2026-05-16 13:30:00+00:00,0.03502251,2026-09-19 14:30:00+00:00
+1. FC Union Berlin,e lath,Emmanuel Latte Lath,1,2026-08-29 13:30:00+00:00,0.033469208,2026-09-19 14:30:00+00:00
+1. FC Union Berlin,z bosch,Zeno van den Bosch,1,2026-08-23 13:30:00+00:00,0.03270477,2026-09-19 14:30:00+00:00
+1. FC Union Berlin,j juranovic,J.Juranovic,1,2026-05-10 17:30:00+00:00,0.021841829,2026-09-19 14:30:00+00:00
+1. FC Union Berlin,l burcu,Livan Burcu,1,2026-05-02 13:30:00+00:00,0.021165628,2026-09-19 14:30:00+00:00
+1. FC Union Berlin,d kohn,D. Köhn,1,2026-03-08 16:30:00+00:00,0.017134002,2026-09-19 14:30:00+00:00
+1. FC Union Berlin,s nsoki,S. Nsoki,1,2025-12-06 14:30:00+00:00,0.012018761,2026-09-19 14:30:00+00:00
+1. FC Union Berlin,r skov,R. Skov,1,2025-08-15 16:00:00+00:00,0.0077800836,2026-09-19 14:30:00+00:00
+1. FSV Mainz 05,p tietz,P. Tietz,12,2026-09-12 13:30:00+00:00,0.28037667,2026-09-19 14:30:00+00:00
+1. FSV Mainz 05,n amiri,Nadiem Amiri,15,2026-08-23 13:30:00+00:00,0.20998616,2026-09-19 14:30:00+00:00
+1. FSV Mainz 05,s becker,S. Becker,5,2026-09-06 13:30:00+00:00,0.10687187,2026-09-19 14:30:00+00:00
+1. FSV Mainz 05,p nebel,P. Nebel,5,2026-04-25 13:30:00+00:00,0.070489692,2026-09-19 14:30:00+00:00
+1. FSV Mainz 05,r konigsdorffer,Ransford-Yeboah Königsdörffer,2,2026-09-06 13:30:00+00:00,0.056892269,2026-09-19 14:30:00+00:00
+1. FSV Mainz 05,l sung,Lee Jae-sung,4,2026-03-15 14:30:00+00:00,0.048248784,2026-09-19 14:30:00+00:00
+1. FSV Mainz 05,p mwene,P. Mwene,2,2026-09-06 13:30:00+00:00,0.047195282,2026-09-19 14:30:00+00:00
+1. FSV Mainz 05,w bving,William Bøving,1,2026-08-23 13:30:00+00:00,0.027679534,2026-09-19 14:30:00+00:00
+1. FSV Mainz 05,d kohr,D. Kohr,2,2026-04-25 13:30:00+00:00,0.024997744,2026-09-19 14:30:00+00:00
+1. FSV Mainz 05,d costa,Danny da Costa,2,2026-03-07 14:30:00+00:00,0.024049733,2026-09-19 14:30:00+00:00
+1. FSV Mainz 05,s widmer,S. Widmer,2,2026-01-13 19:30:00+00:00,0.020673801,2026-09-19 14:30:00+00:00
+1. FSV Mainz 05,a sieb,A. Sieb,2,2025-10-18 13:30:00+00:00,0.015982252,2026-09-19 14:30:00+00:00
+1. FSV Mainz 05,s mvumpa,S. Katompa Mvumpa,1,2026-01-31 14:30:00+00:00,0.012620051,2026-09-19 14:30:00+00:00
+1. FSV Mainz 05,bell,Bell,1,2026-01-24 14:30:00+00:00,0.012284413,2026-09-19 14:30:00+00:00
+1. FSV Mainz 05,s bell,Stefan Bell,1,2026-01-17 14:30:00+00:00,0.011957701,2026-09-19 14:30:00+00:00
+1. FSV Mainz 05,b hollerbach,Benedict Hollerbach,1,2026-01-10 14:30:00+00:00,0.011639678,2026-09-19 14:30:00+00:00
+1. FSV Mainz 05,k potulski,K. Potulski,1,2025-12-14 16:30:00+00:00,0.010493632,2026-09-19 14:30:00+00:00
+1. FSV Mainz 05,k sano,Kaishu Sano,1,2025-09-20 13:30:00+00:00,0.0075607299,2026-09-19 14:30:00+00:00
+AEK Athens,r marin,Razvan Marin,1,2026-09-08 16:45:00+00:00,0.9,2026-09-19 14:30:00+00:00
+AS Monaco,f balogun,Folarin Balogun,5,2026-02-17 20:00:00+00:00,0.39210257,2026-09-19 14:30:00+00:00
+AS Monaco,j teze,J. Teze,3,2026-02-25 20:00:00+00:00,0.23715848,2026-09-19 14:30:00+00:00
+AS Monaco,m akliouche,M. Akliouche,1,2026-02-25 20:00:00+00:00,0.097267386,2026-09-19 14:30:00+00:00
+AS Monaco,t minamino,Takumi Minamino,1,2025-11-26 17:45:00+00:00,0.068489354,2026-09-19 14:30:00+00:00
+AS Monaco,e dier,Eric Dier,1,2025-10-01 19:00:00+00:00,0.055214914,2026-09-19 14:30:00+00:00
+AS Monaco,a fati,Ansu Fati,1,2025-09-18 16:45:00+00:00,0.05249991,2026-09-19 14:30:00+00:00
+AS Roma,b cristante,B. Cristante,1,2026-09-10 16:45:00+00:00,0.9,2026-09-19 14:30:00+00:00
+Ajax,guruzeta,Guruzeta,5,2026-01-28 20:00:00+00:00,0.27339266,2026-09-19 14:30:00+00:00
+Ajax,o gloukh,Oscar Gloukh,3,2026-01-20 20:00:00+00:00,0.18049418,2026-09-19 14:30:00+00:00
+Ajax,k dolberg,K. Dolberg,2,2026-01-28 20:00:00+00:00,0.12566787,2026-09-19 14:30:00+00:00
+Ajax,r navarro,Roberto Navarro,2,2026-01-21 20:00:00+00:00,0.11404526,2026-09-19 14:30:00+00:00
+Ajax,o sancet,O. Sancet,1,2026-01-28 20:00:00+00:00,0.068755718,2026-09-19 14:30:00+00:00
+Ajax,n serrano,Nico Serrano,1,2026-01-21 20:00:00+00:00,0.066927114,2026-09-19 14:30:00+00:00
+Ajax,o edvardsen,Oliver Edvardsen,1,2026-01-20 20:00:00+00:00,0.066669885,2026-09-19 14:30:00+00:00
+Ajax,a gaaei,Anton Gaaei,1,2025-12-10 17:45:00+00:00,0.056912148,2026-09-19 14:30:00+00:00
+Ajax,w weghorst,Wout Weghorst,1,2025-10-22 19:00:00+00:00,0.047135164,2026-09-19 14:30:00+00:00
+Arsenal,k havertz,Kai Havertz,4,2026-05-30 16:00:00+00:00,0.17026858,2026-09-19 14:30:00+00:00
+Arsenal,v gyokeres,Viktor Gyökeres,5,2026-04-29 19:00:00+00:00,0.15943842,2026-09-19 14:30:00+00:00
+Arsenal,g martinelli,G. Martinelli,6,2026-01-28 20:00:00+00:00,0.15170906,2026-09-19 14:30:00+00:00
+Arsenal,b saka,B. Saka,3,2026-05-05 19:00:00+00:00,0.094071899,2026-09-19 14:30:00+00:00
+Arsenal,n madueke,Noni Madueke,3,2025-12-10 20:00:00+00:00,0.081838623,2026-09-19 14:30:00+00:00
+Arsenal,m degaard,M. Ødegaard,1,2026-09-09 19:00:00+00:00,0.079431839,2026-09-19 14:30:00+00:00
+Arsenal,m merino,Mikel Merino,2,2025-11-04 17:45:00+00:00,0.04832472,2026-09-19 14:30:00+00:00
+Arsenal,d rice,D. Rice,1,2026-03-17 20:00:00+00:00,0.040338882,2026-09-19 14:30:00+00:00
+Arsenal,e eze,Eberechi Eze,1,2026-03-17 20:00:00+00:00,0.040338882,2026-09-19 14:30:00+00:00
+Arsenal,j timber,J. Timber,1,2025-11-26 20:00:00+00:00,0.026308052,2026-09-19 14:30:00+00:00
+Arsenal,gabriel,Gabriel,1,2025-10-21 19:00:00+00:00,0.022898815,2026-09-19 14:30:00+00:00
+Arsenal,t l,Trossard L.,1,2025-09-16 16:45:00+00:00,0.020004266,2026-09-19 14:30:00+00:00
+Aston Villa,e buendia,Emiliano Buendía,1,2026-09-08 16:45:00+00:00,0.33333333,2026-09-19 14:30:00+00:00
+Aston Villa,j mcginn,John McGinn,1,2026-09-08 16:45:00+00:00,0.33333333,2026-09-19 14:30:00+00:00
+Aston Villa,n jackson,Nicolas Jackson,1,2026-09-08 16:45:00+00:00,0.33333333,2026-09-19 14:30:00+00:00
+Atalanta,l samardzic,Lazar Samardžic,4,2026-03-18 20:00:00+00:00,0.24884624,2026-09-19 14:30:00+00:00
+Atalanta,m pasalic,M. Pasalic,3,2026-03-10 20:00:00+00:00,0.19735712,2026-09-19 14:30:00+00:00
+Atalanta,g scamacca,Gianluca Scamacca,3,2026-02-25 17:45:00+00:00,0.19719479,2026-09-19 14:30:00+00:00
+Atalanta,c ketelaere,Charles De Ketelaere,2,2025-12-09 20:00:00+00:00,0.10899909,2026-09-19 14:30:00+00:00
+Atalanta,d zappacosta,D. Zappacosta,1,2026-02-25 17:45:00+00:00,0.075407912,2026-09-19 14:30:00+00:00
+Atalanta,n krstovic,Nikola Krstovic,1,2026-01-21 20:00:00+00:00,0.065923475,2026-09-19 14:30:00+00:00
+Atalanta,ederson,Ederson,1,2025-11-26 20:00:00+00:00,0.053135689,2026-09-19 14:30:00+00:00
+Atlas Delmenhorst,l urban,L. Urban,1,2025-08-17 13:30:00+00:00,0.5,2026-09-19 14:30:00+00:00
+Atlas Delmenhorst,s rohwedder,S. Rohwedder,1,2025-08-17 13:30:00+00:00,0.5,2026-09-19 14:30:00+00:00
+Atlético Madrid,j alvarez,J. Alvarez,10,2026-04-29 19:00:00+00:00,0.28489718,2026-09-19 14:30:00+00:00
+Atlético Madrid,a sorloth,A. Sorloth,5,2026-04-08 19:00:00+00:00,0.15073322,2026-09-19 14:30:00+00:00
+Atlético Madrid,m llorente,M. Llorente,4,2026-09-09 19:00:00+00:00,0.13412795,2026-09-19 14:30:00+00:00
+Atlético Madrid,a lookman,Ademola Lookman,2,2026-04-14 19:00:00+00:00,0.066900083,2026-09-19 14:30:00+00:00
+Atlético Madrid,d hancko,D. Hancko,2,2026-03-18 20:00:00+00:00,0.056095764,2026-09-19 14:30:00+00:00
+Atlético Madrid,a griezmann,A. Griezmann,2,2026-03-10 20:00:00+00:00,0.049702783,2026-09-19 14:30:00+00:00
+Atlético Madrid,r normand,R. Le Normand,2,2026-03-10 20:00:00+00:00,0.049702783,2026-09-19 14:30:00+00:00
+Atlético Madrid,g simeone,G. Simeone,2,2026-01-21 17:45:00+00:00,0.044238817,2026-09-19 14:30:00+00:00
+Atlético Madrid,j cardoso,Johnny Cardoso,1,2026-02-24 17:45:00+00:00,0.03061198,2026-09-19 14:30:00+00:00
+Atlético Madrid,srloth,Sørloth,1,2026-01-28 20:00:00+00:00,0.027599023,2026-09-19 14:30:00+00:00
+Atlético Madrid,j gimenez,José María Giménez,1,2025-11-26 20:00:00+00:00,0.021653754,2026-09-19 14:30:00+00:00
+Atlético Madrid,c gallagher,Conor Gallagher,1,2025-11-04 20:00:00+00:00,0.019894849,2026-09-19 14:30:00+00:00
+Atlético Madrid,g raspadori,G. Raspadori,1,2025-09-30 19:00:00+00:00,0.017383505,2026-09-19 14:30:00+00:00
+Atlético Madrid,c lenglet,C. Lenglet,1,2025-09-17 19:00:00+00:00,0.016534699,2026-09-19 14:30:00+00:00
+BFC Dynamo,j shcherbakovski,J. Shcherbakovski,1,2025-08-16 11:00:00+00:00,0.9,2026-09-19 14:30:00+00:00
+Bayer 04 Leverkusen,p schick,P. Schick,26,2026-09-12 13:30:00+00:00,0.27792274,2026-09-19 14:30:00+00:00
+Bayer 04 Leverkusen,a grimaldo,A. Grimaldo,15,2026-04-04 13:30:00+00:00,0.11209198,2026-09-19 14:30:00+00:00
+Bayer 04 Leverkusen,c kofane,C. Kofane,10,2026-09-12 13:30:00+00:00,0.10901919,2026-09-19 14:30:00+00:00
+Bayer 04 Leverkusen,m tillman,M. Tillman,8,2026-04-04 13:30:00+00:00,0.065369668,2026-09-19 14:30:00+00:00
+Bayer 04 Leverkusen,i maza,Ibrahim Maza,5,2026-09-05 13:30:00+00:00,0.051577851,2026-09-19 14:30:00+00:00
+Bayer 04 Leverkusen,a garcia,Aleix García,5,2026-05-09 13:30:00+00:00,0.044164254,2026-09-19 14:30:00+00:00
+Bayer 04 Leverkusen,e poku,E. Poku,5,2026-02-14 14:30:00+00:00,0.032912927,2026-09-19 14:30:00+00:00
+Bayer 04 Leverkusen,n tella,Nathan Tella,2,2026-08-22 11:00:00+00:00,0.031929798,2026-09-19 14:30:00+00:00
+Bayer 04 Leverkusen,m terrier,M. Terrier,4,2026-02-03 19:45:00+00:00,0.029760925,2026-09-19 14:30:00+00:00
+Bayer 04 Leverkusen,e tapsoba,E. Tapsoba,4,2026-04-04 13:30:00+00:00,0.029606284,2026-09-19 14:30:00+00:00
+Bayer 04 Leverkusen,l vazquez,Lucas Vázquez,2,2026-08-22 11:00:00+00:00,0.02797218,2026-09-19 14:30:00+00:00
+Bayer 04 Leverkusen,r andrich,Robert Andrich,3,2026-03-11 17:45:00+00:00,0.024897593,2026-09-19 14:30:00+00:00
+Bayer 04 Leverkusen,j hofmann,Jonas Hofmann,3,2026-02-03 19:45:00+00:00,0.02214658,2026-09-19 14:30:00+00:00
+Bayer 04 Leverkusen,j quansah,J. Quansah,3,2026-02-28 14:30:00+00:00,0.020804156,2026-09-19 14:30:00+00:00
+Bayer 04 Leverkusen,e fernandez,E. Fernández,1,2026-09-05 13:30:00+00:00,0.020428473,2026-09-19 14:30:00+00:00
+Bayer 04 Leverkusen,f medina,Facundo Medina,1,2026-09-05 13:30:00+00:00,0.020428473,2026-09-19 14:30:00+00:00
+Bayer 04 Leverkusen,arthur,Arthur,2,2026-01-31 14:30:00+00:00,0.01348166,2026-09-19 14:30:00+00:00
+Bayer 04 Leverkusen,andrich,Andrich,1,2026-04-11 13:30:00+00:00,0.011598311,2026-09-19 14:30:00+00:00
+Bayer 04 Leverkusen,e tabsoba,E. Tabsoba,1,2026-02-14 14:30:00+00:00,0.0093499795,2026-09-19 14:30:00+00:00
+Bayer 04 Leverkusen,vasilj,Vasilj,1,2026-02-14 14:30:00+00:00,0.0093499795,2026-09-19 14:30:00+00:00
+Bayer 04 Leverkusen,m culbreath,Montrell Culbreath,1,2025-12-20 17:30:00+00:00,0.0075399059,2026-09-19 14:30:00+00:00
+Benfica,a schjelderup,A. Schjelderup,2,2026-01-28 20:00:00+00:00,0.20994921,2026-09-19 14:30:00+00:00
+Benfica,l barreiro,L. Barreiro,2,2025-12-10 20:00:00+00:00,0.16893874,2026-09-19 14:30:00+00:00
+Benfica,r silva,Rafa Silva,1,2026-02-25 20:00:00+00:00,0.11692601,2026-09-19 14:30:00+00:00
+Benfica,a trubin,Anatoliy Trubin,1,2026-01-28 20:00:00+00:00,0.1049746,2026-09-19 14:30:00+00:00
+Benfica,v pavlidis,Vangelis Pavlidis,1,2026-01-28 20:00:00+00:00,0.1049746,2026-09-19 14:30:00+00:00
+Benfica,r rios,R. Ríos,1,2025-12-10 20:00:00+00:00,0.086923498,2026-09-19 14:30:00+00:00
+Benfica,s dahl,Samuel Dahl,1,2025-11-25 17:45:00+00:00,0.082015243,2026-09-19 14:30:00+00:00
+Benfica,e barrenechea,E. Barrenechea,1,2025-09-16 19:00:00+00:00,0.062649045,2026-09-19 14:30:00+00:00
+Benfica,e pavlidis,E. Pavlidis,1,2025-09-16 19:00:00+00:00,0.062649045,2026-09-19 14:30:00+00:00
+Bodø/Glimt,k hgh,Kasper Høgh,5,2026-03-11 20:00:00+00:00,0.25647787,2026-09-19 14:30:00+00:00
+Bodø/Glimt,j hauge,Jens Petter Hauge,5,2026-02-24 20:00:00+00:00,0.22799074,2026-09-19 14:30:00+00:00
+Bodø/Glimt,s fet,S. Brunstad Fet,4,2026-03-11 20:00:00+00:00,0.17960116,2026-09-19 14:30:00+00:00
+Bodø/Glimt,o blomberg,O. Didrik Blomberg,1,2026-03-11 20:00:00+00:00,0.057998992,2026-09-19 14:30:00+00:00
+Bodø/Glimt,h evjen,H. Evjen,1,2026-02-24 20:00:00+00:00,0.054743759,2026-09-19 14:30:00+00:00
+Bodø/Glimt,f sjvold,Fredrik Sjøvold,1,2026-01-28 20:00:00+00:00,0.049337838,2026-09-19 14:30:00+00:00
+Bodø/Glimt,h aleesami,Haitam Aleesami,1,2025-12-10 20:00:00+00:00,0.040853857,2026-09-19 14:30:00+00:00
+Bodø/Glimt,a helmersen,Andreas Helmersen,1,2025-10-22 16:45:00+00:00,0.033811118,2026-09-19 14:30:00+00:00
+Bodø/Glimt,d bassi,D. Bassi,1,2025-09-17 16:45:00+00:00,0.029547853,2026-09-19 14:30:00+00:00
+Borussia Dortmund,s guirassy,S. Guirassy,25,2026-09-08 19:00:00+00:00,0.23604509,2026-09-19 14:30:00+00:00
+Borussia Dortmund,f silva,Fabio Silva,7,2026-09-12 13:30:00+00:00,0.092559607,2026-09-19 14:30:00+00:00
+Borussia Dortmund,m beier,M. Beier,10,2026-04-26 15:30:00+00:00,0.077196765,2026-09-19 14:30:00+00:00
+Borussia Dortmund,j brandt,Julian Brandt,11,2026-04-04 16:30:00+00:00,0.074279484,2026-09-19 14:30:00+00:00
+Borussia Dortmund,f nmecha,F. Nmecha,7,2026-09-12 13:30:00+00:00,0.066769547,2026-09-19 14:30:00+00:00
+Borussia Dortmund,s inacio,Samuele Inácio,3,2026-09-01 18:45:00+00:00,0.049122622,2026-09-19 14:30:00+00:00
+Borussia Dortmund,r bensebaini,R. Bensebaini,6,2026-04-26 15:30:00+00:00,0.048323659,2026-09-19 14:30:00+00:00
+Borussia Dortmund,d svensson,Daniel Svensson,5,2026-09-01 18:45:00+00:00,0.044228858,2026-09-19 14:30:00+00:00
+Borussia Dortmund,n schlotterbeck,N. Schlotterbeck,5,2026-05-08 18:30:00+00:00,0.043278546,2026-09-19 14:30:00+00:00
+Borussia Dortmund,y couto,Yan Couto,3,2026-05-16 13:30:00+00:00,0.022279747,2026-09-19 14:30:00+00:00
+Borussia Dortmund,e can,Emre Can,3,2026-01-24 17:30:00+00:00,0.02198727,2026-09-19 14:30:00+00:00
+Borussia Dortmund,c chukwuemeka,Carney Chukwuemeka,3,2026-01-09 19:30:00+00:00,0.018577665,2026-09-19 14:30:00+00:00
+Borussia Dortmund,w anton,W. Anton,3,2026-02-01 16:30:00+00:00,0.018492009,2026-09-19 14:30:00+00:00
+Borussia Dortmund,g konstantelias,Giannis Konstantelias,1,2026-08-29 16:30:00+00:00,0.018388691,2026-09-19 14:30:00+00:00
+Borussia Dortmund,h tabakovic,H. Tabakovic,1,2026-05-03 15:30:00+00:00,0.011671838,2026-09-19 14:30:00+00:00
+Borussia Dortmund,l reggiani,L. Reggiani,1,2026-03-14 14:30:00+00:00,0.0096260943,2026-09-19 14:30:00+00:00
+Borussia Dortmund,m sabitzer,Marcel Sabitzer,1,2026-01-13 19:30:00+00:00,0.0076463679,2026-09-19 14:30:00+00:00
+Borussia Dortmund,a anselmino,Aarón Anselmino,1,2025-11-29 17:30:00+00:00,0.0064277404,2026-09-19 14:30:00+00:00
+Borussia Mönchengladbach,h tabakovic,H. Tabakovic,15,2026-05-16 13:30:00+00:00,0.22009304,2026-09-19 14:30:00+00:00
+Borussia Mönchengladbach,h bolin,H. Bolin,5,2026-09-05 13:30:00+00:00,0.16469126,2026-09-19 14:30:00+00:00
+Borussia Mönchengladbach,j scally,J. Scally,4,2026-09-05 13:30:00+00:00,0.081343849,2026-09-19 14:30:00+00:00
+Borussia Mönchengladbach,w mohya,W. Mohya,3,2026-08-23 13:30:00+00:00,0.072307552,2026-09-19 14:30:00+00:00
+Borussia Mönchengladbach,k diks,K. Diks,4,2026-02-28 14:30:00+00:00,0.055346,2026-09-19 14:30:00+00:00
+Borussia Mönchengladbach,s machino,S. Machino,4,2026-01-14 19:30:00+00:00,0.048634869,2026-09-19 14:30:00+00:00
+Borussia Mönchengladbach,j castrop,J. Castrop,3,2026-03-21 14:30:00+00:00,0.047558598,2026-09-19 14:30:00+00:00
+Borussia Mönchengladbach,r hack,R. Hack,3,2026-05-16 13:30:00+00:00,0.039997962,2026-09-19 14:30:00+00:00
+Borussia Mönchengladbach,f honorat,F. Honorat,2,2026-04-04 13:30:00+00:00,0.03838333,2026-09-19 14:30:00+00:00
+Borussia Mönchengladbach,d hashioka,Daiki Hashioka,1,2026-08-23 13:30:00+00:00,0.034413275,2026-09-19 14:30:00+00:00
+Borussia Mönchengladbach,l ullrich,Lukas Ullrich,1,2026-08-23 13:30:00+00:00,0.034413275,2026-09-19 14:30:00+00:00
+Borussia Mönchengladbach,p sander,Philipp Sander,2,2026-03-21 14:30:00+00:00,0.03030796,2026-09-19 14:30:00+00:00
+Borussia Mönchengladbach,g reyna,G. Reyna,1,2026-05-09 13:30:00+00:00,0.022879829,2026-09-19 14:30:00+00:00
+Borussia Mönchengladbach,n elvedi,N. Elvedi,2,2025-10-28 19:45:00+00:00,0.019138742,2026-09-19 14:30:00+00:00
+Borussia Mönchengladbach,k stoger,K. Stöger,1,2026-03-13 19:30:00+00:00,0.018388433,2026-09-19 14:30:00+00:00
+Borussia Mönchengladbach,a olsen,A. Hanche-Olsen,1,2025-12-05 19:30:00+00:00,0.012608128,2026-09-19 14:30:00+00:00
+Borussia Mönchengladbach,o fraulo,Oscar Fraulo,1,2025-11-01 14:30:00+00:00,0.011052002,2026-09-19 14:30:00+00:00
+Borussia Mönchengladbach,g ranos,G. Ranos,1,2025-09-27 16:30:00+00:00,0.0096615482,2026-09-19 14:30:00+00:00
+Chelsea,j pedro,João Pedro,3,2026-01-28 20:00:00+00:00,0.19316475,2026-09-19 14:30:00+00:00
+Chelsea,estevao,Estêvão,3,2025-11-25 20:00:00+00:00,0.14978614,2026-09-19 14:30:00+00:00
+Chelsea,m gusto,M. Gusto,1,2026-03-11 20:00:00+00:00,0.080384291,2026-09-19 14:30:00+00:00
+Chelsea,l delap,L. Delap,1,2025-11-25 20:00:00+00:00,0.053443878,2026-09-19 14:30:00+00:00
+Chelsea,a garnacho,Alejandro Garnacho,1,2025-11-05 17:45:00+00:00,0.049464475,2026-09-19 14:30:00+00:00
+Chelsea,m caicedo,M. Caicedo,1,2025-10-22 19:00:00+00:00,0.046877783,2026-09-19 14:30:00+00:00
+Chelsea,m guiu,M. Guiu,1,2025-10-22 19:00:00+00:00,0.046877783,2026-09-19 14:30:00+00:00
+Chelsea,t george,T. George,1,2025-10-22 19:00:00+00:00,0.046877783,2026-09-19 14:30:00+00:00
+Chelsea,c palmer,C. Palmer,1,2025-09-17 19:00:00+00:00,0.040966933,2026-09-19 14:30:00+00:00
+Club Brugge,n tresoldi,N. Tresoldi,4,2026-09-08 16:45:00+00:00,0.27584506,2026-09-19 14:30:00+00:00
+Club Brugge,h vetlesen,Hugo Vetlesen,1,2026-09-08 16:45:00+00:00,0.13647261,2026-09-19 14:30:00+00:00
+Club Brugge,c tzolis,C. Tzolis,2,2026-02-18 20:00:00+00:00,0.099152653,2026-09-19 14:30:00+00:00
+Club Brugge,r onyedika,R. Onyedika,2,2026-02-18 20:00:00+00:00,0.097507695,2026-09-19 14:30:00+00:00
+Club Brugge,m diakhon,M. Diakhon,2,2026-01-28 20:00:00+00:00,0.09263488,2026-09-19 14:30:00+00:00
+Club Brugge,c forbs,Carlos Forbs,2,2025-11-05 20:00:00+00:00,0.083729517,2026-09-19 14:30:00+00:00
+Club Brugge,j ordonez,Joel Ordoñez,1,2026-02-24 17:45:00+00:00,0.06416925,2026-09-19 14:30:00+00:00
+Club Brugge,a stankovic,Aleksandar Stankovic,1,2026-01-28 20:00:00+00:00,0.057853449,2026-09-19 14:30:00+00:00
+Club Brugge,r vermant,Romeo Vermant,1,2026-01-28 20:00:00+00:00,0.057853449,2026-09-19 14:30:00+00:00
+Club Brugge,h vanaken,H. Vanaken,1,2025-09-18 16:45:00+00:00,0.034781432,2026-09-19 14:30:00+00:00
+Como,a diao,Assane Diao,1,2026-09-10 19:00:00+00:00,0.25,2026-09-19 14:30:00+00:00
+Como,a douvikas,A. Douvikas,1,2026-09-10 19:00:00+00:00,0.25,2026-09-19 14:30:00+00:00
+Como,m baturina,M. Baturina,1,2026-09-10 19:00:00+00:00,0.25,2026-09-19 14:30:00+00:00
+Como,m perrone,M. Perrone,1,2026-09-10 19:00:00+00:00,0.25,2026-09-19 14:30:00+00:00
+DSC Arminia Bielefeld,j grodowski,Joel Grodowski,12,2026-09-04 16:30:00+00:00,0.24976069,2026-09-19 14:30:00+00:00
+DSC Arminia Bielefeld,m momuluh,Monju Momuluh,6,2026-05-17 13:30:00+00:00,0.082240908,2026-09-19 14:30:00+00:00
+DSC Arminia Bielefeld,m worl,M. Wörl,3,2026-09-11 16:30:00+00:00,0.075147945,2026-09-19 14:30:00+00:00
+DSC Arminia Bielefeld,s russo,Stefano Russo,2,2026-08-22 16:00:00+00:00,0.05327537,2026-09-19 14:30:00+00:00
+DSC Arminia Bielefeld,j rochelt,Jannik Rochelt,2,2026-09-04 16:30:00+00:00,0.051577122,2026-09-19 14:30:00+00:00
+DSC Arminia Bielefeld,r uldrikis,R. Uldrikis,2,2026-05-17 13:30:00+00:00,0.041657341,2026-09-19 14:30:00+00:00
+DSC Arminia Bielefeld,m mehlem,M. Mehlem,1,2026-08-08 11:00:00+00:00,0.029880358,2026-09-19 14:30:00+00:00
+DSC Arminia Bielefeld,t handwerker,Tim Handwerker,2,2026-02-01 12:30:00+00:00,0.02412214,2026-09-19 14:30:00+00:00
+DSC Arminia Bielefeld,n bazee,Noah Sarenren Bazee,2,2025-11-08 12:00:00+00:00,0.020623733,2026-09-19 14:30:00+00:00
+DSC Arminia Bielefeld,corboz,Corboz,1,2026-04-25 11:00:00+00:00,0.019942746,2026-09-19 14:30:00+00:00
+DSC Arminia Bielefeld,m groer,M. Großer,2,2025-11-01 19:30:00+00:00,0.019341243,2026-09-19 14:30:00+00:00
+DSC Arminia Bielefeld,c lannert,C. Lannert,1,2026-03-21 12:00:00+00:00,0.017430949,2026-09-19 14:30:00+00:00
+DSC Arminia Bielefeld,i young,Isaiah Young,2,2025-08-30 11:00:00+00:00,0.015512683,2026-09-19 14:30:00+00:00
+DSC Arminia Bielefeld,russo,Russo,1,2025-12-19 17:30:00+00:00,0.012241779,2026-09-19 14:30:00+00:00
+Dynamo Dresden,v vermeij,Vincent Vermeij,12,2026-08-29 11:00:00+00:00,0.20051402,2026-09-19 14:30:00+00:00
+Dynamo Dresden,b bobzien,Ben Bobzien,6,2026-09-05 18:30:00+00:00,0.11772013,2026-09-19 14:30:00+00:00
+Dynamo Dresden,n hauptmann,Niklas Hauptmann,6,2026-08-23 13:30:00+00:00,0.093357331,2026-09-19 14:30:00+00:00
+Dynamo Dresden,j sterner,J. Sterner,3,2026-08-29 11:00:00+00:00,0.083023721,2026-09-19 14:30:00+00:00
+Dynamo Dresden,r wagner,R. Wagner,2,2026-08-29 11:00:00+00:00,0.056058359,2026-09-19 14:30:00+00:00
+Dynamo Dresden,c daferner,Christoph Daferner,5,2026-02-27 17:30:00+00:00,0.050751641,2026-09-19 14:30:00+00:00
+Dynamo Dresden,j lemmer,J. Lemmer,4,2026-04-24 16:30:00+00:00,0.04296671,2026-09-19 14:30:00+00:00
+Dynamo Dresden,t keller,Thomas Keller,2,2026-09-12 11:00:00+00:00,0.042225794,2026-09-19 14:30:00+00:00
+Dynamo Dresden,n rapp,N. Rapp,1,2026-09-12 11:00:00+00:00,0.029917542,2026-09-19 14:30:00+00:00
+Dynamo Dresden,a rossipal,A. Rossipal,3,2025-11-30 12:30:00+00:00,0.027992179,2026-09-19 14:30:00+00:00
+Dynamo Dresden,k inanoglu,Kaan Inanoglu,1,2026-08-23 13:30:00+00:00,0.027711009,2026-09-19 14:30:00+00:00
+Dynamo Dresden,h koudossou,Henri Koudossou,1,2026-04-11 11:00:00+00:00,0.016534004,2026-09-19 14:30:00+00:00
+Dynamo Dresden,n froling,N. Fröling,2,2025-10-04 18:30:00+00:00,0.015591106,2026-09-19 14:30:00+00:00
+Dynamo Dresden,j ceka,J. Ceka,1,2026-03-15 12:30:00+00:00,0.014904865,2026-09-19 14:30:00+00:00
+Dynamo Dresden,k amoako,Kofi Amoako,1,2026-01-24 19:30:00+00:00,0.012308252,2026-09-19 14:30:00+00:00
+Dynamo Dresden,d kother,Dominik Kother,1,2025-11-07 17:30:00+00:00,0.0091119366,2026-09-19 14:30:00+00:00
+Dynamo Dresden,l bunning,L. Bünning,1,2025-10-18 11:00:00+00:00,0.0084277176,2026-09-19 14:30:00+00:00
+Dynamo Dresden,b tomiak,Boris Tomiak,1,2025-09-21 11:30:00+00:00,0.0075960938,2026-09-19 14:30:00+00:00
+Dynamo Dresden,l herrmann,Luca Herrmann,1,2025-08-24 11:30:00+00:00,0.0068196711,2026-09-19 14:30:00+00:00
+Eintracht Braunschweig,j urbich,J. Urbich,3,2026-08-28 16:30:00+00:00,0.10107738,2026-09-19 14:30:00+00:00
+Eintracht Braunschweig,m aydin,Mehmet Can Aydin,4,2026-09-12 11:00:00+00:00,0.096703554,2026-09-19 14:30:00+00:00
+Eintracht Braunschweig,m marie,Max Marie,4,2026-08-23 13:30:00+00:00,0.092519476,2026-09-19 14:30:00+00:00
+Eintracht Braunschweig,y sturm,Y. Sturm,2,2026-09-06 11:30:00+00:00,0.072149814,2026-09-19 14:30:00+00:00
+Eintracht Braunschweig,k ehlers,Kevin Ehlers,3,2026-08-28 16:30:00+00:00,0.062473856,2026-09-19 14:30:00+00:00
+Eintracht Braunschweig,m entrup,Maximilian Entrup,1,2026-09-12 11:00:00+00:00,0.03753998,2026-09-19 14:30:00+00:00
+Eintracht Braunschweig,a opoku,A. Opoku,1,2026-08-08 11:00:00+00:00,0.03280654,2026-09-19 14:30:00+00:00
+Eintracht Braunschweig,f flick,F. Flick,1,2026-08-08 11:00:00+00:00,0.03280654,2026-09-19 14:30:00+00:00
+Eintracht Braunschweig,s benedetto,Samuele Di Benedetto,1,2026-08-08 11:00:00+00:00,0.03280654,2026-09-19 14:30:00+00:00
+Eintracht Braunschweig,f alidou,F. Alidou,1,2026-04-24 16:30:00+00:00,0.021830841,2026-09-19 14:30:00+00:00
+Eintracht Braunschweig,l tempelmann,Lino Tempelmann,1,2026-04-12 11:30:00+00:00,0.020828279,2026-09-19 14:30:00+00:00
+Eintracht Braunschweig,j mijatovic,J. Mijatovic,1,2026-04-05 11:30:00+00:00,0.020274337,2026-09-19 14:30:00+00:00
+Eintracht Braunschweig,c conteh,Christian Conteh,2,2025-10-17 16:30:00+00:00,0.019300111,2026-09-19 14:30:00+00:00
+Eintracht Braunschweig,f sanchez,F. Di Michele Sanchez,2,2025-08-26 18:45:00+00:00,0.017266787,2026-09-19 14:30:00+00:00
+Eintracht Braunschweig,s sane,Sidi Sané,1,2025-12-21 12:30:00+00:00,0.013533668,2026-09-19 14:30:00+00:00
+Eintracht Braunschweig,l szabo,L. Szabó,1,2025-10-03 16:30:00+00:00,0.0099902308,2026-09-19 14:30:00+00:00
+Eintracht Braunschweig,s kohler,S. Köhler,1,2025-08-26 18:45:00+00:00,0.0086333934,2026-09-19 14:30:00+00:00
+Eintracht Frankfurt,j burkardt,Jonathan Burkardt,20,2026-09-12 13:30:00+00:00,0.23384694,2026-09-19 14:30:00+00:00
+Eintracht Frankfurt,c uzun,C. Uzun,15,2026-09-12 13:30:00+00:00,0.16975183,2026-09-19 14:30:00+00:00
+Eintracht Frankfurt,y ebnoutalib,Younes Ebnoutalib,5,2026-08-29 13:30:00+00:00,0.093052796,2026-09-19 14:30:00+00:00
+Eintracht Frankfurt,a kalimuendo,Arnaud Kalimuendo,6,2026-04-11 13:30:00+00:00,0.064051127,2026-09-19 14:30:00+00:00
+Eintracht Frankfurt,f chaibi,F. Chaïbi,5,2026-08-21 16:00:00+00:00,0.0517714,2026-09-19 14:30:00+00:00
+Eintracht Frankfurt,a knauff,A. Knauff,7,2026-02-14 14:30:00+00:00,0.049777707,2026-09-19 14:30:00+00:00
+Eintracht Frankfurt,r doan,Ritsu Doan,7,2026-04-25 13:30:00+00:00,0.048203973,2026-09-19 14:30:00+00:00
+Eintracht Frankfurt,a echghouyab,A. Amaimouni-Echghouyab,3,2026-08-21 16:00:00+00:00,0.039436084,2026-09-19 14:30:00+00:00
+Eintracht Frankfurt,n brown,N. Brown,3,2026-03-22 14:30:00+00:00,0.031160192,2026-09-19 14:30:00+00:00
+Eintracht Frankfurt,r koch,Robin Koch,2,2026-08-21 16:00:00+00:00,0.030075725,2026-09-19 14:30:00+00:00
+Eintracht Frankfurt,j bahoya,J. Bahoya,4,2026-03-01 16:30:00+00:00,0.025743008,2026-09-19 14:30:00+00:00
+Eintracht Frankfurt,r kristensen,R. Kristensen,3,2026-01-13 17:30:00+00:00,0.021923849,2026-09-19 14:30:00+00:00
+Eintracht Frankfurt,e baum,Elias Baum,1,2026-08-21 16:00:00+00:00,0.020610044,2026-09-19 14:30:00+00:00
+Eintracht Frankfurt,m gotze,Mario Götze,1,2026-08-21 16:00:00+00:00,0.020610044,2026-09-19 14:30:00+00:00
+Eintracht Frankfurt,m dahoud,M. Dahoud,2,2026-01-09 19:30:00+00:00,0.015936363,2026-09-19 14:30:00+00:00
+Eintracht Frankfurt,larsson,Larsson,1,2026-04-18 16:30:00+00:00,0.012736942,2026-09-19 14:30:00+00:00
+Eintracht Frankfurt,o hojlund,Oscar Höjlund,1,2026-04-11 13:30:00+00:00,0.012392228,2026-09-19 14:30:00+00:00
+Eintracht Frankfurt,k robin,"Koch, Robin",2,2025-09-27 16:30:00+00:00,0.01165736,2026-09-19 14:30:00+00:00
+Eintracht Frankfurt,n collins,Nnamdi Collins,1,2026-01-16 19:30:00+00:00,0.0089415833,2026-09-19 14:30:00+00:00
+Eintracht Frankfurt,h larsson,Hugo Larsson,1,2025-12-20 14:30:00+00:00,0.0080521437,2026-09-19 14:30:00+00:00
+Eintracht Frankfurt,m batshuayi,M. Batshuayi,1,2025-11-30 16:30:00+00:00,0.007457669,2026-09-19 14:30:00+00:00
+Eintracht Frankfurt,a theate,Arthur Theate,1,2025-11-22 17:30:00+00:00,0.0072325872,2026-09-19 14:30:00+00:00
+Eintracht Frankfurt,e wahi,E. Wahi,1,2025-08-17 11:00:00+00:00,0.0049730064,2026-09-19 14:30:00+00:00
+Eintracht Frankfurt,p aaronson,P. Aaronson,1,2025-08-17 11:00:00+00:00,0.0049730064,2026-09-19 14:30:00+00:00
+Energie Cottbus,t cigerci,Tolcay Cigerci,5,2026-09-05 11:00:00+00:00,0.30221004,2026-09-19 14:30:00+00:00
+Energie Cottbus,d bogdanov,Dmytro Bogdanov,2,2026-09-05 11:00:00+00:00,0.14897324,2026-09-19 14:30:00+00:00
+Energie Cottbus,j butler,J. Butler,2,2026-09-13 11:30:00+00:00,0.14589981,2026-09-19 14:30:00+00:00
+Energie Cottbus,d pelivan,Dominik Pelivan,1,2026-09-13 11:30:00+00:00,0.077858521,2026-09-19 14:30:00+00:00
+Energie Cottbus,l michelbrink,Lukas Michelbrink,1,2026-09-13 11:30:00+00:00,0.077858521,2026-09-19 14:30:00+00:00
+Energie Cottbus,k manu,King Manu,1,2026-09-05 11:00:00+00:00,0.075490482,2026-09-19 14:30:00+00:00
+Energie Cottbus,l erlein,Luca Erlein,1,2026-09-05 11:00:00+00:00,0.075490482,2026-09-19 14:30:00+00:00
+Energie Cottbus,l copado,Lucas Copado,1,2026-08-29 11:00:00+00:00,0.073482763,2026-09-19 14:30:00+00:00
+Energie Cottbus,e engelhardt,E. Engelhardt,1,2025-10-28 19:45:00+00:00,0.022736133,2026-09-19 14:30:00+00:00
+FC Augsburg,m gregoritsch,Michael Gregoritsch,9,2026-09-12 13:30:00+00:00,0.20258019,2026-09-19 14:30:00+00:00
+FC Augsburg,a kade,A. Kade,8,2026-08-30 15:30:00+00:00,0.1621106,2026-09-19 14:30:00+00:00
+FC Augsburg,f rieder,F. Rieder,7,2026-09-06 15:30:00+00:00,0.11615485,2026-09-19 14:30:00+00:00
+FC Augsburg,a maurice,Alexis Claude-Maurice,6,2026-09-06 15:30:00+00:00,0.10886081,2026-09-19 14:30:00+00:00
+FC Augsburg,r fellhauer,R. Fellhauer,4,2026-09-06 15:30:00+00:00,0.07864163,2026-09-19 14:30:00+00:00
+FC Augsburg,r ribeiro,Rodrigo Ribeiro,3,2026-08-30 15:30:00+00:00,0.063031921,2026-09-19 14:30:00+00:00
+FC Augsburg,k jakic,K. Jakic,3,2026-08-22 11:00:00+00:00,0.058889382,2026-09-19 14:30:00+00:00
+FC Augsburg,a ibrahimovic,A. Ibrahimovic,1,2026-09-06 15:30:00+00:00,0.032808345,2026-09-19 14:30:00+00:00
+FC Augsburg,a chaves,A. Chaves,2,2026-04-04 13:30:00+00:00,0.031848127,2026-09-19 14:30:00+00:00
+FC Augsburg,d giannoulis,Dimitrios Giannoulis,2,2025-12-06 14:30:00+00:00,0.019041326,2026-09-19 14:30:00+00:00
+FC Augsburg,m komur,Mert Kömür,2,2025-10-04 13:30:00+00:00,0.016791751,2026-09-19 14:30:00+00:00
+FC Augsburg,s essende,S. Essende,2,2025-09-20 13:30:00+00:00,0.015938491,2026-09-19 14:30:00+00:00
+FC Augsburg,e rexhbiecaj,E. Rexhbiecaj,1,2026-02-21 14:30:00+00:00,0.015362222,2026-09-19 14:30:00+00:00
+FC Augsburg,h massengo,Han-Noah Massengo,1,2026-01-24 14:30:00+00:00,0.013791997,2026-09-19 14:30:00+00:00
+FC Augsburg,e rexhbecaj,Elvis Rexhbecaj,1,2026-01-18 16:30:00+00:00,0.013481313,2026-09-19 14:30:00+00:00
+FC Augsburg,m massengo,M.Massengo,1,2025-11-09 16:30:00+00:00,0.010295915,2026-09-19 14:30:00+00:00
+FC Augsburg,n banks,N. Banks,1,2025-10-04 13:30:00+00:00,0.0089588014,2026-09-19 14:30:00+00:00
+FC Augsburg,c conteh,C. Conteh,1,2025-09-27 13:30:00+00:00,0.0087205361,2026-09-19 14:30:00+00:00
+FC Augsburg,c matsima,Chrislain Matsima,1,2025-08-23 13:30:00+00:00,0.0076209581,2026-09-19 14:30:00+00:00
+FC Augsburg,m wolf,M. Wolf,1,2025-08-23 13:30:00+00:00,0.0076209581,2026-09-19 14:30:00+00:00
+FC Augsburg,s mounie,Steve Mounié,1,2025-08-17 16:00:00+00:00,0.007449883,2026-09-19 14:30:00+00:00
+FC Barcelona,l yamal,Lamine Yamal,7,2026-09-09 16:45:00+00:00,0.2032313,2026-09-19 14:30:00+00:00
+FC Barcelona,raphinha,Raphinha,5,2026-09-09 16:45:00+00:00,0.19505084,2026-09-19 14:30:00+00:00
+FC Barcelona,f lopez,F. Lopez,6,2026-03-18 17:45:00+00:00,0.12449003,2026-09-19 14:30:00+00:00
+FC Barcelona,r lewandowski,Robert Lewandowski,4,2026-03-18 17:45:00+00:00,0.10500619,2026-09-19 14:30:00+00:00
+FC Barcelona,m rashford,Marcus Rashford,5,2026-01-28 20:00:00+00:00,0.085389786,2026-09-19 14:30:00+00:00
+FC Barcelona,g jesus,Gabriel Jesus,1,2026-09-09 16:45:00+00:00,0.05666961,2026-09-19 14:30:00+00:00
+FC Barcelona,k adeyemi,K. Adeyemi,1,2026-09-09 16:45:00+00:00,0.05666961,2026-09-19 14:30:00+00:00
+FC Barcelona,j kounde,J. Koundé,2,2025-12-09 20:00:00+00:00,0.039479545,2026-09-19 14:30:00+00:00
+FC Barcelona,m bernal,M. Bernal,1,2026-03-18 17:45:00+00:00,0.028890287,2026-09-19 14:30:00+00:00
+FC Barcelona,d olmo,Dani Olmo,1,2026-01-21 20:00:00+00:00,0.023294579,2026-09-19 14:30:00+00:00
+FC Bayern München,h kane,H. Kane,66,2026-09-18 18:30:00+00:00,0.3104849,2026-09-19 14:30:00+00:00
+FC Bayern München,m olise,M. Olise,28,2026-09-18 18:30:00+00:00,0.15871788,2026-09-19 14:30:00+00:00
+FC Bayern München,l diaz,Luis Díaz,26,2026-08-28 18:30:00+00:00,0.11078863,2026-09-19 14:30:00+00:00
+FC Bayern München,j musiala,Jamal Musiala,7,2026-09-18 18:30:00+00:00,0.047108918,2026-09-19 14:30:00+00:00
+FC Bayern München,l karl,Lennart Karl,9,2026-09-13 15:30:00+00:00,0.041617037,2026-09-19 14:30:00+00:00
+FC Bayern München,s gnabry,S. Gnabry,10,2026-03-21 14:30:00+00:00,0.038159075,2026-09-19 14:30:00+00:00
+FC Bayern München,t bischof,T. Bischof,4,2026-09-02 18:45:00+00:00,0.027707243,2026-09-19 14:30:00+00:00
+FC Bayern München,l goretzka,Leon Goretzka,5,2026-05-02 13:30:00+00:00,0.026840955,2026-09-19 14:30:00+00:00
+FC Bayern München,r guerreiro,R. Guerreiro,6,2026-04-19 15:30:00+00:00,0.024868884,2026-09-19 14:30:00+00:00
+FC Bayern München,a pavlovic,Aleksandar Pavlovic,4,2026-08-28 18:30:00+00:00,0.024521907,2026-09-19 14:30:00+00:00
+FC Bayern München,d upamecano,Dayot Upamecano,3,2026-08-28 18:30:00+00:00,0.019267024,2026-09-19 14:30:00+00:00
+FC Bayern München,a davies,Alphonso Davies,2,2026-09-10 19:00:00+00:00,0.016214951,2026-09-19 14:30:00+00:00
+FC Bayern München,j stanisic,Josip Stanišic,3,2026-03-10 20:00:00+00:00,0.012342152,2026-09-19 14:30:00+00:00
+FC Bayern München,k laimer,Konrad Laimer,3,2026-03-06 19:30:00+00:00,0.011210656,2026-09-19 14:30:00+00:00
+FC Bayern München,i saibari,I. Saibari,1,2026-09-18 18:30:00+00:00,0.010623015,2026-09-19 14:30:00+00:00
+FC Bayern München,j tah,J. Tah,3,2026-01-17 17:30:00+00:00,0.010409238,2026-09-19 14:30:00+00:00
+FC Bayern München,j kimmich,J. Kimmich,2,2026-02-28 17:30:00+00:00,0.0078808989,2026-09-19 14:30:00+00:00
+FC Bayern München,h ito,H. Ito,1,2026-01-24 14:30:00+00:00,0.0042619947,2026-09-19 14:30:00+00:00
+FC Bayern München,m kim,Minjae Kim,1,2026-01-14 19:30:00+00:00,0.0041042843,2026-09-19 14:30:00+00:00
+FC Bayern München,karl,Karl,1,2025-12-14 16:30:00+00:00,0.0036406953,2026-09-19 14:30:00+00:00
+FC Bayern München,pavlovic,Pavlovic,1,2025-09-13 16:30:00+00:00,0.0025546097,2026-09-19 14:30:00+00:00
+FC Carl Zeiss Jena,e loder,Elias Löder,1,2026-08-23 13:30:00+00:00,0.9,2026-09-19 14:30:00+00:00
+FC Copenhagen,j larsson,J. Larsson,3,2026-01-20 20:00:00+00:00,0.25124372,2026-09-19 14:30:00+00:00
+FC Copenhagen,v daason,Viktor Daðason,2,2026-01-28 20:00:00+00:00,0.19034538,2026-09-19 14:30:00+00:00
+FC Copenhagen,a cornelius,Andreas Cornelius,1,2025-12-10 17:45:00+00:00,0.088301971,2026-09-19 14:30:00+00:00
+FC Copenhagen,e achouri,Elias Achouri,1,2025-12-10 17:45:00+00:00,0.088301971,2026-09-19 14:30:00+00:00
+FC Copenhagen,elyounoussi,Elyounoussi,1,2025-12-10 17:45:00+00:00,0.088301971,2026-09-19 14:30:00+00:00
+FC Copenhagen,robert,Robert,1,2025-11-26 17:45:00+00:00,0.083667531,2026-09-19 14:30:00+00:00
+FC Copenhagen,v dadason,V. Dadason,1,2025-10-21 19:00:00+00:00,0.072851427,2026-09-19 14:30:00+00:00
+FC Schalke 04,k karaman,K. Karaman,8,2026-04-05 11:30:00+00:00,0.098390657,2026-09-19 14:30:00+00:00
+FC Schalke 04,d ljubicic,Dejan Ljubicic,4,2026-08-24 18:45:00+00:00,0.092204922,2026-09-19 14:30:00+00:00
+FC Schalke 04,e dzeko,Edin Dzeko,3,2026-08-24 18:45:00+00:00,0.08456732,2026-09-19 14:30:00+00:00
+FC Schalke 04,m sylla,M. Sylla,5,2026-08-24 18:45:00+00:00,0.083717535,2026-09-19 14:30:00+00:00
+FC Schalke 04,a aouchiche,A. Aouchiche,3,2026-09-11 18:30:00+00:00,0.079499117,2026-09-19 14:30:00+00:00
+FC Schalke 04,m wober,M. Wöber,1,2026-09-11 18:30:00+00:00,0.03574788,2026-09-19 14:30:00+00:00
+FC Schalke 04,r gosens,R. Gosens,1,2026-09-11 18:30:00+00:00,0.03574788,2026-09-19 14:30:00+00:00
+FC Schalke 04,j adamu,Junior Adamu,1,2026-08-24 18:45:00+00:00,0.033355289,2026-09-19 14:30:00+00:00
+FC Schalke 04,s faouzi,Soufiane El-Faouzi,2,2026-04-12 11:30:00+00:00,0.032808304,2026-09-19 14:30:00+00:00
+FC Schalke 04,h kurucay,H. Kuruçay,3,2025-11-08 12:00:00+00:00,0.028701594,2026-09-19 14:30:00+00:00
+FC Schalke 04,b lasme,B. Lasme,3,2025-11-28 17:30:00+00:00,0.027939588,2026-09-19 14:30:00+00:00
+FC Schalke 04,v becker,Vitalie Becker,2,2025-12-14 12:30:00+00:00,0.024737482,2026-09-19 14:30:00+00:00
+FC Schalke 04,sylla,Sylla,1,2026-03-21 19:30:00+00:00,0.018294659,2026-09-19 14:30:00+00:00
+FC Schalke 04,c gomis,C. Gomis,1,2025-10-17 16:30:00+00:00,0.010066882,2026-09-19 14:30:00+00:00
+FC Schalke 04,c adjei,Christopher Antwi-Adjei,1,2025-10-05 11:30:00+00:00,0.0096045696,2026-09-19 14:30:00+00:00
+FC Schalke 04,f porath,Finn Porath,1,2025-09-26 16:30:00+00:00,0.0092848485,2026-09-19 14:30:00+00:00
+FC St. Pauli,a ceesay,A. Ceesay,5,2026-09-04 16:30:00+00:00,0.19994371,2026-09-19 14:30:00+00:00
+FC St. Pauli,m kaars,M. Kaars,5,2026-08-14 16:30:00+00:00,0.12435623,2026-09-19 14:30:00+00:00
+FC St. Pauli,t hara,Taichi Hara,2,2026-09-04 16:30:00+00:00,0.09889327,2026-09-19 14:30:00+00:00
+FC St. Pauli,d sinani,D. Sinani,5,2026-03-22 16:30:00+00:00,0.097680986,2026-09-19 14:30:00+00:00
+FC St. Pauli,j fujita,J. Chima Fujita,2,2026-09-12 18:30:00+00:00,0.077443791,2026-09-19 14:30:00+00:00
+FC St. Pauli,a hountondji,Andréas Hountondji,4,2025-11-29 14:30:00+00:00,0.055046224,2026-09-19 14:30:00+00:00
+FC St. Pauli,m lage,M. Pereira Lage,2,2026-04-05 13:30:00+00:00,0.053571233,2026-09-19 14:30:00+00:00
+FC St. Pauli,m mathisen,M. Mathisen,1,2026-08-09 11:30:00+00:00,0.046506257,2026-09-19 14:30:00+00:00
+FC St. Pauli,r jones,R.-J. Jones,2,2026-01-17 14:30:00+00:00,0.039253775,2026-09-19 14:30:00+00:00
+FC St. Pauli,l oppie,L. Oppie,2,2025-12-02 17:00:00+00:00,0.034035914,2026-09-19 14:30:00+00:00
+FC St. Pauli,e smith,E. Smith,2,2026-01-14 17:30:00+00:00,0.033023312,2026-09-19 14:30:00+00:00
+FC St. Pauli,k mets,K. Mets,1,2026-04-17 18:30:00+00:00,0.030015587,2026-09-19 14:30:00+00:00
+FC St. Pauli,m saliakas,M. Saliakas,1,2026-02-07 14:30:00+00:00,0.022997111,2026-09-19 14:30:00+00:00
+FC St. Pauli,j sands,J. Sands,1,2026-01-17 14:30:00+00:00,0.021210608,2026-09-19 14:30:00+00:00
+FC St. Pauli,a dzwigala,A. Dzwigala,1,2025-08-29 18:30:00+00:00,0.012331758,2026-09-19 14:30:00+00:00
+FK Pirmasens,y grie,Y. Grieß,1,2025-08-16 11:00:00+00:00,0.9,2026-09-19 14:30:00+00:00
+FV Illertissen,d milic,D. Milic,1,2025-08-16 13:30:00+00:00,0.33333333,2026-09-19 14:30:00+00:00
+FV Illertissen,t ruhle,T. Rühle,1,2025-08-16 13:30:00+00:00,0.33333333,2026-09-19 14:30:00+00:00
+FV Illertissen,y glessing,Y. Glessing,1,2025-08-16 13:30:00+00:00,0.33333333,2026-09-19 14:30:00+00:00
+Fenerbahçe,a brown,A. Brown,1,2026-09-10 16:45:00+00:00,0.9,2026-09-19 14:30:00+00:00
+Feyenoord,s steijn,S. Steijn,1,2026-09-09 16:45:00+00:00,0.9,2026-09-19 14:30:00+00:00
+Fortuna Düsseldorf,c itten,Cedric Itten,9,2026-04-24 16:30:00+00:00,0.21071529,2026-09-19 14:30:00+00:00
+Fortuna Düsseldorf,f muslija,Florent Muslija,4,2025-12-20 12:00:00+00:00,0.069157518,2026-09-19 14:30:00+00:00
+Fortuna Düsseldorf,f schleusener,F. Schleusener,1,2026-08-23 16:00:00+00:00,0.060672467,2026-09-19 14:30:00+00:00
+Fortuna Düsseldorf,s appelkamp,S. Appelkamp,3,2026-02-01 12:30:00+00:00,0.056939598,2026-09-19 14:30:00+00:00
+Fortuna Düsseldorf,l raimund,L. Raimund,1,2026-04-24 16:30:00+00:00,0.038077414,2026-09-19 14:30:00+00:00
+Fortuna Düsseldorf,a azzouzi,A. El Azzouzi,2,2025-10-29 19:45:00+00:00,0.036694961,2026-09-19 14:30:00+00:00
+Fortuna Düsseldorf,e egouli,Elias Egouli,1,2026-01-24 12:00:00+00:00,0.026905364,2026-09-19 14:30:00+00:00
+Fortuna Düsseldorf,suso,Suso,1,2025-11-02 12:30:00+00:00,0.01954634,2026-09-19 14:30:00+00:00
+Fortuna Düsseldorf,k schmidt,Kenneth Schmidt,1,2025-10-17 16:30:00+00:00,0.018390179,2026-09-19 14:30:00+00:00
+Fortuna Düsseldorf,t oberdorf,T. Oberdorf,1,2025-09-27 18:30:00+00:00,0.017032466,2026-09-19 14:30:00+00:00
+Galatasaray,v osimhen,Victor Osimhen,7,2026-02-25 20:00:00+00:00,0.30035272,2026-09-19 14:30:00+00:00
+Galatasaray,l torreira,Lucas Torreira,1,2026-09-09 19:00:00+00:00,0.13462161,2026-09-19 14:30:00+00:00
+Galatasaray,n lang,Noa Lang,2,2026-02-17 17:45:00+00:00,0.12271293,2026-09-19 14:30:00+00:00
+Galatasaray,y akgun,Y. Akgün,2,2025-10-22 16:45:00+00:00,0.073122555,2026-09-19 14:30:00+00:00
+Galatasaray,m lemina,M. Lemina,1,2026-03-10 17:45:00+00:00,0.06652433,2026-09-19 14:30:00+00:00
+Galatasaray,b yilmaz,Baris Yilmaz,1,2026-02-25 20:00:00+00:00,0.063298911,2026-09-19 14:30:00+00:00
+Galatasaray,d sanchez,Davinson Sánchez,1,2026-02-17 17:45:00+00:00,0.061356467,2026-09-19 14:30:00+00:00
+Galatasaray,g sara,G. Sara,1,2026-02-17 17:45:00+00:00,0.061356467,2026-09-19 14:30:00+00:00
+Galatasaray,s boey,S. Boey,1,2026-02-17 17:45:00+00:00,0.061356467,2026-09-19 14:30:00+00:00
+Hallescher FC,n stierlin,Niclas Stierlin,1,2026-08-24 18:45:00+00:00,0.5,2026-09-19 14:30:00+00:00
+Hallescher FC,v kastull,V. Kastull,1,2026-08-24 18:45:00+00:00,0.5,2026-09-19 14:30:00+00:00
+Hamburger SV,f vieira,Fábio Vieira,7,2026-05-16 13:30:00+00:00,0.16287264,2026-09-19 14:30:00+00:00
+Hamburger SV,l vuskovic,Luka Vuškovic,6,2026-05-10 13:30:00+00:00,0.11969645,2026-09-19 14:30:00+00:00
+Hamburger SV,a grnbk,A. Grønbæk,2,2026-08-24 16:00:00+00:00,0.08878303,2026-09-19 14:30:00+00:00
+Hamburger SV,a lokonga,A. Sambi Lokonga,5,2026-03-21 17:30:00+00:00,0.084046985,2026-09-19 14:30:00+00:00
+Hamburger SV,r philippe,R. Philippe,5,2026-02-07 14:30:00+00:00,0.075059305,2026-09-19 14:30:00+00:00
+Hamburger SV,j dompe,J. Dompé,3,2026-03-07 14:30:00+00:00,0.050108717,2026-09-19 14:30:00+00:00
+Hamburger SV,b jatta,Bakery Jatta,2,2026-05-10 13:30:00+00:00,0.045573359,2026-09-19 14:30:00+00:00
+Hamburger SV,l lemke,L. Lemke,1,2026-08-24 16:00:00+00:00,0.044391515,2026-09-19 14:30:00+00:00
+Hamburger SV,a balde,A. Balde,1,2026-05-10 13:30:00+00:00,0.029502074,2026-09-19 14:30:00+00:00
+Hamburger SV,a gronbeak,A. Gronbeak,1,2026-05-02 13:30:00+00:00,0.028607073,2026-09-19 14:30:00+00:00
+Hamburger SV,p otele,P. Otele,1,2026-03-21 17:30:00+00:00,0.024350721,2026-09-19 14:30:00+00:00
+Hamburger SV,n capaldo,N. Capaldo,1,2026-02-14 14:30:00+00:00,0.021270082,2026-09-19 14:30:00+00:00
+Hamburger SV,p yussuf,"Poulsen, Yussuf",1,2025-12-07 14:30:00+00:00,0.01630701,2026-09-19 14:30:00+00:00
+Hamburger SV,g ramos,G. Ramos,1,2025-08-16 11:00:00+00:00,0.010547524,2026-09-19 14:30:00+00:00
+Hannover 96,l gindorf,L. Gindorf,6,2026-09-11 16:30:00+00:00,0.15686598,2026-09-19 14:30:00+00:00
+Hannover 96,b kallman,Benjamin Källman,10,2026-01-24 12:00:00+00:00,0.084541892,2026-09-19 14:30:00+00:00
+Hannover 96,b pichler,Benedikt Pichler,4,2026-08-22 13:30:00+00:00,0.067014999,2026-09-19 14:30:00+00:00
+Hannover 96,d yokota,Daisuke Yokota,5,2026-04-25 11:00:00+00:00,0.056406023,2026-09-19 14:30:00+00:00
+Hannover 96,m neubauer,M. Neubauer,3,2026-08-09 11:30:00+00:00,0.052840255,2026-09-19 14:30:00+00:00
+Hannover 96,m hartel,Marcel Hartel,2,2026-09-04 16:30:00+00:00,0.052222038,2026-09-19 14:30:00+00:00
+Hannover 96,s orarson,Stefán Teitur Þórðarson,2,2026-08-22 13:30:00+00:00,0.050902616,2026-09-19 14:30:00+00:00
+Hannover 96,k oudenne,Kolja Oudenne,3,2026-05-17 13:30:00+00:00,0.042033046,2026-09-19 14:30:00+00:00
+Hannover 96,m nawrocki,Maik Nawrocki,2,2026-03-20 17:30:00+00:00,0.027762925,2026-09-19 14:30:00+00:00
+Hannover 96,t etcibasi,Taycan Etçibasi,1,2026-08-22 13:30:00+00:00,0.025451308,2026-09-19 14:30:00+00:00
+Hannover 96,m bundu,Mustapha Bundu,2,2026-04-25 11:00:00+00:00,0.025197522,2026-09-19 14:30:00+00:00
+Hannover 96,e leopold,Enzo Leopold,2,2026-02-28 12:00:00+00:00,0.024579641,2026-09-19 14:30:00+00:00
+Hannover 96,h matsuda,Hayate Matsuda,3,2025-10-05 11:30:00+00:00,0.02084952,2026-09-19 14:30:00+00:00
+Hannover 96,w taibi,W. Taibi,1,2026-05-17 13:30:00+00:00,0.017518156,2026-09-19 14:30:00+00:00
+Hannover 96,h chakroun,Husseyn Chakroun,2,2025-11-28 17:30:00+00:00,0.016303737,2026-09-19 14:30:00+00:00
+Hannover 96,m rohr,M. Rohr,1,2026-04-05 11:30:00+00:00,0.014897339,2026-09-19 14:30:00+00:00
+Hannover 96,i okon,Ime Okon,2,2025-11-08 12:00:00+00:00,0.014689222,2026-09-19 14:30:00+00:00
+Hannover 96,v ghita,Virgil Ghita,2,2025-10-31 17:30:00+00:00,0.014611934,2026-09-19 14:30:00+00:00
+Hannover 96,b tomiak,Boris Tomiak,1,2025-09-28 11:30:00+00:00,0.0071949403,2026-09-19 14:30:00+00:00
+Hannover 96,n nkili,Noel Aseko Nkili,1,2025-09-21 11:30:00+00:00,0.0070035861,2026-09-19 14:30:00+00:00
+Hertha BSC,j brekalo,J. Brekalo,4,2026-09-13 11:30:00+00:00,0.10586165,2026-09-19 14:30:00+00:00
+Hertha BSC,m winkler,M. Winkler,8,2026-08-15 11:00:00+00:00,0.098384823,2026-09-19 14:30:00+00:00
+Hertha BSC,o adewumi,Oluwaseun Victor Adewumi,3,2026-09-06 11:30:00+00:00,0.077120374,2026-09-19 14:30:00+00:00
+Hertha BSC,l schuler,L. Schuler,6,2026-03-22 12:30:00+00:00,0.055160095,2026-09-19 14:30:00+00:00
+Hertha BSC,d kownacki,D. Kownacki,5,2026-03-22 12:30:00+00:00,0.04610284,2026-09-19 14:30:00+00:00
+Hertha BSC,s gronning,Sebastian Grönning,3,2026-08-07 18:30:00+00:00,0.038438741,2026-09-19 14:30:00+00:00
+Hertha BSC,p seguin,P. Seguin,2,2026-08-22 13:30:00+00:00,0.03502803,2026-09-19 14:30:00+00:00
+Hertha BSC,s grnning,S. Grønning,2,2026-08-15 11:00:00+00:00,0.032570025,2026-09-19 14:30:00+00:00
+Hertha BSC,k sessa,K. Sessa,1,2026-09-13 11:30:00+00:00,0.027457971,2026-09-19 14:30:00+00:00
+Hertha BSC,ruprecht,Ruprecht,1,2026-09-13 11:30:00+00:00,0.027457971,2026-09-19 14:30:00+00:00
+Hertha BSC,j thorsteinsson,Jón Dagur Thorsteinsson,1,2026-08-28 16:30:00+00:00,0.025837984,2026-09-19 14:30:00+00:00
+Hertha BSC,d zeefuik,D. Zeefuik,1,2026-08-15 11:00:00+00:00,0.024554682,2026-09-19 14:30:00+00:00
+Hertha BSC,m cuisance,M. Cuisance,3,2025-11-01 12:00:00+00:00,0.023281911,2026-09-19 14:30:00+00:00
+Hertha BSC,l gechter,L. Gechter,1,2026-05-17 13:30:00+00:00,0.017369748,2026-09-19 14:30:00+00:00
+Hertha BSC,j eitschberger,J. Eitschberger,1,2026-02-01 12:30:00+00:00,0.011591056,2026-09-19 14:30:00+00:00
+Hertha BSC,j dudziak,Jeremy Dudziak,1,2026-01-24 12:00:00+00:00,0.011238518,2026-09-19 14:30:00+00:00
+Hertha BSC,k eichhorn,Kennet Eichhorn,1,2025-12-02 17:00:00+00:00,0.0091710881,2026-09-19 14:30:00+00:00
+Hertha BSC,j orsteinsson,J. Þorsteinsson,1,2025-10-28 17:30:00+00:00,0.0080153427,2026-09-19 14:30:00+00:00
+Holstein Kiel,p harres,Phil Harres,14,2026-09-19 11:00:00+00:00,0.3228356,2026-09-19 14:30:00+00:00
+Holstein Kiel,j therkelsen,J. Therkelsen,5,2026-08-14 16:30:00+00:00,0.098763106,2026-09-19 14:30:00+00:00
+Holstein Kiel,g balzi,G. Balzi,2,2026-08-22 16:00:00+00:00,0.06601598,2026-09-19 14:30:00+00:00
+Holstein Kiel,d zec,D. Zec,5,2026-04-17 16:30:00+00:00,0.065612431,2026-09-19 14:30:00+00:00
+Holstein Kiel,a kapralik,Adrián Kaprálik,3,2026-09-05 11:00:00+00:00,0.055979586,2026-09-19 14:30:00+00:00
+Holstein Kiel,k davidsen,Kasper Davidsen,2,2026-03-22 12:30:00+00:00,0.030069146,2026-09-19 14:30:00+00:00
+Holstein Kiel,u tohumcu,U. Tohumcu,1,2026-04-17 16:30:00+00:00,0.02079596,2026-09-19 14:30:00+00:00
+Holstein Kiel,j tolkin,J. Tolkin,2,2025-08-24 11:30:00+00:00,0.016531702,2026-09-19 14:30:00+00:00
+Holstein Kiel,j meffert,J. Meffert,1,2026-01-31 12:00:00+00:00,0.015508288,2026-09-19 14:30:00+00:00
+Holstein Kiel,i nekic,I. Nekic,1,2025-12-20 19:30:00+00:00,0.013208276,2026-09-19 14:30:00+00:00
+Holstein Kiel,s skrzybski,Steven Skrzybski,1,2025-12-13 12:00:00+00:00,0.012841531,2026-09-19 14:30:00+00:00
+Holstein Kiel,n niehoff,N. Niehoff,1,2025-12-07 12:30:00+00:00,0.012549236,2026-09-19 14:30:00+00:00
+Holstein Kiel,l koster,Louis Köster,1,2025-10-25 11:00:00+00:00,0.010631635,2026-09-19 14:30:00+00:00
+Holstein Kiel,c johansson,Carl Johansson,1,2025-10-19 11:30:00+00:00,0.010389642,2026-09-19 14:30:00+00:00
+Inter,c augusto,Carlos Augusto,2,2026-09-08 19:00:00+00:00,0.19797854,2026-09-19 14:30:00+00:00
+Inter,f esposito,F. Esposito,2,2026-02-18 20:00:00+00:00,0.11346329,2026-09-19 14:30:00+00:00
+Inter,d dumfries,D. Dumfries,2,2025-10-21 19:00:00+00:00,0.084289538,2026-09-19 14:30:00+00:00
+Inter,m thuram,Marcus Thuram,2,2025-09-17 19:00:00+00:00,0.076933878,2026-09-19 14:30:00+00:00
+Inter,a bastoni,A. Bastoni,1,2026-02-24 20:00:00+00:00,0.071242562,2026-09-19 14:30:00+00:00
+Inter,a diouf,Andy Diouf,1,2026-01-28 20:00:00+00:00,0.064207392,2026-09-19 14:30:00+00:00
+Inter,f dimarco,Federico Dimarco,1,2026-01-28 20:00:00+00:00,0.064207392,2026-09-19 14:30:00+00:00
+Inter,p sucic,Petar Sucic,1,2026-01-20 20:00:00+00:00,0.062259542,2026-09-19 14:30:00+00:00
+Inter,p zielinski,Piotr Zielinski,1,2025-11-26 20:00:00+00:00,0.050376099,2026-09-19 14:30:00+00:00
+Inter,h calhanoglu,Hakan Çalhanoglu,1,2025-10-21 19:00:00+00:00,0.043847905,2026-09-19 14:30:00+00:00
+Jahn Regensburg,b bauer,B. Bauer,1,2025-08-17 13:30:00+00:00,0.9,2026-09-19 14:30:00+00:00
+Juventus,mckennie,McKennie,3,2026-01-21 20:00:00+00:00,0.16326367,2026-09-19 14:30:00+00:00
+Juventus,t koopmeiners,T. Koopmeiners,2,2026-02-17 17:45:00+00:00,0.13648453,2026-09-19 14:30:00+00:00
+Juventus,d vlahovic,D. Vlahovic,3,2025-11-04 20:00:00+00:00,0.12100634,2026-09-19 14:30:00+00:00
+Juventus,j david,Jonathan David,2,2025-12-10 20:00:00+00:00,0.10173809,2026-09-19 14:30:00+00:00
+Juventus,f gatti,F. Gatti,1,2026-02-25 20:00:00+00:00,0.070402702,2026-09-19 14:30:00+00:00
+Juventus,m locatelli,M. Locatelli,1,2026-02-25 20:00:00+00:00,0.070402702,2026-09-19 14:30:00+00:00
+Juventus,w mckennie,W. McKennie,1,2026-02-25 20:00:00+00:00,0.070402702,2026-09-19 14:30:00+00:00
+Juventus,k thuram,Khéphren Thuram,1,2026-01-21 20:00:00+00:00,0.06152558,2026-09-19 14:30:00+00:00
+Juventus,l openda,L. Openda,1,2025-11-25 20:00:00+00:00,0.049400296,2026-09-19 14:30:00+00:00
+Juventus,f conceicao,Francisco Conceição,1,2025-10-01 19:00:00+00:00,0.039964877,2026-09-19 14:30:00+00:00
+Juventus,f getti,F. Getti,1,2025-10-01 19:00:00+00:00,0.039964877,2026-09-19 14:30:00+00:00
+Juventus,k yildiz,K. Yildiz,1,2025-09-16 19:00:00+00:00,0.037721821,2026-09-19 14:30:00+00:00
+Juventus,l kelly,L. Kelly,1,2025-09-16 19:00:00+00:00,0.037721821,2026-09-19 14:30:00+00:00
+Kairat Almaty,jorginho,Jorginho,1,2026-01-28 20:00:00+00:00,0.20434635,2026-09-19 14:30:00+00:00
+Kairat Almaty,ricardinho,Ricardinho,1,2026-01-28 20:00:00+00:00,0.20434635,2026-09-19 14:30:00+00:00
+Kairat Almaty,d satpayev,Dastan Satpayev,1,2025-11-26 17:45:00+00:00,0.16026902,2026-09-19 14:30:00+00:00
+Kairat Almaty,o baibek,Olzhas Baibek,1,2025-11-26 17:45:00+00:00,0.16026902,2026-09-19 14:30:00+00:00
+Kairat Almaty,o arad,Ofri Arad,1,2025-11-05 20:00:00+00:00,0.14787209,2026-09-19 14:30:00+00:00
+Kairat Almaty,e santos,Edmilson Santos,1,2025-09-18 19:00:00+00:00,0.12289717,2026-09-19 14:30:00+00:00
+Karlsruher SC,m wanitzek,Marvin Wanitzek,7,2026-08-29 11:00:00+00:00,0.12870301,2026-09-19 14:30:00+00:00
+Karlsruher SC,s fukuda,Shio Fukuda,5,2026-09-04 16:30:00+00:00,0.11667613,2026-09-19 14:30:00+00:00
+Karlsruher SC,m broschinski,M. Broschinski,2,2026-08-08 11:00:00+00:00,0.059619375,2026-09-19 14:30:00+00:00
+Karlsruher SC,r simic,Roko Šimic,4,2026-03-08 12:30:00+00:00,0.04636778,2026-09-19 14:30:00+00:00
+Karlsruher SC,s jung,Sebastian Jung,2,2026-08-21 16:00:00+00:00,0.045381593,2026-09-19 14:30:00+00:00
+Karlsruher SC,l egloff,Lilian Egloff,4,2025-10-24 16:30:00+00:00,0.036137861,2026-09-19 14:30:00+00:00
+Karlsruher SC,r pedrosa,R. Pedrosa,1,2026-09-04 16:30:00+00:00,0.033105121,2026-09-19 14:30:00+00:00
+Karlsruher SC,m beifus,M. Beifus,2,2025-11-01 12:00:00+00:00,0.019258388,2026-09-19 14:30:00+00:00
+Karlsruher SC,p pedrosa,Pinto Pedrosa,1,2026-03-20 17:30:00+00:00,0.017338181,2026-09-19 14:30:00+00:00
+Karlsruher SC,c kobald,C. Kobald,2,2025-09-27 11:00:00+00:00,0.016433612,2026-09-19 14:30:00+00:00
+Lille,a ueda,A. Ueda,1,2026-09-08 19:00:00+00:00,0.5,2026-09-19 14:30:00+00:00
+Lille,alexsandro,Alexsandro,1,2026-09-08 19:00:00+00:00,0.5,2026-09-19 14:30:00+00:00
+Liverpool,d szoboszlai,D. Szoboszlai,5,2026-09-09 19:00:00+00:00,0.25391812,2026-09-19 14:30:00+00:00
+Liverpool,a allister,A. Mac Allister,4,2026-09-09 19:00:00+00:00,0.22010865,2026-09-19 14:30:00+00:00
+Liverpool,h ekitike,Hugo Ekitiké,3,2026-03-18 20:00:00+00:00,0.12511841,2026-09-19 14:30:00+00:00
+Liverpool,m salah,Mohamed Salah,3,2026-03-18 20:00:00+00:00,0.12138023,2026-09-19 14:30:00+00:00
+Liverpool,v dijk,Virgil van Dijk,2,2025-10-22 19:00:00+00:00,0.055555333,2026-09-19 14:30:00+00:00
+Liverpool,r gravenberch,R. Gravenberch,1,2026-03-18 20:00:00+00:00,0.052226152,2026-09-19 14:30:00+00:00
+Liverpool,f chiesa,F. Chiesa,1,2026-01-28 20:00:00+00:00,0.043245505,2026-09-19 14:30:00+00:00
+Liverpool,f wirtz,Florian Wirtz,1,2026-01-28 20:00:00+00:00,0.043245505,2026-09-19 14:30:00+00:00
+Liverpool,c gakpo,Cody Gakpo,1,2025-10-22 19:00:00+00:00,0.029646756,2026-09-19 14:30:00+00:00
+Liverpool,i konate,Ibrahima Konaté,1,2025-10-22 19:00:00+00:00,0.029646756,2026-09-19 14:30:00+00:00
+Liverpool,a robertson,A. Robertson,1,2025-09-17 19:00:00+00:00,0.025908577,2026-09-19 14:30:00+00:00
+MSV Duisburg,l lobinger,L. Lobinger,1,2026-08-22 13:30:00+00:00,0.9,2026-09-19 14:30:00+00:00
+Manchester City,e haaland,E. Haaland,10,2026-09-08 19:00:00+00:00,0.63807193,2026-09-19 14:30:00+00:00
+Manchester City,r cherki,Rayan Cherki,3,2026-01-28 20:00:00+00:00,0.15588003,2026-09-19 14:30:00+00:00
+Manchester City,p foden,Phil Foden,2,2025-11-05 20:00:00+00:00,0.083774506,2026-09-19 14:30:00+00:00
+Manchester City,n oreilly,Nico O’Reilly,1,2025-12-10 20:00:00+00:00,0.04793089,2026-09-19 14:30:00+00:00
+Manchester City,b silva,Bernardo Silva,1,2025-10-21 19:00:00+00:00,0.039529959,2026-09-19 14:30:00+00:00
+Manchester City,j doku,J. Doku,1,2025-09-18 19:00:00+00:00,0.034812686,2026-09-19 14:30:00+00:00
+Manchester United,b fernandes,B. Fernandes,1,2026-09-10 19:00:00+00:00,0.25,2026-09-19 14:30:00+00:00
+Manchester United,b sesko,B. Šeško,1,2026-09-10 19:00:00+00:00,0.25,2026-09-19 14:30:00+00:00
+Manchester United,l martinez,L. Martínez,1,2026-09-10 19:00:00+00:00,0.25,2026-09-19 14:30:00+00:00
+Manchester United,m cunha,M. Cunha,1,2026-09-10 19:00:00+00:00,0.25,2026-09-19 14:30:00+00:00
+Marseille,i paixao,Igor Paixao,4,2025-12-09 20:00:00+00:00,0.3533546,2026-09-19 14:30:00+00:00
+Marseille,m greenwood,M. Greenwood,3,2025-12-09 20:00:00+00:00,0.29078123,2026-09-19 14:30:00+00:00
+Marseille,p aubameyang,Pierre-Emerick Aubameyang,2,2025-11-25 20:00:00+00:00,0.19939236,2026-09-19 14:30:00+00:00
+Marseille,aubameyang,Aubameyang,1,2025-09-30 19:00:00+00:00,0.080344298,2026-09-19 14:30:00+00:00
+Marseille,t weah,T. Weah,1,2025-09-16 19:00:00+00:00,0.076127508,2026-09-19 14:30:00+00:00
+Napoli,s mctominay,Scott McTominay,4,2026-01-20 20:00:00+00:00,0.43514806,2026-09-19 14:30:00+00:00
+Napoli,r hojlund,R. Hojlund,2,2025-10-01 19:00:00+00:00,0.17653829,2026-09-19 14:30:00+00:00
+Napoli,a vergara,Antonio Vergara,1,2026-01-28 20:00:00+00:00,0.1396024,2026-09-19 14:30:00+00:00
+Napoli,hjlund,Højlund,1,2026-01-28 20:00:00+00:00,0.1396024,2026-09-19 14:30:00+00:00
+Newcastle United,a gordon,A. Gordon,10,2026-02-18 17:45:00+00:00,0.32897706,2026-09-19 14:30:00+00:00
+Newcastle United,h barnes,H. Barnes,6,2026-03-10 20:00:00+00:00,0.18650556,2026-09-19 14:30:00+00:00
+Newcastle United,a elanga,A. Elanga,2,2026-03-18 17:45:00+00:00,0.091454297,2026-09-19 14:30:00+00:00
+Newcastle United,joelinton,Joelinton,2,2026-02-24 20:00:00+00:00,0.069437595,2026-09-19 14:30:00+00:00
+Newcastle United,s botman,S. Botman,1,2026-02-24 20:00:00+00:00,0.042027964,2026-09-19 14:30:00+00:00
+Newcastle United,s tonali,S. Tonali,1,2026-02-24 20:00:00+00:00,0.042027964,2026-09-19 14:30:00+00:00
+Newcastle United,j murphy,Jacob Murphy,1,2026-02-18 17:45:00+00:00,0.04105322,2026-09-19 14:30:00+00:00
+Newcastle United,m thiaw,M. Thiaw,1,2026-02-18 17:45:00+00:00,0.04105322,2026-09-19 14:30:00+00:00
+Newcastle United,j willock,Joe Willock,1,2026-01-28 20:00:00+00:00,0.037877722,2026-09-19 14:30:00+00:00
+Newcastle United,y wissa,Yoane Wissa,1,2026-01-21 20:00:00+00:00,0.036870339,2026-09-19 14:30:00+00:00
+Newcastle United,l miley,Lewis Miley,1,2025-12-10 20:00:00+00:00,0.031364386,2026-09-19 14:30:00+00:00
+Newcastle United,d burn,Dan Burn,1,2025-11-05 20:00:00+00:00,0.027409631,2026-09-19 14:30:00+00:00
+Newcastle United,n woltemade,N. Woltemade,1,2025-10-01 16:45:00+00:00,0.023941045,2026-09-19 14:30:00+00:00
+Olympiacos,g martins,Gelson Martins,3,2026-01-28 20:00:00+00:00,0.29869265,2026-09-19 14:30:00+00:00
+Olympiacos,m taremi,Mehdi Taremi,2,2026-01-20 20:00:00+00:00,0.20587675,2026-09-19 14:30:00+00:00
+Olympiacos,s hezze,Santiago Hezze,1,2026-01-28 20:00:00+00:00,0.11735903,2026-09-19 14:30:00+00:00
+Olympiacos,costinha,Costinha,1,2026-01-20 20:00:00+00:00,0.11379872,2026-09-19 14:30:00+00:00
+Olympiacos,a kaabi,Ayoub El Kaabi,1,2025-11-26 20:00:00+00:00,0.092078028,2026-09-19 14:30:00+00:00
+Olympiacos,chiquinho,Chiquinho,1,2025-11-26 20:00:00+00:00,0.092078028,2026-09-19 14:30:00+00:00
+Olympiacos,e kaabi,El Kaabi,1,2025-10-21 16:45:00+00:00,0.08011679,2026-09-19 14:30:00+00:00
+PSV Eindhoven,s dest,S. Dest,1,2026-09-10 16:45:00+00:00,0.16726029,2026-09-19 14:30:00+00:00
+PSV Eindhoven,c driouech,C. Driouech,3,2025-11-26 20:00:00+00:00,0.15845845,2026-09-19 14:30:00+00:00
+PSV Eindhoven,r pepi,R. Pepi,3,2025-12-09 20:00:00+00:00,0.15680819,2026-09-19 14:30:00+00:00
+PSV Eindhoven,g til,Guus Til,2,2025-12-09 20:00:00+00:00,0.11324209,2026-09-19 14:30:00+00:00
+PSV Eindhoven,d man,Dennis Man,2,2025-10-21 19:00:00+00:00,0.096100498,2026-09-19 14:30:00+00:00
+PSV Eindhoven,i perisic,Ivan Perisic,1,2025-11-26 20:00:00+00:00,0.055204099,2026-09-19 14:30:00+00:00
+PSV Eindhoven,r bommel,Ruben van Bommel,1,2025-09-16 16:45:00+00:00,0.041976406,2026-09-19 14:30:00+00:00
+Pafos,anderson,Anderson,2,2026-01-28 20:00:00+00:00,0.28894073,2026-09-19 14:30:00+00:00
+Pafos,bruno,Bruno,1,2026-01-28 20:00:00+00:00,0.14447037,2026-09-19 14:30:00+00:00
+Pafos,v dragomir,Vlad Dragomir,1,2026-01-28 20:00:00+00:00,0.14447037,2026-09-19 14:30:00+00:00
+Pafos,d luiz,David Luiz,1,2025-11-26 17:45:00+00:00,0.11330824,2026-09-19 14:30:00+00:00
+Pafos,d luckassen,Derrick Luckassen,1,2025-11-05 17:45:00+00:00,0.10450602,2026-09-19 14:30:00+00:00
+Pafos,m orsic,M. Orsic,1,2025-09-30 19:00:00+00:00,0.090996027,2026-09-19 14:30:00+00:00
+Paris Saint-Germain,o dembele,O. Dembélé,10,2026-09-09 19:00:00+00:00,0.2541703,2026-09-19 14:30:00+00:00
+Paris Saint-Germain,k kvaratskhelia,Khvicha Kvaratskhelia,10,2026-04-28 19:00:00+00:00,0.1853688,2026-09-19 14:30:00+00:00
+Paris Saint-Germain,f torres,F. Torres,3,2026-09-09 19:00:00+00:00,0.11914449,2026-09-19 14:30:00+00:00
+Paris Saint-Germain,vitinha,Vitinha,6,2026-03-11 20:00:00+00:00,0.087383463,2026-09-19 14:30:00+00:00
+Paris Saint-Germain,d doue,D. Doué,5,2026-04-08 19:00:00+00:00,0.0810614,2026-09-19 14:30:00+00:00
+Paris Saint-Germain,b barcola,Bradley Barcola,2,2026-03-17 20:00:00+00:00,0.039877117,2026-09-19 14:30:00+00:00
+Paris Saint-Germain,fabian,Fabian,1,2026-09-09 19:00:00+00:00,0.03971483,2026-09-19 14:30:00+00:00
+Paris Saint-Germain,j neves,João Neves,2,2026-04-28 19:00:00+00:00,0.035790901,2026-09-19 14:30:00+00:00
+Paris Saint-Germain,s mayulu,Senny Mayulu,2,2026-03-17 20:00:00+00:00,0.030769314,2026-09-19 14:30:00+00:00
+Paris Saint-Germain,marquinhos,Marquinhos,2,2026-02-25 20:00:00+00:00,0.028717937,2026-09-19 14:30:00+00:00
+Paris Saint-Germain,w pacho,W. Pacho,2,2025-11-26 20:00:00+00:00,0.024602759,2026-09-19 14:30:00+00:00
+Paris Saint-Germain,n mendes,Nuno Mendes,2,2025-10-21 19:00:00+00:00,0.021493167,2026-09-19 14:30:00+00:00
+Paris Saint-Germain,g ramos,G. Ramos,2,2025-10-01 19:00:00+00:00,0.0206445,2026-09-19 14:30:00+00:00
+Paris Saint-Germain,a hakimi,A. Hakimi,1,2026-02-17 20:00:00+00:00,0.018107357,2026-09-19 14:30:00+00:00
+Paris Saint-Germain,f ruiz,Fabián Ruiz,1,2025-11-26 20:00:00+00:00,0.013153665,2026-09-19 14:30:00+00:00
+Preußen Münster,o meier,Oliver Batista Meier,5,2025-12-05 17:30:00+00:00,0.1001491,2026-09-19 14:30:00+00:00
+Preußen Münster,e amenyido,E. Amenyido,3,2026-03-22 12:30:00+00:00,0.078391181,2026-09-19 14:30:00+00:00
+Preußen Münster,m ndikom,Montell Ndikom,1,2026-08-21 16:00:00+00:00,0.063271618,2026-09-19 14:30:00+00:00
+Preußen Münster,y bouchama,Yassine Bouchama,2,2026-04-25 11:00:00+00:00,0.060534618,2026-09-19 14:30:00+00:00
+Preußen Münster,j hendrix,J. Hendrix,2,2026-01-30 17:30:00+00:00,0.048345053,2026-09-19 14:30:00+00:00
+Preußen Münster,o vilhelmsson,O. Vilhelmsson,2,2025-09-28 11:30:00+00:00,0.035299202,2026-09-19 14:30:00+00:00
+Preußen Münster,j heuer,J. Heuer,1,2026-03-08 12:30:00+00:00,0.033369408,2026-09-19 14:30:00+00:00
+Preußen Münster,j mees,Joshua Mees,2,2025-08-30 11:00:00+00:00,0.032101113,2026-09-19 14:30:00+00:00
+Preußen Münster,z sertdemir,Zidan Sertdemir,1,2025-12-05 17:30:00+00:00,0.023343434,2026-09-19 14:30:00+00:00
+Preußen Münster,amenyido,Amenyido,1,2025-09-28 11:30:00+00:00,0.017948337,2026-09-19 14:30:00+00:00
+Preußen Münster,s scherder,Simon Scherder,1,2025-09-14 11:30:00+00:00,0.017006336,2026-09-19 14:30:00+00:00
+Preußen Münster,m schulz,Marvin Schulz,1,2025-08-22 16:30:00+00:00,0.015577374,2026-09-19 14:30:00+00:00
+Qarabağ,c duran,Camilo Duran,5,2026-02-24 20:00:00+00:00,0.34293897,2026-09-19 14:30:00+00:00
+Qarabağ,l andrade,Leandro Andrade,3,2025-11-05 17:45:00+00:00,0.15350913,2026-09-19 14:30:00+00:00
+Qarabağ,e cafarquliyev,E. Cafarquliyev,1,2026-02-24 20:00:00+00:00,0.084932095,2026-09-19 14:30:00+00:00
+Qarabağ,e jafarguliyev,Elvin Jafarguliyev,1,2026-02-18 17:45:00+00:00,0.082962288,2026-09-19 14:30:00+00:00
+Qarabağ,b mustafazade,Bahlul Mustafazade,1,2026-01-21 17:45:00+00:00,0.074482429,2026-09-19 14:30:00+00:00
+Qarabağ,m silva,Matheus Silva,1,2025-12-10 17:45:00+00:00,0.063359756,2026-09-19 14:30:00+00:00
+Qarabağ,m jankovic,Marko Jankovic,1,2025-11-05 17:45:00+00:00,0.055370684,2026-09-19 14:30:00+00:00
+Qarabağ,a zoubir,A. Zoubir,1,2025-10-01 16:45:00+00:00,0.048381196,2026-09-19 14:30:00+00:00
+Qarabağ,e addai,E. Addai,1,2025-10-01 16:45:00+00:00,0.048381196,2026-09-19 14:30:00+00:00
+Qarabağ,o kashchuk,O. Kashchuk,1,2025-09-16 19:00:00+00:00,0.045682257,2026-09-19 14:30:00+00:00
+RB Leipzig,c baumgartner,C. Baumgartner,17,2026-05-02 16:30:00+00:00,0.14037199,2026-09-19 14:30:00+00:00
+RB Leipzig,y diomande,Y. Diomande,13,2026-04-18 16:30:00+00:00,0.1121159,2026-09-19 14:30:00+00:00
+RB Leipzig,a nusa,A. Nusa,8,2026-09-13 13:30:00+00:00,0.11082921,2026-09-19 14:30:00+00:00
+RB Leipzig,romulo,Romulo,10,2026-09-13 13:30:00+00:00,0.098650384,2026-09-19 14:30:00+00:00
+RB Leipzig,r baku,R. Baku,5,2026-09-05 13:30:00+00:00,0.084762278,2026-09-19 14:30:00+00:00
+RB Leipzig,w orban,W. Orbán,5,2026-09-13 13:30:00+00:00,0.069799234,2026-09-19 14:30:00+00:00
+RB Leipzig,b gruda,B. Gruda,4,2026-08-22 16:00:00+00:00,0.052734819,2026-09-19 14:30:00+00:00
+RB Leipzig,c harder,C. Harder,4,2026-08-22 16:00:00+00:00,0.049789262,2026-09-19 14:30:00+00:00
+RB Leipzig,a ouedraogo,A. Ouedraogo,4,2026-05-16 13:30:00+00:00,0.033110498,2026-09-19 14:30:00+00:00
+RB Leipzig,e banzuzi,E. Banzuzi,3,2026-08-22 16:00:00+00:00,0.031747203,2026-09-19 14:30:00+00:00
+RB Leipzig,x schlager,X. Schlager,3,2026-05-09 13:30:00+00:00,0.028691899,2026-09-19 14:30:00+00:00
+RB Leipzig,d raum,D. Raum,3,2026-01-24 14:30:00+00:00,0.022192688,2026-09-19 14:30:00+00:00
+RB Leipzig,c nkunku,C. Nkunku,1,2026-09-13 13:30:00+00:00,0.022181742,2026-09-19 14:30:00+00:00
+RB Leipzig,t gomis,T. Gomis,1,2026-09-13 13:30:00+00:00,0.022181742,2026-09-19 14:30:00+00:00
+RB Leipzig,a maksimovic,A. Maksimovic,1,2026-09-10 19:00:00+00:00,0.021946321,2026-09-19 14:30:00+00:00
+RB Leipzig,r reitz,R. Reitz,1,2026-08-29 13:30:00+00:00,0.020936776,2026-09-19 14:30:00+00:00
+RB Leipzig,m finkgrafe,M. Finkgräfe,1,2026-04-24 18:30:00+00:00,0.012848867,2026-09-19 14:30:00+00:00
+RB Leipzig,b henrichs,B. Henrichs,1,2026-03-20 19:30:00+00:00,0.011230547,2026-09-19 14:30:00+00:00
+RB Leipzig,bakayoko,Bakayoko,2,2025-09-27 13:30:00+00:00,0.011180679,2026-09-19 14:30:00+00:00
+RB Leipzig,gomis,Gomis,1,2025-12-12 19:30:00+00:00,0.0077002851,2026-09-19 14:30:00+00:00
+RB Leipzig,j bakayoko,J. Bakayoko,1,2025-10-28 19:45:00+00:00,0.0064754018,2026-09-19 14:30:00+00:00
+RB Leipzig,c lukeba,C. Lukeba,1,2025-10-25 13:30:00+00:00,0.0063946097,2026-09-19 14:30:00+00:00
+RC Lens,a sima,A. Sima,1,2026-09-10 19:00:00+00:00,0.33333333,2026-09-19 14:30:00+00:00
+RC Lens,f thauvin,F. Thauvin,1,2026-09-10 19:00:00+00:00,0.33333333,2026-09-19 14:30:00+00:00
+RC Lens,r aguilar,R. Aguilar,1,2026-09-10 19:00:00+00:00,0.33333333,2026-09-19 14:30:00+00:00
+Real Betis,m bartra,M. Bartra,2,2026-09-08 19:00:00+00:00,0.66666667,2026-09-19 14:30:00+00:00
+Real Betis,t parrott,T. Parrott,1,2026-09-08 19:00:00+00:00,0.33333333,2026-09-19 14:30:00+00:00
+Real Madrid,k mbappe,Kylian Mbappé,16,2026-09-08 19:00:00+00:00,0.42007075,2026-09-19 14:30:00+00:00
+Real Madrid,f valverde,F. Valverde,4,2026-09-08 19:00:00+00:00,0.16301086,2026-09-19 14:30:00+00:00
+Real Madrid,v junior,Vinicius Junior,5,2026-03-17 20:00:00+00:00,0.15423759,2026-09-19 14:30:00+00:00
+Real Madrid,a guler,A. Güler,2,2026-04-15 19:00:00+00:00,0.074490117,2026-09-19 14:30:00+00:00
+Real Madrid,j bellingham,Jude Bellingham,2,2026-01-20 20:00:00+00:00,0.045837098,2026-09-19 14:30:00+00:00
+Real Madrid,a tchouameni,A. Tchouaméni,1,2026-02-25 20:00:00+00:00,0.030845463,2026-09-19 14:30:00+00:00
+Real Madrid,f mastantuono,Franco Mastantuono,1,2026-01-20 20:00:00+00:00,0.026852535,2026-09-19 14:30:00+00:00
+Real Madrid,rodrygo,Rodrygo,1,2025-12-10 20:00:00+00:00,0.022930702,2026-09-19 14:30:00+00:00
+Real Madrid,b diaz,Brahim Díaz,1,2025-09-30 16:45:00+00:00,0.017436177,2026-09-19 14:30:00+00:00
+Real Madrid,e camavinga,E. Camavinga,1,2025-09-30 16:45:00+00:00,0.017436177,2026-09-19 14:30:00+00:00
+Rot-Weiss Essen,m janssen,M. Janssen,1,2026-08-23 16:00:00+00:00,0.5,2026-09-19 14:30:00+00:00
+Rot-Weiss Essen,s telalovic,S. Telalovic,1,2026-08-23 16:00:00+00:00,0.5,2026-09-19 14:30:00+00:00
+SC Freiburg,i matanovic,I. Matanovic,17,2026-09-12 13:30:00+00:00,0.26490824,2026-09-19 14:30:00+00:00
+SC Freiburg,y suzuki,Y. Suzuki,8,2026-08-30 13:30:00+00:00,0.12549869,2026-09-19 14:30:00+00:00
+SC Freiburg,m eggestein,Maximilian Eggestein,6,2026-09-12 13:30:00+00:00,0.095660084,2026-09-19 14:30:00+00:00
+SC Freiburg,v grifo,V. Grifo,9,2026-03-07 14:30:00+00:00,0.077225771,2026-09-19 14:30:00+00:00
+SC Freiburg,l holer,L. Höler,6,2026-08-23 16:00:00+00:00,0.076448527,2026-09-19 14:30:00+00:00
+SC Freiburg,d scherhant,D. Scherhant,6,2026-05-16 13:30:00+00:00,0.05815623,2026-09-19 14:30:00+00:00
+SC Freiburg,j manzambi,J. Manzambi,5,2026-04-19 13:30:00+00:00,0.054917755,2026-09-19 14:30:00+00:00
+SC Freiburg,y engelhardt,Y. Engelhardt,2,2026-09-12 13:30:00+00:00,0.052222112,2026-09-19 14:30:00+00:00
+SC Freiburg,m ginter,M. Ginter,3,2026-05-16 13:30:00+00:00,0.041122201,2026-09-19 14:30:00+00:00
+SC Freiburg,l kubler,L. Kübler,3,2026-08-23 16:00:00+00:00,0.039682476,2026-09-19 14:30:00+00:00
+SC Freiburg,j beste,J. Beste,2,2026-05-16 13:30:00+00:00,0.02783603,2026-09-19 14:30:00+00:00
+SC Freiburg,j makengo,J. Makengo,1,2026-08-23 16:00:00+00:00,0.024185266,2026-09-19 14:30:00+00:00
+SC Freiburg,p lienhart,P. Lienhart,1,2026-05-03 17:30:00+00:00,0.015716211,2026-09-19 14:30:00+00:00
+SC Freiburg,p treu,Philipp Treu,1,2025-12-20 14:30:00+00:00,0.0093764552,2026-09-19 14:30:00+00:00
+SC Freiburg,p osterhage,P. Osterhage,1,2025-11-30 18:30:00+00:00,0.0086869963,2026-09-19 14:30:00+00:00
+SC Paderborn 07,f bilbija,Filip Bilbija,14,2026-04-12 11:30:00+00:00,0.18866477,2026-09-19 14:30:00+00:00
+SC Paderborn 07,s marino,S. Marino,4,2026-08-23 16:00:00+00:00,0.094717604,2026-09-19 14:30:00+00:00
+SC Paderborn 07,l curda,L. Curda,6,2026-04-26 11:30:00+00:00,0.076596893,2026-09-19 14:30:00+00:00
+SC Paderborn 07,s tigges,S. Tigges,4,2026-03-21 12:00:00+00:00,0.055794245,2026-09-19 14:30:00+00:00
+SC Paderborn 07,s michel,S. Michel,2,2026-05-17 13:30:00+00:00,0.032752433,2026-09-19 14:30:00+00:00
+SC Paderborn 07,m baur,M. Baur,3,2025-12-19 17:30:00+00:00,0.032747922,2026-09-19 14:30:00+00:00
+SC Paderborn 07,g vidovic,G. Vidovic,1,2026-08-23 16:00:00+00:00,0.032659457,2026-09-19 14:30:00+00:00
+SC Paderborn 07,j horst,Jano ter Horst,1,2026-08-23 16:00:00+00:00,0.032659457,2026-09-19 14:30:00+00:00
+SC Paderborn 07,s castaneda,S. Castañeda,1,2026-08-23 16:00:00+00:00,0.032659457,2026-09-19 14:30:00+00:00
+SC Paderborn 07,c brackelmann,Calvin Brackelmann,1,2026-02-28 12:00:00+00:00,0.016572567,2026-09-19 14:30:00+00:00
+SC Paderborn 07,a grimaldi,Adriano Grimaldi,2,2025-08-17 11:00:00+00:00,0.015639911,2026-09-19 14:30:00+00:00
+SC Paderborn 07,k okpala,K. Okpala,1,2026-02-01 12:30:00+00:00,0.014937232,2026-09-19 14:30:00+00:00
+SC Paderborn 07,klaas,Klaas,1,2025-12-19 17:30:00+00:00,0.012619247,2026-09-19 14:30:00+00:00
+SC Paderborn 07,r obermair,R. Obermair,1,2025-12-13 12:00:00+00:00,0.012320146,2026-09-19 14:30:00+00:00
+SC Paderborn 07,t scheller,T. Scheller,1,2025-12-13 12:00:00+00:00,0.012320146,2026-09-19 14:30:00+00:00
+SC Paderborn 07,s klaas,S. Klaas,1,2025-11-09 12:30:00+00:00,0.010809098,2026-09-19 14:30:00+00:00
+SC Paderborn 07,batzner,Bätzner,1,2025-08-23 11:00:00+00:00,0.0080027382,2026-09-19 14:30:00+00:00
+SG Sonnenhof Großaspach,e rahn,Elias Rahn,1,2026-08-22 16:00:00+00:00,0.5,2026-09-19 14:30:00+00:00
+SG Sonnenhof Großaspach,f eisele,Fabian Eisele,1,2026-08-22 16:00:00+00:00,0.5,2026-09-19 14:30:00+00:00
+SSV Jeddeloh II,hyseni,Hyseni,2,2026-08-23 11:00:00+00:00,0.4,2026-09-19 14:30:00+00:00
+SSV Jeddeloh II,krasniqi,Krasniqi,1,2026-08-23 11:00:00+00:00,0.2,2026-09-19 14:30:00+00:00
+SSV Jeddeloh II,t janen,T. Janßen,1,2026-08-23 11:00:00+00:00,0.2,2026-09-19 14:30:00+00:00
+SV 07 Elversberg,l petkov,L. Petkov,8,2026-08-29 13:30:00+00:00,0.11344095,2026-09-19 14:30:00+00:00
+SV 07 Elversberg,d mokwa,D. Mokwa,5,2026-09-05 13:30:00+00:00,0.08607049,2026-09-19 14:30:00+00:00
+SV 07 Elversberg,m krattenmacher,M. Krattenmacher,3,2026-09-13 15:30:00+00:00,0.081004227,2026-09-19 14:30:00+00:00
+SV 07 Elversberg,f onyeka,Francis Onyeka,2,2026-08-22 13:30:00+00:00,0.050634894,2026-09-19 14:30:00+00:00
+SV 07 Elversberg,l schnellbacher,Luca Schnellbacher,3,2026-08-22 13:30:00+00:00,0.043126028,2026-09-19 14:30:00+00:00
+SV 07 Elversberg,f keidel,F. Keidel,3,2026-09-05 13:30:00+00:00,0.041693486,2026-09-19 14:30:00+00:00
+SV 07 Elversberg,b conte,B. Conté,4,2026-05-17 13:30:00+00:00,0.040673329,2026-09-19 14:30:00+00:00
+SV 07 Elversberg,t zimmerschied,Tom Zimmerschied,3,2026-04-25 18:30:00+00:00,0.038908317,2026-09-19 14:30:00+00:00
+SV 07 Elversberg,i pherai,I. Pherai,2,2026-04-17 16:30:00+00:00,0.031064586,2026-09-19 14:30:00+00:00
+SV 07 Elversberg,c campbell,Cole Campbell,1,2026-08-29 13:30:00+00:00,0.026009178,2026-09-19 14:30:00+00:00
+SV 07 Elversberg,d ntusu,David Mokwa Ntusu,1,2026-08-29 13:30:00+00:00,0.026009178,2026-09-19 14:30:00+00:00
+SV 07 Elversberg,o stange,O. Stange,3,2025-12-14 12:30:00+00:00,0.024110653,2026-09-19 14:30:00+00:00
+SV 07 Elversberg,f schmahl,Frederik Schmahl,3,2025-12-06 12:00:00+00:00,0.022487194,2026-09-19 14:30:00+00:00
+SV 07 Elversberg,m rohr,Maximilian Rohr,1,2026-04-25 18:30:00+00:00,0.016023377,2026-09-19 14:30:00+00:00
+SV 07 Elversberg,schnellbacher,Schnellbacher,1,2026-04-12 11:30:00+00:00,0.015223875,2026-09-19 14:30:00+00:00
+SV 07 Elversberg,a conde,A. Condé,1,2026-03-21 12:00:00+00:00,0.013988382,2026-09-19 14:30:00+00:00
+SV 07 Elversberg,f joncour,F. Le Joncour,1,2025-10-19 11:30:00+00:00,0.0077599185,2026-09-19 14:30:00+00:00
+SV 07 Elversberg,j malanga,J. Malanga,1,2025-10-05 11:30:00+00:00,0.007352647,2026-09-19 14:30:00+00:00
+SV 07 Elversberg,j gyamerah,J. Gyamerah,1,2025-09-20 11:00:00+00:00,0.0069394179,2026-09-19 14:30:00+00:00
+SV Darmstadt 98,f hornby,Fraser Hornby,10,2026-04-25 18:30:00+00:00,0.12914677,2026-09-19 14:30:00+00:00
+SV Darmstadt 98,m smit,Milan Smit,3,2026-09-18 16:30:00+00:00,0.10196425,2026-09-19 14:30:00+00:00
+SV Darmstadt 98,i lidberg,Isaac Lidberg,8,2026-03-21 19:30:00+00:00,0.085983928,2026-09-19 14:30:00+00:00
+SV Darmstadt 98,h lee,Ho-jae Lee,2,2026-09-11 16:30:00+00:00,0.064721183,2026-09-19 14:30:00+00:00
+SV Darmstadt 98,m maglica,M. Maglica,4,2026-04-04 11:00:00+00:00,0.0482261,2026-09-19 14:30:00+00:00
+SV Darmstadt 98,k corredor,Killian Corredor,4,2025-12-19 17:30:00+00:00,0.045659258,2026-09-19 14:30:00+00:00
+SV Darmstadt 98,l duijvestijn,Lance Duijvestijn,1,2026-08-23 13:30:00+00:00,0.03204142,2026-09-19 14:30:00+00:00
+SV Darmstadt 98,a vukotic,A. Vukotic,1,2026-08-08 11:00:00+00:00,0.030230945,2026-09-19 14:30:00+00:00
+SV Darmstadt 98,h akiyama,Hiroki Akiyama,3,2025-11-08 12:00:00+00:00,0.029530969,2026-09-19 14:30:00+00:00
+SV Darmstadt 98,p pfeiffer,P. Pfeiffer,1,2026-04-25 18:30:00+00:00,0.02020103,2026-09-19 14:30:00+00:00
+SV Darmstadt 98,y furukawa,Y. Furukawa,1,2026-02-27 17:30:00+00:00,0.016217267,2026-09-19 14:30:00+00:00
+SV Darmstadt 98,m richter,Marco Richter,1,2025-12-19 17:30:00+00:00,0.012385412,2026-09-19 14:30:00+00:00
+SV Darmstadt 98,m papela,M. Papela,1,2025-11-22 19:30:00+00:00,0.01116594,2026-09-19 14:30:00+00:00
+SV Darmstadt 98,b bialek,B. Bialek,1,2025-10-29 19:45:00+00:00,0.010180647,2026-09-19 14:30:00+00:00
+SV Darmstadt 98,f nurnberger,F. Nürnberger,1,2025-09-21 11:30:00+00:00,0.0087831386,2026-09-19 14:30:00+00:00
+SV Hemelingen,l fikaj,Ledjon Fikaj,1,2026-08-22 13:30:00+00:00,0.9,2026-09-19 14:30:00+00:00
+SV Sandhausen,j herrmann,J. Herrmann,1,2025-08-16 13:30:00+00:00,0.5,2026-09-19 14:30:00+00:00
+SV Sandhausen,l ampadu,L. Ampadu,1,2025-08-16 13:30:00+00:00,0.5,2026-09-19 14:30:00+00:00
+SV Wehen Wiesbaden,f kaya,F. Kaya,2,2025-08-27 18:45:00+00:00,0.9,2026-09-19 14:30:00+00:00
+SV Werder Bremen,j stage,Jens Stage,11,2026-08-22 13:30:00+00:00,0.22680517,2026-09-19 14:30:00+00:00
+SV Werder Bremen,n fullkrug,N. Füllkrug,3,2026-09-12 16:30:00+00:00,0.13138707,2026-09-19 14:30:00+00:00
+SV Werder Bremen,m grull,M. Grüll,4,2026-09-05 13:30:00+00:00,0.092031741,2026-09-19 14:30:00+00:00
+SV Werder Bremen,j njinmah,Justin Njinmah,5,2026-03-21 14:30:00+00:00,0.078227672,2026-09-19 14:30:00+00:00
+SV Werder Bremen,r schmid,Romano Schmid,4,2026-05-02 13:30:00+00:00,0.074147379,2026-09-19 14:30:00+00:00
+SV Werder Bremen,j milosevic,Jovan Miloševic,3,2026-02-28 14:30:00+00:00,0.060271007,2026-09-19 14:30:00+00:00
+SV Werder Bremen,e dinkci,E. Dinkçi,1,2026-09-05 13:30:00+00:00,0.044158779,2026-09-19 14:30:00+00:00
+SV Werder Bremen,d stalmach,D. Stalmach,1,2026-08-30 13:30:00+00:00,0.043150191,2026-09-19 14:30:00+00:00
+SV Werder Bremen,l reis,L. Reis,1,2026-08-22 13:30:00+00:00,0.04184115,2026-09-19 14:30:00+00:00
+SV Werder Bremen,s mbangula,S. Mbangula,3,2025-11-07 19:30:00+00:00,0.037138996,2026-09-19 14:30:00+00:00
+SV Werder Bremen,c puertas,C. Puertas,1,2026-04-18 13:30:00+00:00,0.025756249,2026-09-19 14:30:00+00:00
+SV Werder Bremen,s musah,S. Musah,1,2026-04-04 13:30:00+00:00,0.024404458,2026-09-19 14:30:00+00:00
+SV Werder Bremen,o deman,O. Deman,1,2026-03-08 16:30:00+00:00,0.022005119,2026-09-19 14:30:00+00:00
+SV Werder Bremen,p covic,P. Covic,1,2026-03-08 16:30:00+00:00,0.022005119,2026-09-19 14:30:00+00:00
+SV Werder Bremen,k topp,K. Topp,1,2026-01-31 14:30:00+00:00,0.019150422,2026-09-19 14:30:00+00:00
+SV Werder Bremen,m friedl,Marco Friedl,1,2025-11-29 14:30:00+00:00,0.015025117,2026-09-19 14:30:00+00:00
+SV Werder Bremen,i schmidt,Isaac Schmidt,1,2025-08-30 13:30:00+00:00,0.01058183,2026-09-19 14:30:00+00:00
+SV Werder Bremen,k coulibaly,Karim Coulibaly,1,2025-08-30 13:30:00+00:00,0.01058183,2026-09-19 14:30:00+00:00
+Shakhtar Donetsk,g mendoza,G. Mendoza,1,2026-09-10 16:45:00+00:00,0.9,2026-09-19 14:30:00+00:00
+Slavia Prague,d sturm,D. Sturm,2,2026-09-10 19:00:00+00:00,0.5343503,2026-09-19 14:30:00+00:00
+Slavia Prague,y mbodji,Y. Mbodji,2,2025-09-17 16:45:00+00:00,0.1345718,2026-09-19 14:30:00+00:00
+Slavia Prague,s chaloupek,Štepán Chaloupek,1,2026-01-28 20:00:00+00:00,0.11235134,2026-09-19 14:30:00+00:00
+Slavia Prague,r lewandowski,Robert Lewandowski,1,2026-01-21 20:00:00+00:00,0.10936328,2026-09-19 14:30:00+00:00
+Slavia Prague,v kusej,Vasil Kušej,1,2026-01-21 20:00:00+00:00,0.10936328,2026-09-19 14:30:00+00:00
+Slovan Bratislava,a camara,Anthony Camara,1,2026-09-09 19:00:00+00:00,0.9,2026-09-19 14:30:00+00:00
+SpVgg Greuther Fürth,f klaus,Felix Klaus,10,2026-08-29 11:00:00+00:00,0.22544043,2026-09-19 14:30:00+00:00
+SpVgg Greuther Fürth,n futkeu,Noel Futkeu,12,2026-05-17 13:30:00+00:00,0.16657247,2026-09-19 14:30:00+00:00
+SpVgg Greuther Fürth,o sillah,Omar Sillah,3,2026-09-18 16:30:00+00:00,0.083581893,2026-09-19 14:30:00+00:00
+SpVgg Greuther Fürth,f doumbia,Fousseny Doumbia,1,2026-08-29 11:00:00+00:00,0.034094734,2026-09-19 14:30:00+00:00
+SpVgg Greuther Fürth,o pohlmann,O. Pohlmann,1,2026-08-29 11:00:00+00:00,0.034094734,2026-09-19 14:30:00+00:00
+SpVgg Greuther Fürth,m dal,Maxim Dal,1,2026-08-23 11:00:00+00:00,0.033316009,2026-09-19 14:30:00+00:00
+SpVgg Greuther Fürth,j dehm,J. Dehm,2,2026-03-08 12:30:00+00:00,0.028409398,2026-09-19 14:30:00+00:00
+SpVgg Greuther Fürth,a keller,Aaron Keller,2,2026-01-31 12:00:00+00:00,0.027481524,2026-09-19 14:30:00+00:00
+SpVgg Greuther Fürth,m john,M. John,2,2025-09-19 16:30:00+00:00,0.01749983,2026-09-19 14:30:00+00:00
+SpVgg Greuther Fürth,d srbeny,D. Srbeny,1,2026-02-28 19:30:00+00:00,0.016939666,2026-09-19 14:30:00+00:00
+SpVgg Greuther Fürth,b hrgota,Branimir Hrgota,1,2025-10-24 16:30:00+00:00,0.010382511,2026-09-19 14:30:00+00:00
+SpVgg Greuther Fürth,m olesen,M. Olesen,1,2025-08-17 13:30:00+00:00,0.007986765,2026-09-19 14:30:00+00:00
+SpVgg Greuther Fürth,n konig,N. König,1,2025-08-17 13:30:00+00:00,0.007986765,2026-09-19 14:30:00+00:00
+Sporting CP,l suarez,Luis Suárez,5,2026-09-09 19:00:00+00:00,0.23875879,2026-09-19 14:30:00+00:00
+Sporting CP,g catamo,G. Catamo,2,2026-09-09 19:00:00+00:00,0.11584247,2026-09-19 14:30:00+00:00
+Sporting CP,trincao,Trincão,4,2026-01-28 20:00:00+00:00,0.11330059,2026-09-19 14:30:00+00:00
+Sporting CP,r zalazar,R. Zalazar,1,2026-09-09 19:00:00+00:00,0.089842509,2026-09-19 14:30:00+00:00
+Sporting CP,a santos,Alisson Santos,3,2026-01-28 20:00:00+00:00,0.08673518,2026-09-19 14:30:00+00:00
+Sporting CP,m araujo,Maximiliano Araújo,2,2026-03-17 17:45:00+00:00,0.072948445,2026-09-19 14:30:00+00:00
+Sporting CP,g quenda,G. Quenda,2,2025-11-26 20:00:00+00:00,0.052565369,2026-09-19 14:30:00+00:00
+Sporting CP,g inacio,G. Inacio,1,2026-03-17 17:45:00+00:00,0.045609397,2026-09-19 14:30:00+00:00
+Sporting CP,p goncalves,Pedro Gonçalves,1,2026-03-17 17:45:00+00:00,0.045609397,2026-09-19 14:30:00+00:00
+Sporting CP,r nel,R. Nel,1,2026-03-17 17:45:00+00:00,0.045609397,2026-09-19 14:30:00+00:00
+Sporting CP,o diomande,Ousmane Diomande,1,2026-01-28 20:00:00+00:00,0.037925948,2026-09-19 14:30:00+00:00
+Sporting CP,l charris,Luis Javier Suárez Charris,1,2025-10-01 19:00:00+00:00,0.023980183,2026-09-19 14:30:00+00:00
+TSG Hoffenheim,a kramaric,A. Kramaric,14,2026-05-02 13:30:00+00:00,0.16732791,2026-09-19 14:30:00+00:00
+TSG Hoffenheim,f asllani,F. Asllani,11,2026-04-25 16:30:00+00:00,0.10711799,2026-09-19 14:30:00+00:00
+TSG Hoffenheim,t lemperle,T. Lemperle,9,2026-09-05 13:30:00+00:00,0.10610186,2026-09-19 14:30:00+00:00
+TSG Hoffenheim,o kabak,O. Kabak,5,2026-08-29 13:30:00+00:00,0.071898999,2026-09-19 14:30:00+00:00
+TSG Hoffenheim,w burger,Wouter Burger,6,2026-08-22 13:30:00+00:00,0.068058222,2026-09-19 14:30:00+00:00
+TSG Hoffenheim,b toure,B. Toure,5,2026-05-09 13:30:00+00:00,0.065528286,2026-09-19 14:30:00+00:00
+TSG Hoffenheim,m moerstedt,M. Moerstedt,5,2026-08-22 13:30:00+00:00,0.059777421,2026-09-19 14:30:00+00:00
+TSG Hoffenheim,a hlozek,Adam Hložek,2,2026-09-12 13:30:00+00:00,0.05506991,2026-09-19 14:30:00+00:00
+TSG Hoffenheim,p wimmer,P. Wimmer,2,2026-08-22 13:30:00+00:00,0.05079187,2026-09-19 14:30:00+00:00
+TSG Hoffenheim,a prass,A. Prass,3,2026-03-07 14:30:00+00:00,0.038056353,2026-09-19 14:30:00+00:00
+TSG Hoffenheim,l avdullahu,L. Avdullahu,1,2026-09-05 13:30:00+00:00,0.026802645,2026-09-19 14:30:00+00:00
+TSG Hoffenheim,a daghim,A. Daghim,1,2026-08-29 13:30:00+00:00,0.026089811,2026-09-19 14:30:00+00:00
+TSG Hoffenheim,hranac,Hranac,1,2026-04-10 18:30:00+00:00,0.015170941,2026-09-19 14:30:00+00:00
+TSG Hoffenheim,v gendrey,V. Gendrey,1,2026-02-14 14:30:00+00:00,0.012267396,2026-09-19 14:30:00+00:00
+TSG Hoffenheim,d leite,D. Leite,1,2026-01-31 14:30:00+00:00,0.011623554,2026-09-19 14:30:00+00:00
+TSG Hoffenheim,a amenda,Aurèle Amenda,1,2026-01-24 14:30:00+00:00,0.011314418,2026-09-19 14:30:00+00:00
+TSG Hoffenheim,c zesiger,Cédric Zesiger,1,2025-11-29 14:30:00+00:00,0.0091196558,2026-09-19 14:30:00+00:00
+TSG Hoffenheim,a olsen,A. Hanche-Olsen,1,2025-11-21 19:30:00+00:00,0.0088500913,2026-09-19 14:30:00+00:00
+TSG Hoffenheim,a hajdari,A. Hajdari,1,2025-11-08 14:30:00+00:00,0.0084112063,2026-09-19 14:30:00+00:00
+TSG Hoffenheim,v coufal,Vladimir Coufal,1,2025-09-20 13:30:00+00:00,0.0069637239,2026-09-19 14:30:00+00:00
+Tottenham Hotspur,r muani,Randal Kolo Muani,4,2026-03-18 20:00:00+00:00,0.19395583,2026-09-19 14:30:00+00:00
+Tottenham Hotspur,x simons,X. Simons,3,2026-03-18 20:00:00+00:00,0.16639713,2026-09-19 14:30:00+00:00
+Tottenham Hotspur,d solanke,D. Solanke,3,2026-03-10 20:00:00+00:00,0.16128736,2026-09-19 14:30:00+00:00
+Tottenham Hotspur,richarlison,Richarlison,2,2025-11-26 20:00:00+00:00,0.07263743,2026-09-19 14:30:00+00:00
+Tottenham Hotspur,m ven,M. van de Ven,2,2025-11-04 20:00:00+00:00,0.069364599,2026-09-19 14:30:00+00:00
+Tottenham Hotspur,p porro,P. Porro,1,2026-03-10 20:00:00+00:00,0.060137143,2026-09-19 14:30:00+00:00
+Tottenham Hotspur,c romero,Cristian Romero,1,2026-01-20 20:00:00+00:00,0.049796147,2026-09-19 14:30:00+00:00
+Tottenham Hotspur,m kudus,M. Kudus,1,2025-12-09 20:00:00+00:00,0.042359947,2026-09-19 14:30:00+00:00
+Tottenham Hotspur,b johnson,B. Johnson,1,2025-11-04 20:00:00+00:00,0.037018754,2026-09-19 14:30:00+00:00
+Tottenham Hotspur,j palhinha,João Palhinha,1,2025-11-04 20:00:00+00:00,0.037018754,2026-09-19 14:30:00+00:00
+Tottenham Hotspur,w odobert,W. Odobert,1,2025-11-04 20:00:00+00:00,0.037018754,2026-09-19 14:30:00+00:00
+Union Saint-Gilloise,a khalaili,A. Khalaili,3,2026-01-28 20:00:00+00:00,0.44595934,2026-09-19 14:30:00+00:00
+Union Saint-Gilloise,p david,Promise David,1,2025-11-25 17:45:00+00:00,0.13149384,2026-09-19 14:30:00+00:00
+Union Saint-Gilloise,r sykes,Ross Sykes,1,2025-11-04 20:00:00+00:00,0.12132269,2026-09-19 14:30:00+00:00
+Union Saint-Gilloise,a hadj,Anouar Ait El Hadj,1,2025-09-16 16:45:00+00:00,0.10040804,2026-09-19 14:30:00+00:00
+Union Saint-Gilloise,d p,David P.,1,2025-09-16 16:45:00+00:00,0.10040804,2026-09-19 14:30:00+00:00
+VSG Altglienicke Berlin,j nietfeld,Jonas Nietfeld,1,2026-08-24 16:00:00+00:00,0.33333333,2026-09-19 14:30:00+00:00
+VSG Altglienicke Berlin,j saliger,Jonas Saliger,1,2026-08-24 16:00:00+00:00,0.33333333,2026-09-19 14:30:00+00:00
+VSG Altglienicke Berlin,m ibrahimi,M. Ibrahimi,1,2026-08-24 16:00:00+00:00,0.33333333,2026-09-19 14:30:00+00:00
+VfB Lübeck,p becken,P. Becken,1,2025-08-16 16:00:00+00:00,0.9,2026-09-19 14:30:00+00:00
+VfB Stuttgart,e demirovic,Ermedin Demirovic,18,2026-09-09 16:45:00+00:00,0.20737436,2026-09-19 14:30:00+00:00
+VfB Stuttgart,d undav,D. Undav,22,2026-05-09 13:30:00+00:00,0.19521219,2026-09-19 14:30:00+00:00
+VfB Stuttgart,c fuhrich,C. Führich,8,2026-05-02 13:30:00+00:00,0.078482911,2026-09-19 14:30:00+00:00
+VfB Stuttgart,j leweling,J. Leweling,7,2026-03-01 14:30:00+00:00,0.062684697,2026-09-19 14:30:00+00:00
+VfB Stuttgart,t tomas,Tiago Tomás,6,2026-08-21 18:45:00+00:00,0.0608938,2026-09-19 14:30:00+00:00
+VfB Stuttgart,d pejcinovic,Dženan Pejcinovic,3,2026-08-21 18:45:00+00:00,0.059212925,2026-09-19 14:30:00+00:00
+VfB Stuttgart,b khannouss,B. El Khannouss,5,2026-09-04 18:30:00+00:00,0.051442072,2026-09-19 14:30:00+00:00
+VfB Stuttgart,j vagnoman,Josha Vagnoman,3,2026-09-04 18:30:00+00:00,0.046706327,2026-09-19 14:30:00+00:00
+VfB Stuttgart,n nartey,Nikolas Nartey,4,2026-05-16 13:30:00+00:00,0.043155785,2026-09-19 14:30:00+00:00
+VfB Stuttgart,m maximilian,"Mittelstädt, Maximilian",5,2026-04-12 15:30:00+00:00,0.042772394,2026-09-19 14:30:00+00:00
+VfB Stuttgart,m mittelstadt,M. Mittelstädt,2,2026-09-12 13:30:00+00:00,0.034677546,2026-09-19 14:30:00+00:00
+VfB Stuttgart,c andres,Chema Andres,3,2026-05-16 13:30:00+00:00,0.030818278,2026-09-19 14:30:00+00:00
+VfB Stuttgart,g promel,G. Prömel,1,2026-09-04 18:30:00+00:00,0.020830097,2026-09-19 14:30:00+00:00
+VfB Stuttgart,a stiller,A. Stiller,2,2026-04-12 15:30:00+00:00,0.01795856,2026-09-19 14:30:00+00:00
+VfB Stuttgart,a karazor,Atakan Karazor,2,2026-02-04 19:45:00+00:00,0.015521111,2026-09-19 14:30:00+00:00
+VfB Stuttgart,l jaquez,L. Jaquez,1,2025-10-29 17:00:00+00:00,0.006311698,2026-09-19 14:30:00+00:00
+VfB Stuttgart,n woltemade,N. Woltemade,1,2025-08-26 18:45:00+00:00,0.0049344104,2026-09-19 14:30:00+00:00
+VfL Bochum,p hofmann,Philipp Hofmann,10,2026-09-12 11:00:00+00:00,0.22065013,2026-09-19 14:30:00+00:00
+VfL Bochum,k miyoshi,Koji Miyoshi,4,2026-09-05 18:30:00+00:00,0.11331468,2026-09-19 14:30:00+00:00
+VfL Bochum,g holtmann,G. Holtmann,5,2026-04-12 11:30:00+00:00,0.063538817,2026-09-19 14:30:00+00:00
+VfL Bochum,k watjen,Kjell Wätjen,3,2026-05-17 13:30:00+00:00,0.04649041,2026-09-19 14:30:00+00:00
+VfL Bochum,hofmann,Hofmann,2,2026-04-12 11:30:00+00:00,0.042318295,2026-09-19 14:30:00+00:00
+VfL Bochum,c rasmussen,C. Rasmussen,1,2026-08-23 11:00:00+00:00,0.035854712,2026-09-19 14:30:00+00:00
+VfL Bochum,i sissoko,Ibrahima Sissoko,3,2025-11-29 12:00:00+00:00,0.035457406,2026-09-19 14:30:00+00:00
+VfL Bochum,p hoffmann,P. Hoffmann,1,2026-08-14 16:30:00+00:00,0.034663945,2026-09-19 14:30:00+00:00
+VfL Bochum,m kwarteng,M. Kwarteng,1,2026-05-17 13:30:00+00:00,0.024593839,2026-09-19 14:30:00+00:00
+VfL Bochum,c lenz,C. Lenz,2,2025-11-21 17:30:00+00:00,0.024323925,2026-09-19 14:30:00+00:00
+VfL Bochum,ruperecht,Ruperecht,1,2026-04-12 11:30:00+00:00,0.02148589,2026-09-19 14:30:00+00:00
+VfL Bochum,b marshall,Benjamin Marshall,1,2026-03-07 19:30:00+00:00,0.018728579,2026-09-19 14:30:00+00:00
+VfL Bochum,m pannewig,Mats Pannewig,1,2026-03-07 19:30:00+00:00,0.018728579,2026-09-19 14:30:00+00:00
+VfL Bochum,m bero,M. Bero,1,2025-08-16 11:00:00+00:00,0.0085588926,2026-09-19 14:30:00+00:00
+VfL Bochum,n loosli,N. Loosli,1,2025-08-16 11:00:00+00:00,0.0085588926,2026-09-19 14:30:00+00:00
+VfL Bochum,s bamba,S. Bamba,1,2025-08-16 11:00:00+00:00,0.0085588926,2026-09-19 14:30:00+00:00
+VfL Osnabrück,r meiner,R. Meißner,3,2026-09-06 11:30:00+00:00,0.29649408,2026-09-19 14:30:00+00:00
+VfL Osnabrück,j gomez,J. Gómez,1,2026-09-13 11:30:00+00:00,0.10575755,2026-09-19 14:30:00+00:00
+VfL Osnabrück,b jacobsen,B. Jacobsen,1,2026-09-06 11:30:00+00:00,0.10294486,2026-09-19 14:30:00+00:00
+VfL Osnabrück,d kyereh,D. Kyereh,1,2026-09-06 11:30:00+00:00,0.10294486,2026-09-19 14:30:00+00:00
+VfL Osnabrück,i badjie,I. Badjie,1,2026-08-28 16:30:00+00:00,0.099517987,2026-09-19 14:30:00+00:00
+VfL Osnabrück,d kopacz,D. Kopacz,1,2026-08-08 11:00:00+00:00,0.092059911,2026-09-19 14:30:00+00:00
+VfL Osnabrück,n wiemann,N. Wiemann,1,2026-08-08 11:00:00+00:00,0.092059911,2026-09-19 14:30:00+00:00
+VfL Wolfsburg,r glatzel,R. Glatzel,4,2026-09-18 16:30:00+00:00,0.10690671,2026-09-19 14:30:00+00:00
+VfL Wolfsburg,f reese,Fabian Reese,4,2026-08-29 11:00:00+00:00,0.099713824,2026-09-19 14:30:00+00:00
+VfL Wolfsburg,a bernhardsson,A. Bernhardsson,3,2026-09-18 16:30:00+00:00,0.080167947,2026-09-19 14:30:00+00:00
+VfL Wolfsburg,m amoura,M. Amoura,8,2026-02-15 16:30:00+00:00,0.070093492,2026-09-19 14:30:00+00:00
+VfL Wolfsburg,m svanberg,M. Svanberg,6,2026-09-05 11:00:00+00:00,0.06408436,2026-09-19 14:30:00+00:00
+VfL Wolfsburg,k koulierakis,K. Koulierakis,4,2026-05-16 13:30:00+00:00,0.057932377,2026-09-19 14:30:00+00:00
+VfL Wolfsburg,m arnold,Maximilian Arnold,3,2026-08-24 16:00:00+00:00,0.056369452,2026-09-19 14:30:00+00:00
+VfL Wolfsburg,v souza,Vinicius Souza,2,2026-09-05 11:00:00+00:00,0.0513994,2026-09-19 14:30:00+00:00
+VfL Wolfsburg,m damar,M. Damar,1,2026-09-18 16:30:00+00:00,0.027407302,2026-09-19 14:30:00+00:00
+VfL Wolfsburg,h wahl,H. Wahl,1,2026-08-29 11:00:00+00:00,0.025353344,2026-09-19 14:30:00+00:00
+VfL Wolfsburg,c eriksen,Christian Eriksen,2,2026-04-04 13:30:00+00:00,0.024989216,2026-09-19 14:30:00+00:00
+VfL Wolfsburg,l majer,Lovro Majer,3,2025-12-06 14:30:00+00:00,0.02161408,2026-09-19 14:30:00+00:00
+VfL Wolfsburg,a zehnter,Aaron Zehnter,2,2025-11-30 16:30:00+00:00,0.015170891,2026-09-19 14:30:00+00:00
+VfL Wolfsburg,j mhle,J. Mæhle,1,2026-04-04 13:30:00+00:00,0.014400192,2026-09-19 14:30:00+00:00
+VfL Wolfsburg,j wind,J. Wind,1,2026-04-04 13:30:00+00:00,0.014400192,2026-09-19 14:30:00+00:00
+VfL Wolfsburg,eriksen,Eriksen,1,2026-03-07 14:30:00+00:00,0.012930374,2026-09-19 14:30:00+00:00
+VfL Wolfsburg,k shiogai,K. Shiogai,1,2026-02-21 14:30:00+00:00,0.012251736,2026-09-19 14:30:00+00:00
+VfL Wolfsburg,y gerhardt,Y. Gerhardt,1,2026-02-21 14:30:00+00:00,0.012251736,2026-09-19 14:30:00+00:00
+VfL Wolfsburg,d vavro,D. Vavro,1,2025-11-22 14:30:00+00:00,0.0086299892,2026-09-19 14:30:00+00:00
+VfL Wolfsburg,m jenz,M. Jenz,1,2025-08-16 13:30:00+00:00,0.0059162492,2026-09-19 14:30:00+00:00
+VfL Wolfsburg,v cerny,V. Cerný,1,2025-08-16 13:30:00+00:00,0.0059162492,2026-09-19 14:30:00+00:00
+Viking,z tripic,Z. Tripic,1,2026-09-09 16:45:00+00:00,0.9,2026-09-19 14:30:00+00:00
+Viktoria Köln,m sponsel,Meiko Sponsel,1,2026-08-22 13:30:00+00:00,0.80615289,2026-09-19 14:30:00+00:00
+Viktoria Köln,d otto,D. Otto,1,2025-08-17 11:00:00+00:00,0.19384711,2026-09-19 14:30:00+00:00
+Villarreal,s mourino,S. Mouriño,1,2026-09-08 19:00:00+00:00,0.27409734,2026-09-19 14:30:00+00:00
+Villarreal,t oluwaseyi,Tani Oluwaseyi,2,2026-01-20 20:00:00+00:00,0.20877491,2026-09-19 14:30:00+00:00
+Villarreal,s comesana,Santiago Comesana,1,2025-12-10 17:45:00+00:00,0.096145276,2026-09-19 14:30:00+00:00
+Villarreal,g mikautadze,Georges Mikautadze,1,2025-10-01 19:00:00+00:00,0.073442564,2026-09-19 14:30:00+00:00
+Villarreal,veiga,Veiga,1,2025-10-01 19:00:00+00:00,0.073442564,2026-09-19 14:30:00+00:00
+Würzburger Kickers,d abrangao,D. Abrangao,1,2026-08-24 16:00:00+00:00,0.9,2026-09-19 14:30:00+00:00
