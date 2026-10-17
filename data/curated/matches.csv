@@ -12178,18 +12178,23 @@ UCL-2026-87411,UCL,UEFA Champions League,2026,2.Spieltag,2,2026-10-13,2026-10-13
 UCL-2026-87412,UCL,UEFA Champions League,2026,2.Spieltag,2,2026-10-13,2026-10-13 19:00:00+00:00,Viking,FC Bayern München,False,True,3,3,,,,,,,,,,,,,,,,,openligadb
 UCL-2026-87413,UCL,UEFA Champions League,2026,2.Spieltag,2,2026-10-13,2026-10-13 19:00:00+00:00,RB Leipzig,PSV Eindhoven,False,True,1,0,,,,,,,,,,,,,,,,,openligadb
 UCL-2026-87414,UCL,UEFA Champions League,2026,2.Spieltag,2,2026-10-13,2026-10-13 19:00:00+00:00,Villarreal,Napoli,False,True,3,1,,,,,,,,,,,,,,,,,openligadb
-UCL-2026-87415,UCL,UEFA Champions League,2026,2.Spieltag,2,2026-10-14,2026-10-14 16:45:00+00:00,LASK,Liverpool,False,False,,,,,,,,,,,,,,,,,,,openligadb
-UCL-2026-87416,UCL,UEFA Champions League,2026,2.Spieltag,2,2026-10-14,2026-10-14 16:45:00+00:00,Feyenoord,Como,False,False,,,,,,,,,,,,,,,,,,,openligadb
-UCL-2026-87417,UCL,UEFA Champions League,2026,2.Spieltag,2,2026-10-14,2026-10-14 19:00:00+00:00,AS Roma,Real Madrid,False,False,,,,,,,,,,,,,,,,,,,openligadb
-UCL-2026-87418,UCL,UEFA Champions League,2026,2.Spieltag,2,2026-10-14,2026-10-14 19:00:00+00:00,Manchester City,Paris Saint-Germain,False,False,,,,,,,,,,,,,,,,,,,openligadb
-UCL-2026-87419,UCL,UEFA Champions League,2026,2.Spieltag,2,2026-10-14,2026-10-14 19:00:00+00:00,Bodø/Glimt,Borussia Dortmund,False,False,,,,,,,,,,,,,,,,,,,openligadb
-UCL-2026-87420,UCL,UEFA Champions League,2026,2.Spieltag,2,2026-10-14,2026-10-14 19:00:00+00:00,Aston Villa,Fenerbahçe,False,False,,,,,,,,,,,,,,,,,,,openligadb
-UCL-2026-87421,UCL,UEFA Champions League,2026,2.Spieltag,2,2026-10-14,2026-10-14 19:00:00+00:00,Real Betis,FC Porto,False,False,,,,,,,,,,,,,,,,,,,openligadb
-UCL-2026-87422,UCL,UEFA Champions League,2026,2.Spieltag,2,2026-10-14,2026-10-14 19:00:00+00:00,Shakhtar Donetsk,AEK Athens,False,False,,,,,,,,,,,,,,,,,,,openligadb
-UCL-2026-87423,UCL,UEFA Champions League,2026,2.Spieltag,2,2026-10-14,2026-10-14 19:00:00+00:00,Slovan Bratislava,VfB Stuttgart,False,False,,,,,,,,,,,,,,,,,,,openligadb
-BL2-2026-83632,BL2,2. Bundesliga,2026,8. Spieltag,8,2026-10-16,2026-10-16 16:30:00+00:00,Holstein Kiel,Hertha BSC,False,False,,,,,,,6,15,3,7,0.53,1.54,2.89,3.8,2.09,2.82,3.76,2.15,openligadb
-BL2-2026-83641,BL2,2. Bundesliga,2026,8. Spieltag,8,2026-10-16,2026-10-16 16:30:00+00:00,Energie Cottbus,1. FC Nürnberg,False,False,,,,,,,14,19,5,5,1.86,1.35,3.6,4.14,1.76,3.26,4.14,1.86,openligadb
-BL1-2026-83203,BL1,Bundesliga,2026,6. Spieltag,6,2026-10-16,2026-10-16 18:30:00+00:00,Eintracht Frankfurt,1. FC Köln,False,False,,,,,,,15,9,7,3,1.8,0.8,1.85,4.18,3.53,1.74,4.28,3.91,openligadb
+UCL-2026-87415,UCL,UEFA Champions League,2026,2.Spieltag,2,2026-10-14,2026-10-14 16:45:00+00:00,LASK,Liverpool,False,True,3,6,,,,,,,,,,,,,,,,,openligadb
+UCL-2026-87416,UCL,UEFA Champions League,2026,2.Spieltag,2,2026-10-14,2026-10-14 16:45:00+00:00,Feyenoord,Como,False,True,3,2,,,,,,,,,,,,,,,,,openligadb
+UCL-2026-87417,UCL,UEFA Champions League,2026,2.Spieltag,2,2026-10-14,2026-10-14 19:00:00+00:00,AS Roma,Real Madrid,False,True,3,4,,,,,,,,,,,,,,,,,openligadb
+UCL-2026-87418,UCL,UEFA Champions League,2026,2.Spieltag,2,2026-10-14,2026-10-14 19:00:00+00:00,Manchester City,Paris Saint-Germain,False,True,2,4,,,,,,,,,,,,,,,,,openligadb
+UCL-2026-87419,UCL,UEFA Champions League,2026,2.Spieltag,2,2026-10-14,2026-10-14 19:00:00+00:00,Bodø/Glimt,Borussia Dortmund,False,True,1,0,,,,,,,,,,,,,,,,,openligadb
+UCL-2026-87420,UCL,UEFA Champions League,2026,2.Spieltag,2,2026-10-14,2026-10-14 19:00:00+00:00,Aston Villa,Fenerbahçe,False,True,6,0,,,,,,,,,,,,,,,,,openligadb
+UCL-2026-87421,UCL,UEFA Champions League,2026,2.Spieltag,2,2026-10-14,2026-10-14 19:00:00+00:00,Real Betis,FC Porto,False,True,3,2,,,,,,,,,,,,,,,,,openligadb
+UCL-2026-87422,UCL,UEFA Champions League,2026,2.Spieltag,2,2026-10-14,2026-10-14 19:00:00+00:00,Shakhtar Donetsk,AEK Athens,False,True,3,1,,,,,,,,,,,,,,,,,openligadb
+UCL-2026-87423,UCL,UEFA Champions League,2026,2.Spieltag,2,2026-10-14,2026-10-14 19:00:00+00:00,Slovan Bratislava,VfB Stuttgart,False,True,0,3,,,,,,,,,,,,,,,,,openligadb
+F1-2026-LeMans-Toulouse,F1,Ligue 1,2026,,,2026-10-16,2026-10-16 15:00:00+00:00,Le Mans,Toulouse,False,True,0,3,,,,,11,13,1,5,0.95,1.81,2.9,3.51,2.31,3.16,3.48,2.17,football-data
+I1-2026-Frosinone-Sassuolo,I1,Serie A,2026,,,2026-10-16,2026-10-16 15:00:00+00:00,Frosinone,Sassuolo,False,True,4,2,,,,,21,14,10,6,2.08,1.92,2.31,3.78,2.73,2.44,3.63,2.65,football-data
+N1-2026-Heerenveen-Excelsior,N1,Eredivisie,2026,,,2026-10-16,2026-10-16 15:00:00+00:00,Heerenveen,Excelsior,False,True,4,0,,,,,14,5,7,1,2.25,0.67,1.51,4.54,5.14,1.57,4.35,4.87,football-data
+SP1-2026-LaCoruna-Levante,SP1,LaLiga,2026,,,2026-10-16,2026-10-16 15:00:00+00:00,La Coruna,Levante,False,True,1,1,,,,,13,11,5,4,1.08,0.83,2.06,3.46,3.51,2.03,3.45,3.62,football-data
+T1-2026-Corum-Rizespor,T1,Süper Lig,2026,,,2026-10-16,2026-10-16 15:00:00+00:00,Corum,Rizespor,False,True,2,1,,,,,10,15,4,4,0.71,0.84,2.02,3.54,3.22,1.92,3.68,3.41,football-data
+BL2-2026-83632,BL2,2. Bundesliga,2026,8. Spieltag,8,2026-10-16,2026-10-16 16:30:00+00:00,Holstein Kiel,Hertha BSC,False,True,0,0,,,,,6,15,3,7,0.53,1.54,2.89,3.8,2.09,2.82,3.76,2.15,openligadb
+BL2-2026-83641,BL2,2. Bundesliga,2026,8. Spieltag,8,2026-10-16,2026-10-16 16:30:00+00:00,Energie Cottbus,1. FC Nürnberg,False,True,1,1,,,,,14,19,5,5,1.86,1.35,3.6,4.14,1.76,3.26,4.14,1.86,openligadb
+BL1-2026-83203,BL1,Bundesliga,2026,6. Spieltag,6,2026-10-16,2026-10-16 18:30:00+00:00,Eintracht Frankfurt,1. FC Köln,False,True,1,0,,,,,15,9,7,3,1.8,0.8,1.85,4.18,3.53,1.74,4.28,3.91,openligadb
 BL2-2026-83626,BL2,2. Bundesliga,2026,8. Spieltag,8,2026-10-17,2026-10-17 11:00:00+00:00,VfL Wolfsburg,1. FC Heidenheim 1846,False,False,,,,,,,19,23,10,9,1.6,1.98,1.66,4.12,4.17,1.61,4.28,4.34,openligadb
 BL2-2026-83628,BL2,2. Bundesliga,2026,8. Spieltag,8,2026-10-17,2026-10-17 11:00:00+00:00,1. FC Kaiserslautern,VfL Bochum,False,False,,,,,,,16,8,3,2,2.34,0.59,2.15,3.49,2.95,2.2,3.53,2.85,openligadb
 BL2-2026-83639,BL2,2. Bundesliga,2026,8. Spieltag,8,2026-10-17,2026-10-17 11:00:00+00:00,SpVgg Greuther Fürth,Eintracht Braunschweig,False,False,,,,,,,13,19,3,4,0.67,1.28,2.11,3.66,2.91,2.05,3.75,3,openligadb
