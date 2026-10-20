@@ -18,10 +18,10 @@ redraws it from the published data). Probabilities are for 90 minutes and includ
 ## Expected outcome
 
 <!-- generated:expected -->
-<sub>As of 17 Oct 2026, 11:30 UTC (after Bundesliga matchday 5) · 10,000 simulated seasons</sub>
+<sub>As of 20 Oct 2026, 14:45 UTC (after Bundesliga matchday 6) · 10,000 simulated seasons</sub>
 
-[![Bundesliga](https://img.shields.io/badge/Bundesliga-expected%203rd%20%C2%B7%2066%20pts-FDE100?style=for-the-badge&labelColor=111111)](#expected-outcome)
-[![UCL league phase](https://img.shields.io/badge/UCL%20league%20phase-expected%2015th%20%C2%B7%2013%20pts-1F4E9C?style=for-the-badge&labelColor=111111)](#expected-outcome)
+[![Bundesliga](https://img.shields.io/badge/Bundesliga-expected%203rd%20%C2%B7%2065%20pts-FDE100?style=for-the-badge&labelColor=111111)](#expected-outcome)
+[![UCL league phase](https://img.shields.io/badge/UCL%20league%20phase-expected%2016th%20%C2%B7%2013%20pts-1F4E9C?style=for-the-badge&labelColor=111111)](#expected-outcome)
 [![UCL knockouts](https://img.shields.io/badge/UCL%20knockouts-likely%20exit%20round%20of%2016-1F4E9C?style=for-the-badge&labelColor=111111)](#expected-outcome)
 [![DFB-Pokal](https://img.shields.io/badge/DFB--Pokal-still%20in%20%C2%B7%20next%20round%202-0AAC23?style=for-the-badge&labelColor=111111)](#expected-outcome)
 <!-- /generated:expected -->
@@ -48,35 +48,35 @@ The knockout card continues every simulated league phase through the seeded brac
 
 | | Date | Competition | Match | Score |
 |---|---|---|---|---|
+| ➖ | Sat 17 Oct | Bundesliga | Union Berlin – **BVB** | 0:0 |
 | ❌ | Wed 14 Oct | Champions League | Bodø/Glimt – **BVB** | 1:0 |
 | ➖ | Fri 9 Oct | Bundesliga | **BVB** – Bremen | 2:2 |
 | ✅ | Sat 19 Sep | Bundesliga | Stuttgart – **BVB** | 0:1 |
 | ✅ | Sat 12 Sep | Bundesliga | **BVB** – Paderborn | 3:0 |
-| ✅ | Tue 8 Sep | Champions League | **BVB** – Villarreal | 3:2 |
 
 **Next three matches** (90 minutes, BVB perspective; 🟩 win · ⬜ draw · 🟥 loss, one square ≈ 10%; expected goals home : away)
 
 | Date | Match | BVB win · draw · loss | Expected goals |
 |---|---|---|---|
-| Sat&nbsp;17&nbsp;Oct | 🇩🇪 Union Berlin – **BVB** | 🟩⁠🟩⁠🟩⁠🟩⁠🟩⁠🟩⁠⬜⁠⬜⁠🟥⁠🟥<br>60% · 22% · 19% | 1.06&nbsp;:&nbsp;2.06 |
-| Tue&nbsp;20&nbsp;Oct | ⭐ Sabah – **BVB** | 🟩⁠🟩⁠🟩⁠🟩⁠🟩⁠🟩⁠🟩⁠⬜⁠⬜⁠🟥<br>68% · 17% · 15% | 1.01&nbsp;:&nbsp;2.30 |
-| Sat&nbsp;24&nbsp;Oct | 🇩🇪 **BVB** – Frankfurt | 🟩⁠🟩⁠🟩⁠🟩⁠🟩⁠🟩⁠🟩⁠⬜⁠⬜⁠🟥<br>68% · 19% · 14% | 2.59&nbsp;:&nbsp;1.11 |
+| Tue&nbsp;20&nbsp;Oct | ⭐ Sabah – **BVB** | 🟩⁠🟩⁠🟩⁠🟩⁠🟩⁠🟩⁠⬜⁠⬜⁠🟥⁠🟥<br>66% · 18% · 16% | 1.01&nbsp;:&nbsp;2.23 |
+| Sat&nbsp;24&nbsp;Oct | 🇩🇪 **BVB** – Frankfurt | 🟩⁠🟩⁠🟩⁠🟩⁠🟩⁠🟩⁠🟩⁠⬜⁠⬜⁠🟥<br>67% · 19% · 14% | 2.51&nbsp;:&nbsp;1.10 |
+| Tue&nbsp;27&nbsp;Oct | 🏆 **BVB** – Bremen | 🟩⁠🟩⁠🟩⁠🟩⁠🟩⁠🟩⁠🟩⁠⬜⁠⬜⁠🟥<br>69% · 18% · 13% | 2.23&nbsp;:&nbsp;0.87 |
 
-🩹 No BVB absences reported for the match against Union Berlin.
-Most likely BVB scorer against Union Berlin: Guirassy (35%), then Beier (18%) and Fabio Silva (17%).
+🩹 No BVB absences reported for the match against Sabah.
+Most likely BVB scorer against Sabah: Guirassy (37%), then Fabio Silva (18%) and Beier (18%).
 
 **How good are the forecasts?** Log loss on the 2026/27 test season so far (lower is better; never used for training or tuning):
 
 | Segment | Matches | Ensemble | Betting market | Base rates |
 |---|---:|---:|---:|---:|
-| All matches (incl. 10 foreign leagues) | 804 | **0.964** | – | 1.078 |
-| Matches with odds | 736 | 0.980 | **0.969** | 1.076 |
-| 🇩🇪 Bundesliga | 46 | 0.982 | **0.978** | 1.026 |
+| All matches (incl. 10 foreign leagues) | 884 | **0.962** | – | 1.074 |
+| Matches with odds | 816 | 0.976 | **0.965** | 1.072 |
+| 🇩🇪 Bundesliga | 54 | **0.978** | 0.979 | 1.029 |
 | ⭐ Champions League | 36 | **0.827** | – | 0.981 |
 | 🏆 DFB-Pokal | 32 | **0.760** | – | 1.237 |
-| BVB matches | 8 | **0.811** | – | 1.026 |
+| BVB matches | 9 | **0.887** | – | 1.066 |
 
-The ensemble clearly beats the base rates. It comes within 0.010 of the bookmakers' average pre-match odds, which is what to expect from a model without line-up information.
+The ensemble clearly beats the base rates. It comes within 0.011 of the bookmakers' average pre-match odds, which is what to expect from a model without line-up information.
 <!-- /generated:snapshot -->
 
 ## Data sources
@@ -131,8 +131,8 @@ uv run pytest                             # unit and contract tests
 ```
 
 <!-- generated:quickstart -->
-The repository contains published outputs as of 17 Oct 2026, 11:30 UTC, so the app runs without a pipeline run.
-`uv run bvb-predict run --as-of 2026-10-17T11:30:00Z` reproduces them; without `--as-of` the run uses the
+The repository contains published outputs as of 20 Oct 2026, 14:45 UTC, so the app runs without a pipeline run.
+`uv run bvb-predict run --as-of 2026-10-20T14:45:00Z` reproduces them; without `--as-of` the run uses the
 current time.
 <!-- /generated:quickstart -->
 
