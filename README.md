@@ -18,10 +18,10 @@ redraws it from the published data). Probabilities are for 90 minutes and includ
 ## Expected outcome
 
 <!-- generated:expected -->
-<sub>As of 4 Nov 2026, 18:00 UTC (after Bundesliga matchday 8) · 10,000 simulated seasons</sub>
+<sub>As of 7 Nov 2026, 12:30 UTC (after Bundesliga matchday 8) · 10,000 simulated seasons</sub>
 
-[![Bundesliga](https://img.shields.io/badge/Bundesliga-expected%203rd%20%C2%B7%2067%20pts-FDE100?style=for-the-badge&labelColor=111111)](#expected-outcome)
-[![UCL league phase](https://img.shields.io/badge/UCL%20league%20phase-expected%2014th%20%C2%B7%2013%20pts-1F4E9C?style=for-the-badge&labelColor=111111)](#expected-outcome)
+[![Bundesliga](https://img.shields.io/badge/Bundesliga-expected%202nd%20%C2%B7%2067%20pts-FDE100?style=for-the-badge&labelColor=111111)](#expected-outcome)
+[![UCL league phase](https://img.shields.io/badge/UCL%20league%20phase-expected%2012th%20%C2%B7%2014%20pts-1F4E9C?style=for-the-badge&labelColor=111111)](#expected-outcome)
 [![UCL knockouts](https://img.shields.io/badge/UCL%20knockouts-likely%20exit%20round%20of%2016-1F4E9C?style=for-the-badge&labelColor=111111)](#expected-outcome)
 [![DFB-Pokal](https://img.shields.io/badge/DFB--Pokal-still%20in%20%C2%B7%20next%20round%20of%2016-0AAC23?style=for-the-badge&labelColor=111111)](#expected-outcome)
 <!-- /generated:expected -->
@@ -48,33 +48,33 @@ The knockout card continues every simulated league phase through the seeded brac
 
 | | Date | Competition | Match | Score |
 |---|---|---|---|---|
+| ✅ | Wed 4 Nov | Champions League | **BVB** – Real Betis | 2:1 |
 | ➖ | Sat 31 Oct | Bundesliga | Bayern – **BVB** | 2:2 |
 | ✅ | Tue 27 Oct | DFB-Pokal | **BVB** – Bremen | 3:2 |
 | ✅ | Sat 24 Oct | Bundesliga | **BVB** – Frankfurt | 1:0 |
 | ✅ | Tue 20 Oct | Champions League | Sabah – **BVB** | 1:2 |
-| ➖ | Sat 17 Oct | Bundesliga | Union Berlin – **BVB** | 0:0 |
 
 **Next three matches** (90 minutes, BVB perspective; 🟩 win · ⬜ draw · 🟥 loss, one square ≈ 10%; expected goals home : away)
 
 | Date | Match | BVB win · draw · loss | Expected goals |
 |---|---|---|---|
-| Wed&nbsp;4&nbsp;Nov | ⭐ **BVB** – Real Betis | 🟩⁠🟩⁠🟩⁠🟩⁠🟩⁠🟩⁠⬜⁠⬜⁠🟥⁠🟥<br>56% · 20% · 23% | 1.88&nbsp;:&nbsp;1.14 |
-| Sat&nbsp;7&nbsp;Nov | 🇩🇪 **BVB** – Elversberg | 🟩⁠🟩⁠🟩⁠🟩⁠🟩⁠🟩⁠⬜⁠⬜⁠🟥⁠🟥<br>63% · 20% · 16% | 2.16&nbsp;:&nbsp;1.01 |
-| Sat&nbsp;21&nbsp;Nov | 🇩🇪 Gladbach – **BVB** | 🟩⁠🟩⁠🟩⁠🟩⁠🟩⁠🟩⁠⬜⁠⬜⁠🟥⁠🟥<br>55% · 23% · 22% | 1.12&nbsp;:&nbsp;1.88 |
+| Sat&nbsp;7&nbsp;Nov | 🇩🇪 **BVB** – Elversberg | 🟩⁠🟩⁠🟩⁠🟩⁠🟩⁠🟩⁠⬜⁠⬜⁠🟥⁠🟥<br>65% · 20% · 16% | 2.19&nbsp;:&nbsp;0.98 |
+| Sat&nbsp;21&nbsp;Nov | 🇩🇪 Gladbach – **BVB** | 🟩⁠🟩⁠🟩⁠🟩⁠🟩⁠🟩⁠⬜⁠⬜⁠🟥⁠🟥<br>60% · 21% · 20% | 1.05&nbsp;:&nbsp;1.97 |
+| Tue&nbsp;24&nbsp;Nov | ⭐ Arsenal – **BVB** | 🟩⁠⬜⁠⬜⁠🟥⁠🟥⁠🟥⁠🟥⁠🟥⁠🟥⁠🟥<br>14% · 18% · 68% | 1.87&nbsp;:&nbsp;0.70 |
 
-🩹 No BVB absences reported for the match against Real Betis.
-Most likely BVB scorer against Real Betis: Guirassy (39%), then Fabio Silva (17%) and Beier (17%).
+🩹 No BVB absences reported for the match against Elversberg.
+Most likely BVB scorer against Elversberg: Guirassy (42%), then Fabio Silva (23%) and Beier (19%).
 
 **How good are the forecasts?** Log loss on the 2026/27 test season so far (lower is better; never used for training or tuning):
 
 | Segment | Matches | Ensemble | Betting market | Base rates |
 |---|---:|---:|---:|---:|
-| All matches (incl. 10 foreign leagues) | 1,153 | **0.954** | – | 1.064 |
-| Matches with odds | 1,042 | 0.969 | **0.962** | 1.064 |
-| 🇩🇪 Bundesliga | 72 | 1.013 | **1.008** | 1.047 |
-| ⭐ Champions League | 63 | **0.843** | – | 0.991 |
+| All matches (incl. 10 foreign leagues) | 1,173 | **0.953** | – | 1.063 |
+| Matches with odds | 1,053 | 0.969 | **0.962** | 1.063 |
+| 🇩🇪 Bundesliga | 73 | 1.011 | **1.007** | 1.043 |
+| ⭐ Champions League | 72 | **0.835** | – | 0.996 |
 | 🏆 DFB-Pokal | 48 | **0.780** | – | 1.163 |
-| BVB matches | 13 | **0.846** | – | 1.059 |
+| BVB matches | 14 | **0.828** | – | 1.039 |
 
 The ensemble clearly beats the base rates. It comes within 0.008 of the bookmakers' average pre-match odds, which is what to expect from a model without line-up information.
 <!-- /generated:snapshot -->
@@ -131,8 +131,8 @@ uv run pytest                             # unit and contract tests
 ```
 
 <!-- generated:quickstart -->
-The repository contains published outputs as of 4 Nov 2026, 18:00 UTC, so the app runs without a pipeline run.
-`uv run bvb-predict run --as-of 2026-11-04T18:00:00Z` reproduces them; without `--as-of` the run uses the
+The repository contains published outputs as of 7 Nov 2026, 12:30 UTC, so the app runs without a pipeline run.
+`uv run bvb-predict run --as-of 2026-11-07T12:30:00Z` reproduces them; without `--as-of` the run uses the
 current time.
 <!-- /generated:quickstart -->
 
