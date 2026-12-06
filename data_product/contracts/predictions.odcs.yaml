@@ -1,0 +1,65 @@
+apiVersion: v3.2.0
+kind: DataContract
+id: urn:datacontract:bvb-prediction:predictions
+name: predictions
+version: 1.0.0
+status: active
+domain: football-analytics
+dataProduct: bvb-match-prediction
+tenant: messeb
+description:
+  purpose: >-
+    Pre-match forecasts for every open Bundesliga, DFB-Pokal and Champions League fixture of the
+    current season: 1X2 probabilities per model and for the weighted ensemble, ensemble-consistent
+    expected goals, over/under, both-teams-to-score, clean sheets and the most likely scores.
+  limitations: >-
+    Probabilities are model estimates, not certainties; they ignore injuries, line-ups and
+    motivation. Fixtures far in the future use today's strengths. Educational use only - not
+    betting advice.
+  usage: Fixture cards and match explorer in the Streamlit app; input for the season simulation.
+tags: [football, predictions, ensemble, poisson, dixon-coles]
+servers:
+  - {server: local, type: local, format: csv, path: data/curated/predictions.csv}
+schema:
+  - name: predictions
+    physicalName: data/curated/predictions.csv
+    physicalType: file
+    logicalType: object
+    properties:
+      - {name: match_id, logicalType: string, required: true, unique: true, primaryKey: true}
+      - {name: competition, logicalType: string, required: true, logicalTypeOptions: {enum: [BL1, DFB, UCL]}}
+      - {name: kickoff_utc, logicalType: timestamp, required: true}
+      - {name: home_team, logicalType: string, required: true}
+      - {name: away_team, logicalType: string, required: true}
+      - {name: p_home, logicalType: number, required: true, logicalTypeOptions: {minimum: 0, maximum: 1},
+         description: Ensemble probability of a home win after 90 minutes.}
+      - {name: p_draw, logicalType: number, required: true, logicalTypeOptions: {minimum: 0, maximum: 1}}
+      - {name: p_away, logicalType: number, required: true, logicalTypeOptions: {minimum: 0, maximum: 1}}
+      - {name: lam_home, logicalType: number, required: true, logicalTypeOptions: {minimum: 0, maximum: 8},
+         description: Ensemble-consistent expected home goals (Dixon-Coles).}
+      - {name: lam_away, logicalType: number, required: true, logicalTypeOptions: {minimum: 0, maximum: 8}}
+      - {name: rho, logicalType: number, required: true, logicalTypeOptions: {minimum: -0.3, maximum: 0.3}}
+      - {name: p_over_2_5, logicalType: number, required: true, logicalTypeOptions: {minimum: 0, maximum: 1}}
+      - {name: p_btts, logicalType: number, required: true, logicalTypeOptions: {minimum: 0, maximum: 1}}
+      - {name: top_scores, logicalType: string, required: true}
+      - {name: p_poisson_home, logicalType: number, required: true}
+      - {name: p_elo_home, logicalType: number, required: true}
+      - {name: p_logreg_home, logicalType: number, required: true}
+      - {name: p_forest_home, logicalType: number, required: true}
+      - {name: p_gbm_home, logicalType: number, required: true}
+    quality:
+      - {type: library, metric: rowCount, dimension: completeness, mustBeGreaterThan: 0}
+      - {type: custom, engine: bvb_predict, implementation: probabilities_sum_to_one, dimension: validity,
+         name: ensemble 1X2 sums to 1, arguments: {columns: [p_home, p_draw, p_away], tolerance: 0.00001}, mustBe: 0}
+      - {type: custom, engine: bvb_predict, implementation: probabilities_sum_to_one, dimension: validity,
+         name: poisson 1X2 sums to 1, arguments: {columns: [p_poisson_home, p_poisson_draw, p_poisson_away], tolerance: 0.001}, mustBe: 0}
+      - {type: custom, engine: bvb_predict, implementation: probabilities_in_unit_interval, dimension: validity,
+         name: "market probabilities in [0, 1]",
+         arguments: {columns: [p_over_1_5, p_over_2_5, p_over_3_5, p_btts, p_home_clean_sheet, p_away_clean_sheet]}, mustBe: 0}
+slaProperties:
+  - {property: frequency, value: 1, unit: d}
+team:
+  name: bvb-prediction
+  members:
+    - {username: messeb, role: data product owner}
+contractCreatedTs: "2026-12-06T22:00:00Z"

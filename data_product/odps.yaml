@@ -1,0 +1,66 @@
+apiVersion: v1.1.0
+kind: DataProduct
+id: urn:dataproduct:bvb-match-prediction
+name: BVB Match Prediction
+version: 1.0.0
+status: active
+domain: football-analytics
+tenant: messeb
+type: consumerAligned
+description:
+  purpose: >-
+    Forecast Borussia Dortmund's current season across Bundesliga, DFB-Pokal and UEFA Champions
+    League: match probabilities and scorelines for every open fixture, a Monte Carlo projection of
+    the final tables, and transparent model evaluation against the betting market.
+  limitations: >-
+    Statistical estimates from results, shots, xG and odds only; no line-ups, injuries or
+    transfers. Not betting advice.
+  usage: >-
+    Open the Streamlit app (streamlit run app/streamlit_app.py), read the CSV output ports in
+    data/curated, or query the sidecar (python -m bvb_predict.pipeline sidecar).
+tags: [football, bundesliga, borussia-dortmund, machine-learning, poisson, elo, monte-carlo]
+inputPorts:
+  - name: openligadb
+    version: "1.0.0"
+    contractId: urn:datacontract:external:openligadb
+    description: >-
+      Fixtures and results for BL1, BL2, DFB-Pokal and UCL (https://api.openligadb.de). Chosen over
+      scraping kicker.de, which serves a captcha to automated clients; the results are the same.
+  - name: football-data
+    version: "1.0.0"
+    contractId: urn:datacontract:external:football-data-co-uk
+    description: >-
+      Results, shots, xG and 1X2 odds for the German and ten foreign top divisions
+      (https://www.football-data.co.uk).
+outputPorts:
+  - {name: matches, version: "1.0.0", type: file, contractId: "urn:datacontract:bvb-prediction:matches",
+     description: Curated results and fixtures (all competitions).}
+  - {name: predictions, version: "1.0.0", type: file, contractId: "urn:datacontract:bvb-prediction:predictions",
+     description: Ensemble forecasts for open BL1/DFB/UCL fixtures.}
+  - {name: team_ratings, version: "1.0.0", type: file, contractId: "urn:datacontract:bvb-prediction:team-ratings",
+     description: Elo, Poisson attack/defence, Colley and PageRank ratings plus Elo history.}
+  - {name: season_simulation, version: "1.0.0", type: file,
+     contractId: "urn:datacontract:bvb-prediction:season-simulation",
+     description: Final-table projections for Bundesliga and the UCL league phase.}
+  - {name: model_performance, version: "1.0.0", type: file,
+     contractId: "urn:datacontract:bvb-prediction:model-performance",
+     description: Backtest metrics, calibration and feature importance.}
+  - {name: bvb_matches, version: "1.0.0", type: file, contractId: "urn:datacontract:bvb-prediction:bvb-matches",
+     description: BVB's season from the club's perspective with ex-ante probabilities.}
+managementPorts:
+  - {name: discovery, content: discoverability, type: rest, url: "http://localhost:8765/products",
+     description: Product descriptor (this document) and contracts (/contracts).}
+  - {name: observability, content: observability, type: rest, url: "http://localhost:8765/user-activities",
+     description: Pipeline runs, dataset versions, quality results and user activities from the metaDb.}
+  - {name: control, content: control, type: rest, url: "http://localhost:8765/pipelines",
+     description: GET pipeline status, POST to start a run.}
+support:
+  - {channel: repository-issues, tool: github, url: "https://github.com/messeb/2026-12-06-bvb-prediction/issues"}
+team:
+  name: bvb-prediction
+  members:
+    - {username: messeb, role: data product owner}
+customProperties:
+  - {property: refreshSchedule, value: "daily during the season"}
+  - {property: lifecycle, value: "active; retire after the 2026/27 season unless rolled forward"}
+productCreatedTs: "2026-12-06T22:00:00Z"

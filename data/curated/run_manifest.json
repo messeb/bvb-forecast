@@ -1,0 +1,66 @@
+{
+ "run_id": "f8f6aaf65a0a",
+ "as_of": "2026-12-06T23:00:00+00:00",
+ "product_version": "1.0.0",
+ "status": "succeeded",
+ "steps": [
+  {
+   "step": "ingest+transform",
+   "seconds": 15.9,
+   "status": "ok"
+  },
+  {
+   "step": "features",
+   "seconds": 30.2,
+   "status": "ok"
+  },
+  {
+   "step": "poisson walk-forward",
+   "seconds": 156.2,
+   "status": "ok"
+  },
+  {
+   "step": "backtest",
+   "seconds": 14.6,
+   "status": "ok"
+  },
+  {
+   "step": "predict fixtures",
+   "seconds": 6.9,
+   "status": "ok"
+  },
+  {
+   "step": "simulate",
+   "seconds": 0.9,
+   "status": "ok"
+  },
+  {
+   "step": "publish",
+   "seconds": 0.6,
+   "status": "ok"
+  },
+  {
+   "step": "quality",
+   "seconds": 0.2,
+   "status": "ok"
+  }
+ ],
+ "simulations": 10000,
+ "ensemble_weights": {
+  "poisson": 0.2,
+  "elo": 0.1,
+  "logreg": 0.0,
+  "forest": 0.5,
+  "gbm": 0.19999999999999996
+ },
+ "quality": {
+  "checks": 184,
+  "passed": 184,
+  "failed": []
+ },
+ "sources": {
+  "openligadb": "https://api.openligadb.de",
+  "football-data": "https://www.football-data.co.uk"
+ },
+ "generated_at": "2026-12-06T23:18:39+00:00"
+}
