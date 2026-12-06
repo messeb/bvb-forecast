@@ -2,26 +2,26 @@
 <rect x="0.5" y="0.5" width="399" height="249" rx="14" fill="#161B22" stroke="#30363D"/>
 <rect x="20" y="19" width="4" height="15" rx="2" fill="#FDE100"/>
 <text x="32.0" y="31.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.0" font-weight="700" fill="#FFFFFF" text-anchor="start" letter-spacing="1.2">BUNDESLIGA</text>
-<text x="380.0" y="31.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.0" font-weight="600" fill="#9AA4B2" text-anchor="end" letter-spacing="1.0">NOW 4TH · 24 PTS · 11 PLAYED</text>
+<text x="380.0" y="31.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.0" font-weight="600" fill="#9AA4B2" text-anchor="end" letter-spacing="1.0">NOW 1ST · 27 PTS · 12 PLAYED</text>
 <text x="20.0" y="80.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="32.0" font-weight="800" fill="#FFFFFF" text-anchor="start" letter-spacing="0.0">3rd</text>
 <text x="20.0" y="100.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.0" font-weight="normal" fill="#9AA4B2" text-anchor="start" letter-spacing="0.0">expected position</text>
-<text x="150.0" y="80.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="32.0" font-weight="800" fill="#FFFFFF" text-anchor="start" letter-spacing="0.0">65</text>
-<text x="150.0" y="100.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.0" font-weight="normal" fill="#9AA4B2" text-anchor="start" letter-spacing="0.0">expected points (57–72)</text>
-<text x="290.0" y="80.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="32.0" font-weight="800" fill="#FDE100" text-anchor="start" letter-spacing="0.0">82%</text>
+<text x="150.0" y="80.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="32.0" font-weight="800" fill="#FFFFFF" text-anchor="start" letter-spacing="0.0">66</text>
+<text x="150.0" y="100.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.0" font-weight="normal" fill="#9AA4B2" text-anchor="start" letter-spacing="0.0">expected points (58–73)</text>
+<text x="290.0" y="80.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="32.0" font-weight="800" fill="#FDE100" text-anchor="start" letter-spacing="0.0">87%</text>
 <text x="290.0" y="100.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.0" font-weight="normal" fill="#9AA4B2" text-anchor="start" letter-spacing="0.0">top 4</text>
-<text x="20.0" y="124.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#C9D1D9" text-anchor="start" letter-spacing="0.0">Title 5.2% · most likely finish 3rd (29%)</text>
+<text x="20.0" y="124.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#C9D1D9" text-anchor="start" letter-spacing="0.0">Title 7.3% · most likely finish 2nd (34%)</text>
 <line x1="20" y1="204.5" x2="380" y2="204.5" stroke="#2A3038"/>
-<rect x="21.0" y="192.1" width="18.0" height="11.9" rx="2.5" fill="#FDE100"/>
-<rect x="41.0" y="138.7" width="18.0" height="65.3" rx="2.5" fill="#FDE100"/>
-<rect x="61.0" y="138.0" width="18.0" height="66.0" rx="2.5" fill="#FDE100"/>
-<rect x="81.0" y="161.3" width="18.0" height="42.7" rx="2.5" fill="#FDE100"/>
-<rect x="101.0" y="179.8" width="18.0" height="24.2" rx="2.5" fill="#4B5563"/>
-<rect x="121.0" y="195.2" width="18.0" height="8.8" rx="2.5" fill="#4B5563"/>
-<rect x="141.0" y="199.8" width="18.0" height="4.2" rx="2.5" fill="#4B5563"/>
-<rect x="161.0" y="202.4" width="18.0" height="1.6" rx="2.5" fill="#4B5563"/>
+<rect x="21.0" y="189.5" width="18.0" height="14.5" rx="2.5" fill="#FDE100"/>
+<rect x="41.0" y="138.0" width="18.0" height="66.0" rx="2.5" fill="#FDE100"/>
+<rect x="61.0" y="147.1" width="18.0" height="56.9" rx="2.5" fill="#FDE100"/>
+<rect x="81.0" y="170.3" width="18.0" height="33.7" rx="2.5" fill="#FDE100"/>
+<rect x="101.0" y="187.0" width="18.0" height="17.0" rx="2.5" fill="#4B5563"/>
+<rect x="121.0" y="198.2" width="18.0" height="5.8" rx="2.5" fill="#4B5563"/>
+<rect x="141.0" y="202.0" width="18.0" height="2.0" rx="2.5" fill="#4B5563"/>
+<rect x="161.0" y="202.5" width="18.0" height="1.5" rx="2.5" fill="#4B5563"/>
 <rect x="181.0" y="202.5" width="18.0" height="1.5" rx="2.5" fill="#4B5563"/>
 <rect x="201.0" y="202.5" width="18.0" height="1.5" rx="2.5" fill="#4B5563"/>
-<rect x="221.0" y="202.5" width="18.0" height="1.5" rx="2.5" fill="#4B5563"/>
+<rect x="221.0" y="204.0" width="18.0" height="0.0" rx="2.5" fill="#4B5563"/>
 <rect x="241.0" y="202.5" width="18.0" height="1.5" rx="2.5" fill="#4B5563"/>
 <rect x="261.0" y="204.0" width="18.0" height="0.0" rx="2.5" fill="#4B5563"/>
 <rect x="281.0" y="204.0" width="18.0" height="0.0" rx="2.5" fill="#4B5563"/>
