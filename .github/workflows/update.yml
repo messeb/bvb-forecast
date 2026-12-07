@@ -35,9 +35,9 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 40
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
 
-      - uses: astral-sh/setup-uv@v6
+      - uses: astral-sh/setup-uv@v7
         with:
           enable-cache: true
 
@@ -47,7 +47,7 @@ jobs:
       # Raw source files are not committed; keep them (above all the daily injury reports)
       # between runs. Each run saves a new cache entry and restores the latest one.
       - name: Restore raw source cache
-        uses: actions/cache@v4
+        uses: actions/cache@v5
         with:
           path: data/raw
           key: raw-${{ github.run_id }}-${{ github.run_attempt }}
