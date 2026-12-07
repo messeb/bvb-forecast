@@ -67,7 +67,7 @@ managementPorts:
   - {name: control, content: control, type: rest, url: "http://localhost:8765/pipelines",
      description: GET pipeline status, POST to start a run.}
 support:
-  - {channel: repository-issues, tool: github, url: "https://github.com/messeb/2026-12-06-bvb-prediction/issues"}
+  - {channel: repository-issues, tool: github, url: "https://github.com/messeb/bvb-forecast/issues"}
 team:
   name: bvb-prediction
   members:

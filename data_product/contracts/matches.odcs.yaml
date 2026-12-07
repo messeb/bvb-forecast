@@ -87,5 +87,5 @@ team:
   members:
     - {username: messeb, role: data product owner}
 support:
-  - {channel: repository-issues, tool: github, url: "https://github.com/messeb/2026-12-06-bvb-prediction/issues"}
+  - {channel: repository-issues, tool: github, url: "https://github.com/messeb/bvb-forecast/issues"}
 contractCreatedTs: "2026-12-06T22:00:00Z"
