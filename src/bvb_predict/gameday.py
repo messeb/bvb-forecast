@@ -308,7 +308,7 @@ def gameday_html(ctx: dict) -> str:
   <p class="small" style="margin-top:2mm">{record}</p></section>
 
 <footer>Data as of {ctx['as_of'].tz_convert(BERLIN):%-d %b %Y, %H:%M} (Berlin). Results and scorers: OpenLigaDB ·
-shots and odds: football-data.co.uk · injuries: API-Football. Forecasts from the BVB Match Prediction data product{repo}.
+shots and odds: football-data.co.uk · injuries: API-Football. From the BVB Forecast data product{repo}.
 For learning and fun, not betting advice.</footer>
 </div></body></html>"""
 

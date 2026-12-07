@@ -1,4 +1,4 @@
-"""BVB Match Prediction - Streamlit front end of the data product.
+"""BVB Forecast - Streamlit front end of the data product.
 
     uv run streamlit run app/streamlit_app.py
 """
@@ -14,7 +14,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 from views import data_product, explorer, fixtures, overview, performance, players, season, team  # noqa: E402
 
-st.set_page_config(page_title="BVB Match Prediction", page_icon="⚽", layout="wide")
+st.set_page_config(page_title="BVB Forecast", page_icon="⚽", layout="wide")
 
 pages = [
     st.Page(overview.render, title="Overview", icon=":material/dashboard:", default=True),
