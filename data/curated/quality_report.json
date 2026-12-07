@@ -356,7 +356,7 @@
   "rule": "dataset exists",
   "dimension": "completeness",
   "status": "passed",
-  "observed": 12821,
+  "observed": 12886,
   "expected": "file present"
  },
  {
@@ -662,7 +662,7 @@
   "rule": "rowCount",
   "dimension": "completeness",
   "status": "passed",
-  "observed": 12821,
+  "observed": 12886,
   "expected": "mustBeGreaterThan 10000"
  },
  {
@@ -842,7 +842,7 @@
   "rule": "dataset exists",
   "dimension": "completeness",
   "status": "passed",
-  "observed": 672,
+  "observed": 680,
   "expected": "file present"
  },
  {
@@ -1031,7 +1031,7 @@
   "rule": "dataset exists",
   "dimension": "completeness",
   "status": "passed",
-  "observed": 639,
+  "observed": 651,
   "expected": "file present"
  },
  {
@@ -1139,7 +1139,7 @@
   "rule": "rowCount",
   "dimension": "completeness",
   "status": "passed",
-  "observed": 639,
+  "observed": 651,
   "expected": "mustBeGreaterThan 100"
  },
  {
@@ -1157,7 +1157,7 @@
   "rule": "dataset exists",
   "dimension": "completeness",
   "status": "passed",
-  "observed": 974,
+  "observed": 977,
   "expected": "file present"
  },
  {
@@ -1229,7 +1229,7 @@
   "rule": "dataset exists",
   "dimension": "completeness",
   "status": "passed",
-  "observed": 803,
+  "observed": 781,
   "expected": "file present"
  },
  {
@@ -1346,7 +1346,7 @@
   "rule": "rowCount",
   "dimension": "completeness",
   "status": "passed",
-  "observed": 803,
+  "observed": 781,
   "expected": "mustBeGreaterThan 0"
  },
  {
@@ -1373,7 +1373,7 @@
   "rule": "dataset exists",
   "dimension": "completeness",
   "status": "passed",
-  "observed": 384,
+  "observed": 376,
   "expected": "file present"
  },
  {
@@ -1733,7 +1733,7 @@
   "rule": "rowCount",
   "dimension": "completeness",
   "status": "passed",
-  "observed": 384,
+  "observed": 376,
   "expected": "mustBeGreaterThan 0"
  },
  {
@@ -2408,7 +2408,7 @@
   "rule": "dataset exists",
   "dimension": "completeness",
   "status": "passed",
-  "observed": 20627,
+  "observed": 20787,
   "expected": "file present"
  },
  {
