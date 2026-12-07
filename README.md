@@ -5,7 +5,7 @@
 <!-- /generated:lastrun -->
 
 An open data product that forecasts **every Borussia Dortmund match** of the 2026/27 season (Bundesliga,
-Champions League, DFB-Pokal) and **updates itself every morning**.
+Champions League, DFB-Pokal) and **updates itself every day at 11:00**.
 
 * **Match forecasts:** win / draw / loss chances and a score tip for every open BVB match.
 * **Season outlook:** where BVB will finish, from 10,000 simulated seasons.
@@ -160,7 +160,7 @@ All method pages: [docs/methods](docs/methods/README.md).
 | **Outputs** | CSV files in [`data/curated/`](data/curated): matches, predictions, ratings, simulations, players, absences, tips, backtest |
 | **Contracts** | One [ODCS](https://github.com/bitol-io/open-data-contract-standard) contract per output in [`data_product/contracts/`](data_product/contracts), described by the [ODPS](https://github.com/bitol-io/open-data-product-standard) file [`data_product/odps.yaml`](data_product/odps.yaml) |
 | **Quality** | Every run checks every output against its contract (types, ranges, "probabilities sum to 1", freshness …) |
-| **Updates** | [GitHub Actions](.github/workflows/update.yml) every day at 05:17 UTC: run, test, check, commit |
+| **Updates** | [GitHub Actions](.github/workflows/update.yml) every day at 11:00 Berlin time: run, test, check, commit |
 | **Gameday PDF** | On a BVB match day the same run prints a one-page A4 preview (forecast, tip, score chances, scorers, absences, form, season outlook) and publishes it as a [GitHub release](../../releases) |
 
 Every output is a plain CSV file, so any tool can read it:

@@ -45,6 +45,6 @@ end level, a win tip earns more ([formula](methods/match-models.md#6-the-tip)).
 
 * Tips up to 6 Dec 2026 come from the season replay: one run per match, two hours before kickoff
   (`--as-of`), each committed on `main` (`git log -- README.md`).
-* Since then the [daily run](../.github/workflows/update.yml) makes them on the morning of match day.
+* Since then the [daily run](../.github/workflows/update.yml) makes them at 11:00 (Berlin) on match day.
 * All tips are stored in [`data/curated/bvb_tips.csv`](../data/curated/bvb_tips.csv). A tip is
   rewritten on every run until kickoff, then it is frozen.

@@ -48,7 +48,7 @@ kicked off. A played match keeps the last tip made before its kickoff.
 ## Gameday PDF
 
 `gameday.py`. On a BVB match day the daily run prints a one-page A4 preview of the match and publishes it as a
-GitHub release (tag `gameday-YYYY-MM-DD-<opponent>`, pointing at the commit with that morning's data). The page
+GitHub release (tag `gameday-YYYY-MM-DD-<opponent>`, pointing at the commit with that day's 11:00 data). The page
 shows the forecast and the tip, the score chances (0–4 goals each), likely scorers and absences of both teams,
 BVB's last five results, the season outlook and the tips' record so far. It is HTML printed with headless
 Chrome (Playwright, dependency group `pdf`).
@@ -63,7 +63,7 @@ Chrome (Playwright, dependency group `pdf`).
 | Quality checks (`quality.py`) | Every run checks every output against its contract; `uv run bvb-predict quality` runs the checks alone |
 | metaDb (`data/metadb.sqlite`) | Small SQLite store: runs and steps, dataset versions (SHA-256), check results, app page views |
 | Sidecar (`uv run bvb-predict sidecar`) | HTTP endpoints `/products`, `/contracts`, `/pipelines` (status, start a run), `/user-activities` |
-| Daily update (`.github/workflows/update.yml`) | GitHub Actions runs the pipeline at 05:17 UTC, then the tests, and commits only if both pass. A match's tip comes from the run on the morning of match day |
+| Daily update (`.github/workflows/update.yml`) | GitHub Actions runs the pipeline every day at 11:00 Berlin time, then the tests, and commits only if both pass. A match's tip and gameday PDF come from the 11:00 run on match day, before every kickoff |
 
 ## Replaying the past
 

@@ -2,7 +2,9 @@
 # simulation, players and absences, contract checks, cards, README and docs/HISTORY.md) and
 # commits the result to main.
 #
-#   * once a day at 05:17 UTC (so a match's tip is made on the morning of match day)
+#   * once a day at 11:00 Berlin time, before every kickoff, so a match's tip is made on match day.
+#     GitHub schedules run in UTC, so there are two (09:00 and 10:00 UTC) and the "when" job lets
+#     through only the one that is 11:00 in Berlin (summer or winter time).
 #   * by hand (Actions tab -> "Update forecasts" -> Run workflow), optionally with an as-of time
 #
 # On a BVB match day it also prints the one-page gameday PDF and publishes it as a GitHub release
@@ -14,7 +16,8 @@ name: Update forecasts
 
 on:
   schedule:
-    - cron: "17 5 * * *"
+    - cron: "0 9 * * *"   # 11:00 Berlin in summer time (CEST)
+    - cron: "0 10 * * *"  # 11:00 Berlin in winter time (CET)
   workflow_dispatch:
     inputs:
       as_of:
@@ -38,7 +41,30 @@ permissions:
   contents: write
 
 jobs:
+  when:
+    runs-on: ubuntu-latest
+    outputs:
+      go: ${{ steps.check.outputs.go }}
+    steps:
+      - id: check
+        env:
+          EVENT: ${{ github.event_name }}
+          CRON: ${{ github.event.schedule }}
+        run: |
+          if [ "$EVENT" != "schedule" ]; then echo "go=true" >> "$GITHUB_OUTPUT"; exit 0; fi
+          # Decide by the schedule that fired, not by the clock: a late 09:00 run must not count.
+          want="0 10 * * *"
+          [ "$(TZ=Europe/Berlin date +%z)" = "+0200" ] && want="0 9 * * *"
+          if [ "$CRON" = "$want" ]; then
+            echo "go=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "go=false" >> "$GITHUB_OUTPUT"
+            echo "Not the 11:00 Berlin schedule today; skipping."
+          fi
+
   update:
+    needs: when
+    if: needs.when.outputs.go == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 40
     steps:
