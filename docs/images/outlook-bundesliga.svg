@@ -7,18 +7,18 @@
 <text x="20.0" y="100.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.0" font-weight="normal" fill="#9AA4B2" text-anchor="start" letter-spacing="0.0">expected position</text>
 <text x="150.0" y="80.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="32.0" font-weight="800" fill="#FFFFFF" text-anchor="start" letter-spacing="0.0">62</text>
 <text x="150.0" y="100.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.0" font-weight="normal" fill="#9AA4B2" text-anchor="start" letter-spacing="0.0">expected points (53–71)</text>
-<text x="290.0" y="80.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="32.0" font-weight="800" fill="#FDE100" text-anchor="start" letter-spacing="0.0">82%</text>
+<text x="290.0" y="80.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="32.0" font-weight="800" fill="#FDE100" text-anchor="start" letter-spacing="0.0">83%</text>
 <text x="290.0" y="100.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.0" font-weight="normal" fill="#9AA4B2" text-anchor="start" letter-spacing="0.0">top 4</text>
-<text x="20.0" y="124.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#C9D1D9" text-anchor="start" letter-spacing="0.0">Title 2.1% · most likely finish 2nd (46%)</text>
+<text x="20.0" y="124.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#C9D1D9" text-anchor="start" letter-spacing="0.0">Title 2.1% · most likely finish 2nd (47%)</text>
 <line x1="20" y1="204.5" x2="380" y2="204.5" stroke="#2A3038"/>
 <rect x="21.0" y="201.1" width="18.0" height="2.9" rx="2.5" fill="#FDE100"/>
 <rect x="41.0" y="138.0" width="18.0" height="66.0" rx="2.5" fill="#FDE100"/>
-<rect x="61.0" y="172.5" width="18.0" height="31.5" rx="2.5" fill="#FDE100"/>
-<rect x="81.0" y="187.3" width="18.0" height="16.7" rx="2.5" fill="#FDE100"/>
-<rect x="101.0" y="194.0" width="18.0" height="10.0" rx="2.5" fill="#4B5563"/>
-<rect x="121.0" y="197.6" width="18.0" height="6.4" rx="2.5" fill="#4B5563"/>
-<rect x="141.0" y="200.1" width="18.0" height="3.9" rx="2.5" fill="#4B5563"/>
-<rect x="161.0" y="201.6" width="18.0" height="2.4" rx="2.5" fill="#4B5563"/>
+<rect x="61.0" y="173.2" width="18.0" height="30.8" rx="2.5" fill="#FDE100"/>
+<rect x="81.0" y="187.5" width="18.0" height="16.5" rx="2.5" fill="#FDE100"/>
+<rect x="101.0" y="193.7" width="18.0" height="10.3" rx="2.5" fill="#4B5563"/>
+<rect x="121.0" y="198.4" width="18.0" height="5.6" rx="2.5" fill="#4B5563"/>
+<rect x="141.0" y="200.8" width="18.0" height="3.2" rx="2.5" fill="#4B5563"/>
+<rect x="161.0" y="202.0" width="18.0" height="2.0" rx="2.5" fill="#4B5563"/>
 <rect x="181.0" y="202.5" width="18.0" height="1.5" rx="2.5" fill="#4B5563"/>
 <rect x="201.0" y="202.5" width="18.0" height="1.5" rx="2.5" fill="#4B5563"/>
 <rect x="221.0" y="202.5" width="18.0" height="1.5" rx="2.5" fill="#4B5563"/>
