@@ -17,12 +17,14 @@ redraws it from the published data). Probabilities are for 90 minutes and includ
 
 ## Expected outcome
 
-<sub>As of 6 Dec 2026, 23:00 UTC (after Bundesliga matchday 12) · 10,000 simulated seasons</sub>
+<!-- generated:expected -->
+<sub>As of 21 Aug 2026, 00:00 UTC (before the first Bundesliga matchday) · 10,000 simulated seasons</sub>
 
-[![Bundesliga](https://img.shields.io/badge/Bundesliga-expected%203rd%20%C2%B7%2066%20pts-FDE100?style=for-the-badge&labelColor=111111)](#expected-outcome)
-[![UCL league phase](https://img.shields.io/badge/UCL%20league%20phase-expected%2012th%20%C2%B7%2014%20pts-1F4E9C?style=for-the-badge&labelColor=111111)](#expected-outcome)
-[![UCL knockouts](https://img.shields.io/badge/UCL%20knockouts-round%20of%2016-1F4E9C?style=for-the-badge&labelColor=111111)](#expected-outcome)
-[![DFB-Pokal](https://img.shields.io/badge/DFB--Pokal-out-DC3C3D?style=for-the-badge&labelColor=111111)](#expected-outcome)
+[![Bundesliga](https://img.shields.io/badge/Bundesliga-expected%203rd%20%C2%B7%2061%20pts-FDE100?style=for-the-badge&labelColor=111111)](#expected-outcome)
+[![UCL league phase](https://img.shields.io/badge/UCL%20league%20phase-expected%2015th%20%C2%B7%2012%20pts-1F4E9C?style=for-the-badge&labelColor=111111)](#expected-outcome)
+[![UCL knockouts](https://img.shields.io/badge/UCL%20knockouts-likely%20exit%20round%20of%2016-1F4E9C?style=for-the-badge&labelColor=111111)](#expected-outcome)
+[![DFB-Pokal](https://img.shields.io/badge/DFB--Pokal-in%20the%20draw%20%C2%B7%20round%201%20next-0AAC23?style=for-the-badge&labelColor=111111)](#expected-outcome)
+<!-- /generated:expected -->
 
 <table>
   <tr>
@@ -41,41 +43,31 @@ The knockout card continues every simulated league phase through the seeded brac
 
 ## Snapshot
 
+<!-- generated:snapshot -->
 **Recent form** (last five competitive matches)
 
-| | Date | Competition | Match | Score |
-|---|---|---|---|---|
-| ✅ | Sun 6 Dec | Bundesliga | Schalke – **BVB** | 0:1 |
-| ❌ | Wed 2 Dec | DFB-Pokal | Frankfurt – **BVB** | 5:2 |
-| ❌ | Sun 29 Nov | Bundesliga | **BVB** – Leverkusen | 1:2 |
-| ➖ | Tue 24 Nov | Champions League | Arsenal – **BVB** | 1:1 |
-| ✅ | Sat 21 Nov | Bundesliga | Gladbach – **BVB** | 0:1 |
+No competitive match played yet this season.
 
 **Next three matches** (90 minutes, BVB perspective; 🟩 win · ⬜ draw · 🟥 loss, one square ≈ 10%; expected goals home : away)
 
 | Date | Match | BVB win · draw · loss | Expected goals |
 |---|---|---|---|
-| Wed&nbsp;9&nbsp;Dec | ⭐ **BVB** – Inter | 🟩⁠🟩⁠🟩⁠🟩⁠⬜⁠⬜⁠🟥⁠🟥⁠🟥⁠🟥<br>36% · 21% · 42% | 1.49&nbsp;:&nbsp;1.63 |
-| Sat&nbsp;12&nbsp;Dec | 🇩🇪 **BVB** – Augsburg | 🟩⁠🟩⁠🟩⁠🟩⁠🟩⁠🟩⁠⬜⁠⬜⁠🟥⁠🟥<br>58% · 22% · 20% | 2.00&nbsp;:&nbsp;1.09 |
-| Sat&nbsp;19&nbsp;Dec | 🇩🇪 RB Leipzig – **BVB** | 🟩⁠🟩⁠🟩⁠⬜⁠⬜⁠⬜⁠🟥⁠🟥⁠🟥⁠🟥<br>33% · 26% · 41% | 1.75&nbsp;:&nbsp;1.54 |
+| Sat&nbsp;29&nbsp;Aug | 🇩🇪 **BVB** – HSV | 🟩⁠🟩⁠🟩⁠🟩⁠🟩⁠🟩⁠🟩⁠⬜⁠⬜⁠🟥<br>65% · 20% · 15% | 2.24&nbsp;:&nbsp;0.98 |
+| Tue&nbsp;1&nbsp;Sep | 🏆 Hamburg Eimsbütteler BC – **BVB** | 🟩⁠🟩⁠🟩⁠🟩⁠🟩⁠🟩⁠🟩⁠🟩⁠⬜⁠🟥<br>80% · 12% · 8% | 1.07&nbsp;:&nbsp;3.29 |
+| Sat&nbsp;5&nbsp;Sep | 🇩🇪 Hoffenheim – **BVB** | 🟩⁠🟩⁠🟩⁠🟩⁠⬜⁠⬜⁠⬜⁠🟥⁠🟥⁠🟥<br>42% · 27% · 31% | 1.54&nbsp;:&nbsp;1.84 |
 
-🩹 Absences applied from the injury feed: Can, Konstantelias, Lerma, Karetsas and Inácio (BVB attack −4%).
-Most likely BVB scorer against Inter: Guirassy (32%), then Nmecha (19%) and Fabio Silva (18%).
+🩹 No BVB absences reported for the match against HSV.
+Most likely BVB scorer against HSV: Guirassy (40%), then Beier (22%) and Julian Brandt (21%).
 
-**How good are the forecasts?** Log loss on the 2026/27 test season so far (lower is better; never used for
-training or tuning):
+**How good are the forecasts?** Log loss on the 2026/27 test season so far (lower is better; never used for training or tuning):
 
 | Segment | Matches | Ensemble | Betting market | Base rates |
 |---|---:|---:|---:|---:|
-| All matches (incl. 10 foreign leagues) | 1,534 | **0.949** | – | 1.066 |
-| Matches with odds | 1,388 | 0.962 | **0.953** | 1.066 |
-| 🇩🇪 Bundesliga | 108 | 0.989 | **0.982** | 1.044 |
-| ⭐ Champions League | 90 | **0.836** | – | 1.010 |
-| 🏆 DFB-Pokal | 56 | **0.804** | – | 1.144 |
-| BVB matches | 20 | **0.886** | – | 1.060 |
+| All matches (incl. 10 foreign leagues) | 99 | 1.035 | **1.020** | 1.089 |
+| Matches with odds | 99 | 1.035 | **1.020** | 1.089 |
 
-The ensemble clearly beats the base rates. It comes within about 0.01 of the bookmakers' average pre-match
-odds, which is what to expect from a model without line-up information.
+The ensemble clearly beats the base rates. It comes within 0.015 of the bookmakers' average pre-match odds, which is what to expect from a model without line-up information. Only 99 test matches so far, so these numbers are still noisy.
+<!-- /generated:snapshot -->
 
 ## Data sources
 
@@ -128,9 +120,13 @@ uv run streamlit run app/streamlit_app.py # the app reads data/curated/*
 uv run pytest                             # unit and contract tests
 ```
 
-The repository contains published outputs as of 6 Dec 2026, so the app runs without a pipeline run.
-`uv run bvb-predict run --as-of 2026-12-06T23:00:00Z` reproduces them; without `--as-of` the run uses the
-current time. Set `API_FOOTBALL_KEY` for the injury feed ([setup](docs/data-sources.md#api-key-setup)), and run
+<!-- generated:quickstart -->
+The repository contains published outputs as of 21 Aug 2026, 00:00 UTC, so the app runs without a pipeline run.
+`uv run bvb-predict run --as-of 2026-08-21T00:00:00Z` reproduces them; without `--as-of` the run uses the
+current time.
+<!-- /generated:quickstart -->
+
+Set `API_FOOTBALL_KEY` for the injury feed ([setup](docs/data-sources.md#api-key-setup)), and run
 daily to keep it current.
 
 ## Project layout
