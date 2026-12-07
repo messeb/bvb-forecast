@@ -153,8 +153,13 @@ The repository contains published outputs as of 6 Dec 2026, 23:00 UTC, so the ap
 current time.
 <!-- /generated:quickstart -->
 
-Set `API_FOOTBALL_KEY` for the injury feed ([setup](docs/data-sources.md#api-key-setup)), and run
-daily to keep it current.
+Set `API_FOOTBALL_KEY` for the injury feed ([setup](docs/data-sources.md#api-key-setup)).
+
+**Daily update on GitHub.** The workflow [`.github/workflows/update.yml`](.github/workflows/update.yml) runs the
+whole pipeline every morning at 05:17 UTC, runs the tests and contract checks, and commits the new forecasts,
+cards, README sections and [`docs/HISTORY.md`](docs/HISTORY.md) to `main`. It needs the repository secret
+`API_FOOTBALL_KEY` for the injury feed, and can also be started by hand from the Actions tab (optionally with
+an as-of time).
 
 ## Project layout
 
@@ -186,7 +191,7 @@ tests/            unit + contract tests (pytest)
 
 * **Missing match data.** There are no line-ups, minutes, assists or cards. Player importance is measured
   by goals alone.
-* **Absences.** They are only as current as the last daily run, and the absence effect is a heuristic that
+* **Absences.** They are only as current as the last daily run (05:17 UTC), and the absence effect is a heuristic that
   has not been fitted to data.
 * **xG.** It exists only from 2026/27 and only for league matches, so it is shown but not used as a model
   input.

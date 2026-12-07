@@ -44,7 +44,8 @@ season on every run. All club names are mapped to one canonical spelling in `src
   on `https://v3.football.api-sports.io`, header `x-apisports-key`.
 * **Free plan limits:** 100 requests a day; `date` only from yesterday to tomorrow; seasons 2022–2024
   when filtering by league or team. Each run therefore fetches three days (3 requests) and caches them in
-  `data/raw/apifootball/`. **Run the pipeline daily** so that each team's latest report stays current.
+  `data/raw/apifootball/`. **Run the pipeline daily** so that each team's latest report stays current;
+  the GitHub workflow [`update.yml`](../.github/workflows/update.yml) does this every morning.
 * **Mapping:** "Missing Fixture" → `out`, "Questionable" → `doubtful`; reasons are mapped to injury,
   suspension, illness, personal, other. "Coach's decision", "Inactive" and "Lack of match fitness" are skipped
   (selection, not availability). Team names go through an alias table and a fuzzy match (cutoff 0.85).
@@ -57,6 +58,9 @@ season on every run. All club names are mapped to one canonical spelling in `src
 2. Provide it to the pipeline in one of two ways:
    * **Locally:** `export API_FOOTBALL_KEY=...` before `uv run bvb-predict run`. Do not commit the key;
      the repository has no `.env` file on purpose.
+   * **GitHub Actions** (the daily [`update.yml`](../.github/workflows/update.yml) workflow): add it as a
+     repository secret named `API_FOOTBALL_KEY` (Settings → Secrets and variables → Actions → New repository
+     secret). Without it the workflow still runs, with a warning, and applies only the manual absences.
    * **Claude Code on the web:** store the key as a network secret for the host `v3.football.api-sports.io`
      in the environment settings. The proxy injects the header, so the code sends a placeholder
      (`proxy-injected`) and never sees the key.

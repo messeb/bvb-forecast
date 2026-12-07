@@ -1,0 +1,109 @@
+# Keeps the published forecasts current: runs the whole pipeline (ingest, features, models,
+# simulation, players and absences, contract checks, cards, README and docs/HISTORY.md) and
+# commits the result to main.
+#
+#   * once a day at 05:17 UTC (so a match's tip is made on the morning of match day)
+#   * by hand (Actions tab -> "Update forecasts" -> Run workflow), optionally with an as-of time
+#
+# Needs the repository secret API_FOOTBALL_KEY for the injury feed (see docs/data-sources.md).
+# Without it the run still works, but only the manual absences file is applied.
+name: Update forecasts
+
+on:
+  schedule:
+    - cron: "17 5 * * *"
+  workflow_dispatch:
+    inputs:
+      as_of:
+        description: "Optional as-of UTC time (e.g. 2026-12-06T23:00:00Z); empty = now"
+        required: false
+        default: ""
+      commit:
+        description: "Commit and push the results"
+        type: boolean
+        default: true
+
+concurrency:
+  group: update-forecasts
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: astral-sh/setup-uv@v6
+        with:
+          enable-cache: true
+
+      - name: Install dependencies
+        run: uv sync --locked
+
+      # Raw source files are not committed; keep them (above all the daily injury reports)
+      # between runs. Each run saves a new cache entry and restores the latest one.
+      - name: Restore raw source cache
+        uses: actions/cache@v4
+        with:
+          path: data/raw
+          key: raw-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: raw-
+
+      - name: Run pipeline
+        env:
+          API_FOOTBALL_KEY: ${{ secrets.API_FOOTBALL_KEY }}
+          AS_OF: ${{ github.event.inputs.as_of }}
+        run: |
+          if [ -z "$API_FOOTBALL_KEY" ]; then
+            echo "::warning::API_FOOTBALL_KEY is not set; the injury feed is skipped (manual absences only)."
+          fi
+          if [ -n "$AS_OF" ]; then
+            uv run --frozen bvb-predict run --as-of "$AS_OF" --no-feed-fetch
+          else
+            uv run --frozen bvb-predict run
+          fi
+
+      - name: Tests and contract checks
+        run: uv run --frozen pytest -q
+
+      - name: Commit and push
+        if: github.event_name == 'schedule' || inputs.commit
+        env:
+          REASON: ${{ github.event_name == 'schedule' && 'daily' || 'manual' }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add README.md docs data/curated
+          if git diff --cached --quiet; then
+            echo "Nothing changed."
+            exit 0
+          fi
+          as_of=$(python3 -c "import json; print(json.load(open('data/curated/run_manifest.json'))['as_of'])")
+          checks=$(python3 -c "import json; q=json.load(open('data/curated/run_manifest.json'))['quality']; print(f\"{q['passed']}/{q['checks']} checks passed\")")
+          git commit -m "Update forecasts ($REASON), as of $as_of" -m "Automatic run of the Update forecasts workflow; $checks."
+          for attempt in 1 2 3 4; do
+            git push origin HEAD:main && exit 0
+            echo "Push rejected (attempt $attempt); rebasing on the latest main."
+            git pull --rebase origin main || { git rebase --abort; exit 1; }
+            sleep $((attempt * 5))
+          done
+          exit 1
+
+      - name: Summary
+        if: always()
+        run: |
+          if [ -f data/curated/run_manifest.json ]; then
+            python3 - >> "$GITHUB_STEP_SUMMARY" <<'EOF'
+          import json
+          m = json.load(open("data/curated/run_manifest.json"))
+          q, a = m["quality"], m["absences"]
+          print(f"### Forecast update, as of {m['as_of']}")
+          print(f"- status: **{m['status']}**, {q['passed']}/{q['checks']} contract checks passed")
+          print(f"- absences applied: {a['applied']} ({a['feed']} from the injury feed, {a['manual']} manual)")
+          EOF
+            sed -n '/generated:tips -->/,/\/generated:tips/p' README.md | grep -v generated >> "$GITHUB_STEP_SUMMARY" || true
+          fi

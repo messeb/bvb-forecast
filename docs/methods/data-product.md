@@ -51,6 +51,10 @@ same tip. `uv run bvb-predict card` does only this step, from the published data
   quality results and user activities (the app logs page views).
 * **Sidecar** (`uv run bvb-predict sidecar`): `/products`, `/contracts`, `/pipelines` (GET status, POST start a
   run) and `/user-activities`.
+* **Daily update** (`.github/workflows/update.yml`): GitHub Actions runs the pipeline at 05:17 UTC, then
+  `pytest` (unit and contract tests), and commits only if both pass. The raw source cache (with the daily
+  injury reports) is kept between runs in the Actions cache. A match's tip therefore comes from the run on
+  the morning of match day.
 * **Reproducible backfills**: `--as-of` treats every result that was not final at that instant as unknown
   (a match counts as decided 2.5 hours after kickoff, so games still in play stay open), drops their goal events and hides cup rounds that had not been drawn yet (a DFB-Pokal or UCL knockout round counts as
   drawn once the previous round is complete). `--no-feed-fetch` reads the injury feed from the cache only,
