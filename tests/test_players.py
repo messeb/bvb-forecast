@@ -288,3 +288,26 @@ def test_tip_ledger_freezes_played_matches(tmp_path):
     # An older backfill must not overwrite the newer tip for b.
     led = update_ledger(preds(1.0), pd.Timestamp("2026-08-30T00:00Z"), path).set_index("match_id")
     assert led.loc["b", "forecast_as_of"].startswith("2026-09-02")
+
+
+def test_ledger_reads_mixed_timestamp_formats(tmp_path):
+    """A live run once wrote microseconds next to whole seconds; reading the ledger must not fail."""
+    import pandas as pd
+    from bvb_predict.config import FOCUS_TEAM
+    from bvb_predict.tips import update_ledger
+
+    preds = pd.DataFrame([{"match_id": "c", "kickoff_utc": "2026-12-09T20:00Z", "competition": "UCL",
+                           "round": "6.Spieltag", "home_team": FOCUS_TEAM, "away_team": "Inter",
+                           "lam_home": 1.5, "lam_away": 1.7, "rho": 0.0, "p_home": 0.36, "p_draw": 0.21,
+                           "p_away": 0.43, "exp_home_goals": 1.5, "exp_away_goals": 1.7}])
+    path = tmp_path / "tips.csv"
+    update_ledger(preds, pd.Timestamp("2026-12-07T15:04:51.478611Z"), path)
+    led = update_ledger(preds, pd.Timestamp("2026-12-08T05:17:00Z"), path)
+    assert led.forecast_as_of.iloc[0].startswith("2026-12-08T05:17")
+
+
+def test_api_key_is_stripped(monkeypatch):
+    from bvb_predict.sources import apifootball
+
+    monkeypatch.setenv("API_FOOTBALL_KEY", "abc123\n")
+    assert apifootball._key() == "abc123"

@@ -51,7 +51,9 @@ _NOT_ABSENT = ("coach", "decision", "inactive", "lack of match fitness")  # sele
 def _key() -> str:
     # The placeholder is replaced by the cloud environment's network proxy; elsewhere a
     # real key must be set in API_FOOTBALL_KEY.
-    return os.environ.get("API_FOOTBALL_KEY") or "proxy-injected"
+    # strip(): a key pasted into a secrets form often ends with a line break, which is not
+    # allowed in an HTTP header.
+    return (os.environ.get("API_FOOTBALL_KEY") or "").strip() or "proxy-injected"
 
 
 def _get(path: str, params: dict) -> dict | None:

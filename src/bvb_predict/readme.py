@@ -258,7 +258,7 @@ def tips_table(curated: Path) -> tuple[list[str], str]:
                                            "goals_for", "goals_against", "aet_for", "pens_for"]]
     if led is not None:
         led = led.drop(columns=["kickoff_utc", "competition"]).assign(
-            forecast_as_of=lambda d: pd.to_datetime(d.forecast_as_of, utc=True))
+            forecast_as_of=lambda d: pd.to_datetime(d.forecast_as_of, utc=True, format="ISO8601"))
         done = done.merge(led, on="match_id", how="left")
     t = done.sort_values("kickoff_utc", ascending=False)
     if t.empty:

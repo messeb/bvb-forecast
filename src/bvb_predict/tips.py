@@ -107,8 +107,8 @@ def update_ledger(preds: pd.DataFrame, as_of: pd.Timestamp, path: Path = TIPS_PA
     never overwrites a later forecast. To rebuild the ledger from scratch, delete the file first."""
     old = pd.read_csv(path) if path.exists() else pd.DataFrame(columns=COLUMNS)
     if len(old):
-        kicked_off = pd.to_datetime(old["kickoff_utc"], utc=True) <= as_of
-        newer = pd.to_datetime(old["forecast_as_of"], utc=True) > as_of
+        kicked_off = pd.to_datetime(old["kickoff_utc"], utc=True, format="ISO8601") <= as_of
+        newer = pd.to_datetime(old["forecast_as_of"], utc=True, format="ISO8601") > as_of
         frozen = old[kicked_off | newer]
     else:
         frozen = old

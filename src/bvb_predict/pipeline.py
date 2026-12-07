@@ -221,7 +221,8 @@ def hide_undrawn_rounds(matches: pd.DataFrame, as_of: pd.Timestamp) -> pd.DataFr
 
 def run(refresh: bool = False, as_of: str | None = None, sims: int = SIMULATIONS, fetch_feed: bool = True) -> dict:
     warnings.filterwarnings("ignore", category=UserWarning)
-    as_of_ts = pd.Timestamp(as_of) if as_of else pd.Timestamp.now(tz="UTC")
+    # Whole seconds: every timestamp the run writes then has the same ISO format.
+    as_of_ts = (pd.Timestamp(as_of) if as_of else pd.Timestamp.now(tz="UTC")).floor("s")
     if as_of_ts.tzinfo is None:
         as_of_ts = as_of_ts.tz_localize("UTC")
     version = product_version()
