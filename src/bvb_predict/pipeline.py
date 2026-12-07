@@ -29,7 +29,8 @@ from .modeling import backtest, predict_fixtures, walkforward_poisson
 from .models.poisson import team_leagues
 from .sources import apifootball
 from .sources.openligadb import load_goals
-from .simulation import BL_ZONES, UCL_ZONES, points_distribution, simulate_table, summarise
+from .simulation import (BL_ZONES, UCL_ZONES, points_distribution, simulate_table, simulate_ucl_knockout,
+                         summarise)
 from .transform import build_matches, outcome
 
 log = logging.getLogger("bvb_predict")
@@ -235,6 +236,8 @@ def run(refresh: bool = False, as_of: str | None = None, sims: int = SIMULATIONS
                     open_ = open_[open_["round"].str.contains("Spieltag", na=False)]
                 sim = simulate_table(done, open_, n=sims)
                 sims_out[comp] = (summarise(sim, zones), sim)
+            params = model_params(final_poisson, bt.weights, matches)
+            ucl_ko = simulate_ucl_knockout(sims_out["UCL"][1], params)
         with step("publish"):
             _write(matches, "matches", run_id)
             _write(team_ratings(matches, feats, elo_hist, final_poisson, as_of_ts), "team_ratings", run_id)
@@ -249,6 +252,7 @@ def run(refresh: bool = False, as_of: str | None = None, sims: int = SIMULATIONS
             _write(bt.importance, "feature_importance", run_id)
             _write(sims_out["BL1"][0], "sim_bundesliga", run_id)
             _write(sims_out["UCL"][0], "sim_ucl", run_id)
+            _write(ucl_ko, "sim_ucl_knockout", run_id)
             pdist = pd.concat([points_distribution(sims_out["BL1"][1], FOCUS_TEAM).assign(competition="BL1"),
                                points_distribution(sims_out["UCL"][1], FOCUS_TEAM).assign(competition="UCL")])
             _write(pdist, "sim_points_distribution", run_id)
@@ -260,7 +264,6 @@ def run(refresh: bool = False, as_of: str | None = None, sims: int = SIMULATIONS
             for col in ("from_date", "until_date"):
                 pub[col] = pd.to_datetime(pub[col], utc=True).dt.strftime("%Y-%m-%d").fillna("")
             _write(pub[players.ABSENCE_COLUMNS + ["origin"]], "absences", run_id)
-            params = model_params(final_poisson, bt.weights, matches)
             (CURATED_DIR / "model_params.json").write_text(json.dumps(params, indent=1, ensure_ascii=False),
                                                            encoding="utf-8")
         with step("quality"):

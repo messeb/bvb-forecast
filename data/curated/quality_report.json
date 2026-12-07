@@ -1981,6 +1981,204 @@
  },
  {
   "contract": "season_simulation",
+  "dataset": "sim_ucl_knockout",
+  "rule": "dataset exists",
+  "dimension": "completeness",
+  "status": "passed",
+  "observed": 36,
+  "expected": "file present"
+ },
+ {
+  "contract": "season_simulation",
+  "dataset": "sim_ucl_knockout",
+  "rule": "team: required",
+  "dimension": "completeness",
+  "status": "passed",
+  "observed": 0,
+  "expected": "0 nulls"
+ },
+ {
+  "contract": "season_simulation",
+  "dataset": "sim_ucl_knockout",
+  "rule": "team: unique",
+  "dimension": "uniqueness",
+  "status": "passed",
+  "observed": 0,
+  "expected": "0 duplicates"
+ },
+ {
+  "contract": "season_simulation",
+  "dataset": "sim_ucl_knockout",
+  "rule": "p_knockout_phase: required",
+  "dimension": "completeness",
+  "status": "passed",
+  "observed": 0,
+  "expected": "0 nulls"
+ },
+ {
+  "contract": "season_simulation",
+  "dataset": "sim_ucl_knockout",
+  "rule": "p_knockout_phase: range",
+  "dimension": "accuracy",
+  "status": "passed",
+  "observed": 0,
+  "expected": "[0, 1]"
+ },
+ {
+  "contract": "season_simulation",
+  "dataset": "sim_ucl_knockout",
+  "rule": "p_round_of_16: required",
+  "dimension": "completeness",
+  "status": "passed",
+  "observed": 0,
+  "expected": "0 nulls"
+ },
+ {
+  "contract": "season_simulation",
+  "dataset": "sim_ucl_knockout",
+  "rule": "p_round_of_16: range",
+  "dimension": "accuracy",
+  "status": "passed",
+  "observed": 0,
+  "expected": "[0, 1]"
+ },
+ {
+  "contract": "season_simulation",
+  "dataset": "sim_ucl_knockout",
+  "rule": "p_quarter_final: required",
+  "dimension": "completeness",
+  "status": "passed",
+  "observed": 0,
+  "expected": "0 nulls"
+ },
+ {
+  "contract": "season_simulation",
+  "dataset": "sim_ucl_knockout",
+  "rule": "p_quarter_final: range",
+  "dimension": "accuracy",
+  "status": "passed",
+  "observed": 0,
+  "expected": "[0, 1]"
+ },
+ {
+  "contract": "season_simulation",
+  "dataset": "sim_ucl_knockout",
+  "rule": "p_semi_final: required",
+  "dimension": "completeness",
+  "status": "passed",
+  "observed": 0,
+  "expected": "0 nulls"
+ },
+ {
+  "contract": "season_simulation",
+  "dataset": "sim_ucl_knockout",
+  "rule": "p_semi_final: range",
+  "dimension": "accuracy",
+  "status": "passed",
+  "observed": 0,
+  "expected": "[0, 1]"
+ },
+ {
+  "contract": "season_simulation",
+  "dataset": "sim_ucl_knockout",
+  "rule": "p_final: required",
+  "dimension": "completeness",
+  "status": "passed",
+  "observed": 0,
+  "expected": "0 nulls"
+ },
+ {
+  "contract": "season_simulation",
+  "dataset": "sim_ucl_knockout",
+  "rule": "p_final: range",
+  "dimension": "accuracy",
+  "status": "passed",
+  "observed": 0,
+  "expected": "[0, 1]"
+ },
+ {
+  "contract": "season_simulation",
+  "dataset": "sim_ucl_knockout",
+  "rule": "p_winner: required",
+  "dimension": "completeness",
+  "status": "passed",
+  "observed": 0,
+  "expected": "0 nulls"
+ },
+ {
+  "contract": "season_simulation",
+  "dataset": "sim_ucl_knockout",
+  "rule": "p_winner: range",
+  "dimension": "accuracy",
+  "status": "passed",
+  "observed": 0,
+  "expected": "[0, 1]"
+ },
+ {
+  "contract": "season_simulation",
+  "dataset": "sim_ucl_knockout",
+  "rule": "most_likely_exit: required",
+  "dimension": "completeness",
+  "status": "passed",
+  "observed": 0,
+  "expected": "0 nulls"
+ },
+ {
+  "contract": "season_simulation",
+  "dataset": "sim_ucl_knockout",
+  "rule": "most_likely_exit: enum",
+  "dimension": "conformity",
+  "status": "passed",
+  "observed": 0,
+  "expected": "one of League phase, Knockout play-offs, Round of 16, Quarter-finals, Semi-finals, Final, Winner"
+ },
+ {
+  "contract": "season_simulation",
+  "dataset": "sim_ucl_knockout",
+  "rule": "median_stage: required",
+  "dimension": "completeness",
+  "status": "passed",
+  "observed": 0,
+  "expected": "0 nulls"
+ },
+ {
+  "contract": "season_simulation",
+  "dataset": "sim_ucl_knockout",
+  "rule": "median_stage: enum",
+  "dimension": "conformity",
+  "status": "passed",
+  "observed": 0,
+  "expected": "one of League phase, Knockout play-offs, Round of 16, Quarter-finals, Semi-finals, Final, Winner"
+ },
+ {
+  "contract": "season_simulation",
+  "dataset": "sim_ucl_knockout",
+  "rule": "rowCount",
+  "dimension": "completeness",
+  "status": "passed",
+  "observed": 36,
+  "expected": "mustBe 36"
+ },
+ {
+  "contract": "season_simulation",
+  "dataset": "sim_ucl_knockout",
+  "rule": "exit stages sum to 1 per team",
+  "dimension": "validity",
+  "status": "passed",
+  "observed": 0.0,
+  "expected": "mustBe 0"
+ },
+ {
+  "contract": "season_simulation",
+  "dataset": "sim_ucl_knockout",
+  "rule": "exactly one winner per run",
+  "dimension": "validity",
+  "status": "passed",
+  "observed": 0.0,
+  "expected": "mustBe 0"
+ },
+ {
+  "contract": "season_simulation",
   "dataset": "sim_points_distribution",
   "rule": "dataset exists",
   "dimension": "completeness",
