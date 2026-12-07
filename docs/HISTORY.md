@@ -36,7 +36,7 @@ more likely to win than the match is to end level, a win tip earns more on avera
 | Tue&nbsp;1&nbsp;Sep | 🏆 Hamburg Eimsbütteler BC – **BVB** | 1:3 | 0:5 | 🟩⁠🟩⁠🟩⁠🟩⁠🟩⁠🟩⁠🟩⁠🟩⁠⬜⁠🟥<br>82% · 11% · 7% | ✅ 2 |
 | Sat&nbsp;29&nbsp;Aug | 🇩🇪 **BVB** – HSV | 2:1 | 2:0 | 🟩⁠🟩⁠🟩⁠🟩⁠🟩⁠🟩⁠⬜⁠⬜⁠🟥⁠🟥<br>64% · 21% · 15% | ✅ 2 |
 
-<sub>As of 6 Dec 2026, 23:00 UTC.</sub>
+<sub>As of 7 Dec 2026, 15:48 UTC.</sub>
 
 ## Where the tips come from
 

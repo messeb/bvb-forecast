@@ -19,7 +19,7 @@ redraws it from the published data). Probabilities are for 90 minutes and includ
 
 <!-- generated:expected -->
 <table>
-  <tr><td colspan="2" align="center"><sub>As of 6 Dec 2026, 23:00 UTC (after Bundesliga matchday 12) · 10,000 simulated seasons</sub></td></tr>
+  <tr><td colspan="2" align="center"><sub>As of 7 Dec 2026, 15:48 UTC (after Bundesliga matchday 12) · 10,000 simulated seasons</sub></td></tr>
   <tr>
     <td align="center"><a href="#expected-outcome"><img src="https://img.shields.io/badge/Bundesliga-expected%203rd%20%C2%B7%2066%20pts-FDE100?style=for-the-badge&labelColor=111111" alt="Bundesliga: expected 3rd · 66 pts"></a></td>
     <td align="center"><a href="#expected-outcome"><img src="https://img.shields.io/badge/UCL%20league%20phase-expected%2012th%20%C2%B7%2014%20pts-1F4E9C?style=for-the-badge&labelColor=111111" alt="UCL league phase: expected 12th · 14 pts"></a></td>
@@ -63,12 +63,12 @@ The knockout card continues every simulated league phase through the seeded brac
 
 | Date | Match | BVB win · draw · loss | Expected goals |
 |---|---|---|---|
-| Wed&nbsp;9&nbsp;Dec | ⭐ **BVB** – Inter | 🟩⁠🟩⁠🟩⁠🟩⁠⬜⁠⬜⁠🟥⁠🟥⁠🟥⁠🟥<br>36% · 21% · 42% | 1.49&nbsp;:&nbsp;1.63 |
-| Sat&nbsp;12&nbsp;Dec | 🇩🇪 **BVB** – Augsburg | 🟩⁠🟩⁠🟩⁠🟩⁠🟩⁠🟩⁠⬜⁠⬜⁠🟥⁠🟥<br>58% · 22% · 20% | 2.00&nbsp;:&nbsp;1.09 |
-| Sat&nbsp;19&nbsp;Dec | 🇩🇪 RB Leipzig – **BVB** | 🟩⁠🟩⁠🟩⁠⬜⁠⬜⁠⬜⁠🟥⁠🟥⁠🟥⁠🟥<br>33% · 26% · 41% | 1.75&nbsp;:&nbsp;1.54 |
+| Wed&nbsp;9&nbsp;Dec | ⭐ **BVB** – Inter | 🟩⁠🟩⁠🟩⁠🟩⁠⬜⁠⬜⁠🟥⁠🟥⁠🟥⁠🟥<br>38% · 21% · 41% | 1.55&nbsp;:&nbsp;1.63 |
+| Sat&nbsp;12&nbsp;Dec | 🇩🇪 **BVB** – Augsburg | 🟩⁠🟩⁠🟩⁠🟩⁠🟩⁠🟩⁠⬜⁠⬜⁠🟥⁠🟥<br>60% · 22% · 19% | 2.08&nbsp;:&nbsp;1.09 |
+| Sat&nbsp;19&nbsp;Dec | 🇩🇪 RB Leipzig – **BVB** | 🟩⁠🟩⁠🟩⁠⬜⁠⬜⁠⬜⁠🟥⁠🟥⁠🟥⁠🟥<br>34% · 26% · 40% | 1.75&nbsp;:&nbsp;1.61 |
 
-🩹 Absences applied from the injury feed: Can, Konstantelias, Lerma, Karetsas and Inacio (BVB attack −4%).
-Most likely BVB scorer against Inter: Guirassy (32%), then Nmecha (19%) and Fabio Silva (18%).
+🩹 No BVB absences reported for the match against Inter.
+Most likely BVB scorer against Inter: Guirassy (31%), then Nmecha (18%) and Fabio Silva (17%).
 
 **How good are the forecasts?** Log loss on the 2026/27 test season so far (lower is better; never used for training or tuning):
 
@@ -148,8 +148,8 @@ uv run pytest                             # unit and contract tests
 ```
 
 <!-- generated:quickstart -->
-The repository contains published outputs as of 6 Dec 2026, 23:00 UTC, so the app runs without a pipeline run.
-`uv run bvb-predict run --as-of 2026-12-06T23:00:00Z` reproduces them; without `--as-of` the run uses the
+The repository contains published outputs as of 7 Dec 2026, 15:48 UTC, so the app runs without a pipeline run.
+`uv run bvb-predict run --as-of 2026-12-07T15:48:44Z` reproduces them; without `--as-of` the run uses the
 current time.
 <!-- /generated:quickstart -->
 
