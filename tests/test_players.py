@@ -66,7 +66,7 @@ SHARES = pd.DataFrame({"team": ["Borussia Dortmund"] * 3, "player_key": ["s guir
 
 
 def _abs(player, **kw):
-    row = {"team": "Borussia Dortmund", "player": player, "reason": "injury", "from_date": pd.NaT,
+    row = {"team": "Borussia Dortmund", "player": player, "status": "out", "reason": "injury", "from_date": pd.NaT,
            "until_date": pd.NaT, "attack_impact": np.nan, "defence_impact": np.nan, "source": "", "note": "",
            "player_key": pl.player_key(player)}
     row.update(kw)
@@ -122,3 +122,72 @@ def test_scorer_probabilities_redistribute_and_respect_team_lambda():
     assert sp["exp_goals"].sum() <= lam + 1e-9
     full = pl.scorer_probabilities(lam, SHARES, set()).set_index("player_key")
     assert full.loc["s guirassy", "p_score"] == pytest.approx(1 - np.exp(-lam * 0.3))
+
+
+def test_doubtful_counts_half():
+    out = pl.team_adjustment(_abs("S. Guirassy"), SHARES)
+    doubt = pl.team_adjustment(_abs("S. Guirassy", status="doubtful"), SHARES)
+    assert 1 - doubt["attack"] == pytest.approx((1 - out["attack"]) / 2)
+    assert "doubtful" in doubt["players"][0]
+    sp = pl.scorer_probabilities(1.5, SHARES, set(), {"s guirassy"}).set_index("player_key")
+    full = pl.scorer_probabilities(1.5, SHARES, set()).set_index("player_key")
+    assert sp.loc["s guirassy", "exp_goals"] < full.loc["s guirassy", "exp_goals"]
+    assert sp.loc["f nmecha", "exp_goals"] > full.loc["f nmecha", "exp_goals"]
+
+
+def test_manual_rows_override_and_clear_feed_rows():
+    feed = pd.DataFrame({"team": ["Borussia Dortmund"] * 2, "player": ["S. Guirassy", "E. Can"],
+                         "status": ["out", "out"], "reason": ["injury", "injury"], "detail": ["Knee", "Calf"],
+                         "from_date": ["2026-12-06"] * 2, "source": ["api-football"] * 2})
+    manual = pd.concat([_abs("Serhou Guirassy", status="fit"), _abs("Emre Can", attack_impact=0.05),
+                        _abs("G. Kobel", defence_impact=0.08)])
+    comb = pl.combine_absences(manual, feed).set_index("player_key")
+    assert "s guirassy" not in comb.index                    # cleared by 'fit'
+    assert comb.loc["e can", "origin"] == "manual" and comb.loc["e can", "attack_impact"] == 0.05
+    assert comb.loc["g kobel", "origin"] == "manual"
+    only_feed = pl.combine_absences(manual.iloc[0:0], feed)
+    assert set(only_feed.origin) == {"feed"} and len(only_feed) == 2
+
+
+def test_apifootball_parse_maps_teams_reasons_and_skips_selection():
+    from bvb_predict.sources import apifootball as af
+    raw = {"response": [
+        {"team": {"name": "Borussia Dortmund"}, "fixture": {"id": 1, "date": "2026-12-06T14:30:00+00:00"},
+         "league": {"name": "Bundesliga"}, "player": {"id": 5, "name": "E. Can", "type": "Missing Fixture",
+                                                       "reason": "Knee Injury"}},
+        {"team": {"name": "SV Elversberg"}, "fixture": {"id": 2, "date": "2026-12-06T12:30:00+00:00"},
+         "league": {"name": "Bundesliga"}, "player": {"id": 6, "name": "X. Y", "type": "Questionable",
+                                                       "reason": "Red Card"}},
+        {"team": {"name": "Inter"}, "fixture": {"id": 3, "date": "2026-12-06T19:45:00+00:00"},
+         "league": {"name": "Serie A"}, "player": {"id": 7, "name": "A. B", "type": "Missing Fixture",
+                                                    "reason": "Coach's Decision"}},
+        {"team": {"name": "Unknown FC"}, "fixture": {"id": 4, "date": "2026-12-06T19:45:00+00:00"},
+         "league": {"name": "X"}, "player": {"id": 8, "name": "C. D", "type": "Missing Fixture",
+                                             "reason": "Illness"}},
+    ]}
+    known = {"Borussia Dortmund", "SV 07 Elversberg", "Inter"}
+    df = af.parse(raw, known).set_index("player")
+    assert list(df.index) == ["E. Can", "X. Y"]
+    assert df.loc["E. Can", "reason"] == "injury" and df.loc["E. Can", "status"] == "out"
+    assert df.loc["X. Y", "team"] == "SV 07 Elversberg"
+    assert df.loc["X. Y", "reason"] == "suspension" and df.loc["X. Y", "status"] == "doubtful"
+
+
+def test_apifootball_keeps_each_teams_latest_report(tmp_path, monkeypatch):
+    from bvb_predict.sources import apifootball as af
+    import json
+
+    def report(day, players):
+        return {"response": [{"team": {"name": "Borussia Dortmund"},
+                              "fixture": {"id": hash(day) % 1000, "date": f"{day}T14:30:00+00:00"},
+                              "league": {"name": "Bundesliga"},
+                              "player": {"id": i, "name": n, "type": "Missing Fixture", "reason": "Knee Injury"}}
+                             for i, n in enumerate(players)]}
+
+    (tmp_path / "injuries_2026-11-29.json").write_text(json.dumps(report("2026-11-29", ["E. Can", "J. Lerma"])))
+    (tmp_path / "injuries_2026-12-06.json").write_text(json.dumps(report("2026-12-06", ["E. Can"])))
+    (tmp_path / "injuries_2026-12-20.json").write_text(json.dumps(report("2026-12-20", ["Z. Late"])))
+    monkeypatch.setattr(af, "CACHE_DIR", tmp_path)
+    cur = af.load(AS_OF, {"Borussia Dortmund"}, refresh=False)
+    assert list(cur.player) == ["E. Can"]          # Lerma recovered; the 20 Dec report is after as-of
+    assert cur.loc[0, "from_date"] == "2026-12-06"

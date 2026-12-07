@@ -63,6 +63,7 @@ schema:
       - {name: team, logicalType: string, required: true}
       - {name: player, logicalType: string, required: true}
       - {name: absent, logicalType: boolean, required: true}
+      - {name: doubtful, logicalType: boolean, required: true}
       - {name: exp_goals, logicalType: number, required: true, logicalTypeOptions: {minimum: 0, maximum: 5}}
       - {name: p_score, logicalType: number, required: true, logicalTypeOptions: {minimum: 0, maximum: 1}}
       - {name: p_two_plus, logicalType: number, required: true, logicalTypeOptions: {minimum: 0, maximum: 1}}

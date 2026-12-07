@@ -15,7 +15,8 @@ REASON_ICON = {"injury": "🩹", "suspension": "🟥", "illness": "🤒", "perso
 
 def _scorer_bar(df: pd.DataFrame, color: str) -> go.Figure:
     df = df.sort_values("p_score", ascending=True).tail(8)
-    labels = [f"{p} (out)" if a else p for p, a in zip(df.player, df.absent)]
+    doubt = df.doubtful if "doubtful" in df else [False] * len(df)
+    labels = [f"{p} (out)" if a else f"{p} (doubtful)" if d else p for p, a, d in zip(df.player, df.absent, doubt)]
     fig = go.Figure(go.Bar(
         x=df.p_score, y=labels, orientation="h", marker=dict(color=color, cornerradius=4),
         text=[pct(v) for v in df.p_score], textposition="outside", textfont=dict(color=INK2),
@@ -57,15 +58,17 @@ def render() -> None:
         st.error("No player outputs published yet. Run `uv run bvb-predict run`.")
         return
     as_of = pd.Timestamp(manifest["as_of"])
-    absences = pl.load_absences()
+    applied = load("absences")
     st.caption(
         "Player data are goal events from OpenLigaDB (scorer, minute, penalty, own goal); there are no minutes, "
         "line-ups, assists or cards in the reachable sources, so a player's weight is his recency-weighted share "
-        "of his team's goals. Absences come from the manually maintained file `data/manual/absences.csv`."
+        "of his team's goals. Absences come from API-Football's pre-match injury reports (each team's latest "
+        "report) plus the manual file `data/manual/absences.csv`, which can add, correct or clear entries."
     )
-    if absences.empty:
-        st.warning("No absences on file, so the published forecasts assume full squads. Add known injuries and "
-                   "suspensions below and rerun the pipeline, or try the what-if panel.", icon="🩹")
+    if applied.empty:
+        st.warning("No absences known for this run, so the forecasts assume full squads. The injury feed only "
+                   "covers fixtures from yesterday to tomorrow; run the pipeline daily, or add absences below.",
+                   icon="🩹")
 
     # --- next match: scorers + what-if ------------------------------------------------
     bvb_fx = preds[(preds.home_team == FOCUS_TEAM) | (preds.away_team == FOCUS_TEAM)].sort_values("kickoff_utc")
@@ -172,15 +175,41 @@ def render() -> None:
         },
     )
 
-    # --- absences file ------------------------------------------------------------------
-    st.subheader("Absences on file")
+    # --- absences ------------------------------------------------------------------------
+    st.subheader("Absences applied")
+    if not applied.empty:
+        bvb_teams = sorted(set(bvb_fx.home_team) | set(bvb_fx.away_team), key=lambda t: (t != FOCUS_TEAM, t))
+        scope = st.radio("Show", ["BVB and upcoming opponents", "All clubs"], horizontal=True)
+        a = applied if scope == "All clubs" else applied[applied.team.isin(bvb_teams)]
+        a = a.assign(reason=a.reason.map(lambda r: f"{REASON_ICON.get(r, '')} {r}"),
+                     share=a.apply(lambda r: shares[(shares.team == r.team)
+                                                    & (shares.player_key == pl.player_key(r.player))].share.sum(),
+                                   axis=1))
+        st.dataframe(
+            a[["team", "player", "status", "reason", "note", "share", "from_date", "until_date", "origin", "source"]],
+            hide_index=True, width="stretch",
+            column_config={
+                "team": "Club", "player": "Player", "status": "Status", "reason": "Reason", "note": "Detail",
+                "share": st.column_config.NumberColumn("Scoring weight", format="%.3f",
+                                                       help="Share of team goals; 0 = no effect unless an impact "
+                                                            "is set in the manual file"),
+                "from_date": "Reported", "until_date": "Until", "origin": "Origin", "source": "Source",
+            },
+        )
+        st.caption("Feed entries hold for 14 days after the report unless a newer report for that club drops "
+                   "the player. Players without goals (keepers, most defenders) change nothing unless you give "
+                   "them an impact in the manual file.")
+
+    st.subheader("Manual corrections")
     raw = pd.read_csv(pl.ABSENCES_PATH, dtype=str).fillna("") if pl.ABSENCES_PATH.exists() else \
         pd.DataFrame(columns=pl.ABSENCE_COLUMNS)
+    raw = raw.reindex(columns=pl.ABSENCE_COLUMNS, fill_value="")
     edited = st.data_editor(
         raw, num_rows="dynamic", width="stretch", key="absences_editor",
         column_config={
             "team": st.column_config.TextColumn("Team", required=True),
             "player": st.column_config.TextColumn("Player", required=True),
+            "status": st.column_config.SelectboxColumn("Status (fit clears a feed entry)", options=list(pl.STATUSES)),
             "reason": st.column_config.SelectboxColumn("Reason", options=list(pl.REASONS)),
             "from_date": st.column_config.TextColumn("From (YYYY-MM-DD)"),
             "until_date": st.column_config.TextColumn("Until (empty = next 14 days)"),
@@ -207,5 +236,4 @@ def render() -> None:
             edited[pl.ABSENCE_COLUMNS].to_csv(pl.ABSENCES_PATH, index=False)
             st.success("Saved. Rerun the pipeline (`uv run bvb-predict run`, or POST /pipelines on the "
                        "sidecar) to apply the absences to forecasts and season odds.")
-    if not absences.empty:
-        st.caption("Reasons: " + " · ".join(f"{REASON_ICON.get(k, '')} {k}" for k in pl.REASONS))
+
