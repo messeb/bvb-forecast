@@ -193,3 +193,21 @@ def test_ucl_knockout_bracket_is_consistent():
     assert np.allclose(totals.to_numpy(), [24, 16, 8, 4, 2, 1])
     assert (out[UCL_STAGE_COLUMNS].diff(axis=1).iloc[:, 1:] <= 1e-12).all().all()  # stages are nested
     assert out.loc["T00", "p_winner"] > out.loc["T35", "p_winner"]
+
+
+def test_hide_undrawn_rounds_keeps_only_drawn_cup_rounds():
+    from bvb_predict.config import CURRENT_SEASON
+    from bvb_predict.pipeline import hide_undrawn_rounds
+
+    ts = lambda s: pd.Timestamp(s, tz="UTC")  # noqa: E731
+    rows = [("DFB", "1. Runde", "2026-08-21"), ("DFB", "1. Runde", "2026-08-24"),
+            ("DFB", "2. Runde", "2026-10-27"), ("DFB", "Achtelfinale", "2026-12-02"),
+            ("UCL", "1.Spieltag", "2026-09-08"), ("UCL", "8.Spieltag", "2027-01-27"),
+            ("UCL", "Playoffs", "2027-02-16"), ("BL1", "1. Spieltag", "2026-08-29")]
+    m = pd.DataFrame(rows, columns=["competition", "round", "kickoff_utc"]).assign(season=CURRENT_SEASON)
+    m["kickoff_utc"] = m.kickoff_utc.map(ts)
+    early = hide_undrawn_rounds(m, ts("2026-08-22"))
+    assert set(early["round"]) == {"1. Runde", "1.Spieltag", "8.Spieltag", "1. Spieltag"}
+    later = hide_undrawn_rounds(m, ts("2026-09-01"))
+    assert "2. Runde" in set(later["round"]) and "Achtelfinale" not in set(later["round"])
+    assert len(hide_undrawn_rounds(m, ts("2027-02-01"))) == len(m)

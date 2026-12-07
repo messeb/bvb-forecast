@@ -1,0 +1,266 @@
+"""Generated README sections.
+
+The README keeps hand-written prose around blocks fenced by marker comments::
+
+    <!-- generated:name -->
+    ...replaced on every run...
+    <!-- /generated:name -->
+
+Each block is rebuilt from the published data in ``data/curated`` so the README always matches the
+cards and the app for the run's as-of date.
+"""
+from __future__ import annotations
+
+import json
+import re
+from pathlib import Path
+from urllib.parse import quote
+
+import pandas as pd
+
+from .cards import BERLIN, _pct, cup_lost, ordinal, round_label
+from .config import CURATED_DIR, FOCUS_TEAM, ROOT
+from .teams import short
+
+README = ROOT / "README.md"
+COMP_NAME = {"BL1": "Bundesliga", "UCL": "Champions League", "DFB": "DFB-Pokal"}
+COMP_ICON = {"BL1": "🇩🇪", "UCL": "⭐", "DFB": "🏆"}
+WJ = "⁠"  # word joiner: keeps the emoji bar on one line on GitHub
+
+
+# ---------------------------------------------------------------------------------
+# helpers
+# ---------------------------------------------------------------------------------
+def _read(curated: Path, name: str) -> pd.DataFrame | None:
+    path = curated / f"{name}.csv"
+    if not path.exists():
+        return None
+    df = pd.read_csv(path, low_memory=False)
+    if "kickoff_utc" in df:
+        df["kickoff_utc"] = pd.to_datetime(df["kickoff_utc"], utc=True)
+    return df
+
+
+def _badge(label: str, message: str, color: str) -> str:
+    def esc(s: str) -> str:
+        return quote(s.replace("-", "--").replace("_", "__"), safe="")
+    url = f"https://img.shields.io/badge/{esc(label)}-{esc(message)}-{color}?style=for-the-badge&labelColor=111111"
+    return f"[![{label}]({url})](#expected-outcome)"
+
+
+def _bar(win: float, draw: float, loss: float, squares: int = 10) -> str:
+    """Ten emoji squares split by largest remainder, so they always add up to ten."""
+    raw = [win * squares, draw * squares, loss * squares]
+    n = [int(x) for x in raw]
+    for i in sorted(range(3), key=lambda i: raw[i] - n[i], reverse=True)[: squares - sum(n)]:
+        n[i] += 1
+    return WJ.join(["🟩"] * n[0] + ["⬜"] * n[1] + ["🟥"] * n[2])
+
+
+def _when(ts: pd.Timestamp, nbsp: bool = False) -> str:
+    s = f"{ts.tz_convert(BERLIN):%a %-d %b}"
+    return s.replace(" ", "&nbsp;") if nbsp else s
+
+
+def _surname(entry: str) -> str:
+    name = entry.split("(")[0].strip()
+    return name.split(". ", 1)[-1] if ". " in name else name
+
+
+def _and(items: list[str]) -> str:
+    return items[0] if len(items) == 1 else ", ".join(items[:-1]) + " and " + items[-1]
+
+
+def _as_of_text(as_of: pd.Timestamp) -> str:
+    return f"{as_of.tz_convert('UTC'):%-d %b %Y, %H:%M} UTC"
+
+
+# ---------------------------------------------------------------------------------
+# blocks
+# ---------------------------------------------------------------------------------
+def expected_block(curated: Path, as_of: pd.Timestamp, sims: int) -> str:
+    bvb = _read(curated, "bvb_matches")
+    done = bvb[bvb.finished.astype(bool)] if bvb is not None else pd.DataFrame()
+    md = int((done.competition == "BL1").sum()) if len(done) else 0
+    where = f"after Bundesliga matchday {md}" if md else "before the first Bundesliga matchday"
+    lines = [f"<sub>As of {_as_of_text(as_of)} ({where}) · {sims:,} simulated seasons</sub>", ""]
+
+    badges = []
+    sim_bl, sim_ucl, ko = _read(curated, "sim_bundesliga"), _read(curated, "sim_ucl"), _read(curated, "sim_ucl_knockout")
+    if sim_bl is not None:
+        r = sim_bl.set_index("team").loc[FOCUS_TEAM]
+        badges.append(_badge("Bundesliga", f"expected {ordinal(round(r.exp_position))} · {r.exp_points:.0f} pts", "FDE100"))
+    if sim_ucl is not None:
+        r = sim_ucl.set_index("team").loc[FOCUS_TEAM]
+        badges.append(_badge("UCL league phase", f"expected {ordinal(round(r.exp_position))} · {r.exp_points:.0f} pts",
+                             "1F4E9C"))
+    if ko is not None:
+        stage = ko.set_index("team").loc[FOCUS_TEAM].most_likely_exit
+        badges.append(_badge("UCL knockouts", f"likely exit {stage.lower()}", "1F4E9C"))
+    if bvb is not None:
+        cup = bvb[bvb.competition == "DFB"].sort_values("kickoff_utc")
+        cup_done = cup[cup.finished.astype(bool)]
+        if len(cup) and cup_done.empty:
+            badges.append(_badge("DFB-Pokal", f"in the draw · {round_label(cup.iloc[0]['round']).lower()} next", "0AAC23"))
+        elif len(cup_done) and cup_lost(cup_done.iloc[-1]):
+            badges.append(_badge("DFB-Pokal", f"out ({round_label(cup_done.iloc[-1]['round']).lower()})", "DC3C3D"))
+        elif len(cup) > len(cup_done):
+            nxt = cup[~cup.finished.astype(bool)].iloc[0]
+            badges.append(_badge("DFB-Pokal", f"still in · next {round_label(nxt['round']).lower()}", "0AAC23"))
+        elif len(cup_done):
+            badges.append(_badge("DFB-Pokal", "still in · awaiting the draw", "0AAC23"))
+    return "\n".join(lines + badges)
+
+
+def snapshot_block(curated: Path) -> str:
+    out: list[str] = []
+    bvb = _read(curated, "bvb_matches")
+    done = bvb[bvb.finished.astype(bool)].sort_values("kickoff_utc", ascending=False) if bvb is not None else None
+
+    out.append("**Recent form** (last five competitive matches)")
+    out.append("")
+    if done is None or done.empty:
+        out.append("No competitive match played yet this season.")
+    else:
+        out += ["| | Date | Competition | Match | Score |", "|---|---|---|---|---|"]
+        for r in done.head(5).itertuples(index=False):
+            icon = {"W": "✅", "D": "➖", "L": "❌"}.get(r.result, "➖")
+            opp = short(r.opponent)
+            match = f"**BVB** – {opp}" if r.venue == "H" else f"{opp} – **BVB**"
+            gh, ga = (r.goals_for, r.goals_against) if r.venue == "H" else (r.goals_against, r.goals_for)
+            score = f"{int(gh)}:{int(ga)}"
+            if pd.notna(r.pens_for):
+                ph, pa = (r.pens_for, r.pens_against) if r.venue == "H" else (r.pens_against, r.pens_for)
+                score += f" ({int(ph)}:{int(pa)} pens)"
+            elif pd.notna(r.aet_for):
+                score += " (aet)"
+            out.append(f"| {icon} | {_when(r.kickoff_utc)} | {COMP_NAME.get(r.competition, r.competition)} | {match} | {score} |")
+    out.append("")
+
+    preds = _read(curated, "predictions")
+    nxt = pd.DataFrame()
+    if preds is not None:
+        nxt = preds[(preds.home_team == FOCUS_TEAM) | (preds.away_team == FOCUS_TEAM)].sort_values("kickoff_utc").head(3)
+    out.append("**Next three matches** (90 minutes, BVB perspective; 🟩 win · ⬜ draw · 🟥 loss, one square ≈ 10%; "
+               "expected goals home : away)")
+    out.append("")
+    if nxt.empty:
+        out.append("No open BVB fixture.")
+    else:
+        out += ["| Date | Match | BVB win · draw · loss | Expected goals |", "|---|---|---|---|"]
+        for r in nxt.itertuples(index=False):
+            home = r.home_team == FOCUS_TEAM
+            win, draw, loss = (r.p_home, r.p_draw, r.p_away) if home else (r.p_away, r.p_draw, r.p_home)
+            match = f"**BVB** – {short(r.away_team)}" if home else f"{short(r.home_team)} – **BVB**"
+            out.append(f"| {_when(r.kickoff_utc, nbsp=True)} | {COMP_ICON.get(r.competition, '')} {match} | "
+                       f"{_bar(win, draw, loss)}<br>{win:.0%} · {draw:.0%} · {loss:.0%} | "
+                       f"{r.exp_home_goals:.2f}&nbsp;:&nbsp;{r.exp_away_goals:.2f} |")
+        out.append("")
+        first = nxt.iloc[0]
+        side = "home" if first.home_team == FOCUS_TEAM else "away"
+        opp = short(first.away_team if side == "home" else first.home_team)
+        absent = str(first.get(f"absences_{side}") or "")
+        names = [_surname(a) for a in absent.split(";") if a.strip()] if absent != "nan" else []
+        if names:
+            factor = float(first.get(f"absence_factor_{side}") or 1)
+            effect = f"{factor - 1:+.0%}".replace("-", "−")
+            out.append(f"🩹 Absences applied from the injury feed: {_and(names)} (BVB attack {effect}).")
+        else:
+            out.append(f"🩹 No BVB absences reported for the match against {opp}.")
+        pf = _read(curated, "player_forecasts")
+        if pf is not None:
+            pf = pf[(pf.match_id == first.match_id) & (pf.team == FOCUS_TEAM) & ~pf.absent.astype(bool)]
+            top = pf.sort_values("p_score", ascending=False).head(3)
+            if len(top):
+                lead, rest = top.iloc[0], top.iloc[1:]
+                line = f"Most likely BVB scorer against {opp}: {_surname(lead.player)} ({lead.p_score:.0%})"
+                if len(rest):
+                    line += ", then " + " and ".join(f"{_surname(r.player)} ({r.p_score:.0%})" for r in rest.itertuples())
+                out.append(line + ".")
+    out.append("")
+    out += backtest_lines(curated)
+    return "\n".join(out)
+
+
+SEGMENTS = [("all", "All matches (incl. 10 foreign leagues)"), ("with market odds", "Matches with odds"),
+            ("Bundesliga", "🇩🇪 Bundesliga"), ("Champions League", "⭐ Champions League"),
+            ("DFB-Pokal", "🏆 DFB-Pokal"), ("BVB (all comps)", "BVB matches")]
+BASE, MARKET = "baseline: home win", "market (pre-match odds)"
+
+
+def backtest_lines(curated: Path) -> list[str]:
+    bt = _read(curated, "backtest_metrics")
+    test = bt[bt.split.str.startswith("test")] if bt is not None else pd.DataFrame()
+    head = "**How good are the forecasts?**"
+    if test.empty:
+        return [f"{head} No match of the 2026/27 test season has been played yet, so there is no out-of-sample "
+                "score so far. The models were tuned on 2025/26 "
+                "([evaluation](docs/methods/evaluation.md))."]
+    season = test.split.iloc[0].split()[-1]
+    lines = [f"{head} Log loss on the {season} test season so far (lower is better; never used for training or "
+             "tuning):", "", "| Segment | Matches | Ensemble | Betting market | Base rates |", "|---|---:|---:|---:|---:|"]
+    piv = test.pivot_table(index="segment", columns="model", values="log_loss")
+    n = test.groupby("segment").n.max()
+    for key, label in SEGMENTS:
+        if key not in piv.index or n.get(key, 0) == 0:
+            continue
+        row = piv.loc[key]
+        vals = {m: row.get(m) for m in ("ensemble", MARKET, BASE)}
+        best = min((v for v in vals.values() if pd.notna(v)), default=None)
+        cells = ["–" if pd.isna(v) else (f"**{v:.3f}**" if v == best else f"{v:.3f}") for v in vals.values()]
+        lines.append(f"| {label} | {int(n[key]):,} | " + " | ".join(cells) + " |")
+    lines.append("")
+    ens = piv.get("ensemble", pd.Series(dtype=float))
+    base = piv.get(BASE, pd.Series(dtype=float))
+    mkt = piv.get(MARKET, pd.Series(dtype=float))
+    sent = []
+    if pd.notna(ens.get("all")) and pd.notna(base.get("all")):
+        gap = base["all"] - ens["all"]
+        sent.append(("The ensemble clearly beats the base rates" if gap > 0.05 else "The ensemble beats the base rates")
+                    if gap > 0 else "The ensemble does not beat the base rates yet")
+    if pd.notna(ens.get("with market odds")) and pd.notna(mkt.get("with market odds")):
+        d = ens["with market odds"] - mkt["with market odds"]
+        if d > 0:
+            sent.append(f"it comes within {d:.3f} of the bookmakers' average pre-match odds, which is what to expect "
+                        "from a model without line-up information")
+        else:
+            sent.append(f"it is {-d:.3f} better than the bookmakers' average pre-match odds, which is unlikely to "
+                        "last on a sample this small")
+    if sent:
+        text = sent[0] + (". " + sent[1][0].upper() + sent[1][1:] if len(sent) > 1 else "") + "."
+        if int(n.get("all", 0)) < 300:
+            text += f" Only {int(n.get('all', 0))} test matches so far, so these numbers are still noisy."
+        lines.append(text)
+    return lines
+
+
+def quickstart_block(as_of: pd.Timestamp) -> str:
+    iso = as_of.tz_convert("UTC").strftime("%Y-%m-%dT%H:%M:%SZ")
+    return (f"The repository contains published outputs as of {_as_of_text(as_of)}, so the app runs without a pipeline "
+            f"run.\n`uv run bvb-predict run --as-of {iso}` reproduces them; without `--as-of` the run uses the\n"
+            "current time.")
+
+
+# ---------------------------------------------------------------------------------
+# writer
+# ---------------------------------------------------------------------------------
+def replace_block(text: str, name: str, body: str) -> str:
+    pattern = re.compile(rf"(<!-- generated:{name} -->\n).*?(\n<!-- /generated:{name} -->)", re.S)
+    if not pattern.search(text):
+        raise ValueError(f"README has no generated:{name} block")
+    return pattern.sub(lambda m: m.group(1) + body + m.group(2), text)
+
+
+def write_readme(curated: Path = CURATED_DIR, path: Path = README) -> Path | None:
+    """Rebuild the generated README blocks from the published data; None if there is no README."""
+    if not path.exists():
+        return None
+    manifest = json.loads((curated / "run_manifest.json").read_text())
+    as_of = pd.Timestamp(manifest["as_of"])
+    as_of = as_of.tz_localize("UTC") if as_of.tzinfo is None else as_of
+    text = path.read_text(encoding="utf-8")
+    text = replace_block(text, "expected", expected_block(curated, as_of, int(manifest.get("simulations", 0))))
+    text = replace_block(text, "snapshot", snapshot_block(curated))
+    text = replace_block(text, "quickstart", quickstart_block(as_of))
+    path.write_text(text, encoding="utf-8")
+    return path
