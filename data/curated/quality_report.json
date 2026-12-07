@@ -29,6 +29,15 @@
  {
   "contract": "absences",
   "dataset": "absences",
+  "rule": "status: enum",
+  "dimension": "conformity",
+  "status": "passed",
+  "observed": 0,
+  "expected": "one of out, doubtful, fit"
+ },
+ {
+  "contract": "absences",
+  "dataset": "absences",
   "rule": "reason: enum",
   "dimension": "conformity",
   "status": "passed",
@@ -78,6 +87,96 @@
   "dimension": "validity",
   "status": "passed",
   "observed": 0.0,
+  "expected": "mustBe 0"
+ },
+ {
+  "contract": "absences",
+  "dataset": "absences_applied",
+  "rule": "dataset exists",
+  "dimension": "completeness",
+  "status": "passed",
+  "observed": 191,
+  "expected": "file present"
+ },
+ {
+  "contract": "absences",
+  "dataset": "absences_applied",
+  "rule": "team: required",
+  "dimension": "completeness",
+  "status": "passed",
+  "observed": 0,
+  "expected": "0 nulls"
+ },
+ {
+  "contract": "absences",
+  "dataset": "absences_applied",
+  "rule": "player: required",
+  "dimension": "completeness",
+  "status": "passed",
+  "observed": 0,
+  "expected": "0 nulls"
+ },
+ {
+  "contract": "absences",
+  "dataset": "absences_applied",
+  "rule": "status: required",
+  "dimension": "completeness",
+  "status": "passed",
+  "observed": 0,
+  "expected": "0 nulls"
+ },
+ {
+  "contract": "absences",
+  "dataset": "absences_applied",
+  "rule": "status: enum",
+  "dimension": "conformity",
+  "status": "passed",
+  "observed": 0,
+  "expected": "one of out, doubtful"
+ },
+ {
+  "contract": "absences",
+  "dataset": "absences_applied",
+  "rule": "reason: required",
+  "dimension": "completeness",
+  "status": "passed",
+  "observed": 0,
+  "expected": "0 nulls"
+ },
+ {
+  "contract": "absences",
+  "dataset": "absences_applied",
+  "rule": "reason: enum",
+  "dimension": "conformity",
+  "status": "passed",
+  "observed": 0,
+  "expected": "one of injury, suspension, illness, personal, other"
+ },
+ {
+  "contract": "absences",
+  "dataset": "absences_applied",
+  "rule": "origin: required",
+  "dimension": "completeness",
+  "status": "passed",
+  "observed": 0,
+  "expected": "0 nulls"
+ },
+ {
+  "contract": "absences",
+  "dataset": "absences_applied",
+  "rule": "origin: enum",
+  "dimension": "conformity",
+  "status": "passed",
+  "observed": 0,
+  "expected": "one of feed, manual"
+ },
+ {
+  "contract": "absences",
+  "dataset": "absences_applied",
+  "rule": "one row per team and player",
+  "dimension": "uniqueness",
+  "status": "passed",
+  "observed": 0,
   "expected": "mustBe 0"
  },
  {
@@ -1181,6 +1280,15 @@
  {
   "contract": "players",
   "dataset": "player_forecasts",
+  "rule": "doubtful: required",
+  "dimension": "completeness",
+  "status": "passed",
+  "observed": 0,
+  "expected": "0 nulls"
+ },
+ {
+  "contract": "players",
+  "dataset": "player_forecasts",
   "rule": "exp_goals: required",
   "dimension": "completeness",
   "status": "passed",
@@ -1873,11 +1981,209 @@
  },
  {
   "contract": "season_simulation",
+  "dataset": "sim_ucl_knockout",
+  "rule": "dataset exists",
+  "dimension": "completeness",
+  "status": "passed",
+  "observed": 36,
+  "expected": "file present"
+ },
+ {
+  "contract": "season_simulation",
+  "dataset": "sim_ucl_knockout",
+  "rule": "team: required",
+  "dimension": "completeness",
+  "status": "passed",
+  "observed": 0,
+  "expected": "0 nulls"
+ },
+ {
+  "contract": "season_simulation",
+  "dataset": "sim_ucl_knockout",
+  "rule": "team: unique",
+  "dimension": "uniqueness",
+  "status": "passed",
+  "observed": 0,
+  "expected": "0 duplicates"
+ },
+ {
+  "contract": "season_simulation",
+  "dataset": "sim_ucl_knockout",
+  "rule": "p_knockout_phase: required",
+  "dimension": "completeness",
+  "status": "passed",
+  "observed": 0,
+  "expected": "0 nulls"
+ },
+ {
+  "contract": "season_simulation",
+  "dataset": "sim_ucl_knockout",
+  "rule": "p_knockout_phase: range",
+  "dimension": "accuracy",
+  "status": "passed",
+  "observed": 0,
+  "expected": "[0, 1]"
+ },
+ {
+  "contract": "season_simulation",
+  "dataset": "sim_ucl_knockout",
+  "rule": "p_round_of_16: required",
+  "dimension": "completeness",
+  "status": "passed",
+  "observed": 0,
+  "expected": "0 nulls"
+ },
+ {
+  "contract": "season_simulation",
+  "dataset": "sim_ucl_knockout",
+  "rule": "p_round_of_16: range",
+  "dimension": "accuracy",
+  "status": "passed",
+  "observed": 0,
+  "expected": "[0, 1]"
+ },
+ {
+  "contract": "season_simulation",
+  "dataset": "sim_ucl_knockout",
+  "rule": "p_quarter_final: required",
+  "dimension": "completeness",
+  "status": "passed",
+  "observed": 0,
+  "expected": "0 nulls"
+ },
+ {
+  "contract": "season_simulation",
+  "dataset": "sim_ucl_knockout",
+  "rule": "p_quarter_final: range",
+  "dimension": "accuracy",
+  "status": "passed",
+  "observed": 0,
+  "expected": "[0, 1]"
+ },
+ {
+  "contract": "season_simulation",
+  "dataset": "sim_ucl_knockout",
+  "rule": "p_semi_final: required",
+  "dimension": "completeness",
+  "status": "passed",
+  "observed": 0,
+  "expected": "0 nulls"
+ },
+ {
+  "contract": "season_simulation",
+  "dataset": "sim_ucl_knockout",
+  "rule": "p_semi_final: range",
+  "dimension": "accuracy",
+  "status": "passed",
+  "observed": 0,
+  "expected": "[0, 1]"
+ },
+ {
+  "contract": "season_simulation",
+  "dataset": "sim_ucl_knockout",
+  "rule": "p_final: required",
+  "dimension": "completeness",
+  "status": "passed",
+  "observed": 0,
+  "expected": "0 nulls"
+ },
+ {
+  "contract": "season_simulation",
+  "dataset": "sim_ucl_knockout",
+  "rule": "p_final: range",
+  "dimension": "accuracy",
+  "status": "passed",
+  "observed": 0,
+  "expected": "[0, 1]"
+ },
+ {
+  "contract": "season_simulation",
+  "dataset": "sim_ucl_knockout",
+  "rule": "p_winner: required",
+  "dimension": "completeness",
+  "status": "passed",
+  "observed": 0,
+  "expected": "0 nulls"
+ },
+ {
+  "contract": "season_simulation",
+  "dataset": "sim_ucl_knockout",
+  "rule": "p_winner: range",
+  "dimension": "accuracy",
+  "status": "passed",
+  "observed": 0,
+  "expected": "[0, 1]"
+ },
+ {
+  "contract": "season_simulation",
+  "dataset": "sim_ucl_knockout",
+  "rule": "most_likely_exit: required",
+  "dimension": "completeness",
+  "status": "passed",
+  "observed": 0,
+  "expected": "0 nulls"
+ },
+ {
+  "contract": "season_simulation",
+  "dataset": "sim_ucl_knockout",
+  "rule": "most_likely_exit: enum",
+  "dimension": "conformity",
+  "status": "passed",
+  "observed": 0,
+  "expected": "one of League phase, Knockout play-offs, Round of 16, Quarter-finals, Semi-finals, Final, Winner"
+ },
+ {
+  "contract": "season_simulation",
+  "dataset": "sim_ucl_knockout",
+  "rule": "median_stage: required",
+  "dimension": "completeness",
+  "status": "passed",
+  "observed": 0,
+  "expected": "0 nulls"
+ },
+ {
+  "contract": "season_simulation",
+  "dataset": "sim_ucl_knockout",
+  "rule": "median_stage: enum",
+  "dimension": "conformity",
+  "status": "passed",
+  "observed": 0,
+  "expected": "one of League phase, Knockout play-offs, Round of 16, Quarter-finals, Semi-finals, Final, Winner"
+ },
+ {
+  "contract": "season_simulation",
+  "dataset": "sim_ucl_knockout",
+  "rule": "rowCount",
+  "dimension": "completeness",
+  "status": "passed",
+  "observed": 36,
+  "expected": "mustBe 36"
+ },
+ {
+  "contract": "season_simulation",
+  "dataset": "sim_ucl_knockout",
+  "rule": "exit stages sum to 1 per team",
+  "dimension": "validity",
+  "status": "passed",
+  "observed": 0.0,
+  "expected": "mustBe 0"
+ },
+ {
+  "contract": "season_simulation",
+  "dataset": "sim_ucl_knockout",
+  "rule": "exactly one winner per run",
+  "dimension": "validity",
+  "status": "passed",
+  "observed": 0.0,
+  "expected": "mustBe 0"
+ },
+ {
+  "contract": "season_simulation",
   "dataset": "sim_points_distribution",
   "rule": "dataset exists",
   "dimension": "completeness",
   "status": "passed",
-  "observed": 51,
+  "observed": 52,
   "expected": "file present"
  },
  {
