@@ -1,0 +1,52 @@
+# One-off: publish a gameday release for every BVB match of the season replay.
+#
+# Each "Snapshot before …" commit on main holds the published data as it stood two hours before that
+# match. This workflow builds the one-page PDF from each snapshot and creates the release
+# gameday-YYYY-MM-DD-<opponent>, pointing at that snapshot commit. Releases that already exist are
+# skipped, so it is safe to run again. Start it by hand: Actions -> "Gameday releases (backfill)".
+name: Gameday releases (backfill)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  backfill:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
+
+      - uses: astral-sh/setup-uv@v7
+        with:
+          enable-cache: true
+
+      - name: Install dependencies
+        run: uv sync --locked --group pdf
+
+      - name: Build and publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          # Snapshot commits, oldest first; a match replayed twice keeps its newest snapshot.
+          git log --format='%H %s' --grep='^Snapshot before' HEAD | awk '!seen[substr($0, 42)]++' | tac > snapshots.txt
+          echo "### Gameday releases" >> "$GITHUB_STEP_SUMMARY"
+          while read -r sha subject; do
+            dir="snap/$sha"; mkdir -p "$dir"
+            git archive "$sha" data/curated | tar -x -C "$dir"
+            out=$(uv run --frozen --group pdf bvb-predict gameday --curated "$dir/data/curated" \
+                  --tips data/curated/bvb_tips.csv --out dist)
+            [ -z "$out" ] && { echo "no match in $sha"; continue; }
+            get() { python3 -c "import json,sys; print(json.loads(sys.argv[1])[sys.argv[2]])" "$out" "$1"; }
+            tag=$(get tag)
+            if gh release view "$tag" >/dev/null 2>&1; then
+              echo "- $tag: exists, skipped" >> "$GITHUB_STEP_SUMMARY"; continue
+            fi
+            gh release create "$tag" "$(get file)" --title "$(get title)" --notes-file "$(get notes)" \
+              --target "$sha" --latest=false
+            echo "- $tag ($subject)" >> "$GITHUB_STEP_SUMMARY"
+          done < snapshots.txt

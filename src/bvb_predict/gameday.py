@@ -273,6 +273,7 @@ def gameday_html(ctx: dict) -> str:
               f"<b>{rec['points']}</b> Kicktipp points ({rec['points'] / rec['n']:.1f} per match)."
               if rec else "First tip of the season.")
 
+    repo = f" (github.com/{e(os.environ['GITHUB_REPOSITORY'])})" if os.environ.get("GITHUB_REPOSITORY") else ""
     return f"""<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Gameday · {home} – {away}</title>
 <style>{CSS}</style></head><body><div class="page">
 <header>
@@ -307,8 +308,8 @@ def gameday_html(ctx: dict) -> str:
   <p class="small" style="margin-top:2mm">{record}</p></section>
 
 <footer>Data as of {ctx['as_of'].tz_convert(BERLIN):%-d %b %Y, %H:%M} (Berlin). Results and scorers: OpenLigaDB ·
-shots and odds: football-data.co.uk · injuries: API-Football. Forecasts from the BVB Match Prediction data product
-(messeb/2026-12-06-bvb-prediction). For learning and fun, not betting advice.</footer>
+shots and odds: football-data.co.uk · injuries: API-Football. Forecasts from the BVB Match Prediction data product{repo}.
+For learning and fun, not betting advice.</footer>
 </div></body></html>"""
 
 
