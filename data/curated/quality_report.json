@@ -1,101 +1,11 @@
 [
  {
   "contract": "absences",
-  "dataset": "absences",
-  "rule": "dataset exists",
-  "dimension": "completeness",
-  "status": "passed",
-  "observed": 0,
-  "expected": "file present"
- },
- {
-  "contract": "absences",
-  "dataset": "absences",
-  "rule": "team: required",
-  "dimension": "completeness",
-  "status": "passed",
-  "observed": 0,
-  "expected": "0 nulls"
- },
- {
-  "contract": "absences",
-  "dataset": "absences",
-  "rule": "player: required",
-  "dimension": "completeness",
-  "status": "passed",
-  "observed": 0,
-  "expected": "0 nulls"
- },
- {
-  "contract": "absences",
-  "dataset": "absences",
-  "rule": "status: enum",
-  "dimension": "conformity",
-  "status": "passed",
-  "observed": 0,
-  "expected": "one of out, doubtful, fit"
- },
- {
-  "contract": "absences",
-  "dataset": "absences",
-  "rule": "reason: enum",
-  "dimension": "conformity",
-  "status": "passed",
-  "observed": 0,
-  "expected": "one of injury, suspension, illness, personal, other"
- },
- {
-  "contract": "absences",
-  "dataset": "absences",
-  "rule": "attack_impact: range",
-  "dimension": "accuracy",
-  "status": "passed",
-  "observed": 0,
-  "expected": "[0, 0.3]"
- },
- {
-  "contract": "absences",
-  "dataset": "absences",
-  "rule": "defence_impact: range",
-  "dimension": "accuracy",
-  "status": "passed",
-  "observed": 0,
-  "expected": "[0, 0.3]"
- },
- {
-  "contract": "absences",
-  "dataset": "absences",
-  "rule": "one row per player and absence start",
-  "dimension": "uniqueness",
-  "status": "passed",
-  "observed": 0,
-  "expected": "mustBe 0"
- },
- {
-  "contract": "absences",
-  "dataset": "absences",
-  "rule": "dates are ISO dates",
-  "dimension": "validity",
-  "status": "passed",
-  "observed": 0.0,
-  "expected": "mustBe 0"
- },
- {
-  "contract": "absences",
-  "dataset": "absences",
-  "rule": "until_date not before from_date",
-  "dimension": "validity",
-  "status": "passed",
-  "observed": 0.0,
-  "expected": "mustBe 0"
- },
- {
-  "contract": "absences",
   "dataset": "absences_applied",
   "rule": "dataset exists",
   "dimension": "completeness",
   "status": "passed",
-  "observed": 0,
+  "observed": 191,
   "expected": "file present"
  },
  {
@@ -168,7 +78,7 @@
   "dimension": "conformity",
   "status": "passed",
   "observed": 0,
-  "expected": "one of feed, manual"
+  "expected": "one of feed"
  },
  {
   "contract": "absences",
@@ -2381,7 +2291,7 @@
   "rule": "dataset exists",
   "dimension": "completeness",
   "status": "passed",
-  "observed": 51,
+  "observed": 52,
   "expected": "file present"
  },
  {
