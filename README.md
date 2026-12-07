@@ -4,22 +4,22 @@
 <p align="center"><a href="../../actions/workflows/update.yml"><img src="https://img.shields.io/badge/last%20pipeline%20run-7%20Dec%202026%2C%2016%3A06%20UTC%20%C2%B7%20287%2F287%20checks%20passed-FDE100?style=for-the-badge&labelColor=111111" alt="last pipeline run: 7 Dec 2026, 16:06 UTC · 287/287 checks passed"></a></p>
 <!-- /generated:lastrun -->
 
-Forecasts for **Borussia Dortmund's season** in the Bundesliga, the Champions League and the DFB-Pokal.
-It is a Python data product with contract-checked outputs and a Streamlit app. It gives match probabilities
-for every open fixture, Monte Carlo projections of the final tables and the knockout rounds, player
-scoring odds with known absences, and an honest backtest against the betting market.
+An open data product that forecasts **every Borussia Dortmund match** of the 2026/27 season (Bundesliga,
+Champions League, DFB-Pokal) and **updates itself every morning**.
+
+* **Match forecasts:** win / draw / loss chances and a score tip for every open BVB match.
+* **Season outlook:** where BVB will finish, from 10,000 simulated seasons.
+* **Players:** who is missing, and who is likely to score.
+* **Honest check:** every forecast is scored against the real results and the bookmakers.
 
 ## Next game
 
 <p align="center">
   <img src="docs/images/next-game.svg" width="800"
-       alt="Next game forecast card: kickoff, the model's tip, BVB win / draw / loss probabilities, expected goals and the most likely BVB scorer">
+       alt="Next game card: kickoff, the model's tip, BVB win / draw / loss chances, expected goals and the most likely BVB scorer">
 </p>
 
-<sub>Rebuilt on every pipeline run from `predictions.csv` and `player_forecasts.csv` (`uv run bvb-predict card`
-redraws it from the published data). Probabilities are for 90 minutes and include known absences.</sub>
-
-## Expected outcome
+## Season outlook
 
 <!-- generated:expected -->
 <table>
@@ -46,14 +46,15 @@ redraws it from the published data). Probabilities are for 90 minutes and includ
   </tr>
 </table>
 
-The cards are redrawn on every pipeline run. "Expected" position is the mean over all simulations, rounded.
-The knockout card continues every simulated league phase through the seeded bracket
-([how](docs/methods/season-simulation.md#champions-league-knockout-rounds)).
+"Expected" = the average over all simulated seasons. The knockout card plays every simulated league phase on
+through the bracket ([how](docs/methods/season-simulation.md#champions-league-knockout-rounds)).
 
-## Snapshot
+## Form and next matches
 
 <!-- generated:snapshot -->
-**Recent form** (last five competitive matches)
+### Recent form
+
+Last five competitive matches.
 
 | | Date | Competition | Match | Score |
 |---|---|---|---|---|
@@ -63,7 +64,9 @@ The knockout card continues every simulated league phase through the seeded brac
 | ➖ | Tue 24 Nov | Champions League | Arsenal – **BVB** | 1:1 |
 | ✅ | Sat 21 Nov | Bundesliga | Gladbach – **BVB** | 0:1 |
 
-**Next three matches** (90 minutes, BVB perspective; 🟩 win · ⬜ draw · 🟥 loss, one square ≈ 10%; expected goals home : away; tip = the score with the most expected Kicktipp points, with the chance of that exact score)
+### Next three matches
+
+BVB's chances after 90 minutes: 🟩 win · ⬜ draw · 🟥 loss, one square = 10%. **Tip** = the score with the most expected Kicktipp points; the % is the chance of exactly that score.
 
 | Date | Match | BVB win · draw · loss | Expected goals | Tip |
 |---|---|---|---|---|
@@ -71,7 +74,9 @@ The knockout card continues every simulated league phase through the seeded brac
 | Sat&nbsp;12&nbsp;Dec | 🇩🇪 **BVB** – Augsburg | 🟩⁠🟩⁠🟩⁠🟩⁠🟩⁠🟩⁠⬜⁠⬜⁠🟥⁠🟥<br>58% · 22% · 20% | 1.99&nbsp;:&nbsp;1.09 | **2:1**<br>10% |
 | Sat&nbsp;19&nbsp;Dec | 🇩🇪 RB Leipzig – **BVB** | 🟩⁠🟩⁠🟩⁠⬜⁠⬜⁠⬜⁠🟥⁠🟥⁠🟥⁠🟥<br>33% · 26% · 41% | 1.75&nbsp;:&nbsp;1.54 | **2:1**<br>8% |
 
-🩹 **BVB absences against Inter** (from the injury feed; BVB expected goals −4%)
+### Absences against Inter
+
+From the injury feed. Together they lower BVB's expected goals by 4% (half of their share of BVB's goals).
 
 | Player | Status | Injury | Share of BVB goals |
 |---|---|---|---:|
@@ -81,7 +86,7 @@ The knockout card continues every simulated league phase through the seeded brac
 | Karetsas | out | Ankle Injury | 2% |
 | Inacio | out | Knee Injury | 4% |
 
-⚽ **Most likely BVB scorers against Inter**
+### Likely BVB scorers against Inter
 
 | Player | Scores | Scores twice or more | Share of BVB goals |
 |---|---:|---:|---:|
@@ -89,9 +94,14 @@ The knockout card continues every simulated league phase through the seeded brac
 | Nmecha | 19% | 2% | 13% |
 | Fabio Silva | 18% | 2% | 12% |
 
-**How good are the forecasts?** Log loss on the 2026/27 test season so far (lower is better; never used for training or tuning):
+<!-- /generated:snapshot -->
 
-| Segment | Matches | Ensemble | Betting market | Base rates |
+## How good is the model?
+
+<!-- generated:accuracy -->
+Log loss on the 2026/27 season so far: lower is better, and these matches were never used for training or tuning. Best value per row in bold.
+
+| Segment | Matches | Model | Bookmakers | Base rates |
 |---|---:|---:|---:|---:|
 | All matches (incl. 10 foreign leagues) | 1,534 | **0.949** | – | 1.066 |
 | Matches with odds | 1,388 | 0.962 | **0.953** | 1.066 |
@@ -100,69 +110,90 @@ The knockout card continues every simulated league phase through the seeded brac
 | 🏆 DFB-Pokal | 56 | **0.804** | – | 1.144 |
 | BVB matches | 20 | **0.886** | – | 1.060 |
 
-The ensemble clearly beats the base rates. It comes within 0.009 of the bookmakers' average pre-match odds, which is what to expect from a model without line-up information.
-<!-- /generated:snapshot -->
+The model clearly beats the base rates. It is 0.009 behind the bookmakers, as expected for a model without line-ups.
+<!-- /generated:accuracy -->
 
 ## Tips vs results
 
-The model's tip for each BVB match, two hours before kickoff, against the real result
-(Kicktipp points: 4 exact score, 3 goal difference, 2 tendency). The tip is the score with the most expected
-points, which is not always the single most likely score.
-
 <!-- generated:tips -->
-**13 of 20 tendencies right (65%), 4 exact scores, 40 points** (2.0 per match; the model expected 1.5). Tipping a BVB win every time would have got 13 of 20 tendencies right.
+**13 of 20 outcomes right (65%), 4 exact scores, 40 points**: 2.0 per match, where the model expected 1.5. Always tipping a BVB win would have got 13 of 20 outcomes right.
 
 All matches with tip, result and points: **[docs/HISTORY.md](docs/HISTORY.md)**
 <!-- /generated:tips -->
 
-## Data sources
+## How it works
 
-| Source | What | Access |
-|---|---|---|
-| [OpenLigaDB](https://www.openligadb.de) | Fixtures, results and goal scorers: Bundesliga, 2. Bundesliga, DFB-Pokal, Champions League (2023/24 – 2026/27) | Open JSON API |
-| [football-data.co.uk](https://www.football-data.co.uk) | Shots, xG and betting odds for German leagues; results of 10 foreign top divisions | Open CSV files |
-| [API-Football](https://www.api-football.com/documentation-v3) | Players reported missing or doubtful per fixture | Free API key (`API_FOOTBALL_KEY`) |
+```mermaid
+flowchart LR
+  A[OpenLigaDB<br>football-data<br>API-Football] --> B[Features] --> C[5 models] --> D[Forecast]
+  D --> E[Absences] --> F[Tip]
+  E --> G[10,000 seasons]
+  F --> H[Checked outputs]
+  G --> H
+```
 
-👉 Endpoints, API key setup, refresh cadence and the sources that were checked but not used:
-**[docs/data-sources.md](docs/data-sources.md)**
+1. **Rate the teams** ([features](docs/methods/features.md)). Elo moves a rating after every match by how
+   surprising the result was: $`R' = R + K\,(S - E)`$, with $`S`$ the result (1, ½, 0) and $`E`$ the
+   expected result. Form, rest days and two league ratings (Colley, PageRank) complete the picture.
+2. **Predict goals** ([match models](docs/methods/match-models.md)). Each side scores like a Poisson process:
+   $`P(k \text{ goals}) = \lambda^k e^{-\lambda} / k!`$, where $`\lambda`$ grows with own attack and the
+   opponent's weak defence.
+3. **Blend five models.** Goals model, Elo, logistic regression, random forest and gradient boosting:
+   $`p = \sum_m w_m p_m`$, with the weights that scored best on 2025/26.
+4. **Account for absences** ([players](docs/methods/players-and-absences.md)). A missing player costs half of
+   his share of the club's goals: $`\lambda' = \lambda\,(1 - \tfrac12 \sum s_i)`$, at most −30%.
+5. **Tip the score.** The tip is the score with the most expected Kicktipp points:
+   $`\arg\max_t \sum P(x{:}y)\,\text{points}(t, x{:}y)`$.
+6. **Simulate the season** ([simulation](docs/methods/season-simulation.md)). Play the rest of the season
+   10,000 times: $`P(\text{top 4}) = \text{seasons in the top 4} / 10{,}000`$.
+7. **Score the forecasts** ([evaluation](docs/methods/evaluation.md)). Log loss
+   $`-\tfrac1N \sum \ln p_\text{actual}`$ punishes confident mistakes; lower is better.
 
-## Methods
+All method pages: [docs/methods](docs/methods/README.md).
 
-* **[Features](docs/methods/features.md).** Elo ratings across all competitions, Colley and PageRank per
-  league, rolling form, venue splits and rest days, all strictly pre-match.
-* **[Match models](docs/methods/match-models.md).** A Poisson team-strength model with Dixon-Coles
-  correction and league effects. Logistic regression, random forest and gradient boosting run alongside it.
-  They are blended into one ensemble with consistent scorelines.
-* **[Evaluation](docs/methods/evaluation.md).** A season-level walk-forward (train 2024/25, validate 2025/26,
-  test 2026/27) scored with log loss, Brier and RPS, plus calibration, against base rates and the betting market.
-* **[Players & absences](docs/methods/players-and-absences.md).** Scoring shares from goal events. Absences
-  from the injury feed lower expected goals, and anytime-scorer odds follow from them.
-* **[Season simulation](docs/methods/season-simulation.md).** Monte Carlo tables for the Bundesliga and the UCL
-  league phase. The simulation continues into the UCL knockout bracket.
-* **[Data product](docs/methods/data-product.md).** An ODPS descriptor, ODCS contracts with automatic quality
-  checks, a metaDb and a sidecar API.
+## The data product
 
-All method pages: [docs/methods](docs/methods/README.md)
+| | |
+|---|---|
+| **Inputs** | [OpenLigaDB](https://www.openligadb.de) (results, scorers), [football-data.co.uk](https://www.football-data.co.uk) (shots, odds, foreign leagues), [API-Football](https://www.api-football.com) (injuries, free key). Details: [data sources](docs/data-sources.md) |
+| **Outputs** | CSV files in [`data/curated/`](data/curated): matches, predictions, ratings, simulations, players, absences, tips, backtest |
+| **Contracts** | One [ODCS](https://github.com/bitol-io/open-data-contract-standard) contract per output in [`data_product/contracts/`](data_product/contracts), described by the [ODPS](https://github.com/bitol-io/open-data-product-standard) file [`data_product/odps.yaml`](data_product/odps.yaml) |
+| **Quality** | Every run checks every output against its contract (types, ranges, "probabilities sum to 1", freshness …) |
+| **Updates** | [GitHub Actions](.github/workflows/update.yml) every day at 05:17 UTC: run, test, check, commit |
 
-## Streamlit app
+Every output is a plain CSV file, so any tool can read it:
+
+```python
+import pandas as pd
+
+pred = pd.read_csv("data/curated/predictions.csv")
+bvb = pred[(pred.home_team == "Borussia Dortmund") | (pred.away_team == "Borussia Dortmund")]
+print(bvb[["kickoff_utc", "home_team", "away_team", "p_home", "p_draw", "p_away"]].head())
+```
+
+More: [docs/methods/data-product.md](docs/methods/data-product.md).
+
+## App
+
+`uv run streamlit run app/streamlit_app.py`
 
 ![Overview](docs/images/overview.png)
 
 | | |
 |---|---|
-| **Fixtures & forecasts**: every open BVB fixture<br>![Fixtures](docs/images/fixtures.png) | **Season projection**: Bundesliga table and BVB's position and points<br>![Season projection, Bundesliga](docs/images/season-bundesliga.png) |
+| **Fixtures & forecasts**: every open BVB match<br>![Fixtures](docs/images/fixtures.png) | **Season projection**: Bundesliga table and BVB's position<br>![Season projection, Bundesliga](docs/images/season-bundesliga.png) |
 | **Champions League**: league phase<br>![Champions League league phase](docs/images/season-ucl.png) | **Champions League**: knockout rounds<br>![Champions League knockout rounds](docs/images/season-ucl-knockout.png) |
-| **Players & absences**: anytime scorers, what-if, absences<br>![Players and absences](docs/images/players.png) | **BVB form & ratings**: Elo, goals vs xG, surprises<br>![Form and ratings](docs/images/form.png) |
-| **Match explorer**: any pairing of this season's clubs<br>![Match explorer](docs/images/explorer.png) | **Model performance**: metrics, calibration, importance<br>![Model performance](docs/images/performance.png) |
+| **Players & absences**: scorers, what-if, absences<br>![Players and absences](docs/images/players.png) | **Form & ratings**: Elo, goals vs xG, surprises<br>![Form and ratings](docs/images/form.png) |
+| **Match explorer**: any pairing of this season's clubs<br>![Match explorer](docs/images/explorer.png) | **Model performance**: scores, calibration, importance<br>![Model performance](docs/images/performance.png) |
 | **Data product**: lineage, runs, contract checks<br>![Data product](docs/images/data-product.png) | |
 
-## Quick start
+## Run it yourself
 
 ```
-uv sync                                   # Python 3.13 + locked dependencies in .venv
-uv run bvb-predict run                    # ~4 min: ingest → features → models → simulate → publish → checks
-uv run streamlit run app/streamlit_app.py # the app reads data/curated/*
-uv run pytest                             # unit and contract tests
+uv sync                                   # Python 3.13 and the locked dependencies
+uv run bvb-predict run                    # about 4 minutes: download, model, simulate, publish, check
+uv run streamlit run app/streamlit_app.py # the app
+uv run pytest                             # tests
 ```
 
 <!-- generated:quickstart -->
@@ -171,55 +202,45 @@ The repository contains published outputs as of 7 Dec 2026, 16:05 UTC, so the ap
 current time.
 <!-- /generated:quickstart -->
 
-Set `API_FOOTBALL_KEY` for the injury feed ([setup](docs/data-sources.md#api-key-setup)).
-
-**Daily update on GitHub.** The workflow [`.github/workflows/update.yml`](.github/workflows/update.yml) runs the
-whole pipeline every morning at 05:17 UTC, runs the tests and contract checks, and commits the new forecasts,
-cards, README sections and [`docs/HISTORY.md`](docs/HISTORY.md) to `main`. It needs the repository secret
-`API_FOOTBALL_KEY` for the injury feed, and can also be started by hand from the Actions tab (optionally with
-an as-of time).
+For the injury feed set `API_FOOTBALL_KEY` ([setup](docs/data-sources.md#api-key-setup)).
 
 ## Project layout
 
 ```
 src/bvb_predict/
-  sources/        input-port adapters (OpenLigaDB, football-data, API-Football) with on-disk cache
-  transform.py    curated matches table
-  features.py     Elo, Colley, PageRank, rolling form, rest
-  models/         poisson.py (Dixon-Coles), classifiers.py
-  modeling.py     walk-forward Poisson, backtest, fixture predictions
-  players.py      player stats, scoring shares, absences, anytime-scorer forecasts
-  cards.py        README cards: next game and season outlook (docs/images/*.svg)
-  readme.py       generated README blocks between <!-- generated:… --> markers
-  tips.py         tip per BVB match (ledger data/curated/bvb_tips.csv) and Kicktipp points
-  simulation.py   Monte Carlo tables and the UCL knockout bracket
-  quality.py      ODCS contract checks
-  metadb.py       embedded state
-  sidecar.py      discovery / observability / control endpoints
-  pipeline.py     orchestration + CLI
-app/              Streamlit app (streamlit_app.py + views/)
-data_product/     odps.yaml + contracts/
-data/curated/     published output ports
-docs/             data sources, methods, screenshots
-tests/            unit + contract tests (pytest)
+  sources/        downloads with a local cache (OpenLigaDB, football-data, API-Football)
+  transform.py    one clean match table
+  features.py     Elo, Colley, PageRank, form, rest
+  models/         goals model (poisson.py) and classifiers
+  modeling.py     backtest and forecasts
+  players.py      scorers, absences, scorer odds
+  tips.py         score tips and Kicktipp points
+  simulation.py   season and knockout simulation
+  quality.py      contract checks
+  cards.py        SVG cards for this README
+  readme.py       the generated parts of this README and docs/HISTORY.md
+  metadb.py       run history (SQLite)
+  sidecar.py      HTTP endpoints of the data product
+  pipeline.py     runs it all (CLI: bvb-predict)
+app/              Streamlit app
+data_product/     odps.yaml and contracts/
+data/curated/     the published data
+docs/             data sources, methods, history, images
+tests/            pytest
 ```
 
 ## Limitations
 
-* **Missing match data.** There are no line-ups, minutes, assists or cards. Player importance is measured
-  by goals alone.
-* **Absences.** They are only as current as the last daily run (05:17 UTC), and the absence effect is a heuristic that
-  has not been fitted to data.
-* **xG.** It exists only from 2026/27 and only for league matches, so it is shown but not used as a model
-  input.
-* **Simplifications.** Tie-breakers ignore head-to-head, the knockout draw ignores country protection, and
-  team strengths are frozen at the as-of date.
+* **No line-ups, minutes, assists or cards** in the open sources, so a player's importance is measured by
+  goals only.
+* **Absences** are as fresh as the last daily run, and their effect is a fixed rule, not fitted to data.
+* **xG** exists only from 2026/27 and only for league matches, so it is shown but not used by the models.
+* **Simplified rules:** no head-to-head tie-breakers, no country protection in the knockout draw, team
+  strengths frozen at the as-of date.
 
-This project is educational: **not betting advice**.
+For learning and fun, **not betting advice**.
 
 ## References
 
-The methods follow two books:
-
-* Haipeng Gao, Ari Joury, Weining Shen, Guanyu Hu: [*Soccer Analytics with Machine Learning*](https://learning.oreilly.com/library/view/-/9781098181109/), O'Reilly, 2026. Features, Poisson and classification models, tree ensembles, evaluation and betting markets.
-* Jean-Georges Perrin: [*Building Data Products*](https://learning.oreilly.com/library/view/-/9798341629394/), O'Reilly, 2026 (early release). Data contracts (ODCS), the data product descriptor (ODPS), quality, metaDb and the sidecar.
+* Haipeng Gao, Ari Joury, Weining Shen, Guanyu Hu: [*Soccer Analytics with Machine Learning*](https://learning.oreilly.com/library/view/-/9781098181109/), O'Reilly, 2026. Features, Poisson and classification models, evaluation, betting markets.
+* Jean-Georges Perrin: [*Building Data Products*](https://learning.oreilly.com/library/view/-/9798341629394/), O'Reilly, 2026 (early release). Data contracts (ODCS), the product descriptor (ODPS), quality, metaDb, sidecar.

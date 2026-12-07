@@ -314,13 +314,13 @@ def test_readme_absence_and_scorer_tables(tmp_path):
     match = pd.Series({"match_id": "m1", "absences_home": "S. Inacio (injury)", "absence_factor_home": 0.96})
 
     absences = absence_table(tmp_path, match, "home", "Inter")
-    assert "BVB expected goals −4%" in absences[0]
+    assert absences[0] == "### Absences against Inter" and "by 4%" in absences[2]
     assert "| Inacio | out | Knee Injury | 4% |" in absences
     scorers = scorer_table(tmp_path, match, "Inter")
     assert "| Guirassy | 32% | 6% | 24% |" in scorers and not any("Inacio" in line for line in scorers)
 
     none = absence_table(tmp_path, pd.Series({"match_id": "m1", "absences_home": None}), "home", "Inter")
-    assert none[0] == "🩹 No BVB absences reported for the match against Inter."
+    assert none[2] == "None reported by the injury feed."
 
 
 def test_last_run_badge():

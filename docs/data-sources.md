@@ -2,83 +2,73 @@
 
 [← back to the README](../README.md)
 
-Every source is an **input port** of the data product (`data_product/odps.yaml`). The adapters live in
-`src/bvb_predict/sources/`, cache raw responses under `data/raw/` (not committed), and refresh the current
-season on every run. All club names are mapped to one canonical spelling in `src/bvb_predict/teams.py`.
+**In short:** three public sources. OpenLigaDB gives the results and goal scorers, football-data.co.uk gives
+shots, odds and foreign leagues, and API-Football gives the injury lists. Each one is an **input port** in
+`data_product/odps.yaml`.
 
-| Source | API / files | Key needed | Used for |
+The adapters live in `src/bvb_predict/sources/`. They cache raw responses in `data/raw/` (not committed)
+and refresh the current season on every run. `src/bvb_predict/teams.py` maps every club to one name.
+
+| Source | Access | Key | Used for |
 |---|---|---|---|
-| [OpenLigaDB](https://www.openligadb.de) | `https://api.openligadb.de/getmatchdata/{shortcut}/{season}` (JSON) | no | Fixtures, results, extra time, penalties and **goal scorers** for Bundesliga, 2. Bundesliga, DFB-Pokal and Champions League |
-| [football-data.co.uk](https://www.football-data.co.uk/data.php) | `https://football-data.co.uk/mmz4281/{yyyy}/{div}.csv`, `https://football-data.co.uk/fixtures.csv` (CSV) | no | Shots, shots on target, corners, xG (from 2026/27), 1X2 betting odds; results of 10 foreign top divisions |
-| [API-Football](https://www.api-football.com/documentation-v3) | `https://v3.football.api-sports.io/injuries?date=YYYY-MM-DD` (JSON) | **yes** (free plan) | Players reported missing or doubtful per fixture |
+| [OpenLigaDB](https://www.openligadb.de) | `api.openligadb.de/getmatchdata/{league}/{season}` (JSON) | no | Fixtures, results, extra time, penalties, **goal scorers**: Bundesliga, 2. Bundesliga, DFB-Pokal, Champions League |
+| [football-data.co.uk](https://www.football-data.co.uk/data.php) | `football-data.co.uk/mmz4281/{yyyy}/{div}.csv`, `fixtures.csv` | no | Shots, corners, xG (from 2026/27), betting odds; results of 10 foreign top leagues |
+| [API-Football](https://www.api-football.com/documentation-v3) | `v3.football.api-sports.io/injuries?date=YYYY-MM-DD` (JSON) | **yes** (free plan) | Players missing or doubtful per match |
 
 ## OpenLigaDB
 
-* **API:** <https://api.openligadb.de> ([Swagger](https://api.openligadb.de/index.html)), community-maintained,
-  no key, no documented rate limit. The pipeline makes one request per competition and season.
-* **Competitions and seasons:** `bl1`, `bl2`, `dfb` and the UCL feed (`champion1` for 2023/24, `ucl24` for
-  2024/25, `ucl` from 2025/26) for the seasons 2023/24 to 2026/27. The UCL shortcut changes almost every
-  year, so the mapping is explicit in `OPENLIGADB_FEEDS` (`src/bvb_predict/config.py`).
-* **Goal events:** `goalGetterName`, `matchMinute`, `isPenalty`, `isOwnGoal`, `isOvertime`. The scoring
-  side is derived from the running score; penalty-shootout kicks (listed as goals) are flagged and excluded.
-* **Quirks:** three spellings for Shakhtar, two ids for Atlético; shoot-out results are part of the final
-  score and are split off.
-* **Why not kicker.de?** OpenLigaDB carries the same results kicker.de publishes. kicker.de answers
-  automated clients with a captcha (DataDome), so it is not scraped.
+* Open API ([Swagger](https://api.openligadb.de/index.html)), no key. One request per competition and season,
+  seasons 2023/24 to 2026/27.
+* The Champions League shortcut changes almost every year (`champion1`, `ucl24`, `ucl`), so it is listed per
+  season in `OPENLIGADB_FEEDS` (`config.py`).
+* **Goal events:** scorer, minute, penalty, own goal, extra time. The scoring team is read from the running
+  score. Penalty shoot-out kicks are listed as goals there and are removed.
+* **Quirks:** three spellings for Shakhtar, two ids for Atlético; shoot-out goals are part of the final score
+  and are split off.
+* **Why not kicker.de?** OpenLigaDB has the same results, and kicker.de blocks automated clients with a
+  captcha, so it is not scraped.
 
 ## football-data.co.uk
 
-* **Files:** one CSV per division and season under `mmz4281/{yyyy}/` (for example
-  [`2627/D1.csv`](https://football-data.co.uk/mmz4281/2627/D1.csv)), plus `fixtures.csv` for upcoming
-  matches. Column notes: [notes.txt](https://www.football-data.co.uk/notes.txt).
-* **German divisions** `D1`, `D2`: shots (`HS`, `AS`), shots on target (`HST`, `AST`), corners, xG,
-  and the average and maximum pre-match 1X2 odds, which are the **market benchmark**.
-* **Foreign divisions** `E0` (Premier League), `SP1`, `I1`, `F1`, `N1`, `P1`, `B1`, `T1`, `G1`, `SC0`:
-  results only. They rate BVB's European opponents from 30+ domestic matches instead of 6–10 UCL games.
-* Matched to OpenLigaDB by date and canonical team names.
+* One CSV per league and season (for example [`2627/D1.csv`](https://football-data.co.uk/mmz4281/2627/D1.csv)),
+  plus `fixtures.csv` for upcoming matches. Column guide: [notes.txt](https://www.football-data.co.uk/notes.txt).
+* **German leagues** (`D1`, `D2`): shots, shots on target, corners, xG and the average pre-match odds (the
+  **market benchmark**).
+* **Foreign leagues** (`E0`, `SP1`, `I1`, `F1`, `N1`, `P1`, `B1`, `T1`, `G1`, `SC0`): results only. They
+  rate BVB's European opponents from 30+ league matches instead of 6–10 Champions League games.
+* Rows are matched to OpenLigaDB by date and team names.
 
 ## API-Football (injuries)
 
-* **Endpoint:** [`GET /injuries?date=YYYY-MM-DD`](https://www.api-football.com/documentation-v3#tag/Injuries)
-  on `https://v3.football.api-sports.io`, header `x-apisports-key`.
-* **Free plan limits:** 100 requests a day; `date` only from yesterday to tomorrow; seasons 2022–2024
-  when filtering by league or team. Each run therefore fetches three days (3 requests) and caches them in
-  `data/raw/apifootball/`. **Run the pipeline daily** so that each team's latest report stays current;
-  the GitHub workflow [`update.yml`](../.github/workflows/update.yml) does this every morning.
-* **Mapping:** "Missing Fixture" → `out`, "Questionable" → `doubtful`; reasons are mapped to injury,
-  suspension, illness, personal, other. "Coach's decision", "Inactive" and "Lack of match fitness" are skipped
-  (selection, not availability). Team names go through an alias table and a fuzzy match (cutoff 0.85).
-* **Without a key** the feed is skipped with a log line, and no absences are applied.
+* Endpoint [`GET /injuries?date=YYYY-MM-DD`](https://www.api-football.com/documentation-v3#tag/Injuries),
+  header `x-apisports-key`.
+* **Free plan:** 100 requests a day, and `date` only from yesterday to tomorrow. Each run asks for those three
+  days (3 requests) and caches the answers in `data/raw/apifootball/`. That is why the pipeline runs
+  **every day**: the [daily workflow](../.github/workflows/update.yml) keeps each club's latest report.
+* **Mapping:** "Missing Fixture" → out, "Questionable" → doubtful. Reasons become injury, suspension,
+  illness, personal or other. "Coach's decision", "Inactive" and "Lack of match fitness" are skipped
+  (selection, not availability). Club names go through an alias list and a fuzzy match.
+* **Without a key** the feed is skipped with a log line and no absences are applied.
 
 ### API key setup
 
-1. Create a free account at [dashboard.api-football.com](https://dashboard.api-football.com/register)
-   and copy the key from the dashboard.
-2. Provide it to the pipeline in one of two ways:
-   * **Locally:** `export API_FOOTBALL_KEY=...` before `uv run bvb-predict run`. Do not commit the key;
-     the repository has no `.env` file on purpose.
-   * **GitHub Actions** (the daily [`update.yml`](../.github/workflows/update.yml) workflow): add it as a
-     repository secret named `API_FOOTBALL_KEY` (Settings → Secrets and variables → Actions → New repository
-     secret). Without it the workflow still runs, with a warning, and applies no absences.
-   * **Claude Code on the web:** store the key as a network secret for the host `v3.football.api-sports.io`
-     in the environment settings. The proxy injects the header, so the code sends a placeholder
-     (`proxy-injected`) and never sees the key.
+1. Create a free account at [dashboard.api-football.com](https://dashboard.api-football.com/register) and copy
+   the key.
+2. Give it to the pipeline:
+   * **Locally:** `export API_FOOTBALL_KEY=...` before `uv run bvb-predict run`. Never commit the key.
+   * **GitHub Actions:** repository secret `API_FOOTBALL_KEY` (Settings → Secrets and variables → Actions).
+     Without it the workflow still runs, with a warning, and applies no absences.
+   * **Claude Code on the web:** a network secret for `v3.football.api-sports.io` in the environment settings.
+     The proxy adds the header, so the code never sees the key.
 3. Check: the run log shows `absences: N from the injury feed, M fixtures adjusted`, and `run_manifest.json`
-   records the counts under `absences`.
+   has the counts under `absences`.
 
-## Sources evaluated but not used
+## Checked but not used
 
-Checked during the search for an automatic absence feed. None offered injury or missing-player data on a
-free plan the pipeline could use, so API-Football's free tier is the current setup.
-
-* [football-data.org](https://www.football-data.org): see this
-  [survey of public football APIs](https://dev.to/leomarsh886/a-survey-of-public-apis-for-building-a-football-live-score-site-in-2026-part-3-football-data-api-16hi)
-* [Sportmonks Bundesliga API](https://sportmonks.com/football-api/bundesliga-api)
-* [TheStatsAPI injuries](https://www.thestatsapi.com/docs/api-reference/teams/injuries)
-* [Enetpulse](https://enetpulse.com/?p=17126), [Football Feeds](https://footballfeeds.com),
-  [Broadage missing players](https://developers.broadage.com/soccer-api/missing-players-list) (commercial feeds)
-* [API Ninjas Bundesliga](https://api-ninjas.com/api/bundesliga)
-* [kicker.de](https://www.kicker.de): captcha for automated clients (see above)
-
-A community guide to the API-Football endpoints:
-[API_Football_Endpoint_Guide.md](https://github.com/marc4data/world-cup-2026/blob/main/docs/API_Football_Endpoint_Guide.md).
+No other source had injury data on a free plan this pipeline could use:
+[football-data.org](https://www.football-data.org),
+[Sportmonks](https://sportmonks.com/football-api/bundesliga-api),
+[TheStatsAPI](https://www.thestatsapi.com/docs/api-reference/teams/injuries),
+[Enetpulse](https://enetpulse.com/?p=17126), [Football Feeds](https://footballfeeds.com),
+[Broadage](https://developers.broadage.com/soccer-api/missing-players-list) (commercial),
+[API Ninjas](https://api-ninjas.com/api/bundesliga), and [kicker.de](https://www.kicker.de) (captcha).

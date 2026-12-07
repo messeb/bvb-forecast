@@ -2,60 +2,66 @@
 
 [← Methods](README.md)
 
-The project is packaged as a data product following the Bitol standards: an **ODPS** descriptor wraps
-**ODCS** data contracts, and a small sidecar makes the product discoverable and controllable.
+**In short:** the outputs are published like a product. A descriptor says what the product is and offers.
+Each output has a contract that says what its data must look like. Every run checks the data against these
+contracts before anything is committed.
 
 ## Descriptor and contracts
 
-* **ODPS v1.1.0** descriptor `data_product/odps.yaml`: id, version (SemVer), owner, lifecycle status,
-  input ports (OpenLigaDB, football-data.co.uk, API-Football), output ports and
-  management ports.
-* **ODCS v3.2.0** contracts `data_product/contracts/*.odcs.yaml`, one per output port. Each contract is the source of truth for schema and quality: required and unique columns,
-  ranges and enums, row counts, a **freshness SLA** (no match that has kicked off may wait more than 10 days
-  for its result), and custom rules such as "probabilities sum to 1",
-  "finished matches have scores", "position distributions sum to 1", "dates parse",
-  "until ≥ from" and "exactly one UCL winner per run".
+| File | Standard | What it says |
+|---|---|---|
+| `data_product/odps.yaml` | [ODPS](https://github.com/bitol-io/open-data-product-standard) v1.1.0 | Name, version, owner, status; input ports (the sources), output ports (the files), management ports |
+| `data_product/contracts/*.odcs.yaml` | [ODCS](https://github.com/bitol-io/open-data-contract-standard) v3.2.0 | Per output: columns and types, required and unique columns, ranges and allowed values, quality rules, freshness |
+
+Examples of contract rules: "probabilities sum to 1", "finished matches have scores", "every tip was made
+before kickoff", "exactly one UCL winner per simulated season", "position distributions sum to 1".
+**Freshness:** no match that has kicked off may wait more than 10 days for its result.
 
 ## Output ports (`data/curated/`)
 
-| Port | Files |
-|---|---|
-| matches | `matches.csv` |
-| predictions | `predictions.csv` |
-| team_ratings | `team_ratings.csv`, `elo_history.csv` |
-| season_simulation | `sim_bundesliga.csv`, `sim_ucl.csv`, `sim_ucl_knockout.csv`, `sim_points_distribution.csv` |
-| model_performance | `backtest_metrics.csv`, `backtest_predictions.csv`, `calibration.csv`, `feature_importance.csv` |
-| bvb_matches | `bvb_matches.csv`, `bvb_tips.csv` (tip ledger) |
-| players | `player_stats.csv`, `scoring_shares.csv`, `player_forecasts.csv` |
-| absences | `absences.csv` (injury feed, as applied) |
+| Port | Files | Contract |
+|---|---|---|
+| matches | `matches.csv` | `matches.odcs.yaml` |
+| predictions | `predictions.csv` | `predictions.odcs.yaml` |
+| team_ratings | `team_ratings.csv`, `elo_history.csv` | `team_ratings.odcs.yaml` |
+| season_simulation | `sim_bundesliga.csv`, `sim_ucl.csv`, `sim_ucl_knockout.csv`, `sim_points_distribution.csv` | `season_simulation.odcs.yaml` |
+| model_performance | `backtest_metrics.csv`, `backtest_predictions.csv`, `calibration.csv`, `feature_importance.csv` | `model_performance.odcs.yaml` |
+| bvb_matches | `bvb_matches.csv`, `bvb_tips.csv` | `bvb_matches.odcs.yaml` |
+| players | `player_stats.csv`, `scoring_shares.csv`, `player_forecasts.csv` | `players.odcs.yaml` |
+| absences | `absences.csv` | `absences.odcs.yaml` |
 
-Plus `model_params.json` (Poisson coefficients for the match explorer), `run_manifest.json` and
-`quality_report.json`. Each run also redraws the README's SVG cards in `docs/images/`: the next-game card from `predictions.csv`
-and `player_forecasts.csv`, and the four season-outlook cards from the simulation outputs and
-`bvb_matches.csv`. It also rewrites the README blocks between `<!-- generated:… -->` markers: the as-of
-line and badges, the snapshot tables (recent form, next three matches, absences, backtest) and the
-quick-start sentence, and the tips summary. The full tips-vs-results table is written to
-`docs/HISTORY.md`.
+Also published: `model_params.json` (goals model coefficients, used by the app's match explorer),
+`run_manifest.json` (what ran, when, with which result) and `quality_report.json` (every check).
 
-`bvb_tips.csv` is the one stateful output: each run rewrites the tips of BVB fixtures after the as-of
-instant and keeps the rest, so a played match shows the last tip before its kickoff. A tip is the score
-with the most expected Kicktipp points under the ensemble forecast (`tips.py`); the next-game card shows the
-same tip. `uv run bvb-predict card` does only this step, from the published data.
+**`bvb_tips.csv` is the only output with memory.** Each run rewrites the tips of matches that have not
+kicked off. A played match keeps the last tip made before its kickoff.
+
+## What each run also writes
+
+* The SVG cards in `docs/images/` (next game, season outlook).
+* The README parts between `<!-- generated:… -->` markers: last-run badge, expected outcome, form, next
+  matches, absences, scorers, backtest, tips summary.
+* [`docs/HISTORY.md`](../HISTORY.md): every tip next to its result.
+
+`uv run bvb-predict card` redraws cards, README and HISTORY from the published data only.
 
 ## Operations
 
-* **Contract-driven quality** (`quality.py`): every run checks all published datasets against their
-  contracts; `uv run bvb-predict quality` re-runs the checks alone.
-* **metaDb** (`data/metadb.sqlite`, embedded SQLite): pipeline runs and steps, dataset versions (SHA-256),
-  quality results and user activities (the app logs page views).
-* **Sidecar** (`uv run bvb-predict sidecar`): `/products`, `/contracts`, `/pipelines` (GET status, POST start a
-  run) and `/user-activities`.
-* **Daily update** (`.github/workflows/update.yml`): GitHub Actions runs the pipeline at 05:17 UTC, then
-  `pytest` (unit and contract tests), and commits only if both pass. The raw source cache (with the daily
-  injury reports) is kept between runs in the Actions cache. A match's tip therefore comes from the run on
-  the morning of match day.
-* **Reproducible backfills**: `--as-of` treats every result that was not final at that instant as unknown
-  (a match counts as decided 2.5 hours after kickoff, so games still in play stay open), drops their goal events and hides cup rounds that had not been drawn yet (a DFB-Pokal or UCL knockout round counts as
-  drawn once the previous round is complete). `--no-feed-fetch` reads the injury feed from the cache only,
-  so a backfill never mixes today's injury reports into an old date. The git history of `main` holds one
-  such backfill: a snapshot before every BVB match of 2026/27 (see `git log -- README.md`).
+| Part | What it does |
+|---|---|
+| Quality checks (`quality.py`) | Every run checks every output against its contract; `uv run bvb-predict quality` runs the checks alone |
+| metaDb (`data/metadb.sqlite`) | Small SQLite store: runs and steps, dataset versions (SHA-256), check results, app page views |
+| Sidecar (`uv run bvb-predict sidecar`) | HTTP endpoints `/products`, `/contracts`, `/pipelines` (status, start a run), `/user-activities` |
+| Daily update (`.github/workflows/update.yml`) | GitHub Actions runs the pipeline at 05:17 UTC, then the tests, and commits only if both pass. A match's tip comes from the run on the morning of match day |
+
+## Replaying the past
+
+`--as-of TIME` rebuilds the product as it would have looked at that time:
+
+* A result counts as known only 2.5 hours after kickoff, so matches still in play stay open.
+* Goal events of unknown results are dropped.
+* Cup rounds that were not drawn yet are hidden (a round counts as drawn once the previous round is complete).
+* `--no-feed-fetch` reads injury reports from the cache only, so today's injuries never leak into an old date.
+
+The history of `main` holds such a replay: one snapshot before every BVB match of 2026/27
+(`git log -- README.md`).

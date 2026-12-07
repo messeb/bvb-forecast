@@ -2,45 +2,75 @@
 
 [← Methods](README.md)
 
-`players.py` with the feed adapter `sources/apifootball.py`. Sources and API key:
-[Data sources](../data-sources.md).
+**In short:** a player matters as much as his share of the club's recent goals. When the injury feed says
+he is out, the team loses half of that share in expected goals. The rest is assumed covered by his
+replacement.
+
+Code: `players.py`, feed adapter `sources/apifootball.py`. Sources and API key: [Data sources](../data-sources.md).
 
 ## Player statistics
 
-* Built from OpenLigaDB **goal events** (scorer, minute, penalty, own goal). There are no minutes, line-ups,
-  assists or cards in the reachable sources.
-* Spellings of the same player are merged under one key (first initial + surname, ASCII:
-  "Julian Brandt" = "J. Brandt"). Own goals count for the opponent; shoot-out kicks are excluded.
-* Published per player and competition (Bundesliga, DFB-Pokal, Champions League, all): goals, penalties,
-  matches with a goal, first and last goal (`player_stats.csv`).
+* Built from OpenLigaDB **goal events** (scorer, minute, penalty, own goal). The open sources have no
+  minutes, line-ups, assists or cards.
+* One key per player (first initial + surname, ASCII), so "Julian Brandt" and "J. Brandt" are the same
+  player. Own goals count for the other team; penalty shoot-out kicks are left out.
+* Published per player and competition: goals, penalties, matches with a goal, first and last goal
+  (`player_stats.csv`).
 
-## Scoring shares
+## Scoring share
 
-A player's weight is his **recency-weighted share of his club's goals**: 400-day window, half-life 180 days.
-A player whose latest goal came for another club is dropped as transferred (`scoring_shares.csv`).
+A goal $`g`$ scored $`a_g`$ days ago counts with weight $`w_g = 2^{-a_g/180}`$ (it halves every 180 days).
+Player $`i`$'s share of his club's goals over the last 400 days:
+
+```math
+s_i = \frac{\sum_{g \in \text{goals of } i} w_g}{\sum_{g \in \text{goals of the club}} w_g}
+```
+
+A player whose latest goal came for another club counts as transferred (`scoring_shares.csv`).
 
 ## Absences
 
-* **Feed**: each club's latest API-Football pre-match report. Players listed there count as absent from that
-  report's fixture date; a newer report that no longer lists a player clears him. Reports older than
-  21 days are ignored; "coach's decision" entries are skipped.
-* The applied list is published as `absences.csv`. The feed is the only source of absences: without a
-  working API key (or when the account is unavailable) no absences are applied.
+* **Source:** each club's latest API-Football pre-match report. A newer report that no longer lists a player
+  clears him. Reports older than 21 days are ignored. "Coach's decision" is skipped (a choice, not an injury).
+* **Status:** "Missing Fixture" = out (counts fully, $`c_i = 1`$), "Questionable" = doubtful (counts half,
+  $`c_i = 0.5`$).
+* **Duration:** an absence without an end date counts for the next 14 days.
+* The applied list is published as `absences.csv`. The feed is the only source: without a working API key no
+  absences are applied.
 
-## Effect on match probabilities
+## Effect on a match
 
-* Each absence active on a match date lowers the team's expected goals by **50% of the player's share**
-  (the rest is assumed covered by his replacement). Keepers and defenders rarely score, so their absence
-  changes nothing.
-* A **doubtful** player counts half. Losses are **capped at 30%** per team and match. An absence with no
-  end date counts for **14 days**.
-* The resulting change in the Dixon-Coles 1X2 is added to the ensemble's probabilities. The unadjusted
-  forecast stays in `p_*_no_absences`, and the factors in `absence_factor_home/away`.
-* These are transparent heuristics, **not fitted parameters**: there is no historical absence data to fit
-  or backtest them on.
+The team's expected goals shrink by half the missing share, at most by 30%:
+
+```math
+f = 1 - \min\Big(0.3,\ \tfrac{1}{2}\sum_{i \text{ absent}} c_i\, s_i\Big), \qquad \lambda' = f\,\lambda
+```
+
+**Example** (BVB–Inter, 9 Dec): Can 1.6%, Karetsas 1.8%, Konstantelias 1.4%, Inacio 3.6% of BVB's goals.
+$`f = 1 - \frac{1}{2}(0.084) = 0.958`$, so BVB's expected goals drop by about 4%.
+
+The change this makes in the goals model's win / draw / loss is added to the ensemble forecast:
+
+```math
+p' \propto p_\text{ensemble} + \big(p_\text{goals}(\lambda') - p_\text{goals}(\lambda)\big)
+```
+
+The forecast without absences stays in `p_*_no_absences`, the factors in `absence_factor_home/away`.
+These are fixed rules, **not fitted**: there is no historical absence data to fit or test them on.
 
 ## Anytime scorer
 
-P(player scores in 90 minutes) = 1 − exp(−team expected goals × share), with absent players' shares
-redistributed over the rest of the squad (`player_forecasts.csv`). The app's **what-if** panel recomputes
-match and scorer odds when you mark players out.
+A player's expected goals are the team's expected goals times his share. Absent players' shares go to the
+others (divide by the share that is still available):
+
+```math
+\lambda_i = \lambda' \cdot \frac{s_i}{1 - s_\text{absent}}, \qquad
+P(\text{scores}) = 1 - e^{-\lambda_i}, \qquad
+P(\text{2 or more}) = 1 - e^{-\lambda_i}(1 + \lambda_i)
+```
+
+Example: Guirassy, $`s = 0.24`$, BVB $`\lambda' = 1.49`$ against Inter → $`\lambda_i \approx 0.38`$ →
+$`P(\text{scores}) = 1 - e^{-0.38} \approx 32\%`$.
+
+Published in `player_forecasts.csv`. In the app's **what-if** panel you can mark players out and see the
+new match and scorer odds.

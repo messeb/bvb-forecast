@@ -136,7 +136,9 @@ def snapshot_block(curated: Path) -> str:
     bvb = _read(curated, "bvb_matches")
     done = bvb[bvb.finished.astype(bool)].sort_values("kickoff_utc", ascending=False) if bvb is not None else None
 
-    out.append("**Recent form** (last five competitive matches)")
+    out.append("### Recent form")
+    out.append("")
+    out.append("Last five competitive matches.")
     out.append("")
     if done is None or done.empty:
         out.append("No competitive match played yet this season.")
@@ -160,9 +162,10 @@ def snapshot_block(curated: Path) -> str:
     nxt = pd.DataFrame()
     if preds is not None:
         nxt = preds[(preds.home_team == FOCUS_TEAM) | (preds.away_team == FOCUS_TEAM)].sort_values("kickoff_utc").head(3)
-    out.append("**Next three matches** (90 minutes, BVB perspective; 🟩 win · ⬜ draw · 🟥 loss, one square ≈ 10%; "
-               "expected goals home : away; tip = the score with the most expected Kicktipp points, "
-               "with the chance of that exact score)")
+    out.append("### Next three matches")
+    out.append("")
+    out.append("BVB's chances after 90 minutes: 🟩 win · ⬜ draw · 🟥 loss, one square = 10%. "
+               "**Tip** = the score with the most expected Kicktipp points; the % is the chance of exactly that score.")
     out.append("")
     if nxt.empty:
         out.append("No open BVB fixture.")
@@ -188,9 +191,7 @@ def snapshot_block(curated: Path) -> str:
         opp = short(first.away_team if side == "home" else first.home_team)
         out += absence_table(curated, first, side, opp)
         out += scorer_table(curated, first, opp)
-    out.append("")
-    out += backtest_lines(curated)
-    return "\n".join(out)
+    return "\n".join(out).rstrip() + "\n"
 
 
 def absence_table(curated: Path, match: pd.Series, side: str, opp: str) -> list[str]:
@@ -200,7 +201,7 @@ def absence_table(curated: Path, match: pd.Series, side: str, opp: str) -> list[
     absent = str(match.get(f"absences_{side}") or "")
     entries = [a.strip() for a in absent.split(";") if a.strip()] if absent != "nan" else []
     if not entries:
-        return [f"🩹 No BVB absences reported for the match against {opp}.", ""]
+        return [f"### Absences against {opp}", "", "None reported by the injury feed.", ""]
     factor = float(match.get(f"absence_factor_{side}") or 1)
     effect = f"{factor - 1:+.0%}".replace("-", "−")
     feed = _read(curated, "absences")
@@ -209,7 +210,9 @@ def absence_table(curated: Path, match: pd.Series, side: str, opp: str) -> list[
     shares = {}
     if sh is not None:
         shares = dict(zip(sh[sh.team == FOCUS_TEAM].player_key, sh[sh.team == FOCUS_TEAM].share))
-    out = [f"🩹 **BVB absences against {opp}** (from the injury feed; BVB expected goals {effect})", "",
+    out = [f"### Absences against {opp}", "",
+           f"From the injury feed. Together they lower BVB's expected goals by {effect.lstrip('−+')} "
+           "(half of their share of BVB's goals).", "",
            "| Player | Status | Injury | Share of BVB goals |", "|---|---|---|---:|"]
     for entry in entries:
         name = entry.split("(")[0].strip()
@@ -232,7 +235,7 @@ def scorer_table(curated: Path, match: pd.Series, opp: str, n: int = 3) -> list[
     top = pf.sort_values("p_score", ascending=False).head(n)
     if top.empty:
         return []
-    out = [f"⚽ **Most likely BVB scorers against {opp}**", "",
+    out = [f"### Likely BVB scorers against {opp}", "",
            "| Player | Scores | Scores twice or more | Share of BVB goals |", "|---|---:|---:|---:|"]
     for r in top.itertuples(index=False):
         out.append(f"| {_surname(r.player)} | {r.p_score:.0%} | {r.p_two_plus:.0%} | {r.share:.0%} |")
@@ -248,14 +251,13 @@ BASE, MARKET = "baseline: home win", "market (pre-match odds)"
 def backtest_lines(curated: Path) -> list[str]:
     bt = _read(curated, "backtest_metrics")
     test = bt[bt.split.str.startswith("test")] if bt is not None else pd.DataFrame()
-    head = "**How good are the forecasts?**"
     if test.empty:
-        return [f"{head} No match of the 2026/27 test season has been played yet, so there is no out-of-sample "
-                "score so far. The models were tuned on 2025/26 "
-                "([evaluation](docs/methods/evaluation.md))."]
+        return ["No match of the 2026/27 test season has been played yet, so there is no test score so far. "
+                "The models were tuned on 2025/26 ([evaluation](docs/methods/evaluation.md))."]
     season = test.split.iloc[0].split()[-1]
-    lines = [f"{head} Log loss on the {season} test season so far (lower is better; never used for training or "
-             "tuning):", "", "| Segment | Matches | Ensemble | Betting market | Base rates |", "|---|---:|---:|---:|---:|"]
+    lines = [f"Log loss on the {season} season so far: lower is better, and these matches were never used for "
+             "training or tuning. Best value per row in bold.", "",
+             "| Segment | Matches | Model | Bookmakers | Base rates |", "|---|---:|---:|---:|---:|"]
     piv = test.pivot_table(index="segment", columns="model", values="log_loss")
     n = test.groupby("segment").n.max()
     for key, label in SEGMENTS:
@@ -273,16 +275,14 @@ def backtest_lines(curated: Path) -> list[str]:
     sent = []
     if pd.notna(ens.get("all")) and pd.notna(base.get("all")):
         gap = base["all"] - ens["all"]
-        sent.append(("The ensemble clearly beats the base rates" if gap > 0.05 else "The ensemble beats the base rates")
-                    if gap > 0 else "The ensemble does not beat the base rates yet")
+        sent.append(("The model clearly beats the base rates" if gap > 0.05 else "The model beats the base rates")
+                    if gap > 0 else "The model does not beat the base rates yet")
     if pd.notna(ens.get("with market odds")) and pd.notna(mkt.get("with market odds")):
         d = ens["with market odds"] - mkt["with market odds"]
         if d > 0:
-            sent.append(f"it comes within {d:.3f} of the bookmakers' average pre-match odds, which is what to expect "
-                        "from a model without line-up information")
+            sent.append(f"it is {d:.3f} behind the bookmakers, as expected for a model without line-ups")
         else:
-            sent.append(f"it is {-d:.3f} better than the bookmakers' average pre-match odds, which is unlikely to "
-                        "last on a sample this small")
+            sent.append(f"it is {-d:.3f} ahead of the bookmakers, which is unlikely to last on so few matches")
     if sent:
         text = sent[0] + (". " + sent[1][0].upper() + sent[1][1:] if len(sent) > 1 else "") + "."
         if int(n.get("all", 0)) < 300:
@@ -345,9 +345,9 @@ def tips_table(curated: Path) -> tuple[list[str], str]:
                      f"{r.p_win:.0%} · {r.p_draw:.0%} · {r.p_loss:.0%} | {icon} {p} |")
     if not n:
         return lines, "No tip was recorded for the matches played so far."
-    summary = (f"**{hits} of {n} tendencies right ({hits / n:.0%}), {exact} exact score{'s' if exact != 1 else ''}, "
-               f"{pts} points** ({pts / n:.1f} per match; the model expected {exp_pts / n:.1f}). Tipping a BVB win "
-               f"every time would have got {naive} of {n} tendencies right.")
+    summary = (f"**{hits} of {n} outcomes right ({hits / n:.0%}), {exact} exact score{'s' if exact != 1 else ''}, "
+               f"{pts} points**: {pts / n:.1f} per match, where the model expected {exp_pts / n:.1f}. "
+               f"Always tipping a BVB win would have got {naive} of {n} outcomes right.")
     if stale:
         summary += f" ⏱ marks {stale} tip{'s' if stale != 1 else ''} made more than a day before kickoff."
     return lines, summary
@@ -365,12 +365,15 @@ def history_page(curated: Path, as_of: pd.Timestamp) -> str:
         "",
         "<!-- Generated by src/bvb_predict/readme.py on every pipeline run; edits here are overwritten. -->",
         "",
-        "The model's tip for every BVB match played so far, as it stood two hours before kickoff, next to the",
-        "real result (90 minutes; extra time and penalties are only marked). Points follow the Kicktipp default:",
-        "🎯 4 for the exact score, 3 for the right goal difference (not for draws), 2 for the right tendency",
-        "(✅), ❌ 0 otherwise. The tip is the score with the most *expected* points under the forecast. That is",
-        "not always the single most likely score: 1:1 is often the most likely score, but when one side is",
-        "more likely to win than the match is to end level, a win tip earns more on average.",
+        "The model's tip for every BVB match so far, made before kickoff, next to the real result after",
+        "90 minutes (extra time and penalties are only marked).",
+        "",
+        "**Points** (Kicktipp): 🎯 4 exact score · ✅ 3 right goal difference (not for draws) · ✅ 2 right",
+        "winner or draw · ❌ 0 otherwise.",
+        "",
+        "**The tip** is the score that earns the most points *on average*, not always the most likely score.",
+        "1:1 is often the most likely single score, but if one side is more likely to win than the match is to",
+        "end level, a win tip earns more ([formula](methods/match-models.md#6-the-tip)).",
         "",
         summary,
         "",
@@ -380,11 +383,11 @@ def history_page(curated: Path, as_of: pd.Timestamp) -> str:
         "",
         "## Where the tips come from",
         "",
-        "The 2026/27 tips up to 6 Dec 2026 come from the season replay: one pipeline run per match with",
-        "`--as-of` two hours before kickoff, each committed on `main` (`git log -- README.md`). Every run",
-        "keeps the ledger [`data/curated/bvb_tips.csv`](../data/curated/bvb_tips.csv) up to date: tips of",
-        "future fixtures are rewritten, and a match's tip freezes at kickoff",
-        "([details](methods/data-product.md#output-ports-datacurated)).",
+        "* Tips up to 6 Dec 2026 come from the season replay: one run per match, two hours before kickoff",
+        "  (`--as-of`), each committed on `main` (`git log -- README.md`).",
+        "* Since then the [daily run](../.github/workflows/update.yml) makes them on the morning of match day.",
+        "* All tips are stored in [`data/curated/bvb_tips.csv`](../data/curated/bvb_tips.csv). A tip is",
+        "  rewritten on every run until kickoff, then it is frozen.",
         "",
     ])
 
@@ -417,6 +420,7 @@ def write_readme(curated: Path = CURATED_DIR, path: Path = README) -> Path | Non
     text = replace_block(text, "lastrun", last_run_block(manifest))
     text = replace_block(text, "expected", expected_block(curated, as_of, int(manifest.get("simulations", 0))))
     text = replace_block(text, "snapshot", snapshot_block(curated))
+    text = replace_block(text, "accuracy", "\n".join(backtest_lines(curated)))
     _, summary = tips_table(curated)
     text = replace_block(text, "tips", f"{summary}\n\nAll matches with tip, result and points: **[docs/HISTORY.md](docs/HISTORY.md)**")
     text = replace_block(text, "quickstart", quickstart_block(as_of))
