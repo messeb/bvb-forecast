@@ -1,5 +1,86 @@
 [
  {
+  "contract": "absences",
+  "dataset": "absences",
+  "rule": "dataset exists",
+  "dimension": "completeness",
+  "status": "passed",
+  "observed": 0,
+  "expected": "file present"
+ },
+ {
+  "contract": "absences",
+  "dataset": "absences",
+  "rule": "team: required",
+  "dimension": "completeness",
+  "status": "passed",
+  "observed": 0,
+  "expected": "0 nulls"
+ },
+ {
+  "contract": "absences",
+  "dataset": "absences",
+  "rule": "player: required",
+  "dimension": "completeness",
+  "status": "passed",
+  "observed": 0,
+  "expected": "0 nulls"
+ },
+ {
+  "contract": "absences",
+  "dataset": "absences",
+  "rule": "reason: enum",
+  "dimension": "conformity",
+  "status": "passed",
+  "observed": 0,
+  "expected": "one of injury, suspension, illness, personal, other"
+ },
+ {
+  "contract": "absences",
+  "dataset": "absences",
+  "rule": "attack_impact: range",
+  "dimension": "accuracy",
+  "status": "passed",
+  "observed": 0,
+  "expected": "[0, 0.3]"
+ },
+ {
+  "contract": "absences",
+  "dataset": "absences",
+  "rule": "defence_impact: range",
+  "dimension": "accuracy",
+  "status": "passed",
+  "observed": 0,
+  "expected": "[0, 0.3]"
+ },
+ {
+  "contract": "absences",
+  "dataset": "absences",
+  "rule": "one row per player and absence start",
+  "dimension": "uniqueness",
+  "status": "passed",
+  "observed": 0,
+  "expected": "mustBe 0"
+ },
+ {
+  "contract": "absences",
+  "dataset": "absences",
+  "rule": "dates are ISO dates",
+  "dimension": "validity",
+  "status": "passed",
+  "observed": 0.0,
+  "expected": "mustBe 0"
+ },
+ {
+  "contract": "absences",
+  "dataset": "absences",
+  "rule": "until_date not before from_date",
+  "dimension": "validity",
+  "status": "passed",
+  "observed": 0.0,
+  "expected": "mustBe 0"
+ },
+ {
   "contract": "bvb_matches",
   "dataset": "bvb_matches",
   "rule": "dataset exists",
@@ -51,11 +132,7 @@
   "dimension": "conformity",
   "status": "passed",
   "observed": 0,
-  "expected": [
-   "BL1",
-   "DFB",
-   "UCL"
-  ]
+  "expected": "one of BL1, DFB, UCL"
  },
  {
   "contract": "bvb_matches",
@@ -73,11 +150,7 @@
   "dimension": "conformity",
   "status": "passed",
   "observed": 0,
-  "expected": [
-   "H",
-   "A",
-   "N"
-  ]
+  "expected": "one of H, A, N"
  },
  {
   "contract": "bvb_matches",
@@ -122,11 +195,7 @@
   "dimension": "conformity",
   "status": "passed",
   "observed": 0,
-  "expected": [
-   "W",
-   "D",
-   "L"
-  ]
+  "expected": "one of W, D, L"
  },
  {
   "contract": "bvb_matches",
@@ -225,22 +294,7 @@
   "dimension": "conformity",
   "status": "passed",
   "observed": 0,
-  "expected": [
-   "BL1",
-   "BL2",
-   "DFB",
-   "UCL",
-   "E0",
-   "SP1",
-   "I1",
-   "F1",
-   "N1",
-   "P1",
-   "B1",
-   "T1",
-   "G1",
-   "SC0"
-  ]
+  "expected": "one of BL1, BL2, DFB, UCL, E0, SP1, I1, F1, N1, P1, B1, T1, G1, SC0"
  },
  {
   "contract": "matches",
@@ -501,10 +555,7 @@
   "dimension": "conformity",
   "status": "passed",
   "observed": 0,
-  "expected": [
-   "openligadb",
-   "football-data"
-  ]
+  "expected": "one of openligadb, football-data"
  },
  {
   "contract": "matches",
@@ -729,11 +780,7 @@
   "dimension": "conformity",
   "status": "passed",
   "observed": 0,
-  "expected": [
-   "H",
-   "D",
-   "A"
-  ]
+  "expected": "one of H, D, A"
  },
  {
   "contract": "model_performance",
@@ -787,11 +834,7 @@
   "dimension": "conformity",
   "status": "passed",
   "observed": 0,
-  "expected": [
-   "H",
-   "D",
-   "A"
-  ]
+  "expected": "one of H, D, A"
  },
  {
   "contract": "model_performance",
@@ -884,6 +927,339 @@
   "expected": "0 nulls"
  },
  {
+  "contract": "players",
+  "dataset": "player_stats",
+  "rule": "dataset exists",
+  "dimension": "completeness",
+  "status": "passed",
+  "observed": 1005,
+  "expected": "file present"
+ },
+ {
+  "contract": "players",
+  "dataset": "player_stats",
+  "rule": "season: required",
+  "dimension": "completeness",
+  "status": "passed",
+  "observed": 0,
+  "expected": "0 nulls"
+ },
+ {
+  "contract": "players",
+  "dataset": "player_stats",
+  "rule": "competition: required",
+  "dimension": "completeness",
+  "status": "passed",
+  "observed": 0,
+  "expected": "0 nulls"
+ },
+ {
+  "contract": "players",
+  "dataset": "player_stats",
+  "rule": "competition: enum",
+  "dimension": "conformity",
+  "status": "passed",
+  "observed": 0,
+  "expected": "one of BL1, DFB, UCL, ALL"
+ },
+ {
+  "contract": "players",
+  "dataset": "player_stats",
+  "rule": "team: required",
+  "dimension": "completeness",
+  "status": "passed",
+  "observed": 0,
+  "expected": "0 nulls"
+ },
+ {
+  "contract": "players",
+  "dataset": "player_stats",
+  "rule": "player: required",
+  "dimension": "completeness",
+  "status": "passed",
+  "observed": 0,
+  "expected": "0 nulls"
+ },
+ {
+  "contract": "players",
+  "dataset": "player_stats",
+  "rule": "player_key: required",
+  "dimension": "completeness",
+  "status": "passed",
+  "observed": 0,
+  "expected": "0 nulls"
+ },
+ {
+  "contract": "players",
+  "dataset": "player_stats",
+  "rule": "goals: required",
+  "dimension": "completeness",
+  "status": "passed",
+  "observed": 0,
+  "expected": "0 nulls"
+ },
+ {
+  "contract": "players",
+  "dataset": "player_stats",
+  "rule": "goals: range",
+  "dimension": "accuracy",
+  "status": "passed",
+  "observed": 0,
+  "expected": "[1, inf]"
+ },
+ {
+  "contract": "players",
+  "dataset": "player_stats",
+  "rule": "penalties: required",
+  "dimension": "completeness",
+  "status": "passed",
+  "observed": 0,
+  "expected": "0 nulls"
+ },
+ {
+  "contract": "players",
+  "dataset": "player_stats",
+  "rule": "penalties: range",
+  "dimension": "accuracy",
+  "status": "passed",
+  "observed": 0,
+  "expected": "[0, inf]"
+ },
+ {
+  "contract": "players",
+  "dataset": "player_stats",
+  "rule": "share_of_team_goals: range",
+  "dimension": "accuracy",
+  "status": "passed",
+  "observed": 0,
+  "expected": "[0, 1]"
+ },
+ {
+  "contract": "players",
+  "dataset": "player_stats",
+  "rule": "rowCount",
+  "dimension": "completeness",
+  "status": "passed",
+  "observed": 1005,
+  "expected": "mustBeGreaterThan 100"
+ },
+ {
+  "contract": "players",
+  "dataset": "player_stats",
+  "rule": "duplicateValues",
+  "dimension": "uniqueness",
+  "status": "passed",
+  "observed": 0,
+  "expected": "mustBe 0"
+ },
+ {
+  "contract": "players",
+  "dataset": "scoring_shares",
+  "rule": "dataset exists",
+  "dimension": "completeness",
+  "status": "passed",
+  "observed": 991,
+  "expected": "file present"
+ },
+ {
+  "contract": "players",
+  "dataset": "scoring_shares",
+  "rule": "team: required",
+  "dimension": "completeness",
+  "status": "passed",
+  "observed": 0,
+  "expected": "0 nulls"
+ },
+ {
+  "contract": "players",
+  "dataset": "scoring_shares",
+  "rule": "player_key: required",
+  "dimension": "completeness",
+  "status": "passed",
+  "observed": 0,
+  "expected": "0 nulls"
+ },
+ {
+  "contract": "players",
+  "dataset": "scoring_shares",
+  "rule": "player: required",
+  "dimension": "completeness",
+  "status": "passed",
+  "observed": 0,
+  "expected": "0 nulls"
+ },
+ {
+  "contract": "players",
+  "dataset": "scoring_shares",
+  "rule": "share: required",
+  "dimension": "completeness",
+  "status": "passed",
+  "observed": 0,
+  "expected": "0 nulls"
+ },
+ {
+  "contract": "players",
+  "dataset": "scoring_shares",
+  "rule": "share: range",
+  "dimension": "accuracy",
+  "status": "passed",
+  "observed": 0,
+  "expected": "[0, 1]"
+ },
+ {
+  "contract": "players",
+  "dataset": "scoring_shares",
+  "rule": "duplicateValues",
+  "dimension": "uniqueness",
+  "status": "passed",
+  "observed": 0,
+  "expected": "mustBe 0"
+ },
+ {
+  "contract": "players",
+  "dataset": "scoring_shares",
+  "rule": "shares per team sum to at most 1",
+  "dimension": "validity",
+  "status": "passed",
+  "observed": 0.0,
+  "expected": "mustBe 0"
+ },
+ {
+  "contract": "players",
+  "dataset": "player_forecasts",
+  "rule": "dataset exists",
+  "dimension": "completeness",
+  "status": "passed",
+  "observed": 566,
+  "expected": "file present"
+ },
+ {
+  "contract": "players",
+  "dataset": "player_forecasts",
+  "rule": "match_id: required",
+  "dimension": "completeness",
+  "status": "passed",
+  "observed": 0,
+  "expected": "0 nulls"
+ },
+ {
+  "contract": "players",
+  "dataset": "player_forecasts",
+  "rule": "kickoff_utc: required",
+  "dimension": "completeness",
+  "status": "passed",
+  "observed": 0,
+  "expected": "0 nulls"
+ },
+ {
+  "contract": "players",
+  "dataset": "player_forecasts",
+  "rule": "team: required",
+  "dimension": "completeness",
+  "status": "passed",
+  "observed": 0,
+  "expected": "0 nulls"
+ },
+ {
+  "contract": "players",
+  "dataset": "player_forecasts",
+  "rule": "player: required",
+  "dimension": "completeness",
+  "status": "passed",
+  "observed": 0,
+  "expected": "0 nulls"
+ },
+ {
+  "contract": "players",
+  "dataset": "player_forecasts",
+  "rule": "absent: required",
+  "dimension": "completeness",
+  "status": "passed",
+  "observed": 0,
+  "expected": "0 nulls"
+ },
+ {
+  "contract": "players",
+  "dataset": "player_forecasts",
+  "rule": "exp_goals: required",
+  "dimension": "completeness",
+  "status": "passed",
+  "observed": 0,
+  "expected": "0 nulls"
+ },
+ {
+  "contract": "players",
+  "dataset": "player_forecasts",
+  "rule": "exp_goals: range",
+  "dimension": "accuracy",
+  "status": "passed",
+  "observed": 0,
+  "expected": "[0, 5]"
+ },
+ {
+  "contract": "players",
+  "dataset": "player_forecasts",
+  "rule": "p_score: required",
+  "dimension": "completeness",
+  "status": "passed",
+  "observed": 0,
+  "expected": "0 nulls"
+ },
+ {
+  "contract": "players",
+  "dataset": "player_forecasts",
+  "rule": "p_score: range",
+  "dimension": "accuracy",
+  "status": "passed",
+  "observed": 0,
+  "expected": "[0, 1]"
+ },
+ {
+  "contract": "players",
+  "dataset": "player_forecasts",
+  "rule": "p_two_plus: required",
+  "dimension": "completeness",
+  "status": "passed",
+  "observed": 0,
+  "expected": "0 nulls"
+ },
+ {
+  "contract": "players",
+  "dataset": "player_forecasts",
+  "rule": "p_two_plus: range",
+  "dimension": "accuracy",
+  "status": "passed",
+  "observed": 0,
+  "expected": "[0, 1]"
+ },
+ {
+  "contract": "players",
+  "dataset": "player_forecasts",
+  "rule": "rowCount",
+  "dimension": "completeness",
+  "status": "passed",
+  "observed": 566,
+  "expected": "mustBeGreaterThan 0"
+ },
+ {
+  "contract": "players",
+  "dataset": "player_forecasts",
+  "rule": "duplicateValues",
+  "dimension": "uniqueness",
+  "status": "passed",
+  "observed": 0,
+  "expected": "mustBe 0"
+ },
+ {
+  "contract": "players",
+  "dataset": "player_forecasts",
+  "rule": "player expected goals do not exceed the team's",
+  "dimension": "validity",
+  "status": "passed",
+  "observed": 0.0,
+  "expected": "mustBe 0"
+ },
+ {
   "contract": "predictions",
   "dataset": "predictions",
   "rule": "dataset exists",
@@ -926,11 +1302,7 @@
   "dimension": "conformity",
   "status": "passed",
   "observed": 0,
-  "expected": [
-   "BL1",
-   "DFB",
-   "UCL"
-  ]
+  "expected": "one of BL1, DFB, UCL"
  },
  {
   "contract": "predictions",
@@ -1160,6 +1532,96 @@
  {
   "contract": "predictions",
   "dataset": "predictions",
+  "rule": "p_home_no_absences: required",
+  "dimension": "completeness",
+  "status": "passed",
+  "observed": 0,
+  "expected": "0 nulls"
+ },
+ {
+  "contract": "predictions",
+  "dataset": "predictions",
+  "rule": "p_home_no_absences: range",
+  "dimension": "accuracy",
+  "status": "passed",
+  "observed": 0,
+  "expected": "[0, 1]"
+ },
+ {
+  "contract": "predictions",
+  "dataset": "predictions",
+  "rule": "p_draw_no_absences: required",
+  "dimension": "completeness",
+  "status": "passed",
+  "observed": 0,
+  "expected": "0 nulls"
+ },
+ {
+  "contract": "predictions",
+  "dataset": "predictions",
+  "rule": "p_draw_no_absences: range",
+  "dimension": "accuracy",
+  "status": "passed",
+  "observed": 0,
+  "expected": "[0, 1]"
+ },
+ {
+  "contract": "predictions",
+  "dataset": "predictions",
+  "rule": "p_away_no_absences: required",
+  "dimension": "completeness",
+  "status": "passed",
+  "observed": 0,
+  "expected": "0 nulls"
+ },
+ {
+  "contract": "predictions",
+  "dataset": "predictions",
+  "rule": "p_away_no_absences: range",
+  "dimension": "accuracy",
+  "status": "passed",
+  "observed": 0,
+  "expected": "[0, 1]"
+ },
+ {
+  "contract": "predictions",
+  "dataset": "predictions",
+  "rule": "absence_factor_home: required",
+  "dimension": "completeness",
+  "status": "passed",
+  "observed": 0,
+  "expected": "0 nulls"
+ },
+ {
+  "contract": "predictions",
+  "dataset": "predictions",
+  "rule": "absence_factor_home: range",
+  "dimension": "accuracy",
+  "status": "passed",
+  "observed": 0,
+  "expected": "[0.69, 1.31]"
+ },
+ {
+  "contract": "predictions",
+  "dataset": "predictions",
+  "rule": "absence_factor_away: required",
+  "dimension": "completeness",
+  "status": "passed",
+  "observed": 0,
+  "expected": "0 nulls"
+ },
+ {
+  "contract": "predictions",
+  "dataset": "predictions",
+  "rule": "absence_factor_away: range",
+  "dimension": "accuracy",
+  "status": "passed",
+  "observed": 0,
+  "expected": "[0.69, 1.31]"
+ },
+ {
+  "contract": "predictions",
+  "dataset": "predictions",
   "rule": "rowCount",
   "dimension": "completeness",
   "status": "passed",
@@ -1170,6 +1632,15 @@
   "contract": "predictions",
   "dataset": "predictions",
   "rule": "ensemble 1X2 sums to 1",
+  "dimension": "validity",
+  "status": "passed",
+  "observed": 0.0,
+  "expected": "mustBe 0"
+ },
+ {
+  "contract": "predictions",
+  "dataset": "predictions",
+  "rule": "unadjusted ensemble sums to 1",
   "dimension": "validity",
   "status": "passed",
   "observed": 0.0,
@@ -1470,10 +1941,7 @@
   "dimension": "conformity",
   "status": "passed",
   "observed": 0,
-  "expected": [
-   "BL1",
-   "UCL"
-  ]
+  "expected": "one of BL1, UCL"
  },
  {
   "contract": "season_simulation",

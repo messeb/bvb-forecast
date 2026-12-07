@@ -52,8 +52,10 @@ Elo 0.1, logistic regression 0.
 
 | Source | What | Why |
 |---|---|---|
-| [OpenLigaDB](https://api.openligadb.de) | Fixtures and results for Bundesliga, 2. Bundesliga, DFB-Pokal, Champions League (2023/24 – 2026/27) | Open API with the same results kicker.de publishes. kicker.de itself answers automated clients with a captcha (DataDome), so it is not scraped. |
+| [OpenLigaDB](https://api.openligadb.de) | Fixtures, results and **goal scorers** (minute, penalty, own goal) for Bundesliga, 2. Bundesliga, DFB-Pokal, Champions League (2023/24 – 2026/27) | Open API with the same results kicker.de publishes. kicker.de itself answers automated clients with a captcha (DataDome), so it is not scraped. |
 | [football-data.co.uk](https://www.football-data.co.uk) | Shots, shots on target, xG (from 2026/27), 1X2 odds for German leagues; results for 10 foreign top divisions | Odds give a market benchmark; foreign leagues rate BVB's European opponents from their domestic form, not from 6–10 UCL games. |
+
+| `data/manual/absences.csv` (manual) | Injuries, suspensions, illness: team, player, reason, from/until, optional impact, source | None of the reachable sources publishes absences. kicker.de serves a captcha, and injury sites (Transfermarkt, LigaInsider, Sofascore, Understat) are outside this environment's network allowlist. Until a feed is connected, the file is the input port. It ships empty: no absences are invented. |
 
 All names are mapped to one canonical spelling (`src/bvb_predict/teams.py`); OpenLigaDB alone uses
 three spellings for Shakhtar and two ids for Atlético.
@@ -67,6 +69,22 @@ three spellings for Shakhtar and two ids for Atlético.
 | Ch. 5 Classification | Multinomial logistic regression on all features, and an Elo-only logistic model. Evaluated with **log loss, Brier, RPS, calibration**, not accuracy alone. |
 | Ch. 6 Tree ensembles | Random forest (bagging, OOB) and histogram gradient boosting (XGBoost-style, shallow and regularised after tuning on the validation season); permutation importance instead of SHAP. |
 | Ch. 9 Betting | Market implied probabilities with overround removed as the benchmark; no staking advice. |
+
+**Players and absences** (`players.py`). Player statistics come from OpenLigaDB goal events.
+Spellings of the same player are merged ("Julian Brandt" = "J. Brandt"), and penalty-shootout kicks are
+excluded. A player's weight is his recency-weighted share of his club's goals (400-day window,
+half-life 180 days); a player whose latest goal came for another club is dropped as transferred.
+
+* **Absence effect.** Each absence active on a match date lowers the team's expected goals by 50% of
+  the player's share; the rest is assumed covered by his replacement. Keepers and defenders take an
+  explicit `attack_impact` / `defence_impact` (0–0.3). Losses are capped at 30% per team and match,
+  and an absence with no end date counts for 14 days. The resulting change in the Dixon-Coles 1X2 is
+  added to the ensemble; the unadjusted forecast is kept in `p_*_no_absences`. The adjusted expected
+  goals feed the season simulation.
+* **Not fitted.** These are transparent heuristics, not fitted parameters: there is no historical
+  absence data to fit or backtest them on.
+* **Anytime scorer.** P(player scores) = 1 − exp(−team expected goals × share), with absent players'
+  shares redistributed to the rest of the squad.
 
 **Ensemble.** The five models are blended with weights chosen by log loss on the 2025/26
 validation season. To get scorelines that agree with the ensemble, the Dixon-Coles matrix keeps
@@ -103,6 +121,10 @@ odds for the Bundesliga, and top-8, play-off and elimination odds for the 36-tea
 | season_simulation | `sim_bundesliga.csv`, `sim_ucl.csv`, `sim_points_distribution.csv` |
 | model_performance | `backtest_metrics.csv`, `backtest_predictions.csv`, `calibration.csv`, `feature_importance.csv` |
 | bvb_matches | `bvb_matches.csv` |
+| players | `player_stats.csv`, `scoring_shares.csv`, `player_forecasts.csv` |
+
+Input port `absences` (`data/manual/absences.csv`) has its own contract: reason enum, ISO dates,
+until ≥ from, impacts in [0, 0.3]. It is checked on every run like the outputs.
 
 Plus `model_params.json` (Poisson coefficients for the match explorer), `run_manifest.json` and
 `quality_report.json`.
@@ -115,6 +137,7 @@ Plus `model_params.json` (Poisson coefficients for the match explorer), `run_man
 | Fixtures & forecasts | Every open BVB fixture with W/D/L, expected goals and points, over/under, BTTS, with match detail |
 | Season projection | Bundesliga and UCL projected tables, BVB position and points distributions, DFB-Pokal path |
 | BVB form & ratings | Elo trajectory vs rivals, goals vs xG, how surprising each result was, ratings table, season log with model vs market |
+| Players & absences | Anytime-scorer odds for both sides of every BVB fixture, a **what-if** panel (mark players out and see W/D/L move), BVB scorers by competition, scoring records for any club, and an editor for the absences file |
 | Match explorer | Any pairing of this season's clubs (Poisson/Dixon-Coles), scoreline heatmap |
 | Model performance | Metrics by split, segment and model vs market and baseline; calibration; feature importance; ensemble weights |
 | Data product | Lineage, latest run, contract checks, ports, ODCS contracts, run history, ODPS descriptor |
@@ -129,19 +152,23 @@ src/bvb_predict/
   models/         poisson.py (Dixon-Coles), classifiers.py
   modeling.py     walk-forward Poisson, backtest, fixture predictions
   simulation.py   Monte Carlo tables
+  players.py      player stats, scoring shares, absences, anytime-scorer forecasts
   quality.py      ODCS contract checks
   metadb.py       embedded state
   sidecar.py      discovery / observability / control endpoints
   pipeline.py     orchestration + CLI
 app/              Streamlit app (streamlit_app.py + views/)
 data_product/     odps.yaml + contracts/
+data/manual/      absences.csv (manual input port)
 data/curated/     published output ports
 tests/            unit + contract tests (pytest)
 ```
 
 ## Limitations
 
-No line-ups, injuries, suspensions or transfers. xG exists only from 2026/27 and only for league
+No line-ups, minutes played, assists or cards, and no live injury feed: absences are only as
+complete as `data/manual/absences.csv`. Player importance is measured by goals alone, which
+undervalues keepers, defenders and creators unless given an explicit impact. xG exists only from 2026/27 and only for league
 matches, so it is shown but not used as a model input. Clubs without a domestic feed (e.g.
 Bodø/Glimt, Sabah) are rated from European results only. Tie-breakers ignore head-to-head.
 PageRank is noisy early in a season (it rewards *whom* a team beat), so it carries little weight. This is

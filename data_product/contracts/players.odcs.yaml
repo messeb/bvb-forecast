@@ -1,0 +1,80 @@
+apiVersion: v3.2.0
+kind: DataContract
+id: urn:datacontract:bvb-prediction:players
+name: players
+version: 1.0.0
+status: active
+domain: football-analytics
+dataProduct: bvb-match-prediction
+tenant: messeb
+description:
+  purpose: >-
+    Player-level output: season scoring records for every club in this season's Bundesliga,
+    DFB-Pokal and Champions League; recency-weighted scoring shares used to value absences; and
+    anytime-scorer forecasts for both sides of every open BVB fixture.
+  limitations: >-
+    Built from OpenLigaDB goal events only (scorer, minute, penalty, own goal). No minutes played,
+    line-ups, assists or cards, so importance = share of team goals and scorer forecasts assume a
+    player features as often as in the last 400 days. Penalty-shootout kicks are excluded.
+    Name spellings are merged by first initial + surname within a club.
+  usage: Players page of the Streamlit app; next-match card.
+servers:
+  - {server: local, type: local, format: csv, path: data/curated/player_stats.csv}
+schema:
+  - name: player_stats
+    physicalName: data/curated/player_stats.csv
+    physicalType: file
+    logicalType: object
+    properties:
+      - {name: season, logicalType: integer, required: true}
+      - {name: competition, logicalType: string, required: true, logicalTypeOptions: {enum: [BL1, DFB, UCL, ALL]}}
+      - {name: team, logicalType: string, required: true}
+      - {name: player, logicalType: string, required: true}
+      - {name: player_key, logicalType: string, required: true}
+      - {name: goals, logicalType: integer, required: true, logicalTypeOptions: {minimum: 1}}
+      - {name: penalties, logicalType: integer, required: true, logicalTypeOptions: {minimum: 0}}
+      - {name: share_of_team_goals, logicalType: number, logicalTypeOptions: {minimum: 0, maximum: 1}}
+    quality:
+      - {type: library, metric: rowCount, dimension: completeness, mustBeGreaterThan: 100}
+      - {type: library, metric: duplicateValues, dimension: uniqueness,
+         arguments: {properties: [competition, team, player_key]}, mustBe: 0}
+  - name: scoring_shares
+    physicalName: data/curated/scoring_shares.csv
+    physicalType: file
+    logicalType: object
+    properties:
+      - {name: team, logicalType: string, required: true}
+      - {name: player_key, logicalType: string, required: true}
+      - {name: player, logicalType: string, required: true}
+      - {name: share, logicalType: number, required: true, logicalTypeOptions: {minimum: 0, maximum: 1}}
+    quality:
+      - {type: library, metric: duplicateValues, dimension: uniqueness, arguments: {properties: [team, player_key]},
+         mustBe: 0}
+      - {type: custom, engine: bvb_predict, implementation: group_sum_at_most, dimension: validity,
+         name: shares per team sum to at most 1,
+         arguments: {group: [team], column: share, limit: 1.0, tolerance: 0.001}, mustBe: 0}
+  - name: player_forecasts
+    physicalName: data/curated/player_forecasts.csv
+    physicalType: file
+    logicalType: object
+    properties:
+      - {name: match_id, logicalType: string, required: true}
+      - {name: kickoff_utc, logicalType: timestamp, required: true}
+      - {name: team, logicalType: string, required: true}
+      - {name: player, logicalType: string, required: true}
+      - {name: absent, logicalType: boolean, required: true}
+      - {name: exp_goals, logicalType: number, required: true, logicalTypeOptions: {minimum: 0, maximum: 5}}
+      - {name: p_score, logicalType: number, required: true, logicalTypeOptions: {minimum: 0, maximum: 1}}
+      - {name: p_two_plus, logicalType: number, required: true, logicalTypeOptions: {minimum: 0, maximum: 1}}
+    quality:
+      - {type: library, metric: rowCount, dimension: completeness, mustBeGreaterThan: 0}
+      - {type: library, metric: duplicateValues, dimension: uniqueness, arguments: {properties: [match_id, team, player_key]},
+         mustBe: 0}
+      - {type: custom, engine: bvb_predict, implementation: group_sum_at_most, dimension: validity,
+         name: player expected goals do not exceed the team's,
+         arguments: {group: [match_id, team], column: exp_goals, limit_column: team_lambda, tolerance: 0.0001}, mustBe: 0}
+team:
+  name: bvb-prediction
+  members:
+    - {username: messeb, role: data product owner}
+contractCreatedTs: "2026-12-07T00:00:00Z"
