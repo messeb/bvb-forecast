@@ -22,7 +22,7 @@ import numpy as np
 import pandas as pd
 import yaml
 
-from . import cards, metadb, players, quality, readme, tips
+from . import cards, metadb, players, position, quality, readme, tips
 from .config import CURATED_DIR, CURRENT_SEASON, FOCUS_TEAM, PRODUCT_DIR, RESULT_DELAY_HOURS, ROOT, SIMULATIONS
 from .features import build_features, implied_probabilities
 from .modeling import backtest, predict_fixtures, walkforward_poisson
@@ -287,6 +287,9 @@ def run(refresh: bool = False, as_of: str | None = None, sims: int = SIMULATIONS
             _write(bt.calibration, "calibration", run_id)
             _write(bt.importance, "feature_importance", run_id)
             _write(sims_out["BL1"][0], "sim_bundesliga", run_id)
+            position.record_run(CURATED_DIR, as_of_ts, matches, sims_out["BL1"][0], CURRENT_SEASON)
+            position.write_chart(CURATED_DIR, ROOT / "docs" / "images" / "bvb-matchday-position.svg",
+                                 matches, CURRENT_SEASON, as_of_ts)
             _write(sims_out["UCL"][0], "sim_ucl", run_id)
             _write(ucl_ko, "sim_ucl_knockout", run_id)
             pdist = pd.concat([points_distribution(sims_out["BL1"][1], FOCUS_TEAM).assign(competition="BL1"),

@@ -57,6 +57,9 @@ outputPorts:
      description: BVB's season from the club's perspective with ex-ante probabilities, plus the tip ledger.}
   - {name: players, version: "1.0.0", type: file, contractId: "urn:datacontract:bvb-prediction:players",
      description: Player scoring records, scoring shares and anytime-scorer forecasts for BVB fixtures.}
+  - {name: bundesliga_expectation, version: "1.0.0", type: file,
+     contractId: "urn:datacontract:bvb-prediction:bundesliga-expectation",
+     description: History of BVB's expected Bundesliga finish, one row per pipeline run, for the matchday chart.}
   - {name: absences, version: "2.0.0", type: file, contractId: "urn:datacontract:bvb-prediction:absences",
      description: Injury-feed absences as applied to the forecasts.}
 managementPorts:
