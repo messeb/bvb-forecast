@@ -1,24 +1,24 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="222" viewBox="0 0 800 222" role="img" aria-label="Next game: BVB v Bremen">
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="222" viewBox="0 0 800 222" role="img" aria-label="Next game: Bayern v BVB">
 <rect x="0.5" y="0.5" width="799" height="221" rx="14" fill="#161B22" stroke="#30363D"/>
-<text x="24.0" y="34.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#9AA4B2" text-anchor="start" letter-spacing="1.2">DFB-POKAL · ROUND 2</text>
-<text x="776.0" y="34.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#9AA4B2" text-anchor="end" letter-spacing="1.2">TUE 27 OCT 2026 · 20:45 CET</text>
-<rect x="24" y="50" width="280" height="66" rx="8" fill="#FDE100"/>
-<text x="164.0" y="90.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30.0" font-weight="800" fill="#111418" text-anchor="middle" letter-spacing="0.5">BVB</text>
-<text x="164.0" y="108.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9.5" font-weight="700" fill="#111418" text-anchor="middle" letter-spacing="1.5">HOME</text>
-<rect x="496" y="50" width="280" height="66" rx="8" fill="#2A3038"/>
-<text x="636.0" y="90.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30.0" font-weight="800" fill="#FFFFFF" text-anchor="middle" letter-spacing="0.5">BREMEN</text>
-<text x="636.0" y="108.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9.5" font-weight="700" fill="#9AA4B2" text-anchor="middle" letter-spacing="1.5">AWAY</text>
-<text x="400.0" y="92.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="38.0" font-weight="800" fill="#FFFFFF" text-anchor="middle" letter-spacing="0.0">2 : 0</text>
-<text x="400.0" y="112.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.0" font-weight="normal" fill="#9AA4B2" text-anchor="middle" letter-spacing="0.0">most likely score · 11.3%</text>
+<text x="24.0" y="34.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#9AA4B2" text-anchor="start" letter-spacing="1.2">BUNDESLIGA · MATCHDAY 8</text>
+<text x="776.0" y="34.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#9AA4B2" text-anchor="end" letter-spacing="1.2">SAT 31 OCT 2026 · 18:30 CET</text>
+<rect x="24" y="50" width="280" height="66" rx="8" fill="#2A3038"/>
+<text x="164.0" y="90.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30.0" font-weight="800" fill="#FFFFFF" text-anchor="middle" letter-spacing="0.5">BAYERN</text>
+<text x="164.0" y="108.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9.5" font-weight="700" fill="#9AA4B2" text-anchor="middle" letter-spacing="1.5">HOME</text>
+<rect x="496" y="50" width="280" height="66" rx="8" fill="#FDE100"/>
+<text x="636.0" y="90.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30.0" font-weight="800" fill="#111418" text-anchor="middle" letter-spacing="0.5">BVB</text>
+<text x="636.0" y="108.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9.5" font-weight="700" fill="#111418" text-anchor="middle" letter-spacing="1.5">AWAY</text>
+<text x="400.0" y="92.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="38.0" font-weight="800" fill="#FFFFFF" text-anchor="middle" letter-spacing="0.0">2 : 1</text>
+<text x="400.0" y="112.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.0" font-weight="normal" fill="#9AA4B2" text-anchor="middle" letter-spacing="0.0">most likely score · 8.7%</text>
 <clipPath id="bar"><rect x="24" y="134" width="752" height="30" rx="6"/></clipPath>
 <g clip-path="url(#bar)">
-<rect x="24.0" y="134" width="518.8" height="30" fill="#0AAC23"/>
-<rect x="545.8" y="134" width="127.7" height="30" fill="#9C9C9C"/>
-<rect x="676.5" y="134" width="99.5" height="30" fill="#DC3C3D"/>
+<rect x="24.0" y="134" width="534.3" height="30" fill="#DC3C3D"/>
+<rect x="561.3" y="134" width="123.6" height="30" fill="#9C9C9C"/>
+<rect x="688.0" y="134" width="88.0" height="30" fill="#0AAC23"/>
 </g>
-<text x="283.4" y="154.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.0" font-weight="700" fill="#FFFFFF" text-anchor="middle" letter-spacing="0.0">BVB 70%</text>
-<text x="609.7" y="154.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.0" font-weight="700" fill="#111418" text-anchor="middle" letter-spacing="0.0">Draw 17%</text>
-<text x="726.3" y="154.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.0" font-weight="700" fill="#FFFFFF" text-anchor="middle" letter-spacing="0.0">Bremen 13%</text>
-<text x="24.0" y="196.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.0" font-weight="normal" fill="#C9D1D9" text-anchor="start" letter-spacing="0.0">Expected goals 2.21 : 0.86 · likely BVB scorer S. Guirassy 41%</text>
-<text x="776.0" y="196.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.0" font-weight="normal" fill="#9AA4B2" text-anchor="end" letter-spacing="0.0">data as of 27 Oct 2026, 17:45 UTC</text>
+<text x="291.2" y="154.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.0" font-weight="700" fill="#FFFFFF" text-anchor="middle" letter-spacing="0.0">Bayern 72%</text>
+<text x="623.1" y="154.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.0" font-weight="700" fill="#111418" text-anchor="middle" letter-spacing="0.0">Draw 17%</text>
+<text x="732.0" y="154.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.0" font-weight="700" fill="#FFFFFF" text-anchor="middle" letter-spacing="0.0">BVB 12%</text>
+<text x="24.0" y="196.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.0" font-weight="normal" fill="#C9D1D9" text-anchor="start" letter-spacing="0.0">Expected goals 2.80 : 1.10 · likely BVB scorer S. Guirassy 24%</text>
+<text x="776.0" y="196.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.0" font-weight="normal" fill="#9AA4B2" text-anchor="end" letter-spacing="0.0">data as of 31 Oct 2026, 15:30 UTC</text>
 </svg>
