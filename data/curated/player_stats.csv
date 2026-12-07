@@ -29,24 +29,30 @@ season,competition,team,player,player_key,goals,penalties,goals_first_half,goals
 2026,ALL,1. FSV Mainz 05,E. Martel,e martel,1,0,0,1,1,1,2026-09-19 13:30:00+00:00,23,7,0.043478260869565216,0.14285714
 2026,ALL,1. FSV Mainz 05,P. Mwene,p mwene,1,0,1,0,0,1,2026-09-06 13:30:00+00:00,23,7,0.043478260869565216,0.14285714
 2026,ALL,1. FSV Mainz 05,William Bøving,w bving,1,0,0,1,1,1,2026-08-23 13:30:00+00:00,23,7,0.043478260869565216,0.14285714
-2026,ALL,AEK Athens,L. Majer,l majer,1,0,1,0,0,1,2026-10-14 19:00:00+00:00,2,2,0.5,0.5
-2026,ALL,AEK Athens,Razvan Marin,r marin,1,0,1,0,0,1,2026-09-08 16:45:00+00:00,2,2,0.5,0.5
-2026,ALL,AS Roma,D. Malen,d malen,2,0,0,2,0,1,2026-10-14 19:00:00+00:00,4,2,0.5,1
-2026,ALL,AS Roma,B. Cristante,b cristante,1,0,1,0,0,1,2026-09-10 16:45:00+00:00,4,2,0.25,0.5
-2026,ALL,AS Roma,Marten de Roon,m roon,1,0,1,0,0,1,2026-10-14 19:00:00+00:00,4,2,0.25,0.5
-2026,ALL,Arsenal,Bukayo Saka,b saka,1,0,0,1,0,1,2026-10-13 19:00:00+00:00,4,2,0.25,0.5
-2026,ALL,Arsenal,Eberechi Eze,e eze,1,0,0,1,0,1,2026-10-13 19:00:00+00:00,4,2,0.25,0.5
-2026,ALL,Arsenal,J. Timber,j timber,1,0,0,1,0,1,2026-10-13 19:00:00+00:00,4,2,0.25,0.5
-2026,ALL,Arsenal,M. Ødegaard,m degaard,1,0,0,1,0,1,2026-09-09 19:00:00+00:00,4,2,0.25,0.5
-2026,ALL,Aston Villa,Nicolas Jackson,n jackson,3,0,3,0,0,2,2026-10-14 19:00:00+00:00,9,2,0.3333333333333333,1.5
-2026,ALL,Aston Villa,Ross Barkley,r barkley,2,1,0,2,0,1,2026-10-14 19:00:00+00:00,9,2,0.2222222222222222,1
-2026,ALL,Aston Villa,Emiliano Buendía,e buendia,1,0,1,0,0,1,2026-09-08 16:45:00+00:00,9,2,0.1111111111111111,0.5
-2026,ALL,Aston Villa,J. Manzambi,j manzambi,1,0,1,0,0,1,2026-10-14 19:00:00+00:00,9,2,0.1111111111111111,0.5
-2026,ALL,Aston Villa,John McGinn,j mcginn,1,0,1,0,0,1,2026-09-08 16:45:00+00:00,9,2,0.1111111111111111,0.5
-2026,ALL,Aston Villa,T. Abraham,t abraham,1,0,0,1,1,1,2026-10-14 19:00:00+00:00,9,2,0.1111111111111111,0.5
-2026,ALL,Atlético Madrid,Ademola Lookman,a lookman,1,0,0,1,1,1,2026-10-13 19:00:00+00:00,3,2,0.3333333333333333,0.5
-2026,ALL,Atlético Madrid,M. Llorente,m llorente,1,0,1,0,0,1,2026-09-09 19:00:00+00:00,3,2,0.3333333333333333,0.5
-2026,ALL,Atlético Madrid,Pablo Barrios Rivas,p rivas,1,0,1,0,0,1,2026-10-13 19:00:00+00:00,3,2,0.3333333333333333,0.5
+2026,ALL,AEK Athens,L. Majer,l majer,1,0,1,0,0,1,2026-10-14 19:00:00+00:00,3,3,0.3333333333333333,0.33333333
+2026,ALL,AEK Athens,Razvan Marin,r marin,1,0,1,0,0,1,2026-09-08 16:45:00+00:00,3,3,0.3333333333333333,0.33333333
+2026,ALL,AEK Athens,Stavros Pilios,s pilios,1,0,0,1,0,1,2026-10-20 19:00:00+00:00,3,3,0.3333333333333333,0.33333333
+2026,ALL,AS Roma,D. Malen,d malen,3,1,0,3,0,2,2026-10-20 19:00:00+00:00,8,3,0.375,1
+2026,ALL,AS Roma,B. Cristante,b cristante,1,0,1,0,0,1,2026-09-10 16:45:00+00:00,8,3,0.125,0.33333333
+2026,ALL,AS Roma,Mario Hermoso,m hermoso,1,0,1,0,0,1,2026-10-20 19:00:00+00:00,8,3,0.125,0.33333333
+2026,ALL,AS Roma,Marten de Roon,m roon,1,0,1,0,0,1,2026-10-14 19:00:00+00:00,8,3,0.125,0.33333333
+2026,ALL,AS Roma,N. Molina,n molina,1,0,1,0,0,1,2026-10-20 19:00:00+00:00,8,3,0.125,0.33333333
+2026,ALL,AS Roma,Niccolò Pisilli,n pisilli,1,0,0,1,0,1,2026-10-20 19:00:00+00:00,8,3,0.125,0.33333333
+2026,ALL,Arsenal,Eberechi Eze,e eze,2,0,1,1,0,2,2026-10-21 19:00:00+00:00,6,3,0.3333333333333333,0.66666667
+2026,ALL,Arsenal,Bukayo Saka,b saka,1,0,0,1,0,1,2026-10-13 19:00:00+00:00,6,3,0.16666666666666666,0.33333333
+2026,ALL,Arsenal,D. Rice,d rice,1,0,0,1,1,1,2026-10-21 19:00:00+00:00,6,3,0.16666666666666666,0.33333333
+2026,ALL,Arsenal,J. Timber,j timber,1,0,0,1,0,1,2026-10-13 19:00:00+00:00,6,3,0.16666666666666666,0.33333333
+2026,ALL,Arsenal,M. Ødegaard,m degaard,1,0,0,1,0,1,2026-09-09 19:00:00+00:00,6,3,0.16666666666666666,0.33333333
+2026,ALL,Aston Villa,Nicolas Jackson,n jackson,3,0,3,0,0,2,2026-10-14 19:00:00+00:00,12,3,0.25,1
+2026,ALL,Aston Villa,Ross Barkley,r barkley,3,1,1,2,0,2,2026-10-21 19:00:00+00:00,12,3,0.25,1
+2026,ALL,Aston Villa,Emiliano Buendía,e buendia,2,1,2,0,0,2,2026-10-21 19:00:00+00:00,12,3,0.16666666666666666,0.66666667
+2026,ALL,Aston Villa,J. Manzambi,j manzambi,1,0,1,0,0,1,2026-10-14 19:00:00+00:00,12,3,0.08333333333333333,0.33333333
+2026,ALL,Aston Villa,John McGinn,j mcginn,1,0,1,0,0,1,2026-09-08 16:45:00+00:00,12,3,0.08333333333333333,0.33333333
+2026,ALL,Aston Villa,T. Abraham,t abraham,1,0,0,1,1,1,2026-10-14 19:00:00+00:00,12,3,0.08333333333333333,0.33333333
+2026,ALL,Atlético Madrid,Ademola Lookman,a lookman,1,0,0,1,1,1,2026-10-13 19:00:00+00:00,4,3,0.25,0.33333333
+2026,ALL,Atlético Madrid,Alvarez,alvarez,1,0,0,1,0,1,2026-10-20 19:00:00+00:00,4,3,0.25,0.33333333
+2026,ALL,Atlético Madrid,M. Llorente,m llorente,1,0,1,0,0,1,2026-09-09 19:00:00+00:00,4,3,0.25,0.33333333
+2026,ALL,Atlético Madrid,Pablo Barrios Rivas,p rivas,1,0,1,0,0,1,2026-10-13 19:00:00+00:00,4,3,0.25,0.33333333
 2026,ALL,Bayer 04 Leverkusen,P. Schick,p schick,7,0,3,4,3,7,2026-10-18 13:30:00+00:00,20,7,0.35,1
 2026,ALL,Bayer 04 Leverkusen,C. Kofane,c kofane,3,0,1,2,2,3,2026-09-12 13:30:00+00:00,20,7,0.15,0.42857143
 2026,ALL,Bayer 04 Leverkusen,Ibrahim Maza,i maza,2,0,1,1,0,2,2026-10-18 13:30:00+00:00,20,7,0.1,0.28571429
@@ -58,31 +64,39 @@ season,competition,team,player,player_key,goals,penalties,goals_first_half,goals
 2026,ALL,Bayer 04 Leverkusen,Miguel Gutiérrez,m gutierrez,1,0,0,1,0,1,2026-09-20 13:30:00+00:00,20,7,0.05,0.14285714
 2026,ALL,Bayer 04 Leverkusen,Nathan Tella,n tella,1,0,0,1,0,1,2026-08-22 11:00:00+00:00,20,7,0.05,0.14285714
 2026,ALL,Bayer 04 Leverkusen,Robert Andrich,r andrich,1,0,1,0,0,1,2026-10-10 13:30:00+00:00,20,7,0.05,0.14285714
-2026,ALL,Bodø/Glimt,Fredrik Sjøvold,f sjvold,1,0,0,1,0,1,2026-10-14 19:00:00+00:00,1,2,1.0,0.5
-2026,ALL,Borussia Dortmund,S. Guirassy,s guirassy,4,1,1,3,2,3,2026-09-08 19:00:00+00:00,19,9,0.21052631578947367,0.44444444
-2026,ALL,Borussia Dortmund,Fabio Silva,f silva,3,0,1,2,0,3,2026-09-12 13:30:00+00:00,19,9,0.15789473684210525,0.33333333
-2026,ALL,Borussia Dortmund,Daniel Svensson,d svensson,2,0,1,1,1,2,2026-10-09 18:30:00+00:00,19,9,0.10526315789473684,0.22222222
-2026,ALL,Borussia Dortmund,F. Nmecha,f nmecha,2,0,0,2,2,1,2026-09-12 13:30:00+00:00,19,9,0.10526315789473684,0.22222222
-2026,ALL,Borussia Dortmund,Samuele Inácio,s inacio,2,0,1,1,0,1,2026-09-01 18:45:00+00:00,19,9,0.10526315789473684,0.22222222
-2026,ALL,Borussia Dortmund,Giannis Konstantelias,g konstantelias,1,0,0,1,0,1,2026-08-29 16:30:00+00:00,19,9,0.05263157894736842,0.11111111
-2026,ALL,Borussia Dortmund,M. Beier,m beier,1,0,0,1,0,1,2026-09-19 16:30:00+00:00,19,9,0.05263157894736842,0.11111111
-2026,ALL,Borussia Dortmund,N. Schlotterbeck,n schlotterbeck,1,0,0,1,1,1,2026-10-09 18:30:00+00:00,19,9,0.05263157894736842,0.11111111
-2026,ALL,Borussia Mönchengladbach,H. Bolin,h bolin,4,0,3,1,0,2,2026-09-05 13:30:00+00:00,13,7,0.3076923076923077,0.57142857
-2026,ALL,Borussia Mönchengladbach,J. Scally,j scally,2,0,1,1,0,2,2026-10-11 13:30:00+00:00,13,7,0.15384615384615385,0.28571429
-2026,ALL,Borussia Mönchengladbach,W. Mohya,w mohya,2,0,0,2,0,2,2026-10-18 15:30:00+00:00,13,7,0.15384615384615385,0.28571429
-2026,ALL,Borussia Mönchengladbach,Daiki Hashioka,d hashioka,1,0,1,0,0,1,2026-08-23 13:30:00+00:00,13,7,0.07692307692307693,0.14285714
-2026,ALL,Borussia Mönchengladbach,F. Neuhaus,f neuhaus,1,0,1,0,0,1,2026-09-19 13:30:00+00:00,13,7,0.07692307692307693,0.14285714
-2026,ALL,Borussia Mönchengladbach,Isac Lidberg,i lidberg,1,0,0,1,0,1,2026-09-19 13:30:00+00:00,13,7,0.07692307692307693,0.14285714
-2026,ALL,Borussia Mönchengladbach,Lukas Ullrich,l ullrich,1,0,0,1,0,1,2026-08-23 13:30:00+00:00,13,7,0.07692307692307693,0.14285714
-2026,ALL,Borussia Mönchengladbach,S. Machino,s machino,1,1,0,1,1,1,2026-09-19 13:30:00+00:00,13,7,0.07692307692307693,0.14285714
-2026,ALL,Club Brugge,Nicolò Tresoldi,n tresoldi,4,1,1,3,0,2,2026-10-13 19:00:00+00:00,6,2,0.6666666666666666,2
-2026,ALL,Club Brugge,Hugo Vetlesen,h vetlesen,1,0,1,0,0,1,2026-09-08 16:45:00+00:00,6,2,0.16666666666666666,0.5
-2026,ALL,Club Brugge,Romeo Vermant,r vermant,1,0,0,1,1,1,2026-10-13 19:00:00+00:00,6,2,0.16666666666666666,0.5
-2026,ALL,Como,Assane Diao,a diao,2,0,1,1,0,2,2026-10-14 16:45:00+00:00,6,2,0.3333333333333333,1
-2026,ALL,Como,A. Douvikas,a douvikas,1,0,1,0,0,1,2026-09-10 19:00:00+00:00,6,2,0.16666666666666666,0.5
-2026,ALL,Como,M. Baturina,m baturina,1,0,1,0,0,1,2026-09-10 19:00:00+00:00,6,2,0.16666666666666666,0.5
-2026,ALL,Como,M. Perrone,m perrone,1,0,0,1,1,1,2026-09-10 19:00:00+00:00,6,2,0.16666666666666666,0.5
-2026,ALL,Como,Tasos Douvikas,t douvikas,1,0,0,1,1,1,2026-10-14 16:45:00+00:00,6,2,0.16666666666666666,0.5
+2026,ALL,Bodø/Glimt,Andreas Helmersen,a helmersen,1,0,0,1,0,1,2026-10-20 19:00:00+00:00,4,3,0.25,0.33333333
+2026,ALL,Bodø/Glimt,Fredrik Sjøvold,f sjvold,1,0,0,1,0,1,2026-10-14 19:00:00+00:00,4,3,0.25,0.33333333
+2026,ALL,Bodø/Glimt,Jens Petter Hauge,j hauge,1,0,1,0,0,1,2026-10-20 19:00:00+00:00,4,3,0.25,0.33333333
+2026,ALL,Bodø/Glimt,S. Brunstad Fet,s fet,1,0,0,1,1,1,2026-10-20 19:00:00+00:00,4,3,0.25,0.33333333
+2026,ALL,Borussia Dortmund,S. Guirassy,s guirassy,6,1,2,4,2,4,2026-10-20 16:45:00+00:00,21,10,0.2857142857142857,0.6
+2026,ALL,Borussia Dortmund,Fabio Silva,f silva,3,0,1,2,0,3,2026-09-12 13:30:00+00:00,21,10,0.14285714285714285,0.3
+2026,ALL,Borussia Dortmund,Daniel Svensson,d svensson,2,0,1,1,1,2,2026-10-09 18:30:00+00:00,21,10,0.09523809523809523,0.2
+2026,ALL,Borussia Dortmund,F. Nmecha,f nmecha,2,0,0,2,2,1,2026-09-12 13:30:00+00:00,21,10,0.09523809523809523,0.2
+2026,ALL,Borussia Dortmund,Samuele Inácio,s inacio,2,0,1,1,0,1,2026-09-01 18:45:00+00:00,21,10,0.09523809523809523,0.2
+2026,ALL,Borussia Dortmund,Giannis Konstantelias,g konstantelias,1,0,0,1,0,1,2026-08-29 16:30:00+00:00,21,10,0.047619047619047616,0.1
+2026,ALL,Borussia Dortmund,M. Beier,m beier,1,0,0,1,0,1,2026-09-19 16:30:00+00:00,21,10,0.047619047619047616,0.1
+2026,ALL,Borussia Dortmund,N. Schlotterbeck,n schlotterbeck,1,0,0,1,1,1,2026-10-09 18:30:00+00:00,21,10,0.047619047619047616,0.1
+2026,ALL,Borussia Mönchengladbach,H. Bolin,h bolin,4,0,3,1,0,2,2026-09-05 13:30:00+00:00,16,8,0.25,0.5
+2026,ALL,Borussia Mönchengladbach,J. Scally,j scally,3,0,2,1,0,3,2026-10-23 18:30:00+00:00,16,8,0.1875,0.375
+2026,ALL,Borussia Mönchengladbach,W. Mohya,w mohya,3,0,0,3,0,3,2026-10-23 18:30:00+00:00,16,8,0.1875,0.375
+2026,ALL,Borussia Mönchengladbach,S. Machino,s machino,2,1,0,2,1,2,2026-10-23 18:30:00+00:00,16,8,0.125,0.25
+2026,ALL,Borussia Mönchengladbach,Daiki Hashioka,d hashioka,1,0,1,0,0,1,2026-08-23 13:30:00+00:00,16,8,0.0625,0.125
+2026,ALL,Borussia Mönchengladbach,F. Neuhaus,f neuhaus,1,0,1,0,0,1,2026-09-19 13:30:00+00:00,16,8,0.0625,0.125
+2026,ALL,Borussia Mönchengladbach,Isac Lidberg,i lidberg,1,0,0,1,0,1,2026-09-19 13:30:00+00:00,16,8,0.0625,0.125
+2026,ALL,Borussia Mönchengladbach,Lukas Ullrich,l ullrich,1,0,0,1,0,1,2026-08-23 13:30:00+00:00,16,8,0.0625,0.125
+2026,ALL,Club Brugge,Nicolò Tresoldi,n tresoldi,4,1,1,3,0,2,2026-10-13 19:00:00+00:00,9,3,0.4444444444444444,1.3333333
+2026,ALL,Club Brugge,Carlos Forbs,c forbs,1,0,0,1,0,1,2026-10-21 19:00:00+00:00,9,3,0.1111111111111111,0.33333333
+2026,ALL,Club Brugge,H. Vanaken,h vanaken,1,0,0,1,0,1,2026-10-21 19:00:00+00:00,9,3,0.1111111111111111,0.33333333
+2026,ALL,Club Brugge,Hugo Vetlesen,h vetlesen,1,0,1,0,0,1,2026-09-08 16:45:00+00:00,9,3,0.1111111111111111,0.33333333
+2026,ALL,Club Brugge,Joaquin Seys,j seys,1,0,0,1,0,1,2026-10-21 19:00:00+00:00,9,3,0.1111111111111111,0.33333333
+2026,ALL,Club Brugge,Romeo Vermant,r vermant,1,0,0,1,1,1,2026-10-13 19:00:00+00:00,9,3,0.1111111111111111,0.33333333
+2026,ALL,Como,Assane Diao,a diao,2,0,1,1,0,2,2026-10-14 16:45:00+00:00,10,3,0.2,0.66666667
+2026,ALL,Como,Nicolás Paz,n paz,2,0,1,1,0,1,2026-10-21 16:45:00+00:00,10,3,0.2,0.66666667
+2026,ALL,Como,Tasos Douvikas,t douvikas,2,0,0,2,1,2,2026-10-21 16:45:00+00:00,10,3,0.2,0.66666667
+2026,ALL,Como,A. Douvikas,a douvikas,1,0,1,0,0,1,2026-09-10 19:00:00+00:00,10,3,0.1,0.33333333
+2026,ALL,Como,Jacobo Ramón,j ramon,1,0,0,1,1,1,2026-10-21 16:45:00+00:00,10,3,0.1,0.33333333
+2026,ALL,Como,M. Baturina,m baturina,1,0,1,0,0,1,2026-09-10 19:00:00+00:00,10,3,0.1,0.33333333
+2026,ALL,Como,M. Perrone,m perrone,1,0,0,1,1,1,2026-09-10 19:00:00+00:00,10,3,0.1,0.33333333
 2026,ALL,DSC Arminia Bielefeld,Joel Grodowski,j grodowski,1,0,1,0,0,1,2026-08-22 16:00:00+00:00,2,1,0.5,1
 2026,ALL,DSC Arminia Bielefeld,Stefano Russo,s russo,1,0,1,0,0,1,2026-08-22 16:00:00+00:00,2,1,0.5,1
 2026,ALL,Dynamo Dresden,Ben Bobzien,b bobzien,1,0,1,0,0,1,2026-08-23 13:30:00+00:00,6,1,0.16666666666666666,1
@@ -110,27 +124,28 @@ season,competition,team,player,player_key,goals,penalties,goals_first_half,goals
 2026,ALL,FC Augsburg,Calvin Brackelmann,c brackelmann,1,0,0,1,0,1,2026-09-19 13:30:00+00:00,18,7,0.05555555555555555,0.14285714
 2026,ALL,FC Augsburg,K. Jakic,k jakic,1,0,0,1,1,1,2026-08-22 11:00:00+00:00,18,7,0.05555555555555555,0.14285714
 2026,ALL,FC Augsburg,Mert Kömür,m komur,1,0,0,1,1,1,2026-10-17 13:30:00+00:00,18,7,0.05555555555555555,0.14285714
-2026,ALL,FC Barcelona,K. Adeyemi,k adeyemi,2,0,1,1,0,2,2026-10-13 19:00:00+00:00,9,2,0.2222222222222222,1
-2026,ALL,FC Barcelona,Raphinha,raphinha,2,0,1,1,0,1,2026-09-09 16:45:00+00:00,9,2,0.2222222222222222,1
-2026,ALL,FC Barcelona,Anthony Gordon,a gordon,1,0,0,1,0,1,2026-10-13 19:00:00+00:00,9,2,0.1111111111111111,0.5
-2026,ALL,FC Barcelona,F. Lopez,f lopez,1,0,0,1,0,1,2026-10-13 19:00:00+00:00,9,2,0.1111111111111111,0.5
-2026,ALL,FC Barcelona,Gabriel Jesus,g jesus,1,0,0,1,1,1,2026-09-09 16:45:00+00:00,9,2,0.1111111111111111,0.5
-2026,ALL,FC Barcelona,J. Cancelo,j cancelo,1,0,1,0,0,1,2026-10-13 19:00:00+00:00,9,2,0.1111111111111111,0.5
-2026,ALL,FC Barcelona,Lamine Yamal,l yamal,1,0,0,1,1,1,2026-09-09 16:45:00+00:00,9,2,0.1111111111111111,0.5
-2026,ALL,FC Bayern München,H. Kane,h kane,9,3,2,7,1,6,2026-10-17 16:30:00+00:00,34,9,0.2647058823529412,1
-2026,ALL,FC Bayern München,M. Olise,m olise,8,0,2,6,3,5,2026-10-17 16:30:00+00:00,34,9,0.23529411764705882,0.88888889
-2026,ALL,FC Bayern München,Luis Díaz,l diaz,5,0,1,4,1,3,2026-10-17 16:30:00+00:00,34,9,0.14705882352941177,0.55555556
-2026,ALL,FC Bayern München,Aleksandar Pavlovic,a pavlovic,2,0,1,1,1,2,2026-10-17 16:30:00+00:00,34,9,0.058823529411764705,0.22222222
-2026,ALL,FC Bayern München,I. Saibari,i saibari,2,0,0,2,0,2,2026-10-10 13:30:00+00:00,34,9,0.058823529411764705,0.22222222
-2026,ALL,FC Bayern München,Jamal Musiala,j musiala,2,0,1,1,0,2,2026-09-18 18:30:00+00:00,34,9,0.058823529411764705,0.22222222
-2026,ALL,FC Bayern München,Alphonso Davies,a davies,1,0,0,1,1,1,2026-09-10 19:00:00+00:00,34,9,0.029411764705882353,0.11111111
-2026,ALL,FC Bayern München,Dayot Upamecano,d upamecano,1,0,1,0,0,1,2026-08-28 18:30:00+00:00,34,9,0.029411764705882353,0.11111111
-2026,ALL,FC Bayern München,Lennart Karl,l karl,1,0,1,0,0,1,2026-09-13 15:30:00+00:00,34,9,0.029411764705882353,0.11111111
-2026,ALL,FC Bayern München,N. Brown,n brown,1,0,0,1,1,1,2026-10-10 13:30:00+00:00,34,9,0.029411764705882353,0.11111111
-2026,ALL,FC Bayern München,T. Bischof,t bischof,1,0,1,0,0,1,2026-09-02 18:45:00+00:00,34,9,0.029411764705882353,0.11111111
+2026,ALL,FC Barcelona,K. Adeyemi,k adeyemi,2,0,1,1,0,2,2026-10-13 19:00:00+00:00,11,3,0.18181818181818182,0.66666667
+2026,ALL,FC Barcelona,Lamine Yamal,l yamal,2,0,0,2,2,2,2026-10-20 19:00:00+00:00,11,3,0.18181818181818182,0.66666667
+2026,ALL,FC Barcelona,Raphinha,raphinha,2,0,1,1,0,1,2026-09-09 16:45:00+00:00,11,3,0.18181818181818182,0.66666667
+2026,ALL,FC Barcelona,Anthony Gordon,a gordon,1,0,0,1,0,1,2026-10-13 19:00:00+00:00,11,3,0.09090909090909091,0.33333333
+2026,ALL,FC Barcelona,F. Lopez,f lopez,1,0,0,1,0,1,2026-10-13 19:00:00+00:00,11,3,0.09090909090909091,0.33333333
+2026,ALL,FC Barcelona,Gabriel Jesus,g jesus,1,0,0,1,1,1,2026-09-09 16:45:00+00:00,11,3,0.09090909090909091,0.33333333
+2026,ALL,FC Barcelona,J. Cancelo,j cancelo,1,0,1,0,0,1,2026-10-13 19:00:00+00:00,11,3,0.09090909090909091,0.33333333
+2026,ALL,FC Barcelona,X. Espart,x espart,1,0,0,1,0,1,2026-10-20 19:00:00+00:00,11,3,0.09090909090909091,0.33333333
+2026,ALL,FC Bayern München,H. Kane,h kane,10,4,2,8,1,7,2026-10-21 19:00:00+00:00,36,10,0.2777777777777778,1
+2026,ALL,FC Bayern München,M. Olise,m olise,8,0,2,6,3,5,2026-10-17 16:30:00+00:00,36,10,0.2222222222222222,0.8
+2026,ALL,FC Bayern München,Luis Díaz,l diaz,5,0,1,4,1,3,2026-10-17 16:30:00+00:00,36,10,0.1388888888888889,0.5
+2026,ALL,FC Bayern München,Alphonso Davies,a davies,2,0,1,1,1,2,2026-10-21 19:00:00+00:00,36,10,0.05555555555555555,0.2
+2026,ALL,FC Bayern München,Aleksandar Pavlovic,a pavlovic,2,0,1,1,1,2,2026-10-17 16:30:00+00:00,36,10,0.05555555555555555,0.2
+2026,ALL,FC Bayern München,I. Saibari,i saibari,2,0,0,2,0,2,2026-10-10 13:30:00+00:00,36,10,0.05555555555555555,0.2
+2026,ALL,FC Bayern München,Jamal Musiala,j musiala,2,0,1,1,0,2,2026-09-18 18:30:00+00:00,36,10,0.05555555555555555,0.2
+2026,ALL,FC Bayern München,Dayot Upamecano,d upamecano,1,0,1,0,0,1,2026-08-28 18:30:00+00:00,36,10,0.027777777777777776,0.1
+2026,ALL,FC Bayern München,Lennart Karl,l karl,1,0,1,0,0,1,2026-09-13 15:30:00+00:00,36,10,0.027777777777777776,0.1
+2026,ALL,FC Bayern München,N. Brown,n brown,1,0,0,1,1,1,2026-10-10 13:30:00+00:00,36,10,0.027777777777777776,0.1
+2026,ALL,FC Bayern München,T. Bischof,t bischof,1,0,1,0,0,1,2026-09-02 18:45:00+00:00,36,10,0.027777777777777776,0.1
 2026,ALL,FC Carl Zeiss Jena,Elias Löder,e loder,1,0,1,0,0,1,2026-08-23 13:30:00+00:00,1,1,1.0,1
-2026,ALL,FC Porto,Gabriel Veiga,g veiga,1,0,0,1,0,1,2026-10-14 19:00:00+00:00,2,2,0.5,0.5
-2026,ALL,FC Porto,Samu,samu,1,0,0,1,0,1,2026-10-14 19:00:00+00:00,2,2,0.5,0.5
+2026,ALL,FC Porto,Gabriel Veiga,g veiga,1,0,0,1,0,1,2026-10-14 19:00:00+00:00,2,3,0.5,0.33333333
+2026,ALL,FC Porto,Samu,samu,1,0,0,1,0,1,2026-10-14 19:00:00+00:00,2,3,0.5,0.33333333
 2026,ALL,FC Schalke 04,Edin Dzeko,e dzeko,2,1,0,2,2,1,2026-08-24 18:45:00+00:00,9,7,0.2222222222222222,0.28571429
 2026,ALL,FC Schalke 04,A. Aouchiche,a aouchiche,1,0,0,1,0,1,2026-09-11 18:30:00+00:00,9,7,0.1111111111111111,0.14285714
 2026,ALL,FC Schalke 04,Dejan Ljubicic,d ljubicic,1,0,0,1,0,1,2026-08-24 18:45:00+00:00,9,7,0.1111111111111111,0.14285714
@@ -139,13 +154,17 @@ season,competition,team,player,player_key,goals,penalties,goals_first_half,goals
 2026,ALL,FC Schalke 04,M. Sylla,m sylla,1,0,0,1,1,1,2026-08-24 18:45:00+00:00,9,7,0.1111111111111111,0.14285714
 2026,ALL,FC Schalke 04,M. Wöber,m wober,1,0,0,1,1,1,2026-09-11 18:30:00+00:00,9,7,0.1111111111111111,0.14285714
 2026,ALL,FC Schalke 04,R. Gosens,r gosens,1,0,1,0,0,1,2026-09-11 18:30:00+00:00,9,7,0.1111111111111111,0.14285714
-2026,ALL,Fenerbahçe,A. Brown,a brown,1,0,0,1,0,1,2026-09-10 16:45:00+00:00,1,2,1.0,0.5
-2026,ALL,Feyenoord,A. Hadj Moussa,a moussa,1,0,0,1,0,1,2026-10-14 16:45:00+00:00,4,2,0.25,0.5
-2026,ALL,Feyenoord,Gjivai Zechiël,g zechiel,1,0,1,0,0,1,2026-10-14 16:45:00+00:00,4,2,0.25,0.5
-2026,ALL,Feyenoord,S. Steijn,s steijn,1,0,0,1,1,1,2026-09-09 16:45:00+00:00,4,2,0.25,0.5
+2026,ALL,Fenerbahçe,A. Brown,a brown,1,0,0,1,0,1,2026-09-10 16:45:00+00:00,3,3,0.3333333333333333,0.33333333
+2026,ALL,Fenerbahçe,M. Greenwood,m greenwood,1,0,1,0,0,1,2026-10-20 16:45:00+00:00,3,3,0.3333333333333333,0.33333333
+2026,ALL,Fenerbahçe,Oguz Aydin,o aydin,1,0,1,0,0,1,2026-10-20 16:45:00+00:00,3,3,0.3333333333333333,0.33333333
+2026,ALL,Feyenoord,A. Hadj Moussa,a moussa,1,0,0,1,0,1,2026-10-14 16:45:00+00:00,4,3,0.25,0.33333333
+2026,ALL,Feyenoord,Gjivai Zechiël,g zechiel,1,0,1,0,0,1,2026-10-14 16:45:00+00:00,4,3,0.25,0.33333333
+2026,ALL,Feyenoord,S. Steijn,s steijn,1,0,0,1,1,1,2026-09-09 16:45:00+00:00,4,3,0.25,0.33333333
 2026,ALL,Fortuna Düsseldorf,F. Schleusener,f schleusener,1,0,0,1,1,1,2026-08-23 16:00:00+00:00,1,1,1.0,1
-2026,ALL,Galatasaray,Aleksei Batrakov,a batrakov,1,0,1,0,0,1,2026-10-13 19:00:00+00:00,2,2,0.5,0.5
-2026,ALL,Galatasaray,Lucas Torreira,l torreira,1,0,1,0,0,1,2026-09-09 19:00:00+00:00,2,2,0.5,0.5
+2026,ALL,Galatasaray,Aleksei Batrakov,a batrakov,2,0,2,0,0,2,2026-10-21 16:45:00+00:00,6,3,0.3333333333333333,0.66666667
+2026,ALL,Galatasaray,Lucas Torreira,l torreira,2,0,1,1,0,2,2026-10-21 16:45:00+00:00,6,3,0.3333333333333333,0.66666667
+2026,ALL,Galatasaray,Victor Osimhen,v osimhen,1,0,0,1,0,1,2026-10-21 16:45:00+00:00,6,3,0.16666666666666666,0.33333333
+2026,ALL,Galatasaray,Y. Akgün,y akgun,1,0,1,0,0,1,2026-10-21 16:45:00+00:00,6,3,0.16666666666666666,0.33333333
 2026,ALL,Hallescher FC,Niclas Stierlin,n stierlin,1,0,0,1,1,1,2026-08-24 18:45:00+00:00,2,1,0.5,1
 2026,ALL,Hallescher FC,V. Kastull,v kastull,1,0,1,0,0,1,2026-08-24 18:45:00+00:00,2,1,0.5,1
 2026,ALL,Hamburger SV,A. Grønbæk,a grnbk,2,0,1,1,0,1,2026-08-24 16:00:00+00:00,9,7,0.2222222222222222,0.28571429
@@ -162,60 +181,77 @@ season,competition,team,player,player_key,goals,penalties,goals_first_half,goals
 2026,ALL,Hertha BSC,P. Seguin,p seguin,1,0,0,1,0,1,2026-08-22 13:30:00+00:00,1,1,1.0,1
 2026,ALL,Holstein Kiel,G. Balzi,g balzi,1,0,0,1,1,1,2026-08-22 16:00:00+00:00,2,1,0.5,1
 2026,ALL,Holstein Kiel,Phil Harres,p harres,1,0,1,0,0,1,2026-08-22 16:00:00+00:00,2,1,0.5,1
-2026,ALL,Inter,Lautaro Martínez,l martinez,2,0,1,1,1,1,2026-10-13 19:00:00+00:00,4,2,0.5,1
-2026,ALL,Inter,Ange-Yoan Bonny,a bonny,1,0,0,1,1,1,2026-10-13 19:00:00+00:00,4,2,0.25,0.5
-2026,ALL,Inter,Carlos Augusto,c augusto,1,0,0,1,1,1,2026-09-08 19:00:00+00:00,4,2,0.25,0.5
+2026,ALL,Inter,Carlos Augusto,c augusto,2,0,0,2,2,2,2026-10-21 19:00:00+00:00,5,3,0.4,0.66666667
+2026,ALL,Inter,Lautaro Martínez,l martinez,2,0,1,1,1,1,2026-10-13 19:00:00+00:00,5,3,0.4,0.66666667
+2026,ALL,Inter,Ange-Yoan Bonny,a bonny,1,0,0,1,1,1,2026-10-13 19:00:00+00:00,5,3,0.2,0.33333333
 2026,ALL,Karlsruher SC,Marvin Wanitzek,m wanitzek,1,0,0,1,0,1,2026-08-21 16:00:00+00:00,2,1,0.5,1
 2026,ALL,Karlsruher SC,Sebastian Jung,s jung,1,0,0,1,1,1,2026-08-21 16:00:00+00:00,2,1,0.5,1
-2026,ALL,LASK,Florian Flecker,f flecker,2,0,0,2,1,1,2026-10-14 16:45:00+00:00,3,2,0.6666666666666666,1
-2026,ALL,LASK,Robert Ljubicic,r ljubicic,1,0,0,1,0,1,2026-10-14 16:45:00+00:00,3,2,0.3333333333333333,0.5
-2026,ALL,Lille,A. Ueda,a ueda,1,0,1,0,0,1,2026-09-08 19:00:00+00:00,2,2,0.5,0.5
-2026,ALL,Lille,Alexsandro,alexsandro,1,0,1,0,0,1,2026-09-08 19:00:00+00:00,2,2,0.5,0.5
-2026,ALL,Liverpool,Bradley Barcola,b barcola,3,0,2,1,0,1,2026-10-14 16:45:00+00:00,8,2,0.375,1.5
-2026,ALL,Liverpool,A. Mac Allister,a allister,1,0,0,1,0,1,2026-09-09 19:00:00+00:00,8,2,0.125,0.5
-2026,ALL,Liverpool,D. Szoboszlai,d szoboszlai,1,0,1,0,0,1,2026-09-09 19:00:00+00:00,8,2,0.125,0.5
-2026,ALL,Liverpool,J. Frimpong,j frimpong,1,0,0,1,0,1,2026-10-14 16:45:00+00:00,8,2,0.125,0.5
-2026,ALL,Liverpool,Lewis Koumas,l koumas,1,0,0,1,0,1,2026-10-14 16:45:00+00:00,8,2,0.125,0.5
-2026,ALL,Liverpool,R. Araujo,r araujo,1,0,1,0,0,1,2026-10-14 16:45:00+00:00,8,2,0.125,0.5
+2026,ALL,LASK,Florian Flecker,f flecker,2,0,0,2,1,1,2026-10-14 16:45:00+00:00,6,3,0.3333333333333333,0.66666667
+2026,ALL,LASK,Christoph Lang,c lang,1,0,1,0,0,1,2026-10-21 19:00:00+00:00,6,3,0.16666666666666666,0.33333333
+2026,ALL,LASK,Robert Ljubicic,r ljubicic,1,0,0,1,0,1,2026-10-14 16:45:00+00:00,6,3,0.16666666666666666,0.33333333
+2026,ALL,LASK,Samuel Adeniran,s adeniran,1,0,0,1,0,1,2026-10-21 19:00:00+00:00,6,3,0.16666666666666666,0.33333333
+2026,ALL,LASK,S. Kalajdzic,s kalajdzic,1,0,0,1,0,1,2026-10-21 19:00:00+00:00,6,3,0.16666666666666666,0.33333333
+2026,ALL,Lille,Soriba Diaoune,s diaoune,2,0,2,0,0,1,2026-10-21 16:45:00+00:00,4,3,0.5,0.66666667
+2026,ALL,Lille,A. Ueda,a ueda,1,0,1,0,0,1,2026-09-08 19:00:00+00:00,4,3,0.25,0.33333333
+2026,ALL,Lille,Alexsandro,alexsandro,1,0,1,0,0,1,2026-09-08 19:00:00+00:00,4,3,0.25,0.33333333
+2026,ALL,Liverpool,A. Mac Allister,a allister,3,0,1,2,0,2,2026-10-20 19:00:00+00:00,12,3,0.25,1
+2026,ALL,Liverpool,Bradley Barcola,b barcola,3,0,2,1,0,1,2026-10-14 16:45:00+00:00,12,3,0.25,1
+2026,ALL,Liverpool,Ronald Araújo,r araujo,2,0,1,1,0,2,2026-10-20 19:00:00+00:00,12,3,0.16666666666666666,0.66666667
+2026,ALL,Liverpool,D. Szoboszlai,d szoboszlai,1,0,1,0,0,1,2026-09-09 19:00:00+00:00,12,3,0.08333333333333333,0.33333333
+2026,ALL,Liverpool,Florian Wirtz,f wirtz,1,0,0,1,0,1,2026-10-20 19:00:00+00:00,12,3,0.08333333333333333,0.33333333
+2026,ALL,Liverpool,J. Frimpong,j frimpong,1,0,0,1,0,1,2026-10-14 16:45:00+00:00,12,3,0.08333333333333333,0.33333333
+2026,ALL,Liverpool,Lewis Koumas,l koumas,1,0,0,1,0,1,2026-10-14 16:45:00+00:00,12,3,0.08333333333333333,0.33333333
 2026,ALL,MSV Duisburg,L. Lobinger,l lobinger,1,0,0,1,0,1,2026-08-22 13:30:00+00:00,1,1,1.0,1
-2026,ALL,Manchester City,E. Haaland,e haaland,4,0,0,4,1,2,2026-10-14 19:00:00+00:00,4,2,1.0,2
-2026,ALL,Manchester United,B. Fernandes,b fernandes,1,0,1,0,0,1,2026-09-10 19:00:00+00:00,4,2,0.25,0.5
-2026,ALL,Manchester United,B. Šeško,b sesko,1,0,1,0,0,1,2026-09-10 19:00:00+00:00,4,2,0.25,0.5
-2026,ALL,Manchester United,L. Martínez,l martinez,1,0,0,1,0,1,2026-09-10 19:00:00+00:00,4,2,0.25,0.5
-2026,ALL,Manchester United,M. Cunha,m cunha,1,0,1,0,0,1,2026-09-10 19:00:00+00:00,4,2,0.25,0.5
-2026,ALL,Napoli,A. Rrahmani,a rrahmani,1,0,1,0,0,1,2026-10-13 19:00:00+00:00,1,2,1.0,0.5
-2026,ALL,PSV Eindhoven,S. Dest,s dest,1,0,0,1,0,1,2026-09-10 16:45:00+00:00,1,2,1.0,0.5
-2026,ALL,Paris Saint-Germain,F. Torres,f torres,3,0,1,2,0,1,2026-09-09 19:00:00+00:00,10,2,0.3,1.5
-2026,ALL,Paris Saint-Germain,O. Dembélé,o dembele,3,0,3,0,0,2,2026-10-14 19:00:00+00:00,10,2,0.3,1.5
-2026,ALL,Paris Saint-Germain,D. Doué,d doue,1,0,1,0,0,1,2026-10-14 19:00:00+00:00,10,2,0.1,0.5
-2026,ALL,Paris Saint-Germain,Fabian,fabian,1,0,0,1,1,1,2026-09-09 19:00:00+00:00,10,2,0.1,0.5
-2026,ALL,Paris Saint-Germain,M. Akliouche,m akliouche,1,0,0,1,0,1,2026-10-14 19:00:00+00:00,10,2,0.1,0.5
-2026,ALL,Paris Saint-Germain,Vitinha,vitinha,1,0,1,0,0,1,2026-10-14 19:00:00+00:00,10,2,0.1,0.5
+2026,ALL,Manchester City,E. Haaland,e haaland,4,0,0,4,1,2,2026-10-14 19:00:00+00:00,9,3,0.4444444444444444,1.3333333
+2026,ALL,Manchester City,Phil Foden,p foden,3,0,1,2,1,1,2026-10-20 19:00:00+00:00,9,3,0.3333333333333333,1
+2026,ALL,Manchester City,Elliot Anderson,e anderson,1,0,1,0,0,1,2026-10-20 19:00:00+00:00,9,3,0.1111111111111111,0.33333333
+2026,ALL,Manchester City,Rayan Cherki,r cherki,1,0,0,1,0,1,2026-10-20 19:00:00+00:00,9,3,0.1111111111111111,0.33333333
+2026,ALL,Manchester United,B. Fernandes,b fernandes,1,0,1,0,0,1,2026-09-10 19:00:00+00:00,5,3,0.2,0.33333333
+2026,ALL,Manchester United,B. Šeško,b sesko,1,0,1,0,0,1,2026-09-10 19:00:00+00:00,5,3,0.2,0.33333333
+2026,ALL,Manchester United,Joshua Zirkzee,j zirkzee,1,0,0,1,1,1,2026-10-21 16:45:00+00:00,5,3,0.2,0.33333333
+2026,ALL,Manchester United,L. Martínez,l martinez,1,0,0,1,0,1,2026-09-10 19:00:00+00:00,5,3,0.2,0.33333333
+2026,ALL,Manchester United,M. Cunha,m cunha,1,0,1,0,0,1,2026-09-10 19:00:00+00:00,5,3,0.2,0.33333333
+2026,ALL,Napoli,Scott McTominay,s mctominay,2,0,1,1,0,1,2026-10-20 19:00:00+00:00,5,3,0.4,0.66666667
+2026,ALL,Napoli,A. Rrahmani,a rrahmani,1,0,1,0,0,1,2026-10-13 19:00:00+00:00,5,3,0.2,0.33333333
+2026,ALL,Napoli,Matteo Politano,m politano,1,0,1,0,0,1,2026-10-20 19:00:00+00:00,5,3,0.2,0.33333333
+2026,ALL,PSV Eindhoven,Guus Til,g til,1,0,0,1,0,1,2026-10-20 19:00:00+00:00,2,3,0.5,0.33333333
+2026,ALL,PSV Eindhoven,S. Dest,s dest,1,0,0,1,0,1,2026-09-10 16:45:00+00:00,2,3,0.5,0.33333333
+2026,ALL,Paris Saint-Germain,F. Torres,f torres,3,0,1,2,0,1,2026-09-09 19:00:00+00:00,14,3,0.21428571428571427,1
+2026,ALL,Paris Saint-Germain,O. Dembélé,o dembele,3,0,3,0,0,2,2026-10-14 19:00:00+00:00,14,3,0.21428571428571427,1
+2026,ALL,Paris Saint-Germain,D. Doué,d doue,2,0,2,0,0,2,2026-10-20 19:00:00+00:00,14,3,0.14285714285714285,0.66666667
+2026,ALL,Paris Saint-Germain,Vitinha,vitinha,2,0,1,1,1,2,2026-10-20 19:00:00+00:00,14,3,0.14285714285714285,0.66666667
+2026,ALL,Paris Saint-Germain,Fabián Ruiz,f ruiz,1,0,0,1,1,1,2026-10-20 19:00:00+00:00,14,3,0.07142857142857142,0.33333333
+2026,ALL,Paris Saint-Germain,Fabian,fabian,1,0,0,1,1,1,2026-09-09 19:00:00+00:00,14,3,0.07142857142857142,0.33333333
+2026,ALL,Paris Saint-Germain,L. Hernandez,l hernandez,1,0,0,1,0,1,2026-10-20 19:00:00+00:00,14,3,0.07142857142857142,0.33333333
+2026,ALL,Paris Saint-Germain,M. Akliouche,m akliouche,1,0,0,1,0,1,2026-10-14 19:00:00+00:00,14,3,0.07142857142857142,0.33333333
 2026,ALL,Preußen Münster,Montell Ndikom,m ndikom,1,0,1,0,0,1,2026-08-21 16:00:00+00:00,1,1,1.0,1
-2026,ALL,RB Leipzig,A. Nusa,a nusa,4,0,1,3,1,4,2026-10-10 16:30:00+00:00,24,9,0.16666666666666666,0.44444444
-2026,ALL,RB Leipzig,C. Nkunku,c nkunku,4,0,3,1,0,2,2026-10-10 16:30:00+00:00,24,9,0.16666666666666666,0.44444444
-2026,ALL,RB Leipzig,R. Baku,r baku,3,0,1,2,1,3,2026-09-05 13:30:00+00:00,24,9,0.125,0.33333333
-2026,ALL,RB Leipzig,A. Maksimovic,a maksimovic,2,0,0,2,1,2,2026-10-17 16:30:00+00:00,24,9,0.08333333333333333,0.22222222
-2026,ALL,RB Leipzig,B. Gruda,b gruda,2,0,1,1,0,2,2026-10-13 19:00:00+00:00,24,9,0.08333333333333333,0.22222222
-2026,ALL,RB Leipzig,E. Banzuzi,e banzuzi,2,0,1,1,1,2,2026-10-10 16:30:00+00:00,24,9,0.08333333333333333,0.22222222
-2026,ALL,RB Leipzig,T. Gomis,t gomis,2,0,1,1,1,2,2026-10-10 16:30:00+00:00,24,9,0.08333333333333333,0.22222222
-2026,ALL,RB Leipzig,W. Orbán,w orban,2,0,1,1,0,2,2026-09-13 13:30:00+00:00,24,9,0.08333333333333333,0.22222222
-2026,ALL,RB Leipzig,C. Harder,c harder,1,0,0,1,1,1,2026-08-22 16:00:00+00:00,24,9,0.041666666666666664,0.11111111
-2026,ALL,RB Leipzig,R. Reitz,r reitz,1,0,0,1,0,1,2026-08-29 13:30:00+00:00,24,9,0.041666666666666664,0.11111111
-2026,ALL,RB Leipzig,Romulo,romulo,1,0,0,1,1,1,2026-09-13 13:30:00+00:00,24,9,0.041666666666666664,0.11111111
-2026,ALL,RC Lens,A. Sima,a sima,1,0,0,1,0,1,2026-09-10 19:00:00+00:00,3,2,0.3333333333333333,0.5
-2026,ALL,RC Lens,F. Thauvin,f thauvin,1,0,0,1,1,1,2026-09-10 19:00:00+00:00,3,2,0.3333333333333333,0.5
-2026,ALL,RC Lens,R. Aguilar,r aguilar,1,0,0,1,1,1,2026-09-10 19:00:00+00:00,3,2,0.3333333333333333,0.5
-2026,ALL,Real Betis,M. Bartra,m bartra,2,0,1,1,0,1,2026-09-08 19:00:00+00:00,6,2,0.3333333333333333,1
-2026,ALL,Real Betis,A. Ezzalzouli,a ezzalzouli,1,0,0,1,0,1,2026-10-14 19:00:00+00:00,6,2,0.16666666666666666,0.5
-2026,ALL,Real Betis,Cucho Hernández,c hernandez,1,0,0,1,0,1,2026-10-14 19:00:00+00:00,6,2,0.16666666666666666,0.5
-2026,ALL,Real Betis,Isco,isco,1,1,0,1,1,1,2026-10-14 19:00:00+00:00,6,2,0.16666666666666666,0.5
-2026,ALL,Real Betis,T. Parrott,t parrott,1,0,0,1,0,1,2026-09-08 19:00:00+00:00,6,2,0.16666666666666666,0.5
-2026,ALL,Real Madrid,Kylian Mbappé,k mbappe,2,0,2,0,0,2,2026-10-14 19:00:00+00:00,6,2,0.3333333333333333,1
-2026,ALL,Real Madrid,A. Rüdiger,a rudiger,1,0,0,1,1,1,2026-10-14 19:00:00+00:00,6,2,0.16666666666666666,0.5
-2026,ALL,Real Madrid,C. Espi,c espi,1,0,0,1,1,1,2026-10-14 19:00:00+00:00,6,2,0.16666666666666666,0.5
-2026,ALL,Real Madrid,Endrick,endrick,1,0,0,1,1,1,2026-10-14 19:00:00+00:00,6,2,0.16666666666666666,0.5
-2026,ALL,Real Madrid,F. Valverde,f valverde,1,0,1,0,0,1,2026-09-08 19:00:00+00:00,6,2,0.16666666666666666,0.5
+2026,ALL,RB Leipzig,A. Nusa,a nusa,4,0,1,3,1,4,2026-10-10 16:30:00+00:00,25,10,0.16,0.4
+2026,ALL,RB Leipzig,C. Nkunku,c nkunku,4,0,3,1,0,2,2026-10-10 16:30:00+00:00,25,10,0.16,0.4
+2026,ALL,RB Leipzig,R. Baku,r baku,3,0,1,2,1,3,2026-09-05 13:30:00+00:00,25,10,0.12,0.3
+2026,ALL,RB Leipzig,T. Gomis,t gomis,3,0,1,2,2,3,2026-10-21 19:00:00+00:00,25,10,0.12,0.3
+2026,ALL,RB Leipzig,A. Maksimovic,a maksimovic,2,0,0,2,1,2,2026-10-17 16:30:00+00:00,25,10,0.08,0.2
+2026,ALL,RB Leipzig,B. Gruda,b gruda,2,0,1,1,0,2,2026-10-13 19:00:00+00:00,25,10,0.08,0.2
+2026,ALL,RB Leipzig,E. Banzuzi,e banzuzi,2,0,1,1,1,2,2026-10-10 16:30:00+00:00,25,10,0.08,0.2
+2026,ALL,RB Leipzig,W. Orbán,w orban,2,0,1,1,0,2,2026-09-13 13:30:00+00:00,25,10,0.08,0.2
+2026,ALL,RB Leipzig,C. Harder,c harder,1,0,0,1,1,1,2026-08-22 16:00:00+00:00,25,10,0.04,0.1
+2026,ALL,RB Leipzig,R. Reitz,r reitz,1,0,0,1,0,1,2026-08-29 13:30:00+00:00,25,10,0.04,0.1
+2026,ALL,RB Leipzig,Romulo,romulo,1,0,0,1,1,1,2026-09-13 13:30:00+00:00,25,10,0.04,0.1
+2026,ALL,RC Lens,A. Sima,a sima,1,0,0,1,0,1,2026-09-10 19:00:00+00:00,3,3,0.3333333333333333,0.33333333
+2026,ALL,RC Lens,F. Thauvin,f thauvin,1,0,0,1,1,1,2026-09-10 19:00:00+00:00,3,3,0.3333333333333333,0.33333333
+2026,ALL,RC Lens,R. Aguilar,r aguilar,1,0,0,1,1,1,2026-09-10 19:00:00+00:00,3,3,0.3333333333333333,0.33333333
+2026,ALL,Real Betis,Isco,isco,2,2,0,2,1,2,2026-10-21 19:00:00+00:00,7,3,0.2857142857142857,0.66666667
+2026,ALL,Real Betis,M. Bartra,m bartra,2,0,1,1,0,1,2026-09-08 19:00:00+00:00,7,3,0.2857142857142857,0.66666667
+2026,ALL,Real Betis,A. Ezzalzouli,a ezzalzouli,1,0,0,1,0,1,2026-10-14 19:00:00+00:00,7,3,0.14285714285714285,0.33333333
+2026,ALL,Real Betis,Cucho Hernández,c hernandez,1,0,0,1,0,1,2026-10-14 19:00:00+00:00,7,3,0.14285714285714285,0.33333333
+2026,ALL,Real Betis,T. Parrott,t parrott,1,0,0,1,0,1,2026-09-08 19:00:00+00:00,7,3,0.14285714285714285,0.33333333
+2026,ALL,Real Madrid,Kylian Mbappé,k mbappe,3,0,2,1,1,3,2026-10-21 19:00:00+00:00,10,3,0.3,1
+2026,ALL,Real Madrid,Arda Güler,a guler,1,0,0,1,0,1,2026-10-21 19:00:00+00:00,10,3,0.1,0.33333333
+2026,ALL,Real Madrid,A. Rüdiger,a rudiger,1,0,0,1,1,1,2026-10-14 19:00:00+00:00,10,3,0.1,0.33333333
+2026,ALL,Real Madrid,Bernardo Silva,b silva,1,0,1,0,0,1,2026-10-21 19:00:00+00:00,10,3,0.1,0.33333333
+2026,ALL,Real Madrid,C. Espi,c espi,1,0,0,1,1,1,2026-10-14 19:00:00+00:00,10,3,0.1,0.33333333
+2026,ALL,Real Madrid,Endrick,endrick,1,0,0,1,1,1,2026-10-14 19:00:00+00:00,10,3,0.1,0.33333333
+2026,ALL,Real Madrid,F. Valverde,f valverde,1,0,1,0,0,1,2026-09-08 19:00:00+00:00,10,3,0.1,0.33333333
+2026,ALL,Real Madrid,Y. Diomande,y diomande,1,0,0,1,1,1,2026-10-21 19:00:00+00:00,10,3,0.1,0.33333333
 2026,ALL,Rot-Weiss Essen,M. Janssen,m janssen,1,0,1,0,0,1,2026-08-23 16:00:00+00:00,2,1,0.5,1
 2026,ALL,Rot-Weiss Essen,S. Telalovic,s telalovic,1,0,0,1,0,1,2026-08-23 16:00:00+00:00,2,1,0.5,1
 2026,ALL,SC Freiburg,I. Matanovic,i matanovic,5,0,2,3,2,3,2026-09-12 13:30:00+00:00,20,7,0.25,0.71428571
@@ -258,18 +294,21 @@ season,competition,team,player,player_key,goals,penalties,goals_first_half,goals
 2026,ALL,SV Werder Bremen,E. Dinkçi,e dinkci,1,0,1,0,0,1,2026-09-05 13:30:00+00:00,15,7,0.06666666666666667,0.14285714
 2026,ALL,SV Werder Bremen,Jens Stage,j stage,1,0,1,0,0,1,2026-08-22 13:30:00+00:00,15,7,0.06666666666666667,0.14285714
 2026,ALL,SV Werder Bremen,Mitchell Weiser,m weiser,1,0,0,1,1,1,2026-09-19 13:30:00+00:00,15,7,0.06666666666666667,0.14285714
-2026,ALL,Sabah,Joy-Lance Mickels,j mickels,1,0,0,1,1,1,2026-10-13 16:45:00+00:00,2,2,0.5,0.5
-2026,ALL,Sabah,Kaheem Parris,k parris,1,0,0,1,0,1,2026-10-13 16:45:00+00:00,2,2,0.5,0.5
-2026,ALL,Shakhtar Donetsk,G. Mendoza,g mendoza,2,0,0,2,1,2,2026-10-14 19:00:00+00:00,4,2,0.5,1
-2026,ALL,Shakhtar Donetsk,Pedrinho,pedrinho,1,1,1,0,0,1,2026-10-14 19:00:00+00:00,4,2,0.25,0.5
-2026,ALL,Shakhtar Donetsk,Vinícius Tobías,v tobias,1,0,0,1,1,1,2026-10-14 19:00:00+00:00,4,2,0.25,0.5
-2026,ALL,Slavia Prague,D. Sturm,d sturm,2,0,0,2,1,1,2026-09-10 19:00:00+00:00,2,2,1.0,1
-2026,ALL,Slovan Bratislava,Anthony Camara,a camara,1,0,0,1,0,1,2026-09-09 19:00:00+00:00,1,2,1.0,0.5
+2026,ALL,Sabah,Joy-Lance Mickels,j mickels,1,0,0,1,1,1,2026-10-13 16:45:00+00:00,3,3,0.3333333333333333,0.33333333
+2026,ALL,Sabah,Kaheem Parris,k parris,1,0,0,1,0,1,2026-10-13 16:45:00+00:00,3,3,0.3333333333333333,0.33333333
+2026,ALL,Sabah,Steve Solvet,s solvet,1,0,1,0,0,1,2026-10-20 16:45:00+00:00,3,3,0.3333333333333333,0.33333333
+2026,ALL,Shakhtar Donetsk,G. Mendoza,g mendoza,2,0,0,2,1,2,2026-10-14 19:00:00+00:00,4,3,0.5,0.66666667
+2026,ALL,Shakhtar Donetsk,Pedrinho,pedrinho,1,1,1,0,0,1,2026-10-14 19:00:00+00:00,4,3,0.25,0.33333333
+2026,ALL,Shakhtar Donetsk,Vinícius Tobías,v tobias,1,0,0,1,1,1,2026-10-14 19:00:00+00:00,4,3,0.25,0.33333333
+2026,ALL,Slavia Prague,D. Sturm,d sturm,2,0,0,2,1,1,2026-09-10 19:00:00+00:00,4,3,0.5,0.66666667
+2026,ALL,Slavia Prague,Lukáš Provod,l provod,1,0,1,0,0,1,2026-10-20 16:45:00+00:00,4,3,0.25,0.33333333
+2026,ALL,Slavia Prague,Pavel Kacor,p kacor,1,0,0,1,1,1,2026-10-20 16:45:00+00:00,4,3,0.25,0.33333333
+2026,ALL,Slovan Bratislava,Anthony Camara,a camara,1,0,0,1,0,1,2026-09-09 19:00:00+00:00,1,3,1.0,0.33333333
 2026,ALL,SpVgg Greuther Fürth,Maxim Dal,m dal,1,0,0,1,1,1,2026-08-23 11:00:00+00:00,1,1,1.0,1
-2026,ALL,Sporting CP,Luis Suárez,l suarez,2,1,1,1,0,2,2026-10-13 16:45:00+00:00,5,2,0.4,1
-2026,ALL,Sporting CP,G. Catamo,g catamo,1,0,1,0,0,1,2026-09-09 19:00:00+00:00,5,2,0.2,0.5
-2026,ALL,Sporting CP,Issa Doumbia,i doumbia,1,0,0,1,0,1,2026-10-13 16:45:00+00:00,5,2,0.2,0.5
-2026,ALL,Sporting CP,R. Zalazar,r zalazar,1,0,0,1,0,1,2026-09-09 19:00:00+00:00,5,2,0.2,0.5
+2026,ALL,Sporting CP,Luis Suárez,l suarez,4,1,2,2,1,3,2026-10-21 19:00:00+00:00,7,3,0.5714285714285714,1.3333333
+2026,ALL,Sporting CP,G. Catamo,g catamo,1,0,1,0,0,1,2026-09-09 19:00:00+00:00,7,3,0.14285714285714285,0.33333333
+2026,ALL,Sporting CP,Issa Doumbia,i doumbia,1,0,0,1,0,1,2026-10-13 16:45:00+00:00,7,3,0.14285714285714285,0.33333333
+2026,ALL,Sporting CP,R. Zalazar,r zalazar,1,0,0,1,0,1,2026-09-09 19:00:00+00:00,7,3,0.14285714285714285,0.33333333
 2026,ALL,TSG Hoffenheim,A. Daghim,a daghim,2,0,1,1,0,2,2026-09-20 17:30:00+00:00,15,7,0.13333333333333333,0.28571429
 2026,ALL,TSG Hoffenheim,Adam Hložek,a hlozek,2,0,1,1,0,1,2026-09-12 13:30:00+00:00,15,7,0.13333333333333333,0.28571429
 2026,ALL,TSG Hoffenheim,B. Conté,b conte,2,0,1,1,0,2,2026-10-18 15:30:00+00:00,15,7,0.13333333333333333,0.28571429
@@ -283,30 +322,32 @@ season,competition,team,player,player_key,goals,penalties,goals_first_half,goals
 2026,ALL,VSG Altglienicke Berlin,Jonas Nietfeld,j nietfeld,1,0,1,0,0,1,2026-08-24 16:00:00+00:00,3,1,0.3333333333333333,1
 2026,ALL,VSG Altglienicke Berlin,Jonas Saliger,j saliger,1,0,0,1,0,1,2026-08-24 16:00:00+00:00,3,1,0.3333333333333333,1
 2026,ALL,VSG Altglienicke Berlin,M. Ibrahimi,m ibrahimi,1,0,0,1,1,1,2026-08-24 16:00:00+00:00,3,1,0.3333333333333333,1
-2026,ALL,VfB Stuttgart,Ermedin Demirovic,e demirovic,5,0,3,2,2,3,2026-10-14 19:00:00+00:00,18,9,0.2777777777777778,0.55555556
-2026,ALL,VfB Stuttgart,Dženan Pejcinovic,d pejcinovic,3,0,2,1,1,1,2026-08-21 18:45:00+00:00,18,9,0.16666666666666666,0.33333333
-2026,ALL,VfB Stuttgart,Josha Vagnoman,j vagnoman,2,0,0,2,1,2,2026-09-04 18:30:00+00:00,18,9,0.1111111111111111,0.22222222
-2026,ALL,VfB Stuttgart,B. El Khannouss,b khannouss,1,0,1,0,0,1,2026-09-04 18:30:00+00:00,18,9,0.05555555555555555,0.11111111
-2026,ALL,VfB Stuttgart,C. Führich,c fuhrich,1,0,0,1,1,1,2026-10-10 13:30:00+00:00,18,9,0.05555555555555555,0.11111111
-2026,ALL,VfB Stuttgart,D. Undav,d undav,1,0,1,0,0,1,2026-10-14 19:00:00+00:00,18,9,0.05555555555555555,0.11111111
-2026,ALL,VfB Stuttgart,G. Prömel,g promel,1,0,0,1,0,1,2026-09-04 18:30:00+00:00,18,9,0.05555555555555555,0.11111111
-2026,ALL,VfB Stuttgart,Jeff Chabot,j chabot,1,0,1,0,0,1,2026-10-10 13:30:00+00:00,18,9,0.05555555555555555,0.11111111
-2026,ALL,VfB Stuttgart,M. Mittelstädt,m mittelstadt,1,0,0,1,0,1,2026-09-12 13:30:00+00:00,18,9,0.05555555555555555,0.11111111
-2026,ALL,VfB Stuttgart,Sandro Cruz,s cruz,1,0,0,1,0,1,2026-10-14 19:00:00+00:00,18,9,0.05555555555555555,0.11111111
-2026,ALL,VfB Stuttgart,Tiago Tomás,t tomas,1,0,0,1,0,1,2026-08-21 18:45:00+00:00,18,9,0.05555555555555555,0.11111111
+2026,ALL,VfB Stuttgart,Ermedin Demirovic,e demirovic,7,0,4,3,3,4,2026-10-23 18:30:00+00:00,21,11,0.3333333333333333,0.63636364
+2026,ALL,VfB Stuttgart,Dženan Pejcinovic,d pejcinovic,3,0,2,1,1,1,2026-08-21 18:45:00+00:00,21,11,0.14285714285714285,0.27272727
+2026,ALL,VfB Stuttgart,Josha Vagnoman,j vagnoman,2,0,0,2,1,2,2026-09-04 18:30:00+00:00,21,11,0.09523809523809523,0.18181818
+2026,ALL,VfB Stuttgart,B. El Khannouss,b khannouss,1,0,1,0,0,1,2026-09-04 18:30:00+00:00,21,11,0.047619047619047616,0.090909091
+2026,ALL,VfB Stuttgart,C. Führich,c fuhrich,1,0,0,1,1,1,2026-10-10 13:30:00+00:00,21,11,0.047619047619047616,0.090909091
+2026,ALL,VfB Stuttgart,D. Undav,d undav,1,0,1,0,0,1,2026-10-14 19:00:00+00:00,21,11,0.047619047619047616,0.090909091
+2026,ALL,VfB Stuttgart,G. Prömel,g promel,1,0,0,1,0,1,2026-09-04 18:30:00+00:00,21,11,0.047619047619047616,0.090909091
+2026,ALL,VfB Stuttgart,Jeff Chabot,j chabot,1,0,1,0,0,1,2026-10-10 13:30:00+00:00,21,11,0.047619047619047616,0.090909091
+2026,ALL,VfB Stuttgart,J. Leweling,j leweling,1,0,1,0,0,1,2026-10-20 19:00:00+00:00,21,11,0.047619047619047616,0.090909091
+2026,ALL,VfB Stuttgart,M. Mittelstädt,m mittelstadt,1,0,0,1,0,1,2026-09-12 13:30:00+00:00,21,11,0.047619047619047616,0.090909091
+2026,ALL,VfB Stuttgart,Sandro Cruz,s cruz,1,0,0,1,0,1,2026-10-14 19:00:00+00:00,21,11,0.047619047619047616,0.090909091
+2026,ALL,VfB Stuttgart,Tiago Tomás,t tomas,1,0,0,1,0,1,2026-08-21 18:45:00+00:00,21,11,0.047619047619047616,0.090909091
 2026,ALL,VfL Bochum,C. Rasmussen,c rasmussen,1,0,1,0,0,1,2026-08-23 11:00:00+00:00,2,1,0.5,1
 2026,ALL,VfL Bochum,Philipp Hofmann,p hofmann,1,0,0,1,0,1,2026-08-23 11:00:00+00:00,2,1,0.5,1
 2026,ALL,VfL Osnabrück,R. Meißner,r meiner,1,0,1,0,0,1,2026-09-02 18:45:00+00:00,1,1,1.0,1
 2026,ALL,VfL Wolfsburg,Maximilian Arnold,m arnold,2,0,0,2,1,1,2026-08-24 16:00:00+00:00,3,1,0.6666666666666666,2
 2026,ALL,VfL Wolfsburg,Fabian Reese,f reese,1,0,0,1,1,1,2026-08-24 16:00:00+00:00,3,1,0.3333333333333333,1
-2026,ALL,Viking,Gianni Stensness,g stensness,1,0,1,0,0,1,2026-10-13 19:00:00+00:00,4,2,0.25,0.5
-2026,ALL,Viking,Herman Haugen,h haugen,1,0,0,1,1,1,2026-10-13 19:00:00+00:00,4,2,0.25,0.5
-2026,ALL,Viking,Peter Christiansen,p christiansen,1,0,1,0,0,1,2026-10-13 19:00:00+00:00,4,2,0.25,0.5
-2026,ALL,Viking,Z. Tripic,z tripic,1,0,1,0,0,1,2026-09-09 16:45:00+00:00,4,2,0.25,0.5
+2026,ALL,Viking,Peter Christiansen,p christiansen,2,0,1,1,1,2,2026-10-21 19:00:00+00:00,5,3,0.4,0.66666667
+2026,ALL,Viking,Gianni Stensness,g stensness,1,0,1,0,0,1,2026-10-13 19:00:00+00:00,5,3,0.2,0.33333333
+2026,ALL,Viking,Herman Haugen,h haugen,1,0,0,1,1,1,2026-10-13 19:00:00+00:00,5,3,0.2,0.33333333
+2026,ALL,Viking,Z. Tripic,z tripic,1,0,1,0,0,1,2026-09-09 16:45:00+00:00,5,3,0.2,0.33333333
 2026,ALL,Viktoria Köln,Meiko Sponsel,m sponsel,1,0,0,1,1,1,2026-08-22 13:30:00+00:00,1,1,1.0,1
-2026,ALL,Villarreal,Santiago Mouriño,s mourino,2,0,1,1,0,2,2026-10-13 19:00:00+00:00,5,2,0.4,1
-2026,ALL,Villarreal,Georges Mikautadze,g mikautadze,1,0,1,0,0,1,2026-10-13 19:00:00+00:00,5,2,0.2,0.5
-2026,ALL,Villarreal,Tani Oluwaseyi,t oluwaseyi,1,0,0,1,1,1,2026-10-13 19:00:00+00:00,5,2,0.2,0.5
+2026,ALL,Villarreal,Georges Mikautadze,g mikautadze,2,0,2,0,0,2,2026-10-20 19:00:00+00:00,8,3,0.25,0.66666667
+2026,ALL,Villarreal,Santiago Mouriño,s mourino,2,0,1,1,0,2,2026-10-13 19:00:00+00:00,8,3,0.25,0.66666667
+2026,ALL,Villarreal,Tani Oluwaseyi,t oluwaseyi,2,0,0,2,2,2,2026-10-20 19:00:00+00:00,8,3,0.25,0.66666667
+2026,ALL,Villarreal,Sergi Cardona,s cardona,1,0,1,0,0,1,2026-10-20 19:00:00+00:00,8,3,0.125,0.33333333
 2026,ALL,Würzburger Kickers,D. Abrangao,d abrangao,1,0,1,0,0,1,2026-08-24 16:00:00+00:00,1,1,1.0,1
 2026,BL1,1. FC Köln,S. El Mala,s mala,2,0,0,2,0,2,2026-10-11 13:30:00+00:00,8,6,0.25,0.33333333
 2026,BL1,1. FC Köln,Thijs Dallinga,t dallinga,2,0,0,2,1,1,2026-08-29 13:30:00+00:00,8,6,0.25,0.33333333
@@ -341,12 +382,12 @@ season,competition,team,player,player_key,goals,penalties,goals_first_half,goals
 2026,BL1,Borussia Dortmund,Giannis Konstantelias,g konstantelias,1,0,0,1,0,1,2026-08-29 16:30:00+00:00,11,6,0.09090909090909091,0.16666667
 2026,BL1,Borussia Dortmund,M. Beier,m beier,1,0,0,1,0,1,2026-09-19 16:30:00+00:00,11,6,0.09090909090909091,0.16666667
 2026,BL1,Borussia Dortmund,N. Schlotterbeck,n schlotterbeck,1,0,0,1,1,1,2026-10-09 18:30:00+00:00,11,6,0.09090909090909091,0.16666667
-2026,BL1,Borussia Mönchengladbach,H. Bolin,h bolin,2,0,2,0,0,1,2026-09-05 13:30:00+00:00,8,6,0.25,0.33333333
-2026,BL1,Borussia Mönchengladbach,J. Scally,j scally,2,0,1,1,0,2,2026-10-11 13:30:00+00:00,8,6,0.25,0.33333333
-2026,BL1,Borussia Mönchengladbach,F. Neuhaus,f neuhaus,1,0,1,0,0,1,2026-09-19 13:30:00+00:00,8,6,0.125,0.16666667
-2026,BL1,Borussia Mönchengladbach,Isac Lidberg,i lidberg,1,0,0,1,0,1,2026-09-19 13:30:00+00:00,8,6,0.125,0.16666667
-2026,BL1,Borussia Mönchengladbach,S. Machino,s machino,1,1,0,1,1,1,2026-09-19 13:30:00+00:00,8,6,0.125,0.16666667
-2026,BL1,Borussia Mönchengladbach,W. Mohya,w mohya,1,0,0,1,0,1,2026-10-18 15:30:00+00:00,8,6,0.125,0.16666667
+2026,BL1,Borussia Mönchengladbach,J. Scally,j scally,3,0,2,1,0,3,2026-10-23 18:30:00+00:00,11,7,0.2727272727272727,0.42857143
+2026,BL1,Borussia Mönchengladbach,H. Bolin,h bolin,2,0,2,0,0,1,2026-09-05 13:30:00+00:00,11,7,0.18181818181818182,0.28571429
+2026,BL1,Borussia Mönchengladbach,S. Machino,s machino,2,1,0,2,1,2,2026-10-23 18:30:00+00:00,11,7,0.18181818181818182,0.28571429
+2026,BL1,Borussia Mönchengladbach,W. Mohya,w mohya,2,0,0,2,0,2,2026-10-23 18:30:00+00:00,11,7,0.18181818181818182,0.28571429
+2026,BL1,Borussia Mönchengladbach,F. Neuhaus,f neuhaus,1,0,1,0,0,1,2026-09-19 13:30:00+00:00,11,7,0.09090909090909091,0.14285714
+2026,BL1,Borussia Mönchengladbach,Isac Lidberg,i lidberg,1,0,0,1,0,1,2026-09-19 13:30:00+00:00,11,7,0.09090909090909091,0.14285714
 2026,BL1,Eintracht Frankfurt,Younes Ebnoutalib,y ebnoutalib,5,0,3,2,1,3,2026-10-16 18:30:00+00:00,10,6,0.5,0.83333333
 2026,BL1,Eintracht Frankfurt,Jonathan Burkardt,j burkardt,3,0,2,1,0,3,2026-09-19 13:30:00+00:00,10,6,0.3,0.5
 2026,BL1,Eintracht Frankfurt,C. Uzun,c uzun,2,0,1,1,0,1,2026-09-12 13:30:00+00:00,10,6,0.2,0.33333333
@@ -416,13 +457,13 @@ season,competition,team,player,player_key,goals,penalties,goals_first_half,goals
 2026,BL1,TSG Hoffenheim,L. Avdullahu,l avdullahu,1,0,1,0,0,1,2026-09-05 13:30:00+00:00,11,6,0.09090909090909091,0.16666667
 2026,BL1,TSG Hoffenheim,O. Kabak,o kabak,1,0,0,1,0,1,2026-08-29 13:30:00+00:00,11,6,0.09090909090909091,0.16666667
 2026,BL1,TSG Hoffenheim,T. Lemperle,t lemperle,1,0,0,1,0,1,2026-09-05 13:30:00+00:00,11,6,0.09090909090909091,0.16666667
-2026,BL1,VfB Stuttgart,Josha Vagnoman,j vagnoman,2,0,0,2,1,2,2026-09-04 18:30:00+00:00,8,6,0.25,0.33333333
-2026,BL1,VfB Stuttgart,B. El Khannouss,b khannouss,1,0,1,0,0,1,2026-09-04 18:30:00+00:00,8,6,0.125,0.16666667
-2026,BL1,VfB Stuttgart,C. Führich,c fuhrich,1,0,0,1,1,1,2026-10-10 13:30:00+00:00,8,6,0.125,0.16666667
-2026,BL1,VfB Stuttgart,Ermedin Demirovic,e demirovic,1,0,0,1,1,1,2026-09-04 18:30:00+00:00,8,6,0.125,0.16666667
-2026,BL1,VfB Stuttgart,G. Prömel,g promel,1,0,0,1,0,1,2026-09-04 18:30:00+00:00,8,6,0.125,0.16666667
-2026,BL1,VfB Stuttgart,Jeff Chabot,j chabot,1,0,1,0,0,1,2026-10-10 13:30:00+00:00,8,6,0.125,0.16666667
-2026,BL1,VfB Stuttgart,M. Mittelstädt,m mittelstadt,1,0,0,1,0,1,2026-09-12 13:30:00+00:00,8,6,0.125,0.16666667
+2026,BL1,VfB Stuttgart,Ermedin Demirovic,e demirovic,3,0,1,2,2,2,2026-10-23 18:30:00+00:00,10,7,0.3,0.42857143
+2026,BL1,VfB Stuttgart,Josha Vagnoman,j vagnoman,2,0,0,2,1,2,2026-09-04 18:30:00+00:00,10,7,0.2,0.28571429
+2026,BL1,VfB Stuttgart,B. El Khannouss,b khannouss,1,0,1,0,0,1,2026-09-04 18:30:00+00:00,10,7,0.1,0.14285714
+2026,BL1,VfB Stuttgart,C. Führich,c fuhrich,1,0,0,1,1,1,2026-10-10 13:30:00+00:00,10,7,0.1,0.14285714
+2026,BL1,VfB Stuttgart,G. Prömel,g promel,1,0,0,1,0,1,2026-09-04 18:30:00+00:00,10,7,0.1,0.14285714
+2026,BL1,VfB Stuttgart,Jeff Chabot,j chabot,1,0,1,0,0,1,2026-10-10 13:30:00+00:00,10,7,0.1,0.14285714
+2026,BL1,VfB Stuttgart,M. Mittelstädt,m mittelstadt,1,0,0,1,0,1,2026-09-12 13:30:00+00:00,10,7,0.1,0.14285714
 2026,DFB,1. FC Heidenheim 1846,M. Kaufmann,m kaufmann,1,0,0,1,1,1,2026-08-23 11:00:00+00:00,2,1,0.5,1
 2026,DFB,1. FC Heidenheim 1846,Wagner,wagner,1,0,1,0,0,1,2026-08-23 11:00:00+00:00,2,1,0.5,1
 2026,DFB,1. FC Kaiserslautern,Ibrahim Kanaté,i kanate,1,0,0,1,1,1,2026-08-21 16:00:00+00:00,1,1,1.0,1
@@ -540,113 +581,155 @@ season,competition,team,player,player_key,goals,penalties,goals_first_half,goals
 2026,DFB,VfL Wolfsburg,Fabian Reese,f reese,1,0,0,1,1,1,2026-08-24 16:00:00+00:00,3,1,0.3333333333333333,1
 2026,DFB,Viktoria Köln,Meiko Sponsel,m sponsel,1,0,0,1,1,1,2026-08-22 13:30:00+00:00,1,1,1.0,1
 2026,DFB,Würzburger Kickers,D. Abrangao,d abrangao,1,0,1,0,0,1,2026-08-24 16:00:00+00:00,1,1,1.0,1
-2026,UCL,AEK Athens,L. Majer,l majer,1,0,1,0,0,1,2026-10-14 19:00:00+00:00,2,2,0.5,0.5
-2026,UCL,AEK Athens,Razvan Marin,r marin,1,0,1,0,0,1,2026-09-08 16:45:00+00:00,2,2,0.5,0.5
-2026,UCL,AS Roma,D. Malen,d malen,2,0,0,2,0,1,2026-10-14 19:00:00+00:00,4,2,0.5,1
-2026,UCL,AS Roma,B. Cristante,b cristante,1,0,1,0,0,1,2026-09-10 16:45:00+00:00,4,2,0.25,0.5
-2026,UCL,AS Roma,Marten de Roon,m roon,1,0,1,0,0,1,2026-10-14 19:00:00+00:00,4,2,0.25,0.5
-2026,UCL,Arsenal,Bukayo Saka,b saka,1,0,0,1,0,1,2026-10-13 19:00:00+00:00,4,2,0.25,0.5
-2026,UCL,Arsenal,Eberechi Eze,e eze,1,0,0,1,0,1,2026-10-13 19:00:00+00:00,4,2,0.25,0.5
-2026,UCL,Arsenal,J. Timber,j timber,1,0,0,1,0,1,2026-10-13 19:00:00+00:00,4,2,0.25,0.5
-2026,UCL,Arsenal,M. Ødegaard,m degaard,1,0,0,1,0,1,2026-09-09 19:00:00+00:00,4,2,0.25,0.5
-2026,UCL,Aston Villa,Nicolas Jackson,n jackson,3,0,3,0,0,2,2026-10-14 19:00:00+00:00,9,2,0.3333333333333333,1.5
-2026,UCL,Aston Villa,Ross Barkley,r barkley,2,1,0,2,0,1,2026-10-14 19:00:00+00:00,9,2,0.2222222222222222,1
-2026,UCL,Aston Villa,Emiliano Buendía,e buendia,1,0,1,0,0,1,2026-09-08 16:45:00+00:00,9,2,0.1111111111111111,0.5
-2026,UCL,Aston Villa,J. Manzambi,j manzambi,1,0,1,0,0,1,2026-10-14 19:00:00+00:00,9,2,0.1111111111111111,0.5
-2026,UCL,Aston Villa,John McGinn,j mcginn,1,0,1,0,0,1,2026-09-08 16:45:00+00:00,9,2,0.1111111111111111,0.5
-2026,UCL,Aston Villa,T. Abraham,t abraham,1,0,0,1,1,1,2026-10-14 19:00:00+00:00,9,2,0.1111111111111111,0.5
-2026,UCL,Atlético Madrid,Ademola Lookman,a lookman,1,0,0,1,1,1,2026-10-13 19:00:00+00:00,3,2,0.3333333333333333,0.5
-2026,UCL,Atlético Madrid,M. Llorente,m llorente,1,0,1,0,0,1,2026-09-09 19:00:00+00:00,3,2,0.3333333333333333,0.5
-2026,UCL,Atlético Madrid,Pablo Barrios Rivas,p rivas,1,0,1,0,0,1,2026-10-13 19:00:00+00:00,3,2,0.3333333333333333,0.5
-2026,UCL,Bodø/Glimt,Fredrik Sjøvold,f sjvold,1,0,0,1,0,1,2026-10-14 19:00:00+00:00,1,2,1.0,0.5
-2026,UCL,Borussia Dortmund,S. Guirassy,s guirassy,2,1,0,2,2,1,2026-09-08 19:00:00+00:00,3,2,0.6666666666666666,1
-2026,UCL,Club Brugge,Nicolò Tresoldi,n tresoldi,4,1,1,3,0,2,2026-10-13 19:00:00+00:00,6,2,0.6666666666666666,2
-2026,UCL,Club Brugge,Hugo Vetlesen,h vetlesen,1,0,1,0,0,1,2026-09-08 16:45:00+00:00,6,2,0.16666666666666666,0.5
-2026,UCL,Club Brugge,Romeo Vermant,r vermant,1,0,0,1,1,1,2026-10-13 19:00:00+00:00,6,2,0.16666666666666666,0.5
-2026,UCL,Como,Assane Diao,a diao,2,0,1,1,0,2,2026-10-14 16:45:00+00:00,6,2,0.3333333333333333,1
-2026,UCL,Como,A. Douvikas,a douvikas,1,0,1,0,0,1,2026-09-10 19:00:00+00:00,6,2,0.16666666666666666,0.5
-2026,UCL,Como,M. Baturina,m baturina,1,0,1,0,0,1,2026-09-10 19:00:00+00:00,6,2,0.16666666666666666,0.5
-2026,UCL,Como,M. Perrone,m perrone,1,0,0,1,1,1,2026-09-10 19:00:00+00:00,6,2,0.16666666666666666,0.5
-2026,UCL,Como,Tasos Douvikas,t douvikas,1,0,0,1,1,1,2026-10-14 16:45:00+00:00,6,2,0.16666666666666666,0.5
-2026,UCL,FC Barcelona,K. Adeyemi,k adeyemi,2,0,1,1,0,2,2026-10-13 19:00:00+00:00,9,2,0.2222222222222222,1
-2026,UCL,FC Barcelona,Raphinha,raphinha,2,0,1,1,0,1,2026-09-09 16:45:00+00:00,9,2,0.2222222222222222,1
-2026,UCL,FC Barcelona,Anthony Gordon,a gordon,1,0,0,1,0,1,2026-10-13 19:00:00+00:00,9,2,0.1111111111111111,0.5
-2026,UCL,FC Barcelona,F. Lopez,f lopez,1,0,0,1,0,1,2026-10-13 19:00:00+00:00,9,2,0.1111111111111111,0.5
-2026,UCL,FC Barcelona,Gabriel Jesus,g jesus,1,0,0,1,1,1,2026-09-09 16:45:00+00:00,9,2,0.1111111111111111,0.5
-2026,UCL,FC Barcelona,J. Cancelo,j cancelo,1,0,1,0,0,1,2026-10-13 19:00:00+00:00,9,2,0.1111111111111111,0.5
-2026,UCL,FC Barcelona,Lamine Yamal,l yamal,1,0,0,1,1,1,2026-09-09 16:45:00+00:00,9,2,0.1111111111111111,0.5
-2026,UCL,FC Bayern München,H. Kane,h kane,3,1,0,3,0,2,2026-10-13 19:00:00+00:00,8,2,0.375,1.5
-2026,UCL,FC Bayern München,M. Olise,m olise,2,0,0,2,2,1,2026-09-10 19:00:00+00:00,8,2,0.25,1
-2026,UCL,FC Bayern München,Alphonso Davies,a davies,1,0,0,1,1,1,2026-09-10 19:00:00+00:00,8,2,0.125,0.5
-2026,UCL,FC Bayern München,Jamal Musiala,j musiala,1,0,0,1,0,1,2026-09-10 19:00:00+00:00,8,2,0.125,0.5
-2026,UCL,FC Bayern München,Luis Díaz,l diaz,1,0,0,1,0,1,2026-10-13 19:00:00+00:00,8,2,0.125,0.5
-2026,UCL,FC Porto,Gabriel Veiga,g veiga,1,0,0,1,0,1,2026-10-14 19:00:00+00:00,2,2,0.5,0.5
-2026,UCL,FC Porto,Samu,samu,1,0,0,1,0,1,2026-10-14 19:00:00+00:00,2,2,0.5,0.5
-2026,UCL,Fenerbahçe,A. Brown,a brown,1,0,0,1,0,1,2026-09-10 16:45:00+00:00,1,2,1.0,0.5
-2026,UCL,Feyenoord,A. Hadj Moussa,a moussa,1,0,0,1,0,1,2026-10-14 16:45:00+00:00,4,2,0.25,0.5
-2026,UCL,Feyenoord,Gjivai Zechiël,g zechiel,1,0,1,0,0,1,2026-10-14 16:45:00+00:00,4,2,0.25,0.5
-2026,UCL,Feyenoord,S. Steijn,s steijn,1,0,0,1,1,1,2026-09-09 16:45:00+00:00,4,2,0.25,0.5
-2026,UCL,Galatasaray,Aleksei Batrakov,a batrakov,1,0,1,0,0,1,2026-10-13 19:00:00+00:00,2,2,0.5,0.5
-2026,UCL,Galatasaray,Lucas Torreira,l torreira,1,0,1,0,0,1,2026-09-09 19:00:00+00:00,2,2,0.5,0.5
-2026,UCL,Inter,Lautaro Martínez,l martinez,2,0,1,1,1,1,2026-10-13 19:00:00+00:00,4,2,0.5,1
-2026,UCL,Inter,Ange-Yoan Bonny,a bonny,1,0,0,1,1,1,2026-10-13 19:00:00+00:00,4,2,0.25,0.5
-2026,UCL,Inter,Carlos Augusto,c augusto,1,0,0,1,1,1,2026-09-08 19:00:00+00:00,4,2,0.25,0.5
-2026,UCL,LASK,Florian Flecker,f flecker,2,0,0,2,1,1,2026-10-14 16:45:00+00:00,3,2,0.6666666666666666,1
-2026,UCL,LASK,Robert Ljubicic,r ljubicic,1,0,0,1,0,1,2026-10-14 16:45:00+00:00,3,2,0.3333333333333333,0.5
-2026,UCL,Lille,A. Ueda,a ueda,1,0,1,0,0,1,2026-09-08 19:00:00+00:00,2,2,0.5,0.5
-2026,UCL,Lille,Alexsandro,alexsandro,1,0,1,0,0,1,2026-09-08 19:00:00+00:00,2,2,0.5,0.5
-2026,UCL,Liverpool,Bradley Barcola,b barcola,3,0,2,1,0,1,2026-10-14 16:45:00+00:00,8,2,0.375,1.5
-2026,UCL,Liverpool,A. Mac Allister,a allister,1,0,0,1,0,1,2026-09-09 19:00:00+00:00,8,2,0.125,0.5
-2026,UCL,Liverpool,D. Szoboszlai,d szoboszlai,1,0,1,0,0,1,2026-09-09 19:00:00+00:00,8,2,0.125,0.5
-2026,UCL,Liverpool,J. Frimpong,j frimpong,1,0,0,1,0,1,2026-10-14 16:45:00+00:00,8,2,0.125,0.5
-2026,UCL,Liverpool,Lewis Koumas,l koumas,1,0,0,1,0,1,2026-10-14 16:45:00+00:00,8,2,0.125,0.5
-2026,UCL,Liverpool,R. Araujo,r araujo,1,0,1,0,0,1,2026-10-14 16:45:00+00:00,8,2,0.125,0.5
-2026,UCL,Manchester City,E. Haaland,e haaland,4,0,0,4,1,2,2026-10-14 19:00:00+00:00,4,2,1.0,2
-2026,UCL,Manchester United,B. Fernandes,b fernandes,1,0,1,0,0,1,2026-09-10 19:00:00+00:00,4,2,0.25,0.5
-2026,UCL,Manchester United,B. Šeško,b sesko,1,0,1,0,0,1,2026-09-10 19:00:00+00:00,4,2,0.25,0.5
-2026,UCL,Manchester United,L. Martínez,l martinez,1,0,0,1,0,1,2026-09-10 19:00:00+00:00,4,2,0.25,0.5
-2026,UCL,Manchester United,M. Cunha,m cunha,1,0,1,0,0,1,2026-09-10 19:00:00+00:00,4,2,0.25,0.5
-2026,UCL,Napoli,A. Rrahmani,a rrahmani,1,0,1,0,0,1,2026-10-13 19:00:00+00:00,1,2,1.0,0.5
-2026,UCL,PSV Eindhoven,S. Dest,s dest,1,0,0,1,0,1,2026-09-10 16:45:00+00:00,1,2,1.0,0.5
-2026,UCL,Paris Saint-Germain,F. Torres,f torres,3,0,1,2,0,1,2026-09-09 19:00:00+00:00,10,2,0.3,1.5
-2026,UCL,Paris Saint-Germain,O. Dembélé,o dembele,3,0,3,0,0,2,2026-10-14 19:00:00+00:00,10,2,0.3,1.5
-2026,UCL,Paris Saint-Germain,D. Doué,d doue,1,0,1,0,0,1,2026-10-14 19:00:00+00:00,10,2,0.1,0.5
-2026,UCL,Paris Saint-Germain,Fabian,fabian,1,0,0,1,1,1,2026-09-09 19:00:00+00:00,10,2,0.1,0.5
-2026,UCL,Paris Saint-Germain,M. Akliouche,m akliouche,1,0,0,1,0,1,2026-10-14 19:00:00+00:00,10,2,0.1,0.5
-2026,UCL,Paris Saint-Germain,Vitinha,vitinha,1,0,1,0,0,1,2026-10-14 19:00:00+00:00,10,2,0.1,0.5
-2026,UCL,RB Leipzig,A. Maksimovic,a maksimovic,1,0,0,1,0,1,2026-09-10 19:00:00+00:00,2,2,0.5,0.5
-2026,UCL,RB Leipzig,B. Gruda,b gruda,1,0,0,1,0,1,2026-10-13 19:00:00+00:00,2,2,0.5,0.5
-2026,UCL,RC Lens,A. Sima,a sima,1,0,0,1,0,1,2026-09-10 19:00:00+00:00,3,2,0.3333333333333333,0.5
-2026,UCL,RC Lens,F. Thauvin,f thauvin,1,0,0,1,1,1,2026-09-10 19:00:00+00:00,3,2,0.3333333333333333,0.5
-2026,UCL,RC Lens,R. Aguilar,r aguilar,1,0,0,1,1,1,2026-09-10 19:00:00+00:00,3,2,0.3333333333333333,0.5
-2026,UCL,Real Betis,M. Bartra,m bartra,2,0,1,1,0,1,2026-09-08 19:00:00+00:00,6,2,0.3333333333333333,1
-2026,UCL,Real Betis,A. Ezzalzouli,a ezzalzouli,1,0,0,1,0,1,2026-10-14 19:00:00+00:00,6,2,0.16666666666666666,0.5
-2026,UCL,Real Betis,Cucho Hernández,c hernandez,1,0,0,1,0,1,2026-10-14 19:00:00+00:00,6,2,0.16666666666666666,0.5
-2026,UCL,Real Betis,Isco,isco,1,1,0,1,1,1,2026-10-14 19:00:00+00:00,6,2,0.16666666666666666,0.5
-2026,UCL,Real Betis,T. Parrott,t parrott,1,0,0,1,0,1,2026-09-08 19:00:00+00:00,6,2,0.16666666666666666,0.5
-2026,UCL,Real Madrid,Kylian Mbappé,k mbappe,2,0,2,0,0,2,2026-10-14 19:00:00+00:00,6,2,0.3333333333333333,1
-2026,UCL,Real Madrid,A. Rüdiger,a rudiger,1,0,0,1,1,1,2026-10-14 19:00:00+00:00,6,2,0.16666666666666666,0.5
-2026,UCL,Real Madrid,C. Espi,c espi,1,0,0,1,1,1,2026-10-14 19:00:00+00:00,6,2,0.16666666666666666,0.5
-2026,UCL,Real Madrid,Endrick,endrick,1,0,0,1,1,1,2026-10-14 19:00:00+00:00,6,2,0.16666666666666666,0.5
-2026,UCL,Real Madrid,F. Valverde,f valverde,1,0,1,0,0,1,2026-09-08 19:00:00+00:00,6,2,0.16666666666666666,0.5
-2026,UCL,Sabah,Joy-Lance Mickels,j mickels,1,0,0,1,1,1,2026-10-13 16:45:00+00:00,2,2,0.5,0.5
-2026,UCL,Sabah,Kaheem Parris,k parris,1,0,0,1,0,1,2026-10-13 16:45:00+00:00,2,2,0.5,0.5
-2026,UCL,Shakhtar Donetsk,G. Mendoza,g mendoza,2,0,0,2,1,2,2026-10-14 19:00:00+00:00,4,2,0.5,1
-2026,UCL,Shakhtar Donetsk,Pedrinho,pedrinho,1,1,1,0,0,1,2026-10-14 19:00:00+00:00,4,2,0.25,0.5
-2026,UCL,Shakhtar Donetsk,Vinícius Tobías,v tobias,1,0,0,1,1,1,2026-10-14 19:00:00+00:00,4,2,0.25,0.5
-2026,UCL,Slavia Prague,D. Sturm,d sturm,2,0,0,2,1,1,2026-09-10 19:00:00+00:00,2,2,1.0,1
-2026,UCL,Slovan Bratislava,Anthony Camara,a camara,1,0,0,1,0,1,2026-09-09 19:00:00+00:00,1,2,1.0,0.5
-2026,UCL,Sporting CP,Luis Suárez,l suarez,2,1,1,1,0,2,2026-10-13 16:45:00+00:00,5,2,0.4,1
-2026,UCL,Sporting CP,G. Catamo,g catamo,1,0,1,0,0,1,2026-09-09 19:00:00+00:00,5,2,0.2,0.5
-2026,UCL,Sporting CP,Issa Doumbia,i doumbia,1,0,0,1,0,1,2026-10-13 16:45:00+00:00,5,2,0.2,0.5
-2026,UCL,Sporting CP,R. Zalazar,r zalazar,1,0,0,1,0,1,2026-09-09 19:00:00+00:00,5,2,0.2,0.5
-2026,UCL,VfB Stuttgart,Ermedin Demirovic,e demirovic,4,0,3,1,1,2,2026-10-14 19:00:00+00:00,6,2,0.6666666666666666,2
-2026,UCL,VfB Stuttgart,D. Undav,d undav,1,0,1,0,0,1,2026-10-14 19:00:00+00:00,6,2,0.16666666666666666,0.5
-2026,UCL,VfB Stuttgart,Sandro Cruz,s cruz,1,0,0,1,0,1,2026-10-14 19:00:00+00:00,6,2,0.16666666666666666,0.5
-2026,UCL,Viking,Gianni Stensness,g stensness,1,0,1,0,0,1,2026-10-13 19:00:00+00:00,4,2,0.25,0.5
-2026,UCL,Viking,Herman Haugen,h haugen,1,0,0,1,1,1,2026-10-13 19:00:00+00:00,4,2,0.25,0.5
-2026,UCL,Viking,Peter Christiansen,p christiansen,1,0,1,0,0,1,2026-10-13 19:00:00+00:00,4,2,0.25,0.5
-2026,UCL,Viking,Z. Tripic,z tripic,1,0,1,0,0,1,2026-09-09 16:45:00+00:00,4,2,0.25,0.5
-2026,UCL,Villarreal,Santiago Mouriño,s mourino,2,0,1,1,0,2,2026-10-13 19:00:00+00:00,5,2,0.4,1
-2026,UCL,Villarreal,Georges Mikautadze,g mikautadze,1,0,1,0,0,1,2026-10-13 19:00:00+00:00,5,2,0.2,0.5
-2026,UCL,Villarreal,Tani Oluwaseyi,t oluwaseyi,1,0,0,1,1,1,2026-10-13 19:00:00+00:00,5,2,0.2,0.5
+2026,UCL,AEK Athens,L. Majer,l majer,1,0,1,0,0,1,2026-10-14 19:00:00+00:00,3,3,0.3333333333333333,0.33333333
+2026,UCL,AEK Athens,Razvan Marin,r marin,1,0,1,0,0,1,2026-09-08 16:45:00+00:00,3,3,0.3333333333333333,0.33333333
+2026,UCL,AEK Athens,Stavros Pilios,s pilios,1,0,0,1,0,1,2026-10-20 19:00:00+00:00,3,3,0.3333333333333333,0.33333333
+2026,UCL,AS Roma,D. Malen,d malen,3,1,0,3,0,2,2026-10-20 19:00:00+00:00,8,3,0.375,1
+2026,UCL,AS Roma,B. Cristante,b cristante,1,0,1,0,0,1,2026-09-10 16:45:00+00:00,8,3,0.125,0.33333333
+2026,UCL,AS Roma,Mario Hermoso,m hermoso,1,0,1,0,0,1,2026-10-20 19:00:00+00:00,8,3,0.125,0.33333333
+2026,UCL,AS Roma,Marten de Roon,m roon,1,0,1,0,0,1,2026-10-14 19:00:00+00:00,8,3,0.125,0.33333333
+2026,UCL,AS Roma,N. Molina,n molina,1,0,1,0,0,1,2026-10-20 19:00:00+00:00,8,3,0.125,0.33333333
+2026,UCL,AS Roma,Niccolò Pisilli,n pisilli,1,0,0,1,0,1,2026-10-20 19:00:00+00:00,8,3,0.125,0.33333333
+2026,UCL,Arsenal,Eberechi Eze,e eze,2,0,1,1,0,2,2026-10-21 19:00:00+00:00,6,3,0.3333333333333333,0.66666667
+2026,UCL,Arsenal,Bukayo Saka,b saka,1,0,0,1,0,1,2026-10-13 19:00:00+00:00,6,3,0.16666666666666666,0.33333333
+2026,UCL,Arsenal,D. Rice,d rice,1,0,0,1,1,1,2026-10-21 19:00:00+00:00,6,3,0.16666666666666666,0.33333333
+2026,UCL,Arsenal,J. Timber,j timber,1,0,0,1,0,1,2026-10-13 19:00:00+00:00,6,3,0.16666666666666666,0.33333333
+2026,UCL,Arsenal,M. Ødegaard,m degaard,1,0,0,1,0,1,2026-09-09 19:00:00+00:00,6,3,0.16666666666666666,0.33333333
+2026,UCL,Aston Villa,Nicolas Jackson,n jackson,3,0,3,0,0,2,2026-10-14 19:00:00+00:00,12,3,0.25,1
+2026,UCL,Aston Villa,Ross Barkley,r barkley,3,1,1,2,0,2,2026-10-21 19:00:00+00:00,12,3,0.25,1
+2026,UCL,Aston Villa,Emiliano Buendía,e buendia,2,1,2,0,0,2,2026-10-21 19:00:00+00:00,12,3,0.16666666666666666,0.66666667
+2026,UCL,Aston Villa,J. Manzambi,j manzambi,1,0,1,0,0,1,2026-10-14 19:00:00+00:00,12,3,0.08333333333333333,0.33333333
+2026,UCL,Aston Villa,John McGinn,j mcginn,1,0,1,0,0,1,2026-09-08 16:45:00+00:00,12,3,0.08333333333333333,0.33333333
+2026,UCL,Aston Villa,T. Abraham,t abraham,1,0,0,1,1,1,2026-10-14 19:00:00+00:00,12,3,0.08333333333333333,0.33333333
+2026,UCL,Atlético Madrid,Ademola Lookman,a lookman,1,0,0,1,1,1,2026-10-13 19:00:00+00:00,4,3,0.25,0.33333333
+2026,UCL,Atlético Madrid,Alvarez,alvarez,1,0,0,1,0,1,2026-10-20 19:00:00+00:00,4,3,0.25,0.33333333
+2026,UCL,Atlético Madrid,M. Llorente,m llorente,1,0,1,0,0,1,2026-09-09 19:00:00+00:00,4,3,0.25,0.33333333
+2026,UCL,Atlético Madrid,Pablo Barrios Rivas,p rivas,1,0,1,0,0,1,2026-10-13 19:00:00+00:00,4,3,0.25,0.33333333
+2026,UCL,Bodø/Glimt,Andreas Helmersen,a helmersen,1,0,0,1,0,1,2026-10-20 19:00:00+00:00,4,3,0.25,0.33333333
+2026,UCL,Bodø/Glimt,Fredrik Sjøvold,f sjvold,1,0,0,1,0,1,2026-10-14 19:00:00+00:00,4,3,0.25,0.33333333
+2026,UCL,Bodø/Glimt,Jens Petter Hauge,j hauge,1,0,1,0,0,1,2026-10-20 19:00:00+00:00,4,3,0.25,0.33333333
+2026,UCL,Bodø/Glimt,S. Brunstad Fet,s fet,1,0,0,1,1,1,2026-10-20 19:00:00+00:00,4,3,0.25,0.33333333
+2026,UCL,Borussia Dortmund,S. Guirassy,s guirassy,4,1,1,3,2,2,2026-10-20 16:45:00+00:00,5,3,0.8,1.3333333
+2026,UCL,Club Brugge,Nicolò Tresoldi,n tresoldi,4,1,1,3,0,2,2026-10-13 19:00:00+00:00,9,3,0.4444444444444444,1.3333333
+2026,UCL,Club Brugge,Carlos Forbs,c forbs,1,0,0,1,0,1,2026-10-21 19:00:00+00:00,9,3,0.1111111111111111,0.33333333
+2026,UCL,Club Brugge,H. Vanaken,h vanaken,1,0,0,1,0,1,2026-10-21 19:00:00+00:00,9,3,0.1111111111111111,0.33333333
+2026,UCL,Club Brugge,Hugo Vetlesen,h vetlesen,1,0,1,0,0,1,2026-09-08 16:45:00+00:00,9,3,0.1111111111111111,0.33333333
+2026,UCL,Club Brugge,Joaquin Seys,j seys,1,0,0,1,0,1,2026-10-21 19:00:00+00:00,9,3,0.1111111111111111,0.33333333
+2026,UCL,Club Brugge,Romeo Vermant,r vermant,1,0,0,1,1,1,2026-10-13 19:00:00+00:00,9,3,0.1111111111111111,0.33333333
+2026,UCL,Como,Assane Diao,a diao,2,0,1,1,0,2,2026-10-14 16:45:00+00:00,10,3,0.2,0.66666667
+2026,UCL,Como,Nicolás Paz,n paz,2,0,1,1,0,1,2026-10-21 16:45:00+00:00,10,3,0.2,0.66666667
+2026,UCL,Como,Tasos Douvikas,t douvikas,2,0,0,2,1,2,2026-10-21 16:45:00+00:00,10,3,0.2,0.66666667
+2026,UCL,Como,A. Douvikas,a douvikas,1,0,1,0,0,1,2026-09-10 19:00:00+00:00,10,3,0.1,0.33333333
+2026,UCL,Como,Jacobo Ramón,j ramon,1,0,0,1,1,1,2026-10-21 16:45:00+00:00,10,3,0.1,0.33333333
+2026,UCL,Como,M. Baturina,m baturina,1,0,1,0,0,1,2026-09-10 19:00:00+00:00,10,3,0.1,0.33333333
+2026,UCL,Como,M. Perrone,m perrone,1,0,0,1,1,1,2026-09-10 19:00:00+00:00,10,3,0.1,0.33333333
+2026,UCL,FC Barcelona,K. Adeyemi,k adeyemi,2,0,1,1,0,2,2026-10-13 19:00:00+00:00,11,3,0.18181818181818182,0.66666667
+2026,UCL,FC Barcelona,Lamine Yamal,l yamal,2,0,0,2,2,2,2026-10-20 19:00:00+00:00,11,3,0.18181818181818182,0.66666667
+2026,UCL,FC Barcelona,Raphinha,raphinha,2,0,1,1,0,1,2026-09-09 16:45:00+00:00,11,3,0.18181818181818182,0.66666667
+2026,UCL,FC Barcelona,Anthony Gordon,a gordon,1,0,0,1,0,1,2026-10-13 19:00:00+00:00,11,3,0.09090909090909091,0.33333333
+2026,UCL,FC Barcelona,F. Lopez,f lopez,1,0,0,1,0,1,2026-10-13 19:00:00+00:00,11,3,0.09090909090909091,0.33333333
+2026,UCL,FC Barcelona,Gabriel Jesus,g jesus,1,0,0,1,1,1,2026-09-09 16:45:00+00:00,11,3,0.09090909090909091,0.33333333
+2026,UCL,FC Barcelona,J. Cancelo,j cancelo,1,0,1,0,0,1,2026-10-13 19:00:00+00:00,11,3,0.09090909090909091,0.33333333
+2026,UCL,FC Barcelona,X. Espart,x espart,1,0,0,1,0,1,2026-10-20 19:00:00+00:00,11,3,0.09090909090909091,0.33333333
+2026,UCL,FC Bayern München,H. Kane,h kane,4,2,0,4,0,3,2026-10-21 19:00:00+00:00,10,3,0.4,1.3333333
+2026,UCL,FC Bayern München,Alphonso Davies,a davies,2,0,1,1,1,2,2026-10-21 19:00:00+00:00,10,3,0.2,0.66666667
+2026,UCL,FC Bayern München,M. Olise,m olise,2,0,0,2,2,1,2026-09-10 19:00:00+00:00,10,3,0.2,0.66666667
+2026,UCL,FC Bayern München,Jamal Musiala,j musiala,1,0,0,1,0,1,2026-09-10 19:00:00+00:00,10,3,0.1,0.33333333
+2026,UCL,FC Bayern München,Luis Díaz,l diaz,1,0,0,1,0,1,2026-10-13 19:00:00+00:00,10,3,0.1,0.33333333
+2026,UCL,FC Porto,Gabriel Veiga,g veiga,1,0,0,1,0,1,2026-10-14 19:00:00+00:00,2,3,0.5,0.33333333
+2026,UCL,FC Porto,Samu,samu,1,0,0,1,0,1,2026-10-14 19:00:00+00:00,2,3,0.5,0.33333333
+2026,UCL,Fenerbahçe,A. Brown,a brown,1,0,0,1,0,1,2026-09-10 16:45:00+00:00,3,3,0.3333333333333333,0.33333333
+2026,UCL,Fenerbahçe,M. Greenwood,m greenwood,1,0,1,0,0,1,2026-10-20 16:45:00+00:00,3,3,0.3333333333333333,0.33333333
+2026,UCL,Fenerbahçe,Oguz Aydin,o aydin,1,0,1,0,0,1,2026-10-20 16:45:00+00:00,3,3,0.3333333333333333,0.33333333
+2026,UCL,Feyenoord,A. Hadj Moussa,a moussa,1,0,0,1,0,1,2026-10-14 16:45:00+00:00,4,3,0.25,0.33333333
+2026,UCL,Feyenoord,Gjivai Zechiël,g zechiel,1,0,1,0,0,1,2026-10-14 16:45:00+00:00,4,3,0.25,0.33333333
+2026,UCL,Feyenoord,S. Steijn,s steijn,1,0,0,1,1,1,2026-09-09 16:45:00+00:00,4,3,0.25,0.33333333
+2026,UCL,Galatasaray,Aleksei Batrakov,a batrakov,2,0,2,0,0,2,2026-10-21 16:45:00+00:00,6,3,0.3333333333333333,0.66666667
+2026,UCL,Galatasaray,Lucas Torreira,l torreira,2,0,1,1,0,2,2026-10-21 16:45:00+00:00,6,3,0.3333333333333333,0.66666667
+2026,UCL,Galatasaray,Victor Osimhen,v osimhen,1,0,0,1,0,1,2026-10-21 16:45:00+00:00,6,3,0.16666666666666666,0.33333333
+2026,UCL,Galatasaray,Y. Akgün,y akgun,1,0,1,0,0,1,2026-10-21 16:45:00+00:00,6,3,0.16666666666666666,0.33333333
+2026,UCL,Inter,Carlos Augusto,c augusto,2,0,0,2,2,2,2026-10-21 19:00:00+00:00,5,3,0.4,0.66666667
+2026,UCL,Inter,Lautaro Martínez,l martinez,2,0,1,1,1,1,2026-10-13 19:00:00+00:00,5,3,0.4,0.66666667
+2026,UCL,Inter,Ange-Yoan Bonny,a bonny,1,0,0,1,1,1,2026-10-13 19:00:00+00:00,5,3,0.2,0.33333333
+2026,UCL,LASK,Florian Flecker,f flecker,2,0,0,2,1,1,2026-10-14 16:45:00+00:00,6,3,0.3333333333333333,0.66666667
+2026,UCL,LASK,Christoph Lang,c lang,1,0,1,0,0,1,2026-10-21 19:00:00+00:00,6,3,0.16666666666666666,0.33333333
+2026,UCL,LASK,Robert Ljubicic,r ljubicic,1,0,0,1,0,1,2026-10-14 16:45:00+00:00,6,3,0.16666666666666666,0.33333333
+2026,UCL,LASK,Samuel Adeniran,s adeniran,1,0,0,1,0,1,2026-10-21 19:00:00+00:00,6,3,0.16666666666666666,0.33333333
+2026,UCL,LASK,S. Kalajdzic,s kalajdzic,1,0,0,1,0,1,2026-10-21 19:00:00+00:00,6,3,0.16666666666666666,0.33333333
+2026,UCL,Lille,Soriba Diaoune,s diaoune,2,0,2,0,0,1,2026-10-21 16:45:00+00:00,4,3,0.5,0.66666667
+2026,UCL,Lille,A. Ueda,a ueda,1,0,1,0,0,1,2026-09-08 19:00:00+00:00,4,3,0.25,0.33333333
+2026,UCL,Lille,Alexsandro,alexsandro,1,0,1,0,0,1,2026-09-08 19:00:00+00:00,4,3,0.25,0.33333333
+2026,UCL,Liverpool,A. Mac Allister,a allister,3,0,1,2,0,2,2026-10-20 19:00:00+00:00,12,3,0.25,1
+2026,UCL,Liverpool,Bradley Barcola,b barcola,3,0,2,1,0,1,2026-10-14 16:45:00+00:00,12,3,0.25,1
+2026,UCL,Liverpool,Ronald Araújo,r araujo,2,0,1,1,0,2,2026-10-20 19:00:00+00:00,12,3,0.16666666666666666,0.66666667
+2026,UCL,Liverpool,D. Szoboszlai,d szoboszlai,1,0,1,0,0,1,2026-09-09 19:00:00+00:00,12,3,0.08333333333333333,0.33333333
+2026,UCL,Liverpool,Florian Wirtz,f wirtz,1,0,0,1,0,1,2026-10-20 19:00:00+00:00,12,3,0.08333333333333333,0.33333333
+2026,UCL,Liverpool,J. Frimpong,j frimpong,1,0,0,1,0,1,2026-10-14 16:45:00+00:00,12,3,0.08333333333333333,0.33333333
+2026,UCL,Liverpool,Lewis Koumas,l koumas,1,0,0,1,0,1,2026-10-14 16:45:00+00:00,12,3,0.08333333333333333,0.33333333
+2026,UCL,Manchester City,E. Haaland,e haaland,4,0,0,4,1,2,2026-10-14 19:00:00+00:00,9,3,0.4444444444444444,1.3333333
+2026,UCL,Manchester City,Phil Foden,p foden,3,0,1,2,1,1,2026-10-20 19:00:00+00:00,9,3,0.3333333333333333,1
+2026,UCL,Manchester City,Elliot Anderson,e anderson,1,0,1,0,0,1,2026-10-20 19:00:00+00:00,9,3,0.1111111111111111,0.33333333
+2026,UCL,Manchester City,Rayan Cherki,r cherki,1,0,0,1,0,1,2026-10-20 19:00:00+00:00,9,3,0.1111111111111111,0.33333333
+2026,UCL,Manchester United,B. Fernandes,b fernandes,1,0,1,0,0,1,2026-09-10 19:00:00+00:00,5,3,0.2,0.33333333
+2026,UCL,Manchester United,B. Šeško,b sesko,1,0,1,0,0,1,2026-09-10 19:00:00+00:00,5,3,0.2,0.33333333
+2026,UCL,Manchester United,Joshua Zirkzee,j zirkzee,1,0,0,1,1,1,2026-10-21 16:45:00+00:00,5,3,0.2,0.33333333
+2026,UCL,Manchester United,L. Martínez,l martinez,1,0,0,1,0,1,2026-09-10 19:00:00+00:00,5,3,0.2,0.33333333
+2026,UCL,Manchester United,M. Cunha,m cunha,1,0,1,0,0,1,2026-09-10 19:00:00+00:00,5,3,0.2,0.33333333
+2026,UCL,Napoli,Scott McTominay,s mctominay,2,0,1,1,0,1,2026-10-20 19:00:00+00:00,5,3,0.4,0.66666667
+2026,UCL,Napoli,A. Rrahmani,a rrahmani,1,0,1,0,0,1,2026-10-13 19:00:00+00:00,5,3,0.2,0.33333333
+2026,UCL,Napoli,Matteo Politano,m politano,1,0,1,0,0,1,2026-10-20 19:00:00+00:00,5,3,0.2,0.33333333
+2026,UCL,PSV Eindhoven,Guus Til,g til,1,0,0,1,0,1,2026-10-20 19:00:00+00:00,2,3,0.5,0.33333333
+2026,UCL,PSV Eindhoven,S. Dest,s dest,1,0,0,1,0,1,2026-09-10 16:45:00+00:00,2,3,0.5,0.33333333
+2026,UCL,Paris Saint-Germain,F. Torres,f torres,3,0,1,2,0,1,2026-09-09 19:00:00+00:00,14,3,0.21428571428571427,1
+2026,UCL,Paris Saint-Germain,O. Dembélé,o dembele,3,0,3,0,0,2,2026-10-14 19:00:00+00:00,14,3,0.21428571428571427,1
+2026,UCL,Paris Saint-Germain,D. Doué,d doue,2,0,2,0,0,2,2026-10-20 19:00:00+00:00,14,3,0.14285714285714285,0.66666667
+2026,UCL,Paris Saint-Germain,Vitinha,vitinha,2,0,1,1,1,2,2026-10-20 19:00:00+00:00,14,3,0.14285714285714285,0.66666667
+2026,UCL,Paris Saint-Germain,Fabián Ruiz,f ruiz,1,0,0,1,1,1,2026-10-20 19:00:00+00:00,14,3,0.07142857142857142,0.33333333
+2026,UCL,Paris Saint-Germain,Fabian,fabian,1,0,0,1,1,1,2026-09-09 19:00:00+00:00,14,3,0.07142857142857142,0.33333333
+2026,UCL,Paris Saint-Germain,L. Hernandez,l hernandez,1,0,0,1,0,1,2026-10-20 19:00:00+00:00,14,3,0.07142857142857142,0.33333333
+2026,UCL,Paris Saint-Germain,M. Akliouche,m akliouche,1,0,0,1,0,1,2026-10-14 19:00:00+00:00,14,3,0.07142857142857142,0.33333333
+2026,UCL,RB Leipzig,A. Maksimovic,a maksimovic,1,0,0,1,0,1,2026-09-10 19:00:00+00:00,3,3,0.3333333333333333,0.33333333
+2026,UCL,RB Leipzig,B. Gruda,b gruda,1,0,0,1,0,1,2026-10-13 19:00:00+00:00,3,3,0.3333333333333333,0.33333333
+2026,UCL,RB Leipzig,T. Gomis,t gomis,1,0,0,1,1,1,2026-10-21 19:00:00+00:00,3,3,0.3333333333333333,0.33333333
+2026,UCL,RC Lens,A. Sima,a sima,1,0,0,1,0,1,2026-09-10 19:00:00+00:00,3,3,0.3333333333333333,0.33333333
+2026,UCL,RC Lens,F. Thauvin,f thauvin,1,0,0,1,1,1,2026-09-10 19:00:00+00:00,3,3,0.3333333333333333,0.33333333
+2026,UCL,RC Lens,R. Aguilar,r aguilar,1,0,0,1,1,1,2026-09-10 19:00:00+00:00,3,3,0.3333333333333333,0.33333333
+2026,UCL,Real Betis,Isco,isco,2,2,0,2,1,2,2026-10-21 19:00:00+00:00,7,3,0.2857142857142857,0.66666667
+2026,UCL,Real Betis,M. Bartra,m bartra,2,0,1,1,0,1,2026-09-08 19:00:00+00:00,7,3,0.2857142857142857,0.66666667
+2026,UCL,Real Betis,A. Ezzalzouli,a ezzalzouli,1,0,0,1,0,1,2026-10-14 19:00:00+00:00,7,3,0.14285714285714285,0.33333333
+2026,UCL,Real Betis,Cucho Hernández,c hernandez,1,0,0,1,0,1,2026-10-14 19:00:00+00:00,7,3,0.14285714285714285,0.33333333
+2026,UCL,Real Betis,T. Parrott,t parrott,1,0,0,1,0,1,2026-09-08 19:00:00+00:00,7,3,0.14285714285714285,0.33333333
+2026,UCL,Real Madrid,Kylian Mbappé,k mbappe,3,0,2,1,1,3,2026-10-21 19:00:00+00:00,10,3,0.3,1
+2026,UCL,Real Madrid,Arda Güler,a guler,1,0,0,1,0,1,2026-10-21 19:00:00+00:00,10,3,0.1,0.33333333
+2026,UCL,Real Madrid,A. Rüdiger,a rudiger,1,0,0,1,1,1,2026-10-14 19:00:00+00:00,10,3,0.1,0.33333333
+2026,UCL,Real Madrid,Bernardo Silva,b silva,1,0,1,0,0,1,2026-10-21 19:00:00+00:00,10,3,0.1,0.33333333
+2026,UCL,Real Madrid,C. Espi,c espi,1,0,0,1,1,1,2026-10-14 19:00:00+00:00,10,3,0.1,0.33333333
+2026,UCL,Real Madrid,Endrick,endrick,1,0,0,1,1,1,2026-10-14 19:00:00+00:00,10,3,0.1,0.33333333
+2026,UCL,Real Madrid,F. Valverde,f valverde,1,0,1,0,0,1,2026-09-08 19:00:00+00:00,10,3,0.1,0.33333333
+2026,UCL,Real Madrid,Y. Diomande,y diomande,1,0,0,1,1,1,2026-10-21 19:00:00+00:00,10,3,0.1,0.33333333
+2026,UCL,Sabah,Joy-Lance Mickels,j mickels,1,0,0,1,1,1,2026-10-13 16:45:00+00:00,3,3,0.3333333333333333,0.33333333
+2026,UCL,Sabah,Kaheem Parris,k parris,1,0,0,1,0,1,2026-10-13 16:45:00+00:00,3,3,0.3333333333333333,0.33333333
+2026,UCL,Sabah,Steve Solvet,s solvet,1,0,1,0,0,1,2026-10-20 16:45:00+00:00,3,3,0.3333333333333333,0.33333333
+2026,UCL,Shakhtar Donetsk,G. Mendoza,g mendoza,2,0,0,2,1,2,2026-10-14 19:00:00+00:00,4,3,0.5,0.66666667
+2026,UCL,Shakhtar Donetsk,Pedrinho,pedrinho,1,1,1,0,0,1,2026-10-14 19:00:00+00:00,4,3,0.25,0.33333333
+2026,UCL,Shakhtar Donetsk,Vinícius Tobías,v tobias,1,0,0,1,1,1,2026-10-14 19:00:00+00:00,4,3,0.25,0.33333333
+2026,UCL,Slavia Prague,D. Sturm,d sturm,2,0,0,2,1,1,2026-09-10 19:00:00+00:00,4,3,0.5,0.66666667
+2026,UCL,Slavia Prague,Lukáš Provod,l provod,1,0,1,0,0,1,2026-10-20 16:45:00+00:00,4,3,0.25,0.33333333
+2026,UCL,Slavia Prague,Pavel Kacor,p kacor,1,0,0,1,1,1,2026-10-20 16:45:00+00:00,4,3,0.25,0.33333333
+2026,UCL,Slovan Bratislava,Anthony Camara,a camara,1,0,0,1,0,1,2026-09-09 19:00:00+00:00,1,3,1.0,0.33333333
+2026,UCL,Sporting CP,Luis Suárez,l suarez,4,1,2,2,1,3,2026-10-21 19:00:00+00:00,7,3,0.5714285714285714,1.3333333
+2026,UCL,Sporting CP,G. Catamo,g catamo,1,0,1,0,0,1,2026-09-09 19:00:00+00:00,7,3,0.14285714285714285,0.33333333
+2026,UCL,Sporting CP,Issa Doumbia,i doumbia,1,0,0,1,0,1,2026-10-13 16:45:00+00:00,7,3,0.14285714285714285,0.33333333
+2026,UCL,Sporting CP,R. Zalazar,r zalazar,1,0,0,1,0,1,2026-09-09 19:00:00+00:00,7,3,0.14285714285714285,0.33333333
+2026,UCL,VfB Stuttgart,Ermedin Demirovic,e demirovic,4,0,3,1,1,2,2026-10-14 19:00:00+00:00,7,3,0.5714285714285714,1.3333333
+2026,UCL,VfB Stuttgart,D. Undav,d undav,1,0,1,0,0,1,2026-10-14 19:00:00+00:00,7,3,0.14285714285714285,0.33333333
+2026,UCL,VfB Stuttgart,J. Leweling,j leweling,1,0,1,0,0,1,2026-10-20 19:00:00+00:00,7,3,0.14285714285714285,0.33333333
+2026,UCL,VfB Stuttgart,Sandro Cruz,s cruz,1,0,0,1,0,1,2026-10-14 19:00:00+00:00,7,3,0.14285714285714285,0.33333333
+2026,UCL,Viking,Peter Christiansen,p christiansen,2,0,1,1,1,2,2026-10-21 19:00:00+00:00,5,3,0.4,0.66666667
+2026,UCL,Viking,Gianni Stensness,g stensness,1,0,1,0,0,1,2026-10-13 19:00:00+00:00,5,3,0.2,0.33333333
+2026,UCL,Viking,Herman Haugen,h haugen,1,0,0,1,1,1,2026-10-13 19:00:00+00:00,5,3,0.2,0.33333333
+2026,UCL,Viking,Z. Tripic,z tripic,1,0,1,0,0,1,2026-09-09 16:45:00+00:00,5,3,0.2,0.33333333
+2026,UCL,Villarreal,Georges Mikautadze,g mikautadze,2,0,2,0,0,2,2026-10-20 19:00:00+00:00,8,3,0.25,0.66666667
+2026,UCL,Villarreal,Santiago Mouriño,s mourino,2,0,1,1,0,2,2026-10-13 19:00:00+00:00,8,3,0.25,0.66666667
+2026,UCL,Villarreal,Tani Oluwaseyi,t oluwaseyi,2,0,0,2,2,2,2026-10-20 19:00:00+00:00,8,3,0.25,0.66666667
+2026,UCL,Villarreal,Sergi Cardona,s cardona,1,0,1,0,0,1,2026-10-20 19:00:00+00:00,8,3,0.125,0.33333333
