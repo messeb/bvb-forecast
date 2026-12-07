@@ -6,9 +6,10 @@ a Monte Carlo projection of the final tables, and an honest evaluation against t
 It ships as a pipeline with contract-checked output ports and a **Streamlit app**.
 
 ```
-pip install -r requirements.txt
-PYTHONPATH=src python -m bvb_predict.pipeline run        # ~4 min: ingest → features → models → simulate → publish → checks
-streamlit run app/streamlit_app.py                        # the app reads data/curated/*
+uv sync                                   # Python 3.13 + locked dependencies in .venv
+uv run bvb-predict run                    # ~4 min: ingest → features → models → simulate → publish → checks
+uv run streamlit run app/streamlit_app.py # the app reads data/curated/*
+uv run pytest                             # unit and contract tests
 ```
 
 The repository already contains published outputs as of **6 Dec 2026, 23:00 UTC** (after
@@ -110,7 +111,7 @@ odds for the Bundesliga, and top-8, play-off and elimination odds for the 36-tea
   contracts and records the results.
 * **metaDb** `data/metadb.sqlite` (embedded SQLite): pipeline runs, dataset versions (SHA-256),
   quality results, user activities. The app logs page views to it.
-* **Sidecar** `python -m bvb_predict.pipeline sidecar`: the MVP endpoints `/products`,
+* **Sidecar** `uv run bvb-predict sidecar`: the MVP endpoints `/products`,
   `/contracts`, `/pipelines` (GET status, POST start a run) and `/user-activities`.
 
 | Output port | Files in `data/curated/` |

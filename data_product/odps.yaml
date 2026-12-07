@@ -17,8 +17,8 @@ description:
     manually maintained file, not a live injury feed; no line-ups or minutes played. Not
     betting advice.
   usage: >-
-    Open the Streamlit app (streamlit run app/streamlit_app.py), read the CSV output ports in
-    data/curated, or query the sidecar (python -m bvb_predict.pipeline sidecar).
+    Open the Streamlit app (uv run streamlit run app/streamlit_app.py), read the CSV output ports in
+    data/curated, or query the sidecar (uv run bvb-predict sidecar).
 tags: [football, bundesliga, borussia-dortmund, machine-learning, poisson, elo, monte-carlo, players, injuries]
 inputPorts:
   - name: openligadb
