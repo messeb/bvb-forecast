@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="400" height="250" viewBox="0 0 400 250" role="img" aria-label="Dfb-Pokal outlook">
 <rect x="0.5" y="0.5" width="399" height="249" rx="14" fill="#161B22" stroke="#30363D"/>
-<rect x="20" y="19" width="4" height="15" rx="2" fill="#0AAC23"/>
+<rect x="20" y="19" width="4" height="15" rx="2" fill="#DC3C3D"/>
 <text x="32.0" y="31.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.0" font-weight="700" fill="#FFFFFF" text-anchor="start" letter-spacing="1.2">DFB-POKAL</text>
-<text x="380.0" y="31.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.0" font-weight="600" fill="#0AAC23" text-anchor="end" letter-spacing="1.0">IN THE DRAW</text>
-<text x="20.0" y="80.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="32.0" font-weight="800" fill="#0AAC23" text-anchor="start" letter-spacing="0.0">STILL IN</text>
-<text x="20.0" y="100.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.0" font-weight="normal" fill="#9AA4B2" text-anchor="start" letter-spacing="0.0">next: Round of 16 v Frankfurt</text>
+<text x="380.0" y="31.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.0" font-weight="600" fill="#DC3C3D" text-anchor="end" letter-spacing="1.0">ELIMINATED</text>
+<text x="20.0" y="80.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="32.0" font-weight="800" fill="#DC3C3D" text-anchor="start" letter-spacing="0.0">OUT</text>
+<text x="20.0" y="100.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.0" font-weight="normal" fill="#9AA4B2" text-anchor="start" letter-spacing="0.0">Round of 16 · Wed 2 Dec 2026</text>
 <text x="20.0" y="128.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.0" font-weight="700" fill="#9AA4B2" text-anchor="start" letter-spacing="1.2">CUP RUN</text>
 <rect x="20" y="139" width="18" height="18" rx="4" fill="#0AAC23"/>
 <text x="29.0" y="152.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.0" font-weight="800" fill="#FFFFFF" text-anchor="middle" letter-spacing="0.0">W</text>
@@ -14,4 +14,8 @@
 <text x="29.0" y="176.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.0" font-weight="800" fill="#FFFFFF" text-anchor="middle" letter-spacing="0.0">W</text>
 <text x="48.0" y="176.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#9AA4B2" text-anchor="start" letter-spacing="0.0">Round 2</text>
 <text x="150.0" y="176.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#FFFFFF" text-anchor="start" letter-spacing="0.0">BVB 3:2 Bremen</text>
+<rect x="20" y="187" width="18" height="18" rx="4" fill="#DC3C3D"/>
+<text x="29.0" y="200.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.0" font-weight="800" fill="#FFFFFF" text-anchor="middle" letter-spacing="0.0">L</text>
+<text x="48.0" y="200.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#9AA4B2" text-anchor="start" letter-spacing="0.0">Round of 16</text>
+<text x="150.0" y="200.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#FFFFFF" text-anchor="start" letter-spacing="0.0">Frankfurt 5:2 BVB</text>
 </svg>

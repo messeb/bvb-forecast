@@ -18,12 +18,12 @@ redraws it from the published data). Probabilities are for 90 minutes and includ
 ## Expected outcome
 
 <!-- generated:expected -->
-<sub>As of 2 Dec 2026, 17:45 UTC (after Bundesliga matchday 11) · 10,000 simulated seasons</sub>
+<sub>As of 6 Dec 2026, 12:30 UTC (after Bundesliga matchday 11) · 10,000 simulated seasons</sub>
 
-[![Bundesliga](https://img.shields.io/badge/Bundesliga-expected%203rd%20%C2%B7%2066%20pts-FDE100?style=for-the-badge&labelColor=111111)](#expected-outcome)
+[![Bundesliga](https://img.shields.io/badge/Bundesliga-expected%203rd%20%C2%B7%2065%20pts-FDE100?style=for-the-badge&labelColor=111111)](#expected-outcome)
 [![UCL league phase](https://img.shields.io/badge/UCL%20league%20phase-expected%2012th%20%C2%B7%2014%20pts-1F4E9C?style=for-the-badge&labelColor=111111)](#expected-outcome)
 [![UCL knockouts](https://img.shields.io/badge/UCL%20knockouts-likely%20exit%20round%20of%2016-1F4E9C?style=for-the-badge&labelColor=111111)](#expected-outcome)
-[![DFB-Pokal](https://img.shields.io/badge/DFB--Pokal-still%20in%20%C2%B7%20next%20round%20of%2016-0AAC23?style=for-the-badge&labelColor=111111)](#expected-outcome)
+[![DFB-Pokal](https://img.shields.io/badge/DFB--Pokal-out%20%28round%20of%2016%29-DC3C3D?style=for-the-badge&labelColor=111111)](#expected-outcome)
 <!-- /generated:expected -->
 
 <table>
@@ -48,35 +48,35 @@ The knockout card continues every simulated league phase through the seeded brac
 
 | | Date | Competition | Match | Score |
 |---|---|---|---|---|
+| ❌ | Wed 2 Dec | DFB-Pokal | Frankfurt – **BVB** | 5:2 |
 | ❌ | Sun 29 Nov | Bundesliga | **BVB** – Leverkusen | 1:2 |
 | ➖ | Tue 24 Nov | Champions League | Arsenal – **BVB** | 1:1 |
 | ✅ | Sat 21 Nov | Bundesliga | Gladbach – **BVB** | 0:1 |
 | ✅ | Sat 7 Nov | Bundesliga | **BVB** – Elversberg | 2:1 |
-| ✅ | Wed 4 Nov | Champions League | **BVB** – Real Betis | 2:1 |
 
 **Next three matches** (90 minutes, BVB perspective; 🟩 win · ⬜ draw · 🟥 loss, one square ≈ 10%; expected goals home : away)
 
 | Date | Match | BVB win · draw · loss | Expected goals |
 |---|---|---|---|
-| Wed&nbsp;2&nbsp;Dec | 🏆 Frankfurt – **BVB** | 🟩⁠🟩⁠🟩⁠🟩⁠⬜⁠⬜⁠⬜⁠🟥⁠🟥⁠🟥<br>45% · 25% · 30% | 1.46&nbsp;:&nbsp;1.83 |
-| Sun&nbsp;6&nbsp;Dec | 🇩🇪 Schalke – **BVB** | 🟩⁠🟩⁠🟩⁠🟩⁠🟩⁠🟩⁠⬜⁠⬜⁠🟥⁠🟥<br>60% · 22% · 18% | 0.82&nbsp;:&nbsp;1.74 |
-| Wed&nbsp;9&nbsp;Dec | ⭐ **BVB** – Inter | 🟩⁠🟩⁠🟩⁠🟩⁠⬜⁠⬜⁠🟥⁠🟥⁠🟥⁠🟥<br>39% · 21% · 40% | 1.56&nbsp;:&nbsp;1.58 |
+| Sun&nbsp;6&nbsp;Dec | 🇩🇪 Schalke – **BVB** | 🟩⁠🟩⁠🟩⁠🟩⁠🟩⁠🟩⁠⬜⁠⬜⁠🟥⁠🟥<br>55% · 25% · 20% | 0.88&nbsp;:&nbsp;1.64 |
+| Wed&nbsp;9&nbsp;Dec | ⭐ **BVB** – Inter | 🟩⁠🟩⁠🟩⁠🟩⁠⬜⁠⬜⁠🟥⁠🟥⁠🟥⁠🟥<br>36% · 21% · 44% | 1.49&nbsp;:&nbsp;1.67 |
+| Sat&nbsp;12&nbsp;Dec | 🇩🇪 **BVB** – Augsburg | 🟩⁠🟩⁠🟩⁠🟩⁠🟩⁠🟩⁠⬜⁠⬜⁠🟥⁠🟥<br>57% · 23% · 21% | 2.00&nbsp;:&nbsp;1.13 |
 
-🩹 No BVB absences reported for the match against Frankfurt.
-Most likely BVB scorer against Frankfurt: Guirassy (35%), then Nmecha (19%) and Beier (17%).
+🩹 Absences applied from the injury feed: Can, Konstantelias, Lerma, Karetsas and Inacio (BVB attack −4%).
+Most likely BVB scorer against Schalke: Guirassy (33%), then Nmecha (21%) and Fabio Silva (20%).
 
 **How good are the forecasts?** Log loss on the 2026/27 test season so far (lower is better; never used for training or tuning):
 
 | Segment | Matches | Ensemble | Betting market | Base rates |
 |---|---:|---:|---:|---:|
-| All matches (incl. 10 foreign leagues) | 1,511 | **0.948** | – | 1.066 |
-| Matches with odds | 1,369 | 0.962 | **0.952** | 1.066 |
-| 🇩🇪 Bundesliga | 99 | 0.999 | **0.989** | 1.049 |
+| All matches (incl. 10 foreign leagues) | 1,529 | **0.949** | – | 1.066 |
+| Matches with odds | 1,383 | 0.962 | **0.953** | 1.067 |
+| 🇩🇪 Bundesliga | 106 | 0.991 | **0.983** | 1.045 |
 | ⭐ Champions League | 90 | **0.836** | – | 1.010 |
-| 🏆 DFB-Pokal | 52 | **0.786** | – | 1.143 |
-| BVB matches | 18 | **0.880** | – | 1.066 |
+| 🏆 DFB-Pokal | 56 | **0.804** | – | 1.144 |
+| BVB matches | 19 | **0.900** | – | 1.051 |
 
-The ensemble clearly beats the base rates. It comes within 0.010 of the bookmakers' average pre-match odds, which is what to expect from a model without line-up information.
+The ensemble clearly beats the base rates. It comes within 0.009 of the bookmakers' average pre-match odds, which is what to expect from a model without line-up information.
 <!-- /generated:snapshot -->
 
 ## Data sources
@@ -131,8 +131,8 @@ uv run pytest                             # unit and contract tests
 ```
 
 <!-- generated:quickstart -->
-The repository contains published outputs as of 2 Dec 2026, 17:45 UTC, so the app runs without a pipeline run.
-`uv run bvb-predict run --as-of 2026-12-02T17:45:00Z` reproduces them; without `--as-of` the run uses the
+The repository contains published outputs as of 6 Dec 2026, 12:30 UTC, so the app runs without a pipeline run.
+`uv run bvb-predict run --as-of 2026-12-06T12:30:00Z` reproduces them; without `--as-of` the run uses the
 current time.
 <!-- /generated:quickstart -->
 
