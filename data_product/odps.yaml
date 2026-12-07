@@ -2,7 +2,7 @@ apiVersion: v1.1.0
 kind: DataProduct
 id: urn:dataproduct:bvb-match-prediction
 name: BVB Match Prediction
-version: 1.4.0
+version: 2.0.0
 status: active
 domain: football-analytics
 tenant: messeb
@@ -15,8 +15,7 @@ description:
   limitations: >-
     Statistical estimates from results, shots, xG, odds and goal scorers. Absences come from
     API-Football's pre-match injury reports (free plan: only fixtures from yesterday to tomorrow,
-    so the pipeline must run daily to keep them current) plus a manual file; no line-ups or
-    minutes played. Not betting advice.
+    so the pipeline must run daily to keep them current); no line-ups or minutes played. Not betting advice.
   usage: >-
     Open the Streamlit app (uv run streamlit run app/streamlit_app.py), read the CSV output ports in
     data/curated, or query the sidecar (uv run bvb-predict sidecar).
@@ -41,12 +40,6 @@ inputPorts:
       Injury and suspension reports per fixture (https://v3.football.api-sports.io/injuries).
       The free plan serves fixture dates from yesterday to tomorrow only, so each run fetches
       three days and the raw cache keeps every team's latest report.
-  - name: absences
-    version: "1.1.0"
-    contractId: urn:datacontract:bvb-prediction:absences
-    description: >-
-      Manual corrections and additions to the injury feed (data/manual/absences.csv); the
-      merged list is published as data/curated/absences.csv.
 outputPorts:
   - {name: matches, version: "1.0.0", type: file, contractId: "urn:datacontract:bvb-prediction:matches",
      description: Curated results and fixtures (all competitions).}
@@ -64,6 +57,8 @@ outputPorts:
      description: BVB's season from the club's perspective with ex-ante probabilities, plus the tip ledger.}
   - {name: players, version: "1.0.0", type: file, contractId: "urn:datacontract:bvb-prediction:players",
      description: Player scoring records, scoring shares and anytime-scorer forecasts for BVB fixtures.}
+  - {name: absences, version: "2.0.0", type: file, contractId: "urn:datacontract:bvb-prediction:absences",
+     description: Injury-feed absences as applied to the forecasts.}
 managementPorts:
   - {name: discovery, content: discoverability, type: rest, url: "http://localhost:8765/products",
      description: Product descriptor (this document) and contracts (/contracts).}

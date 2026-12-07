@@ -103,7 +103,6 @@ All matches with tip, result and points: **[docs/HISTORY.md](docs/HISTORY.md)**
 | [OpenLigaDB](https://www.openligadb.de) | Fixtures, results and goal scorers: Bundesliga, 2. Bundesliga, DFB-Pokal, Champions League (2023/24 – 2026/27) | Open JSON API |
 | [football-data.co.uk](https://www.football-data.co.uk) | Shots, xG and betting odds for German leagues; results of 10 foreign top divisions | Open CSV files |
 | [API-Football](https://www.api-football.com/documentation-v3) | Players reported missing or doubtful per fixture | Free API key (`API_FOOTBALL_KEY`) |
-| `data/manual/absences.csv` | Manual corrections to the absence feed | In the repository |
 
 👉 Endpoints, API key setup, refresh cadence and the sources that were checked but not used:
 **[docs/data-sources.md](docs/data-sources.md)**
@@ -118,7 +117,7 @@ All matches with tip, result and points: **[docs/HISTORY.md](docs/HISTORY.md)**
 * **[Evaluation](docs/methods/evaluation.md).** A season-level walk-forward (train 2024/25, validate 2025/26,
   test 2026/27) scored with log loss, Brier and RPS, plus calibration, against base rates and the betting market.
 * **[Players & absences](docs/methods/players-and-absences.md).** Scoring shares from goal events. Absences
-  from the injury feed and the manual file lower expected goals, and anytime-scorer odds follow from them.
+  from the injury feed lower expected goals, and anytime-scorer odds follow from them.
 * **[Season simulation](docs/methods/season-simulation.md).** Monte Carlo tables for the Bundesliga and the UCL
   league phase. The simulation continues into the UCL knockout bracket.
 * **[Data product](docs/methods/data-product.md).** An ODPS descriptor, ODCS contracts with automatic quality
@@ -181,7 +180,6 @@ src/bvb_predict/
   pipeline.py     orchestration + CLI
 app/              Streamlit app (streamlit_app.py + views/)
 data_product/     odps.yaml + contracts/
-data/manual/      absences.csv (manual input port)
 data/curated/     published output ports
 docs/             data sources, methods, screenshots
 tests/            unit + contract tests (pytest)

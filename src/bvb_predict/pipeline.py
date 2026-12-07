@@ -252,14 +252,12 @@ def run(refresh: bool = False, as_of: str | None = None, sims: int = SIMULATIONS
         with step("players & absences"):
             goals = load_goals()
             shares = players.scoring_shares(goals, matches, known_until)
-            manual = players.load_absences()
             feed = apifootball.load(as_of_ts, set(matches.home_team) | set(matches.away_team), refresh=fetch_feed)
-            absences = players.combine_absences(manual, feed)
+            absences = players.feed_absences(feed)
             preds = players.apply_absences(preds, absences, shares, as_of_ts)
             pstats = players.player_stats(goals, matches, known_until)
             pfc = players.player_forecasts(preds, shares, absences, as_of_ts)
-            log.info("absences: %d manual + %d feed -> %d applied, %d fixtures adjusted", len(manual), len(feed),
-                     len(absences),
+            log.info("absences: %d from the injury feed, %d fixtures adjusted", len(absences),
                      int(((preds.absence_factor_home != 1) | (preds.absence_factor_away != 1)).sum()))
         with step("simulate"):
             season = matches[matches.season == CURRENT_SEASON]
@@ -314,8 +312,7 @@ def run(refresh: bool = False, as_of: str | None = None, sims: int = SIMULATIONS
             "status": status, "steps": step.items, "simulations": sims,
             "ensemble_weights": bt.weights,
             "quality": {"checks": len(qres), "passed": len(qres) - len(failed), "failed": failed},
-            "absences": {"applied": int(len(absences)), "manual": int(len(manual)), "feed": int(len(feed)),
-                         "file": str(players.ABSENCES_PATH.relative_to(ROOT))},
+            "absences": {"applied": int(len(absences)), "feed": int(len(feed))},
             "sources": {"openligadb": "https://api.openligadb.de",
                         "football-data": "https://www.football-data.co.uk",
                         "api-football": "https://v3.football.api-sports.io/injuries"},

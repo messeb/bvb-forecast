@@ -6,7 +6,7 @@
 #   * by hand (Actions tab -> "Update forecasts" -> Run workflow), optionally with an as-of time
 #
 # Needs the repository secret API_FOOTBALL_KEY for the injury feed (see docs/data-sources.md).
-# Without it the run still works, but only the manual absences file is applied.
+# Without it the run still works, but applies no absences.
 name: Update forecasts
 
 on:
@@ -59,7 +59,7 @@ jobs:
           AS_OF: ${{ github.event.inputs.as_of }}
         run: |
           if [ -z "$API_FOOTBALL_KEY" ]; then
-            echo "::warning::API_FOOTBALL_KEY is not set; the injury feed is skipped (manual absences only)."
+            echo "::warning::API_FOOTBALL_KEY is not set; the injury feed is skipped (no absences applied)."
           fi
           if [ -n "$AS_OF" ]; then
             uv run --frozen bvb-predict run --as-of "$AS_OF" --no-feed-fetch
@@ -103,7 +103,7 @@ jobs:
           q, a = m["quality"], m["absences"]
           print(f"### Forecast update, as of {m['as_of']}")
           print(f"- status: **{m['status']}**, {q['passed']}/{q['checks']} contract checks passed")
-          print(f"- absences applied: {a['applied']} ({a['feed']} from the injury feed, {a['manual']} manual)")
+          print(f"- absences applied from the injury feed: {a['applied']}")
           EOF
             sed -n '/generated:tips -->/,/\/generated:tips/p' README.md | grep -v generated >> "$GITHUB_STEP_SUMMARY" || true
           fi

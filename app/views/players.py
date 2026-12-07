@@ -63,11 +63,11 @@ def render() -> None:
         "Player data are goal events from OpenLigaDB (scorer, minute, penalty, own goal); there are no minutes, "
         "line-ups, assists or cards in the reachable sources, so a player's weight is his recency-weighted share "
         "of his team's goals. Absences come from API-Football's pre-match injury reports (each team's latest "
-        "report) plus the manual file `data/manual/absences.csv`, which can add, correct or clear entries."
+        "report)."
     )
     if applied.empty:
         st.warning("No absences known for this run, so the forecasts assume full squads. The injury feed only "
-                   "covers fixtures from yesterday to tomorrow; run the pipeline daily, or add absences below.",
+                   "covers fixtures from yesterday to tomorrow, so the pipeline has to run daily.",
                    icon="🩹")
 
     # --- next match: scorers + what-if ------------------------------------------------
@@ -191,49 +191,11 @@ def render() -> None:
             column_config={
                 "team": "Club", "player": "Player", "status": "Status", "reason": "Reason", "note": "Detail",
                 "share": st.column_config.NumberColumn("Scoring weight", format="%.3f",
-                                                       help="Share of team goals; 0 = no effect unless an impact "
-                                                            "is set in the manual file"),
+                                                       help="Share of team goals; 0 = no effect on the forecast"),
                 "from_date": "Reported", "until_date": "Until", "origin": "Origin", "source": "Source",
             },
         )
         st.caption("Feed entries hold for 14 days after the report unless a newer report for that club drops "
-                   "the player. Players without goals (keepers, most defenders) change nothing unless you give "
-                   "them an impact in the manual file.")
+                   "the player. Players without goals (keepers, most defenders) change nothing.")
 
-    st.subheader("Manual corrections")
-    raw = pd.read_csv(pl.ABSENCES_PATH, dtype=str).fillna("") if pl.ABSENCES_PATH.exists() else \
-        pd.DataFrame(columns=pl.ABSENCE_COLUMNS)
-    raw = raw.reindex(columns=pl.ABSENCE_COLUMNS, fill_value="")
-    edited = st.data_editor(
-        raw, num_rows="dynamic", width="stretch", key="absences_editor",
-        column_config={
-            "team": st.column_config.TextColumn("Team", required=True),
-            "player": st.column_config.TextColumn("Player", required=True),
-            "status": st.column_config.SelectboxColumn("Status (fit clears a feed entry)", options=list(pl.STATUSES)),
-            "reason": st.column_config.SelectboxColumn("Reason", options=list(pl.REASONS)),
-            "from_date": st.column_config.TextColumn("From (YYYY-MM-DD)"),
-            "until_date": st.column_config.TextColumn("Until (empty = next 14 days)"),
-            "attack_impact": st.column_config.TextColumn("Attack impact 0–0.3 (optional)"),
-            "defence_impact": st.column_config.TextColumn("Defence impact 0–0.3 (optional)"),
-            "source": st.column_config.TextColumn("Source"),
-            "note": st.column_config.TextColumn("Note"),
-        },
-    )
-    if st.button("Save absences", type="primary"):
-        problems = []
-        for col in ("from_date", "until_date"):
-            vals = edited[col].fillna("").astype(str).str.strip()
-            bad = vals[(vals != "") & pd.to_datetime(vals, errors="coerce").isna()]
-            problems += [f"{col}: '{v}' is not a date" for v in bad]
-        for col in ("attack_impact", "defence_impact"):
-            vals = pd.to_numeric(edited[col].replace("", None), errors="coerce")
-            if ((vals < 0) | (vals > pl.MAX_ADJUSTMENT)).any():
-                problems.append(f"{col} must be between 0 and {pl.MAX_ADJUSTMENT}")
-        if problems:
-            st.error("Not saved: " + "; ".join(problems))
-        else:
-            pl.ABSENCES_PATH.parent.mkdir(parents=True, exist_ok=True)
-            edited[pl.ABSENCE_COLUMNS].to_csv(pl.ABSENCES_PATH, index=False)
-            st.success("Saved. Rerun the pipeline (`uv run bvb-predict run`, or POST /pipelines on the "
-                       "sidecar) to apply the absences to forecasts and season odds.")
 

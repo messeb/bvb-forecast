@@ -11,7 +11,7 @@ days) and the cache holds every team's latest report.
 Authentication: the key is sent in the ``x-apisports-key`` header from the
 ``API_FOOTBALL_KEY`` environment variable. In the Claude cloud environment the
 network proxy injects the saved key, so no variable is needed there. Without a
-key the feed is skipped and only the manual absences file is used.
+key the feed is skipped and no absences are applied.
 """
 
 from __future__ import annotations

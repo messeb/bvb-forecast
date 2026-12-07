@@ -5,14 +5,12 @@ goal). That is the only player-level information the reachable sources publish:
 there are no minutes, line-ups, assists or cards, so a player's importance is
 measured by his share of his team's goals.
 
-Absences (injuries, suspensions, illness) come from a manual input port,
-``data/manual/absences.csv``, until an injury feed is connected. Each active
-absence lowers the team's expected goals by ``REPLACEMENT_LOSS`` times the player's
-scoring share (the rest is assumed to be covered by his replacement), capped at
-``MAX_ADJUSTMENT``. For players whose value is not in their goals (keepers,
-defenders) the file takes an explicit ``attack_impact`` and ``defence_impact``.
-These are transparent heuristics, not fitted parameters: there is no historical
-absence data to fit them on.
+Absences (injuries, suspensions, illness) come from the API-Football injury feed
+(each team's latest pre-match report). Each active absence lowers the team's expected
+goals by ``REPLACEMENT_LOSS`` times the player's scoring share (the rest is assumed to
+be covered by his replacement), capped at ``MAX_ADJUSTMENT``. Players without goals
+(keepers, most defenders) therefore change nothing. These are transparent heuristics,
+not fitted parameters: there is no historical absence data to fit them on.
 """
 
 from __future__ import annotations
@@ -27,11 +25,10 @@ from .config import CURRENT_SEASON, DATA_DIR, FOCUS_TEAM
 from .models.poisson import market_probs, outcome_probs, score_matrix, top_scores
 from .teams import canonical
 
-ABSENCES_PATH = DATA_DIR / "manual" / "absences.csv"
 ABSENCE_COLUMNS = ["team", "player", "status", "reason", "from_date", "until_date", "attack_impact", "defence_impact",
                    "source", "note"]
 REASONS = ("injury", "suspension", "illness", "personal", "other")
-STATUSES = ("out", "doubtful", "fit")  # 'fit' in the manual file clears a feed entry
+STATUSES = ("out", "doubtful")
 DOUBTFUL_WEIGHT = 0.5       # a doubtful player counts half
 
 REPLACEMENT_LOSS = 0.5      # share of an absent scorer's goals the team loses
@@ -164,51 +161,21 @@ def scoring_shares(goals: pd.DataFrame, matches: pd.DataFrame, as_of: pd.Timesta
 
 # --------------------------------------------------------------------------- absences
 
-def load_absences(path: Path = ABSENCES_PATH) -> pd.DataFrame:
-    if not path.exists():
-        return pd.DataFrame(columns=ABSENCE_COLUMNS)
-    df = pd.read_csv(path, dtype=str, comment="#").fillna("")
-    for col in ABSENCE_COLUMNS:
-        if col not in df.columns:
-            df[col] = ""
-    df = df[ABSENCE_COLUMNS]
-    df = df[df["team"].str.strip().ne("") & df["player"].str.strip().ne("")].copy()
-    df["team"] = df["team"].map(lambda t: canonical(t.strip()))
-    df["player"] = df["player"].str.strip()
-    df["reason"] = df["reason"].str.strip().str.lower().replace("", "other")
-    df["status"] = df["status"].str.strip().str.lower().replace("", "out")
-    for col in ("from_date", "until_date"):
-        df[col] = pd.to_datetime(df[col].replace("", None), errors="coerce", utc=True)
-    for col in ("attack_impact", "defence_impact"):
-        df[col] = pd.to_numeric(df[col].replace("", None), errors="coerce")
-    df["player_key"] = df["player"].map(player_key)
-    return df.reset_index(drop=True)
-
-
-def combine_absences(manual: pd.DataFrame, feed: pd.DataFrame) -> pd.DataFrame:
-    """Feed absences plus the manual file. A manual row for the same team and player
-    replaces the feed row (to set an impact, an end date, or 'fit' to clear it)."""
-    rows = []
-    if feed is not None and not feed.empty:
-        f = pd.DataFrame({
-            "team": feed["team"], "player": feed["player"], "status": feed["status"], "reason": feed["reason"],
-            "from_date": pd.to_datetime(feed["from_date"], utc=True, errors="coerce"), "until_date": pd.NaT,
-            "attack_impact": np.nan, "defence_impact": np.nan, "source": feed["source"],
-            "note": feed.get("detail", ""), "origin": "feed",
-        })
-        f["player_key"] = f["player"].map(player_key)
-        rows.append(f)
-    if manual is not None and not manual.empty:
-        rows.append(manual.assign(origin="manual"))
-    if not rows:
+def feed_absences(feed: pd.DataFrame) -> pd.DataFrame:
+    """Injury-feed rows in the shape the forecast adjustment uses (one row per team and player)."""
+    if feed is None or feed.empty:
         return pd.DataFrame(columns=ABSENCE_COLUMNS + ["player_key", "origin"])
-    allr = pd.concat(rows, ignore_index=True)
-    allr["until_date"] = pd.to_datetime(allr["until_date"], utc=True, errors="coerce")
-    allr["_pri"] = (allr["origin"] == "manual").astype(int)
-    allr["_k"] = allr["player_key"].fillna(allr["player"].str.lower())
-    allr = allr.sort_values("_pri").drop_duplicates(["team", "_k"], keep="last")
-    allr = allr[allr["status"] != "fit"]
-    return allr.drop(columns=["_pri", "_k"]).sort_values(["team", "player"]).reset_index(drop=True)
+    f = pd.DataFrame({
+        "team": feed["team"], "player": feed["player"], "status": feed["status"], "reason": feed["reason"],
+        "from_date": pd.to_datetime(feed["from_date"], utc=True, errors="coerce"), "until_date": pd.NaT,
+        "attack_impact": np.nan, "defence_impact": np.nan, "source": feed["source"],
+        "note": feed.get("detail", ""), "origin": "feed",
+    })
+    f["until_date"] = pd.to_datetime(f["until_date"], utc=True)
+    f["player_key"] = f["player"].map(player_key)
+    f["_k"] = f["player_key"].fillna(f["player"].str.lower())
+    f = f.drop_duplicates(["team", "_k"], keep="last").drop(columns="_k")
+    return f.sort_values(["team", "player"]).reset_index(drop=True)
 
 
 def active_absences(absences: pd.DataFrame, team: str, when: pd.Timestamp, as_of: pd.Timestamp) -> pd.DataFrame:

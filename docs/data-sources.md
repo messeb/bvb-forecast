@@ -11,7 +11,6 @@ season on every run. All club names are mapped to one canonical spelling in `src
 | [OpenLigaDB](https://www.openligadb.de) | `https://api.openligadb.de/getmatchdata/{shortcut}/{season}` (JSON) | no | Fixtures, results, extra time, penalties and **goal scorers** for Bundesliga, 2. Bundesliga, DFB-Pokal and Champions League |
 | [football-data.co.uk](https://www.football-data.co.uk/data.php) | `https://football-data.co.uk/mmz4281/{yyyy}/{div}.csv`, `https://football-data.co.uk/fixtures.csv` (CSV) | no | Shots, shots on target, corners, xG (from 2026/27), 1X2 betting odds; results of 10 foreign top divisions |
 | [API-Football](https://www.api-football.com/documentation-v3) | `https://v3.football.api-sports.io/injuries?date=YYYY-MM-DD` (JSON) | **yes** (free plan) | Players reported missing or doubtful per fixture |
-| `data/manual/absences.csv` | CSV in the repository | no | Manual corrections and additions to the absence feed |
 
 ## OpenLigaDB
 
@@ -49,7 +48,7 @@ season on every run. All club names are mapped to one canonical spelling in `src
 * **Mapping:** "Missing Fixture" → `out`, "Questionable" → `doubtful`; reasons are mapped to injury,
   suspension, illness, personal, other. "Coach's decision", "Inactive" and "Lack of match fitness" are skipped
   (selection, not availability). Team names go through an alias table and a fuzzy match (cutoff 0.85).
-* **Without a key** the feed is skipped with a log line, and only the manual file is used.
+* **Without a key** the feed is skipped with a log line, and no absences are applied.
 
 ### API key setup
 
@@ -60,25 +59,17 @@ season on every run. All club names are mapped to one canonical spelling in `src
      the repository has no `.env` file on purpose.
    * **GitHub Actions** (the daily [`update.yml`](../.github/workflows/update.yml) workflow): add it as a
      repository secret named `API_FOOTBALL_KEY` (Settings → Secrets and variables → Actions → New repository
-     secret). Without it the workflow still runs, with a warning, and applies only the manual absences.
+     secret). Without it the workflow still runs, with a warning, and applies no absences.
    * **Claude Code on the web:** store the key as a network secret for the host `v3.football.api-sports.io`
      in the environment settings. The proxy injects the header, so the code sends a placeholder
      (`proxy-injected`) and never sees the key.
-3. Check: the run log shows `absences: N manual + M feed -> K applied`, and `run_manifest.json`
+3. Check: the run log shows `absences: N from the injury feed, M fixtures adjusted`, and `run_manifest.json`
    records the counts under `absences`.
-
-## Manual absences (`data/manual/absences.csv`)
-
-Columns: `team, player, status (out | doubtful | fit), reason, from_date, until_date, attack_impact,
-defence_impact, source, note`. A manual row overrides a feed row for the same team and player:
-set an end date, an explicit impact for keepers and defenders (0–0.3), or `fit` to clear an entry.
-The file has its own contract (`data_product/contracts/absences.odcs.yaml`) and is checked on every run.
-It can also be edited on the app's *Players & absences* page.
 
 ## Sources evaluated but not used
 
 Checked during the search for an automatic absence feed. None offered injury or missing-player data on a
-free plan the pipeline could use, so API-Football's free tier plus the manual file is the current setup.
+free plan the pipeline could use, so API-Football's free tier is the current setup.
 
 * [football-data.org](https://www.football-data.org): see this
   [survey of public football APIs](https://dev.to/leomarsh886/a-survey-of-public-apis-for-building-a-football-live-score-site-in-2026-part-3-football-data-api-16hi)

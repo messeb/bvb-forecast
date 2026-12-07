@@ -48,18 +48,6 @@ def test_parse_goals_credits_own_goals_and_drops_shootout():
 
 
 
-
-def test_load_absences_normalises(tmp_path):
-    p = tmp_path / "a.csv"
-    pd.DataFrame([{"team": "Dortmund", "player": "Serhou Guirassy", "reason": "Injury", "from_date": "2026-12-01",
-                   "until_date": "", "attack_impact": "", "defence_impact": "", "source": "", "note": ""}]
-                 ).to_csv(p, index=False)
-    a = pl.load_absences(p)
-    assert a.loc[0, "team"] == "Borussia Dortmund" and a.loc[0, "reason"] == "injury"
-    assert a.loc[0, "player_key"] == "s guirassy" and pd.isna(a.loc[0, "until_date"])
-    assert pl.load_absences(tmp_path / "missing.csv").empty
-
-
 SHARES = pd.DataFrame({"team": ["Borussia Dortmund"] * 3, "player_key": ["s guirassy", "f nmecha", "j brandt"],
                        "player": ["S. Guirassy", "F. Nmecha", "J. Brandt"], "share": [0.3, 0.2, 0.1],
                        "goals_window": [20, 10, 5]})
@@ -135,18 +123,15 @@ def test_doubtful_counts_half():
     assert sp.loc["f nmecha", "exp_goals"] > full.loc["f nmecha", "exp_goals"]
 
 
-def test_manual_rows_override_and_clear_feed_rows():
-    feed = pd.DataFrame({"team": ["Borussia Dortmund"] * 2, "player": ["S. Guirassy", "E. Can"],
-                         "status": ["out", "out"], "reason": ["injury", "injury"], "detail": ["Knee", "Calf"],
-                         "from_date": ["2026-12-06"] * 2, "source": ["api-football"] * 2})
-    manual = pd.concat([_abs("Serhou Guirassy", status="fit"), _abs("Emre Can", attack_impact=0.05),
-                        _abs("G. Kobel", defence_impact=0.08)])
-    comb = pl.combine_absences(manual, feed).set_index("player_key")
-    assert "s guirassy" not in comb.index                    # cleared by 'fit'
-    assert comb.loc["e can", "origin"] == "manual" and comb.loc["e can", "attack_impact"] == 0.05
-    assert comb.loc["g kobel", "origin"] == "manual"
-    only_feed = pl.combine_absences(manual.iloc[0:0], feed)
-    assert set(only_feed.origin) == {"feed"} and len(only_feed) == 2
+def test_feed_absences_one_row_per_player():
+    feed = pd.DataFrame({"team": ["Borussia Dortmund"] * 3, "player": ["S. Guirassy", "E. Can", "Serhou Guirassy"],
+                         "status": ["out", "out", "doubtful"], "reason": ["injury"] * 3,
+                         "detail": ["Knee", "Calf", "Knee"], "from_date": ["2026-12-05", "2026-12-06", "2026-12-06"],
+                         "source": ["api-football"] * 3})
+    a = pl.feed_absences(feed).set_index("player_key")
+    assert set(a.index) == {"s guirassy", "e can"} and set(a.origin) == {"feed"}
+    assert a.loc["s guirassy", "status"] == "doubtful"          # latest report wins
+    assert pl.feed_absences(feed.iloc[0:0]).empty
 
 
 def test_apifootball_parse_maps_teams_reasons_and_skips_selection():

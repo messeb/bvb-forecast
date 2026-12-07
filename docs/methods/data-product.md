@@ -8,10 +8,9 @@ The project is packaged as a data product following the Bitol standards: an **OD
 ## Descriptor and contracts
 
 * **ODPS v1.1.0** descriptor `data_product/odps.yaml`: id, version (SemVer), owner, lifecycle status,
-  input ports (OpenLigaDB, football-data.co.uk, API-Football, manual absences), output ports and
+  input ports (OpenLigaDB, football-data.co.uk, API-Football), output ports and
   management ports.
-* **ODCS v3.2.0** contracts `data_product/contracts/*.odcs.yaml`, one per output port and one for the manual
-  input file. Each contract is the source of truth for schema and quality: required and unique columns,
+* **ODCS v3.2.0** contracts `data_product/contracts/*.odcs.yaml`, one per output port. Each contract is the source of truth for schema and quality: required and unique columns,
   ranges and enums, row counts, a **freshness SLA** (no match that has kicked off may wait more than 10 days
   for its result), and custom rules such as "probabilities sum to 1",
   "finished matches have scores", "position distributions sum to 1", "dates parse",
@@ -28,7 +27,7 @@ The project is packaged as a data product following the Bitol standards: an **OD
 | model_performance | `backtest_metrics.csv`, `backtest_predictions.csv`, `calibration.csv`, `feature_importance.csv` |
 | bvb_matches | `bvb_matches.csv`, `bvb_tips.csv` (tip ledger) |
 | players | `player_stats.csv`, `scoring_shares.csv`, `player_forecasts.csv` |
-| absences | `absences.csv` (feed + manual, as applied) |
+| absences | `absences.csv` (injury feed, as applied) |
 
 Plus `model_params.json` (Poisson coefficients for the match explorer), `run_manifest.json` and
 `quality_report.json`. Each run also redraws the README's SVG cards in `docs/images/`: the next-game card from `predictions.csv`
@@ -45,8 +44,8 @@ same tip. `uv run bvb-predict card` does only this step, from the published data
 
 ## Operations
 
-* **Contract-driven quality** (`quality.py`): every run checks all published datasets and the manual input
-  against their contracts; `uv run bvb-predict quality` re-runs the checks alone.
+* **Contract-driven quality** (`quality.py`): every run checks all published datasets against their
+  contracts; `uv run bvb-predict quality` re-runs the checks alone.
 * **metaDb** (`data/metadb.sqlite`, embedded SQLite): pipeline runs and steps, dataset versions (SHA-256),
   quality results and user activities (the app logs page views).
 * **Sidecar** (`uv run bvb-predict sidecar`): `/products`, `/contracts`, `/pipelines` (GET status, POST start a

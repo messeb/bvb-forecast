@@ -2,64 +2,35 @@ apiVersion: v3.2.0
 kind: DataContract
 id: urn:datacontract:bvb-prediction:absences
 name: absences
-version: 1.1.0
+version: 2.0.0
 status: active
 domain: football-analytics
 dataProduct: bvb-match-prediction
 tenant: messeb
 description:
   purpose: >-
-    Player absences (injury, suspension, illness, personal) that adjust the match forecasts.
-    Two parts: the API-Football injury feed (each team's latest pre-match report) and the manual
-    file data/manual/absences.csv, which adds absences the feed misses and overrides feed rows for
-    the same player (set an impact or end date, or status 'fit' to clear one). The applied,
-    combined list is published as data/curated/absences.csv.
+    Player absences (injury, suspension, illness, personal) that adjust the match forecasts, from
+    the API-Football injury feed (each team's latest pre-match report), as applied by the run.
   limitations: >-
-    Only as complete as the person maintaining it. An empty file means "no absences known", not
-    "everybody fit". Rows without until_date count for the next 14 days after the pipeline's as-of.
-  usage: >-
-    Edit data/manual/absences.csv (or the editor on the app's Players page) and rerun the
-    pipeline. Team names may use any spelling the canonical team map knows. attack_impact /
-    defence_impact (0 to 0.3) override the default effect, which is half the player's scoring
-    share for attack and none for defence; set them for keepers and defenders.
+    Only as complete as the feed: an empty list means "no absences reported", not "everybody fit".
+    Feed entries count for 14 days after the report unless a newer report drops the player. There
+    are no return dates on the free plan, and players without goals change nothing.
+  usage: Players page of the app; the absences line in the README. Rerun the pipeline daily.
 servers:
-  - {server: local, type: local, format: csv, path: data/manual/absences.csv}
+  - {server: local, type: local, format: csv, path: data/curated/absences.csv}
 schema:
-  - name: absences
-    physicalName: data/manual/absences.csv
-    physicalType: file
-    logicalType: object
-    properties:
-      - {name: team, logicalType: string, required: true}
-      - {name: player, logicalType: string, required: true}
-      - {name: status, logicalType: string, logicalTypeOptions: {enum: [out, doubtful, fit]},
-         description: "Empty = out. Doubtful counts half. Fit removes a feed entry."}
-      - {name: reason, logicalType: string, logicalTypeOptions: {enum: [injury, suspension, illness, personal, other]}}
-      - {name: from_date, logicalType: date}
-      - {name: until_date, logicalType: date}
-      - {name: attack_impact, logicalType: number, logicalTypeOptions: {minimum: 0, maximum: 0.3}}
-      - {name: defence_impact, logicalType: number, logicalTypeOptions: {minimum: 0, maximum: 0.3}}
-      - {name: source, logicalType: string, description: Where the information comes from (URL or outlet).}
-      - {name: note, logicalType: string}
-    quality:
-      - {type: library, metric: duplicateValues, dimension: uniqueness, arguments: {properties: [team, player, from_date]},
-         mustBe: 0, name: one row per player and absence start}
-      - {type: custom, engine: bvb_predict, implementation: dates_parse, dimension: validity,
-         name: dates are ISO dates, arguments: {columns: [from_date, until_date]}, mustBe: 0}
-      - {type: custom, engine: bvb_predict, implementation: ordered_dates, dimension: validity,
-         name: until_date not before from_date, arguments: {start: from_date, end: until_date}, mustBe: 0}
   - name: absences_applied
     physicalName: data/curated/absences.csv
     physicalType: file
     logicalType: object
-    description: Feed and manual absences after merging, as applied to the forecasts.
+    description: Injury-feed absences as applied to the forecasts.
     properties:
       - {name: team, logicalType: string, required: true}
       - {name: player, logicalType: string, required: true}
       - {name: status, logicalType: string, required: true, logicalTypeOptions: {enum: [out, doubtful]}}
       - {name: reason, logicalType: string, required: true,
          logicalTypeOptions: {enum: [injury, suspension, illness, personal, other]}}
-      - {name: origin, logicalType: string, required: true, logicalTypeOptions: {enum: [feed, manual]}}
+      - {name: origin, logicalType: string, required: true, logicalTypeOptions: {enum: [feed]}}
       - {name: source, logicalType: string}
     quality:
       - {type: library, metric: duplicateValues, dimension: uniqueness, arguments: {properties: [team, player]},

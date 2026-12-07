@@ -24,14 +24,14 @@ A player whose latest goal came for another club is dropped as transferred (`sco
 * **Feed**: each club's latest API-Football pre-match report. Players listed there count as absent from that
   report's fixture date; a newer report that no longer lists a player clears him. Reports older than
   21 days are ignored; "coach's decision" entries are skipped.
-* **Manual file** overrides the feed for the same player (end date, explicit impact, or `fit` to clear).
-* The merged list is published as `absences.csv` with an `origin` column (feed or manual).
+* The applied list is published as `absences.csv`. The feed is the only source of absences: without a
+  working API key (or when the account is unavailable) no absences are applied.
 
 ## Effect on match probabilities
 
 * Each absence active on a match date lowers the team's expected goals by **50% of the player's share**
-  (the rest is assumed covered by his replacement). Keepers and defenders need an explicit
-  `attack_impact` / `defence_impact` (0–0.3), since they rarely score.
+  (the rest is assumed covered by his replacement). Keepers and defenders rarely score, so their absence
+  changes nothing.
 * A **doubtful** player counts half. Losses are **capped at 30%** per team and match. An absence with no
   end date counts for **14 days**.
 * The resulting change in the Dixon-Coles 1X2 is added to the ensemble's probabilities. The unadjusted
