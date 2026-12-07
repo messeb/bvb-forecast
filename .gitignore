@@ -1,10 +1,28 @@
+# Python
 __pycache__/
 *.pyc
 *.egg-info/
 .pytest_cache/
+.ruff_cache/
+.mypy_cache/
 .venv/
-# raw source cache (re-downloaded by the pipeline)
+
+# Raw source cache (re-downloaded by the pipeline; the daily job keeps it between runs)
 data/raw/
+
 # metaDb is local operational state of the product
 data/metadb.sqlite
+
+# Local build output (gameday PDF, HTML)
 dist/
+
+# Secrets: the API-Football key is read from the environment, never from a tracked file
+.env
+.env.*
+!.env.example
+
+# Editors and OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

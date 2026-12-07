@@ -7,21 +7,39 @@ name = "bvb-predict"
 version = "1.0.0"
 description = "Borussia Dortmund match and season prediction data product (Bundesliga, DFB-Pokal, Champions League)"
 readme = "README.md"
-requires-python = ">=3.11"
+requires-python = ">=3.12"
+authors = [{ name = "Sebastian Messingfeld" }]
+keywords = ["football", "forecasting", "data-product", "poisson", "elo", "monte-carlo"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Topic :: Scientific/Engineering :: Information Analysis",
+]
 dependencies = [
-    "numpy>=1.26",
-    "pandas>=2.1",
-    "scipy>=1.11",
-    "scikit-learn>=1.4",
-    "networkx>=3.2",
-    "requests>=2.31",
-    "pyyaml>=6.0",
-    "streamlit>=1.40",
-    "plotly>=5.20",
+    "numpy>=2.5.5",
+    "pandas>=3.1.2",
+    "scipy>=1.18.1",
+    "scikit-learn>=1.9.1",
+    "networkx>=3.7",
+    "requests>=2.34.2",
+    "pyyaml>=6.0.4",
+    "streamlit>=1.68.0",
+    "plotly>=7.2.0",
 ]
 
+[project.urls]
+Homepage = "https://github.com/messeb/bvb-forecast"
+Documentation = "https://github.com/messeb/bvb-forecast/blob/main/docs/ARCHITECTURE.md"
+Issues = "https://github.com/messeb/bvb-forecast/issues"
+
 [dependency-groups]
-dev = ["pytest>=8"]
+dev = ["pytest>=9.2.0"]
 pdf = [
     "playwright>=1.65.3",
 ]

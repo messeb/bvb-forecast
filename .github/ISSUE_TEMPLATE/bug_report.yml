@@ -1,0 +1,45 @@
+name: Bug report
+description: Something in the pipeline, the data, the app or the docs is wrong
+title: "[Bug]: "
+labels: ["bug", "triage"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you saw, and what you expected instead.
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Run `uv run bvb-predict ...`
+        2. Open `data/curated/...`
+        3. See ...
+    validations:
+      required: true
+
+  - type: input
+    id: as_of
+    attributes:
+      label: Data as of
+      description: The `as_of` value in `data/curated/run_manifest.json`, if the issue concerns published data.
+      placeholder: "2026-12-07T16:45:43Z"
+
+  - type: input
+    id: commit
+    attributes:
+      label: Commit
+      description: Output of `git rev-parse --short HEAD`.
+
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      value: |
+        - OS:
+        - Python (`uv run python --version`):
+        - uv (`uv --version`):

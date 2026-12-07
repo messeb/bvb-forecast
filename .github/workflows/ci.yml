@@ -1,0 +1,38 @@
+# Checks every pull request: unit tests and the data contract checks.
+# The daily update workflow (update.yml) runs the same checks after each pipeline run.
+name: CI
+
+on:
+  pull_request:
+  workflow_dispatch:
+
+concurrency:
+  group: ci-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: astral-sh/setup-uv@v10
+        with:
+          enable-cache: true
+
+      - name: Install dependencies
+        run: uv sync --locked
+
+      # The version comes from .python-version (uv reads it); fail loudly if it ever drifts.
+      - name: Check Python version
+        run: uv run python -c "import sys; assert sys.version_info[:2] == (3, 14), sys.version"
+
+      - name: Unit tests
+        run: uv run --frozen pytest -q
+
+      - name: Contract checks on the published data
+        run: uv run --frozen bvb-predict quality

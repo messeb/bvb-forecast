@@ -1,0 +1,7 @@
+# Every pull request needs a review from the maintainer.
+*                       @messeb
+
+# Pipeline, data contracts and the workflows that publish results
+/src/bvb_predict/       @messeb
+/data_product/          @messeb
+/.github/workflows/     @messeb

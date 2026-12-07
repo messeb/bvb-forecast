@@ -1,0 +1,30 @@
+# Groups pull requests in GitHub's auto-generated release notes.
+# The gameday releases write their own notes; this file applies to any release created from the GitHub UI.
+# Every label listed here must exist in the repository, or PRs fall into "Other changes".
+changelog:
+  exclude:
+    labels:
+      - ignore-for-release
+      - chore
+  categories:
+    - title: "🚨 Breaking changes"
+      labels:
+        - breaking-change
+    - title: "✨ New features"
+      labels:
+        - enhancement
+        - feature
+    - title: "🐛 Bug fixes"
+      labels:
+        - bug
+        - fix
+    - title: "📖 Documentation"
+      labels:
+        - documentation
+    - title: "🔧 Maintenance"
+      labels:
+        - dependencies
+        - refactor
+    - title: "Other changes"
+      labels:
+        - "*"

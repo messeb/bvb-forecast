@@ -1,0 +1,33 @@
+version: 2
+updates:
+  # Python dependencies (pyproject.toml, uv.lock)
+  - package-ecosystem: "uv"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    open-pull-requests-limit: 1   # at most one open dependency PR at a time
+    labels:
+      - "dependencies"
+      - "automated"
+    groups:
+      minor-and-patch:
+        applies-to: version-updates
+        patterns:
+          - "*"
+        update-types:
+          - "minor"
+          - "patch"
+      major:
+        applies-to: version-updates
+        patterns:
+          - "*"
+        update-types:
+          - "major"
+      security:
+        applies-to: security-updates
+        patterns:
+          - "*"
+
+# Deliberately no github-actions entry: the repository allows at most ONE open Dependabot PR in total.
+# Action pins in .github/workflows/ are bumped by hand; re-add a github-actions entry (with
+# open-pull-requests-limit: 1 and a grouped block) if that limit is ever relaxed.

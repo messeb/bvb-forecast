@@ -68,19 +68,23 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 40
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@v7
 
-      - uses: astral-sh/setup-uv@v7
+      - uses: astral-sh/setup-uv@v10
         with:
           enable-cache: true
 
       - name: Install dependencies
         run: uv sync --locked --group pdf
 
+      # The version comes from .python-version (uv reads it); fail loudly if it ever drifts.
+      - name: Check Python version
+        run: uv run python -c "import sys; assert sys.version_info[:2] == (3, 14), sys.version"
+
       # Raw source files are not committed; keep them (above all the daily injury reports)
       # between runs. Each run saves a new cache entry and restores the latest one.
       - name: Restore raw source cache
-        uses: actions/cache@v5
+        uses: actions/cache@v6
         with:
           path: data/raw
           key: raw-${{ github.run_id }}-${{ github.run_attempt }}

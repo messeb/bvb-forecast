@@ -192,7 +192,7 @@ More: [docs/methods/data-product.md](docs/methods/data-product.md).
 ## Run it yourself
 
 ```
-uv sync                                   # Python 3.13 and the locked dependencies
+uv sync                                   # Python 3.14 and the locked dependencies
 uv run bvb-predict run                    # about 4 minutes: download, model, simulate, publish, check
 uv run streamlit run app/streamlit_app.py # the app
 uv run pytest                             # tests
@@ -243,6 +243,16 @@ tests/            pytest
   strengths frozen at the as-of date.
 
 For learning and fun, **not betting advice**.
+
+## Documentation
+
+| For | Read |
+|---|---|
+| Using the forecasts | [Methods](docs/methods/README.md), [Data sources](docs/data-sources.md), [Tips vs results](docs/HISTORY.md) |
+| Maintaining or extending the pipeline | [Architecture](docs/ARCHITECTURE.md), [Contributing](CONTRIBUTING.md) |
+| Reporting a problem | [Support](SUPPORT.md), [Security policy](SECURITY.md) |
+
+Licensed under the [MIT License](LICENSE). Contributions follow the [Code of Conduct](CODE_OF_CONDUCT.md).
 
 ## References
 
