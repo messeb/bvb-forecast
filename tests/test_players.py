@@ -211,3 +211,23 @@ def test_next_game_card_is_valid_svg(tmp_path):
     assert "BVB" in svg and "AUGSBURG" in svg and "Matchday 13".upper() in svg
     assert "2 BVB absences applied" in svg and "6 Dec 2026, 23:00 UTC" in svg
     assert round_label("Achtelfinale") == "Round of 16"
+
+
+def test_outlook_cards_are_valid_svg():
+    import xml.dom.minidom
+
+    from bvb_predict.cards import ordinal, write_outlook_cards
+    from bvb_predict.config import CURATED_DIR
+
+    if not (CURATED_DIR / "sim_ucl_knockout.csv").exists():
+        pytest.skip("published datasets not present")
+    import tempfile
+    from pathlib import Path
+
+    with tempfile.TemporaryDirectory() as tmp:
+        paths = write_outlook_cards(CURATED_DIR, Path(tmp))
+        assert len(paths) == 4
+        for p in paths:
+            xml.dom.minidom.parse(str(p))
+    assert [ordinal(n) for n in (1, 2, 3, 4, 11, 12, 13, 21, 22)] == \
+        ["1st", "2nd", "3rd", "4th", "11th", "12th", "13th", "21st", "22nd"]
