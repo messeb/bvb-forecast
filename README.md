@@ -5,6 +5,16 @@ It is a Python data product with contract-checked outputs and a Streamlit app. I
 for every open fixture, Monte Carlo projections of the final tables and the knockout rounds, player
 scoring odds with known absences, and an honest backtest against the betting market.
 
+## Next game
+
+<p align="center">
+  <img src="docs/images/next-game.svg" width="800"
+       alt="Next game forecast card: kickoff, most likely score, BVB win / draw / loss probabilities, expected goals and the most likely BVB scorer">
+</p>
+
+<sub>Rebuilt on every pipeline run from `predictions.csv` and `player_forecasts.csv` (`uv run bvb-predict card`
+redraws it from the published data). Probabilities are for 90 minutes and include known absences.</sub>
+
 ## Expected outcome
 
 <sub>As of 6 Dec 2026, 23:00 UTC (after Bundesliga matchday 12) · 10,000 simulated seasons</sub>
@@ -128,6 +138,7 @@ src/bvb_predict/
   models/         poisson.py (Dixon-Coles), classifiers.py
   modeling.py     walk-forward Poisson, backtest, fixture predictions
   players.py      player stats, scoring shares, absences, anytime-scorer forecasts
+  cards.py        README next-game card (docs/images/next-game.svg)
   simulation.py   Monte Carlo tables and the UCL knockout bracket
   quality.py      ODCS contract checks
   metadb.py       embedded state
