@@ -45,6 +45,21 @@ def score(y, p) -> dict[str, float]:
             "accuracy": accuracy(y, p)}
 
 
+def paired_bootstrap(diff: np.ndarray, n: int = 5000, seed: int = 0, level: float = 0.95) -> tuple[float, float, float]:
+    """Mean of a per-match difference (e.g. log loss of model A minus model B) with a percentile interval.
+
+    Resamples matches with replacement, so the interval reflects how many matches there are, not a
+    normal approximation. Returns (mean, low, high)."""
+    diff = np.asarray(diff, dtype=float)
+    diff = diff[~np.isnan(diff)]
+    if diff.size == 0:
+        return float("nan"), float("nan"), float("nan")
+    rng = np.random.default_rng(seed)
+    means = diff[rng.integers(0, diff.size, size=(n, diff.size))].mean(axis=1)
+    alpha = (1 - level) / 2
+    return float(diff.mean()), float(np.quantile(means, alpha)), float(np.quantile(means, 1 - alpha))
+
+
 def calibration_table(y, p, bins: int = 10) -> pd.DataFrame:
     """Reliability data for every class: predicted vs observed frequency per bin."""
     rows = []

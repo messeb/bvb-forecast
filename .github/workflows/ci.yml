@@ -1,9 +1,22 @@
-# Checks every pull request: unit tests and the data contract checks.
-# The daily update workflow (update.yml) runs the same checks after each pipeline run.
+# Checks every pull request and every push to main that changes code: unit tests, data contract
+# checks, and that the generated README and history match the committed data. Data-only commits from
+# the daily update do not trigger it.
 name: CI
 
 on:
   pull_request:
+  push:
+    branches: [main]
+    paths:
+      - "src/**"
+      - "app/**"
+      - "tests/**"
+      - "data_product/**"
+      - "pyproject.toml"
+      - "uv.lock"
+      - ".python-version"
+      - ".github/**"
+      - "README.md"
   workflow_dispatch:
 
 concurrency:
@@ -36,3 +49,13 @@ jobs:
 
       - name: Contract checks on the published data
         run: uv run --frozen bvb-predict quality
+
+      # The README sections and docs/HISTORY.md are generated from data/curated. Regenerate them from
+      # the committed data and fail if anything changes: the text on the page must match the numbers.
+      - name: Generated docs match the committed data
+        run: |
+          uv run --frozen bvb-predict card
+          git diff --exit-code -- README.md docs/HISTORY.md docs/images || {
+            echo "::error::README or docs/HISTORY.md is out of date with data/curated. Run 'uv run bvb-predict card' and commit the result with the data."
+            exit 1
+          }

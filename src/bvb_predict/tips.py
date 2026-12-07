@@ -24,8 +24,15 @@ from .models.poisson import score_matrix
 TIPS_PATH = CURATED_DIR / "bvb_tips.csv"
 COLUMNS = ["match_id", "kickoff_utc", "competition", "round", "home_team", "away_team", "forecast_as_of",
            "tip_home", "tip_away", "p_tip", "exp_points", "p_win", "p_draw", "p_loss",
-           "exp_goals_home", "exp_goals_away", "lam_home", "lam_away", "rho"]
+           "exp_goals_home", "exp_goals_away", "lam_home", "lam_away", "rho", "rule"]
 MAX_TIP_GOALS = 5  # candidate tips 0:0 … 5:5
+
+# Tip rules. v1 (published until 6 Dec 2026): the most likely score within the most likely outcome.
+# v2 (from 7 Dec 2026): the score with the most expected Kicktipp points. Tips made under v1 are
+# restored as published; their expected points were never recorded, so they stay empty.
+TIP_RULE = "v2"
+RULE_CHANGE = pd.Timestamp("2026-12-07T14:50:35Z")  # commit 0cf0695, when v2 went into the pipeline
+PUBLISHED_RULE = "v1"
 
 
 def kicktipp_points(tip_h: int, tip_a: int, h: int, a: int) -> int:
@@ -95,9 +102,25 @@ def tips_for(preds: pd.DataFrame, as_of: pd.Timestamp) -> pd.DataFrame:
             "forecast_as_of": as_of.isoformat(), "tip_home": h, "tip_away": a, "p_tip": round(p, 6), "exp_points": round(ev, 6),
             "p_win": r.p_home if home else r.p_away, "p_draw": r.p_draw, "p_loss": r.p_away if home else r.p_home,
             "exp_goals_home": r.exp_home_goals, "exp_goals_away": r.exp_away_goals,
-            "lam_home": r.lam_home, "lam_away": r.lam_away, "rho": r.rho,
+            "lam_home": r.lam_home, "lam_away": r.lam_away, "rho": r.rho, "rule": TIP_RULE,
         })
     return pd.DataFrame(rows, columns=COLUMNS)
+
+
+def restore_published(ledger: pd.DataFrame, published: pd.DataFrame,
+                      before: pd.Timestamp = RULE_CHANGE) -> pd.DataFrame:
+    """Put back the tips that were published before the rule change, as they were published.
+
+    For every match that kicked off before ``before``, the row from ``published`` (the ledger as it
+    stood before the change) replaces the row in ``ledger``. Its expected points and inputs were not
+    recorded at the time, so those columns stay empty. Tips from later are kept as they are."""
+    kick = pd.to_datetime(ledger["kickoff_utc"], utc=True, format="ISO8601")
+    pub_kick = pd.to_datetime(published["kickoff_utc"], utc=True, format="ISO8601")
+    pub = published[pub_kick < before].assign(rule=PUBLISHED_RULE)
+    keep = ledger[(kick >= before) | ~ledger.match_id.isin(pub.match_id)]
+    out = pd.concat([keep, pub.reindex(columns=COLUMNS)], ignore_index=True)
+    out["rule"] = out["rule"].fillna(TIP_RULE)
+    return out.sort_values("kickoff_utc").reset_index(drop=True)[COLUMNS]
 
 
 def update_ledger(preds: pd.DataFrame, as_of: pd.Timestamp, path: Path = TIPS_PATH) -> pd.DataFrame:

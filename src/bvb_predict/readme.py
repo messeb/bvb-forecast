@@ -19,6 +19,7 @@ from urllib.parse import quote
 import numpy as np
 import pandas as pd
 
+from . import evaluation
 from .cards import BERLIN, _pct, cup_lost, ordinal, round_label
 from .config import CURATED_DIR, FOCUS_TEAM, ROOT
 from .teams import short
@@ -248,6 +249,33 @@ SEGMENTS = [("all", "All matches (incl. 10 foreign leagues)"), ("with market odd
 BASE, MARKET = "baseline: home win", "market (pre-match odds)"
 
 
+SINGLE_MODELS = [("elo", "Elo"), ("logreg", "Logistic reg."), ("forest", "Random forest"), ("gbm", "Gradient boost."),
+                 ("poisson", "Goals model")]
+MODEL_NAMES = {"poisson": "goals model", "elo": "Elo", "logreg": "logistic regression",
+               "forest": "random forest", "gbm": "gradient boosting"}
+
+
+def per_match_log_loss(bp: pd.DataFrame, model: str) -> np.ndarray:
+    """Log loss of each match under one model: -ln of the probability it gave the actual result."""
+    col = {"H": "home", "D": "draw", "A": "away"}
+    p = np.array([bp.iloc[i][f"p_{model}_{col[r]}"] for i, r in enumerate(bp.result)], dtype=float)
+    return -np.log(np.clip(p, 1e-12, 1))
+
+
+def weights_line(curated: Path) -> str:
+    """The blend weights of the latest run, from model_params.json."""
+    path = curated / "model_params.json"
+    if not path.exists():
+        return ""
+    weights = json.loads(path.read_text(encoding="utf-8")).get("ensemble_weights", {})
+    parts = [f"{MODEL_NAMES[m]} {w:.2f}" for m, w in weights.items() if m in MODEL_NAMES]
+    zero = [MODEL_NAMES[m] for m, w in weights.items() if m in MODEL_NAMES and w < 0.005]
+    text = "Current weights: " + ", ".join(parts) + "."
+    if zero:
+        text += f" {_and(zero).capitalize()} gets no weight in this run."
+    return text
+
+
 def backtest_lines(curated: Path) -> list[str]:
     bt = _read(curated, "backtest_metrics")
     test = bt[bt.split.str.startswith("test")] if bt is not None else pd.DataFrame()
@@ -255,36 +283,53 @@ def backtest_lines(curated: Path) -> list[str]:
         return ["No match of the 2026/27 test season has been played yet, so there is no test score so far. "
                 "The models were tuned on 2025/26 ([evaluation](docs/methods/evaluation.md))."]
     season = test.split.iloc[0].split()[-1]
+    shown = [("ensemble", "Blend"), (MARKET, "Bookmakers"), (BASE, "Base rates")] + SINGLE_MODELS
     lines = [f"Log loss on the {season} season so far: lower is better, and these matches were never used for "
-             "training or tuning. Best value per row in bold.", "",
-             "| Segment | Matches | Model | Bookmakers | Base rates |", "|---|---:|---:|---:|---:|"]
+             "training or tuning. The blend is the forecast shown everywhere else; the other columns are the "
+             "single models it is made from, the bookmakers and the base rate. Best value per row in bold.", "",
+             "| Segment | Matches | " + " | ".join(label for _, label in shown) + " |",
+             "|---|---:|" + "---:|" * len(shown)]
     piv = test.pivot_table(index="segment", columns="model", values="log_loss")
     n = test.groupby("segment").n.max()
     for key, label in SEGMENTS:
         if key not in piv.index or n.get(key, 0) == 0:
             continue
         row = piv.loc[key]
-        vals = {m: row.get(m) for m in ("ensemble", MARKET, BASE)}
+        vals = {m: row.get(m) for m, _ in shown}
         best = min((v for v in vals.values() if pd.notna(v)), default=None)
         cells = ["–" if pd.isna(v) else (f"**{v:.3f}**" if v == best else f"{v:.3f}") for v in vals.values()]
         lines.append(f"| {label} | {int(n[key]):,} | " + " | ".join(cells) + " |")
     lines.append("")
+
+    bp = _read(curated, "backtest_predictions")
+    sent = []
+    if bp is not None and {"result", "split"} <= set(bp.columns):
+        bp = bp[bp.split.str.startswith("test")].reset_index(drop=True)
+        if not bp.empty and all(f"p_{m}_home" in bp for m in ("ensemble", "logreg")):
+            n_all = len(bp)
+            means = {m: float(per_match_log_loss(bp, m).mean()) for m, _ in SINGLE_MODELS}
+            best_m = min(means, key=means.get)
+            mean, lo, hi = evaluation.paired_bootstrap(per_match_log_loss(bp, "ensemble") - per_match_log_loss(bp, best_m))
+            noise = ", within the noise" if lo <= 0 <= hi else ""
+            sent.append(f"On the {n_all} Bundesliga, DFB-Pokal and Champions League matches of the test season, the best "
+                        f"single model is the {MODEL_NAMES[best_m]} ({means[best_m]:.3f}) and the blend is {mean:+.3f} "
+                        f"against it (95% interval {lo:+.3f} to {hi:+.3f}){noise}")
     ens = piv.get("ensemble", pd.Series(dtype=float))
     base = piv.get(BASE, pd.Series(dtype=float))
     mkt = piv.get(MARKET, pd.Series(dtype=float))
-    sent = []
     if pd.notna(ens.get("all")) and pd.notna(base.get("all")):
         gap = base["all"] - ens["all"]
-        sent.append(("The model clearly beats the base rates" if gap > 0.05 else "The model beats the base rates")
+        sent.insert(0, ("The model clearly beats the base rates" if gap > 0.05 else "The model beats the base rates")
                     if gap > 0 else "The model does not beat the base rates yet")
     if pd.notna(ens.get("with market odds")) and pd.notna(mkt.get("with market odds")):
         d = ens["with market odds"] - mkt["with market odds"]
         if d > 0:
-            sent.append(f"it is {d:.3f} behind the bookmakers, as expected for a model without line-ups")
+            sent.append(f"it is {d:.3f} behind the bookmakers on matches with odds, as expected for a model without line-ups")
         else:
-            sent.append(f"it is {-d:.3f} ahead of the bookmakers, which is unlikely to last on so few matches")
+            sent.append(f"it is {-d:.3f} ahead of the bookmakers on matches with odds, which is unlikely to last on so few matches")
     if sent:
-        text = sent[0] + (". " + sent[1][0].upper() + sent[1][1:] if len(sent) > 1 else "") + "."
+        parts = [x[0].upper() + x[1:] for x in sent]
+        text = ". ".join(parts) + "."
         if int(n.get("all", 0)) < 300:
             text += f" Only {int(n.get('all', 0))} test matches so far, so these numbers are still noisy."
         lines.append(text)
@@ -317,8 +362,9 @@ def tips_table(curated: Path) -> tuple[list[str], str]:
         return [], "No BVB match played yet this season, so no tip can be checked."
     lines = ["| Date | Match | Tip | Result | Forecast: BVB win · draw · loss | Points |",
              "|---|---|:---:|:---:|---|:---:|"]
-    pts = hits = exact = naive = n = stale = 0
+    pts = hits = exact = naive = n = stale = exp_n = 0
     exp_pts = 0.0
+    rules = set()
     for r in t.itertuples(index=False):
         home = r.venue == "H"
         opp = short(r.opponent)
@@ -336,7 +382,10 @@ def tips_table(curated: Path) -> tuple[list[str], str]:
         hits += p > 0
         exact += p == 4
         naive += outcome(gh, ga) == (1 if home else -1)
-        exp_pts += float(r.exp_points) if pd.notna(getattr(r, "exp_points", np.nan)) else 0.0
+        if pd.notna(getattr(r, "exp_points", np.nan)):
+            exp_pts += float(r.exp_points)
+            exp_n += 1
+        rules.add(getattr(r, "rule", None))
         mark = ""
         if r.kickoff_utc - r.forecast_as_of > STALE_TIP:
             mark, stale = " ⏱", stale + 1
@@ -346,8 +395,13 @@ def tips_table(curated: Path) -> tuple[list[str], str]:
     if not n:
         return lines, "No tip was recorded for the matches played so far."
     summary = (f"**{hits} of {n} outcomes right ({hits / n:.0%}), {exact} exact score{'s' if exact != 1 else ''}, "
-               f"{pts} points**: {pts / n:.1f} per match, where the model expected {exp_pts / n:.1f}. "
-               f"Always tipping a BVB win would have got {naive} of {n} outcomes right.")
+               f"{pts} points**: {pts / n:.1f} per match. "
+               + (f"Where expected points were recorded ({exp_n} tips), the model expected {exp_pts / exp_n:.1f} per match. "
+                  if exp_n else "")
+               + f"Always tipping a BVB win would have got {naive} of {n} outcomes right.")
+    if "v1" in rules:
+        summary += (" Tips up to 6 Dec 2026 are the ones published at the time (rule v1: the most likely score within "
+                    "the most likely outcome). From 7 Dec the tip maximises expected points (rule v2).")
     if stale:
         summary += f" ⏱ marks {stale} tip{'s' if stale != 1 else ''} made more than a day before kickoff."
     return lines, summary
@@ -383,11 +437,15 @@ def history_page(curated: Path, as_of: pd.Timestamp) -> str:
         "",
         "## Where the tips come from",
         "",
-        "* Tips up to 6 Dec 2026 come from the season replay: one run per match, two hours before kickoff",
-        "  (`--as-of`), each committed on `main` (`git log -- README.md`).",
-        "* Since then the [daily run](../.github/workflows/update.yml) makes them at 11:00 (Berlin) on match day.",
-        "* All tips are stored in [`data/curated/bvb_tips.csv`](../data/curated/bvb_tips.csv). A tip is",
-        "  rewritten on every run until kickoff, then it is frozen.",
+        "* Tips up to 6 Dec 2026 (rule v1) are the tips published at the time, made by the season replay: one run",
+        "  per match, two hours before kickoff (`--as-of`). They were committed on `main` at the time",
+        "  (`git log -- data/curated/bvb_tips.csv`).",
+        "* On 7 Dec 2026 the tip rule changed to v2 (most expected Kicktipp points). The v2 rule was then applied to",
+        "  past matches in the ledger, which changed four published tips. Those tips were restored to the published",
+        "  version, so the points above are the points of the tips that were published.",
+        "* Since then the [daily run](../.github/workflows/update.yml) makes the tips at 11:00 (Berlin) on match day.",
+        "* All tips are stored in [`data/curated/bvb_tips.csv`](../data/curated/bvb_tips.csv) with the rule that made",
+        "  each one (`rule`). A tip is rewritten on every run until kickoff, then it is frozen.",
         "",
     ])
 
@@ -421,6 +479,7 @@ def write_readme(curated: Path = CURATED_DIR, path: Path = README) -> Path | Non
     text = replace_block(text, "expected", expected_block(curated, as_of, int(manifest.get("simulations", 0))))
     text = replace_block(text, "snapshot", snapshot_block(curated))
     text = replace_block(text, "accuracy", "\n".join(backtest_lines(curated)))
+    text = replace_block(text, "weights", weights_line(curated))
     _, summary = tips_table(curated)
     text = replace_block(text, "tips", f"{summary}\n\nAll matches with tip, result and points: **[docs/HISTORY.md](docs/HISTORY.md)**")
     text = replace_block(text, "quickstart", quickstart_block(as_of))

@@ -14,7 +14,7 @@ winner or draw · ❌ 0 otherwise.
 1:1 is often the most likely single score, but if one side is more likely to win than the match is to
 end level, a win tip earns more ([formula](methods/match-models.md#6-the-tip)).
 
-**13 of 20 outcomes right (65%), 4 exact scores, 40 points**: 2.0 per match, where the model expected 1.5. Always tipping a BVB win would have got 13 of 20 outcomes right.
+**13 of 20 outcomes right (65%), 4 exact scores, 39 points**: 1.9 per match. Always tipping a BVB win would have got 13 of 20 outcomes right. Tips up to 6 Dec 2026 are the ones published at the time (rule v1: the most likely score within the most likely outcome). From 7 Dec the tip maximises expected points (rule v2).
 
 | Date | Match | Tip | Result | Forecast: BVB win · draw · loss | Points |
 |---|---|:---:|:---:|---|:---:|
@@ -23,28 +23,32 @@ end level, a win tip earns more ([formula](methods/match-models.md#6-the-tip)).
 | Sun&nbsp;29&nbsp;Nov | 🇩🇪 **BVB** – Leverkusen | 2:1 | 1:2 | 🟩⁠🟩⁠🟩⁠🟩⁠🟩⁠🟩⁠⬜⁠⬜⁠🟥⁠🟥<br>54% · 24% · 23% | ❌ 0 |
 | Tue&nbsp;24&nbsp;Nov | ⭐ Arsenal – **BVB** | 1:0 | 1:1 | 🟩⁠⬜⁠⬜⁠🟥⁠🟥⁠🟥⁠🟥⁠🟥⁠🟥⁠🟥<br>12% · 17% · 71% | ❌ 0 |
 | Sat&nbsp;21&nbsp;Nov | 🇩🇪 Gladbach – **BVB** | 1:2 | 0:1 | 🟩⁠🟩⁠🟩⁠🟩⁠🟩⁠🟩⁠⬜⁠⬜⁠🟥⁠🟥<br>60% · 20% · 20% | ✅ 3 |
-| Sat&nbsp;7&nbsp;Nov | 🇩🇪 **BVB** – Elversberg | 2:1 | 2:1 | 🟩⁠🟩⁠🟩⁠🟩⁠🟩⁠🟩⁠⬜⁠⬜⁠🟥⁠🟥<br>65% · 20% · 16% | 🎯 4 |
+| Sat&nbsp;7&nbsp;Nov | 🇩🇪 **BVB** – Elversberg | 2:0 | 2:1 | 🟩⁠🟩⁠🟩⁠🟩⁠🟩⁠🟩⁠⬜⁠⬜⁠🟥⁠🟥<br>65% · 20% · 16% | ✅ 2 |
 | Wed&nbsp;4&nbsp;Nov | ⭐ **BVB** – Real Betis | 2:1 | 2:1 | 🟩⁠🟩⁠🟩⁠🟩⁠🟩⁠🟩⁠⬜⁠⬜⁠🟥⁠🟥<br>56% · 20% · 23% | 🎯 4 |
 | Sat&nbsp;31&nbsp;Oct | 🇩🇪 Bayern – **BVB** | 2:1 | 2:2 | 🟩⁠⬜⁠⬜⁠🟥⁠🟥⁠🟥⁠🟥⁠🟥⁠🟥⁠🟥<br>12% · 17% · 72% | ❌ 0 |
-| Tue&nbsp;27&nbsp;Oct | 🏆 **BVB** – Bremen | 1:0 | 3:2 | 🟩⁠🟩⁠🟩⁠🟩⁠🟩⁠🟩⁠🟩⁠⬜⁠⬜⁠🟥<br>70% · 17% · 13% | ✅ 3 |
+| Tue&nbsp;27&nbsp;Oct | 🏆 **BVB** – Bremen | 2:0 | 3:2 | 🟩⁠🟩⁠🟩⁠🟩⁠🟩⁠🟩⁠🟩⁠⬜⁠⬜⁠🟥<br>70% · 17% · 13% | ✅ 2 |
 | Sat&nbsp;24&nbsp;Oct | 🇩🇪 **BVB** – Frankfurt | 2:1 | 1:0 | 🟩⁠🟩⁠🟩⁠🟩⁠🟩⁠🟩⁠🟩⁠⬜⁠⬜⁠🟥<br>66% · 19% · 15% | ✅ 3 |
 | Tue&nbsp;20&nbsp;Oct | ⭐ Sabah – **BVB** | 1:2 | 1:2 | 🟩⁠🟩⁠🟩⁠🟩⁠🟩⁠🟩⁠⬜⁠⬜⁠🟥⁠🟥<br>66% · 18% · 16% | 🎯 4 |
 | Sat&nbsp;17&nbsp;Oct | 🇩🇪 Union Berlin – **BVB** | 1:2 | 0:0 | 🟩⁠🟩⁠🟩⁠🟩⁠🟩⁠🟩⁠⬜⁠⬜⁠🟥⁠🟥<br>60% · 22% · 19% | ❌ 0 |
 | Wed&nbsp;14&nbsp;Oct | ⭐ Bodø/Glimt – **BVB** | 1:2 | 1:0 | 🟩⁠🟩⁠🟩⁠🟩⁠🟩⁠⬜⁠⬜⁠🟥⁠🟥⁠🟥<br>54% · 21% · 25% | ❌ 0 |
 | Fri&nbsp;9&nbsp;Oct | 🇩🇪 **BVB** – Bremen | 2:0 | 2:2 | 🟩⁠🟩⁠🟩⁠🟩⁠🟩⁠🟩⁠🟩⁠⬜⁠⬜⁠🟥<br>73% · 17% · 10% | ❌ 0 |
 | Sat&nbsp;19&nbsp;Sep | 🇩🇪 Stuttgart – **BVB** | 1:2 | 0:1 | 🟩⁠🟩⁠🟩⁠🟩⁠⬜⁠⬜⁠🟥⁠🟥⁠🟥⁠🟥<br>41% · 24% · 35% | ✅ 3 |
-| Sat&nbsp;12&nbsp;Sep | 🇩🇪 **BVB** – Paderborn | 2:1 | 3:0 | 🟩⁠🟩⁠🟩⁠🟩⁠🟩⁠🟩⁠🟩⁠⬜⁠⬜⁠🟥<br>66% · 19% · 15% | ✅ 2 |
+| Sat&nbsp;12&nbsp;Sep | 🇩🇪 **BVB** – Paderborn | 2:0 | 3:0 | 🟩⁠🟩⁠🟩⁠🟩⁠🟩⁠🟩⁠🟩⁠⬜⁠⬜⁠🟥<br>66% · 19% · 15% | ✅ 2 |
 | Tue&nbsp;8&nbsp;Sep | ⭐ **BVB** – Villarreal | 2:1 | 3:2 | 🟩⁠🟩⁠🟩⁠🟩⁠🟩⁠🟩⁠⬜⁠⬜⁠🟥⁠🟥<br>58% · 22% · 20% | ✅ 3 |
 | Sat&nbsp;5&nbsp;Sep | 🇩🇪 Hoffenheim – **BVB** | 1:2 | 2:3 | 🟩⁠🟩⁠🟩⁠🟩⁠⬜⁠⬜⁠⬜⁠🟥⁠🟥⁠🟥<br>45% · 26% · 29% | ✅ 3 |
 | Tue&nbsp;1&nbsp;Sep | 🏆 Hamburg Eimsbütteler BC – **BVB** | 1:3 | 0:5 | 🟩⁠🟩⁠🟩⁠🟩⁠🟩⁠🟩⁠🟩⁠🟩⁠⬜⁠🟥<br>82% · 11% · 7% | ✅ 2 |
-| Sat&nbsp;29&nbsp;Aug | 🇩🇪 **BVB** – HSV | 2:1 | 2:0 | 🟩⁠🟩⁠🟩⁠🟩⁠🟩⁠🟩⁠⬜⁠⬜⁠🟥⁠🟥<br>64% · 21% · 15% | ✅ 2 |
+| Sat&nbsp;29&nbsp;Aug | 🇩🇪 **BVB** – HSV | 2:0 | 2:0 | 🟩⁠🟩⁠🟩⁠🟩⁠🟩⁠🟩⁠⬜⁠⬜⁠🟥⁠🟥<br>64% · 21% · 15% | 🎯 4 |
 
-<sub>As of 7 Dec 2026, 17:03 UTC.</sub>
+<sub>As of 7 Dec 2026, 21:58 UTC.</sub>
 
 ## Where the tips come from
 
-* Tips up to 6 Dec 2026 come from the season replay: one run per match, two hours before kickoff
-  (`--as-of`), each committed on `main` (`git log -- README.md`).
-* Since then the [daily run](../.github/workflows/update.yml) makes them at 11:00 (Berlin) on match day.
-* All tips are stored in [`data/curated/bvb_tips.csv`](../data/curated/bvb_tips.csv). A tip is
-  rewritten on every run until kickoff, then it is frozen.
+* Tips up to 6 Dec 2026 (rule v1) are the tips published at the time, made by the season replay: one run
+  per match, two hours before kickoff (`--as-of`). They were committed on `main` at the time
+  (`git log -- data/curated/bvb_tips.csv`).
+* On 7 Dec 2026 the tip rule changed to v2 (most expected Kicktipp points). The v2 rule was then applied to
+  past matches in the ledger, which changed four published tips. Those tips were restored to the published
+  version, so the points above are the points of the tips that were published.
+* Since then the [daily run](../.github/workflows/update.yml) makes the tips at 11:00 (Berlin) on match day.
+* All tips are stored in [`data/curated/bvb_tips.csv`](../data/curated/bvb_tips.csv) with the rule that made
+  each one (`rule`). A tip is rewritten on every run until kickoff, then it is frozen.

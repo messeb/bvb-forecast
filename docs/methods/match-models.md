@@ -100,3 +100,8 @@ Then, over all tips $`t`$ from 0:0 to 5:5:
 
 This is often not the single most likely score. 1:1 is often the most likely score, but if an Inter win is
 more likely than a draw, a 1:2 tip earns more points on average.
+
+**Rules over time.** Tips up to 6 Dec 2026 use rule v1, the one that was published at the time: the most likely
+score within the most likely outcome. From 7 Dec 2026 the tip uses rule v2, the rule above. Each tip in
+`data/curated/bvb_tips.csv` records its rule in the `rule` column. Expected points are only recorded for v2 tips.
+

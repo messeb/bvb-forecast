@@ -5,7 +5,7 @@
   "rule": "dataset exists",
   "dimension": "completeness",
   "status": "passed",
-  "observed": 191,
+  "observed": 271,
   "expected": "file present"
  },
  {
@@ -84,6 +84,150 @@
   "contract": "absences",
   "dataset": "absences_applied",
   "rule": "one row per team and player",
+  "dimension": "uniqueness",
+  "status": "passed",
+  "observed": 0,
+  "expected": "mustBe 0"
+ },
+ {
+  "contract": "bundesliga_expectation",
+  "dataset": "bundesliga_expectation",
+  "rule": "dataset exists",
+  "dimension": "completeness",
+  "status": "passed",
+  "observed": 28,
+  "expected": "file present"
+ },
+ {
+  "contract": "bundesliga_expectation",
+  "dataset": "bundesliga_expectation",
+  "rule": "as_of: required",
+  "dimension": "completeness",
+  "status": "passed",
+  "observed": 0,
+  "expected": "0 nulls"
+ },
+ {
+  "contract": "bundesliga_expectation",
+  "dataset": "bundesliga_expectation",
+  "rule": "matchday_complete: required",
+  "dimension": "completeness",
+  "status": "passed",
+  "observed": 0,
+  "expected": "0 nulls"
+ },
+ {
+  "contract": "bundesliga_expectation",
+  "dataset": "bundesliga_expectation",
+  "rule": "matchday_complete: range",
+  "dimension": "accuracy",
+  "status": "passed",
+  "observed": 0,
+  "expected": "[0, 34]"
+ },
+ {
+  "contract": "bundesliga_expectation",
+  "dataset": "bundesliga_expectation",
+  "rule": "exp_position: required",
+  "dimension": "completeness",
+  "status": "passed",
+  "observed": 0,
+  "expected": "0 nulls"
+ },
+ {
+  "contract": "bundesliga_expectation",
+  "dataset": "bundesliga_expectation",
+  "rule": "exp_position: range",
+  "dimension": "accuracy",
+  "status": "passed",
+  "observed": 0,
+  "expected": "[1, 18]"
+ },
+ {
+  "contract": "bundesliga_expectation",
+  "dataset": "bundesliga_expectation",
+  "rule": "exp_points: required",
+  "dimension": "completeness",
+  "status": "passed",
+  "observed": 0,
+  "expected": "0 nulls"
+ },
+ {
+  "contract": "bundesliga_expectation",
+  "dataset": "bundesliga_expectation",
+  "rule": "exp_points: range",
+  "dimension": "accuracy",
+  "status": "passed",
+  "observed": 0,
+  "expected": "[0, 102]"
+ },
+ {
+  "contract": "bundesliga_expectation",
+  "dataset": "bundesliga_expectation",
+  "rule": "points: required",
+  "dimension": "completeness",
+  "status": "passed",
+  "observed": 0,
+  "expected": "0 nulls"
+ },
+ {
+  "contract": "bundesliga_expectation",
+  "dataset": "bundesliga_expectation",
+  "rule": "points: range",
+  "dimension": "accuracy",
+  "status": "passed",
+  "observed": 0,
+  "expected": "[0, 102]"
+ },
+ {
+  "contract": "bundesliga_expectation",
+  "dataset": "bundesliga_expectation",
+  "rule": "p_title: required",
+  "dimension": "completeness",
+  "status": "passed",
+  "observed": 0,
+  "expected": "0 nulls"
+ },
+ {
+  "contract": "bundesliga_expectation",
+  "dataset": "bundesliga_expectation",
+  "rule": "p_title: range",
+  "dimension": "accuracy",
+  "status": "passed",
+  "observed": 0,
+  "expected": "[0, 1]"
+ },
+ {
+  "contract": "bundesliga_expectation",
+  "dataset": "bundesliga_expectation",
+  "rule": "p_top4: required",
+  "dimension": "completeness",
+  "status": "passed",
+  "observed": 0,
+  "expected": "0 nulls"
+ },
+ {
+  "contract": "bundesliga_expectation",
+  "dataset": "bundesliga_expectation",
+  "rule": "p_top4: range",
+  "dimension": "accuracy",
+  "status": "passed",
+  "observed": 0,
+  "expected": "[0, 1]"
+ },
+ {
+  "contract": "bundesliga_expectation",
+  "dataset": "bundesliga_expectation",
+  "rule": "rowCount",
+  "dimension": "completeness",
+  "status": "passed",
+  "observed": 28,
+  "expected": "mustBeGreaterThan 0"
+ },
+ {
+  "contract": "bundesliga_expectation",
+  "dataset": "bundesliga_expectation",
+  "rule": "duplicateValues",
   "dimension": "uniqueness",
   "status": "passed",
   "observed": 0,
@@ -353,7 +497,16 @@
  {
   "contract": "bvb_matches",
   "dataset": "bvb_tips",
-  "rule": "exp_points: required",
+  "rule": "exp_points: range",
+  "dimension": "accuracy",
+  "status": "passed",
+  "observed": 0,
+  "expected": "[0, 4]"
+ },
+ {
+  "contract": "bvb_matches",
+  "dataset": "bvb_tips",
+  "rule": "rule: required",
   "dimension": "completeness",
   "status": "passed",
   "observed": 0,
@@ -362,11 +515,11 @@
  {
   "contract": "bvb_matches",
   "dataset": "bvb_tips",
-  "rule": "exp_points: range",
-  "dimension": "accuracy",
+  "rule": "rule: enum",
+  "dimension": "conformity",
   "status": "passed",
   "observed": 0,
-  "expected": "[0, 4]"
+  "expected": "one of v1, v2"
  },
  {
   "contract": "bvb_matches",

@@ -1,7 +1,7 @@
 # BVB Forecast · 2026/27
 
 <!-- generated:lastrun -->
-<p align="center"><a href="../../actions/workflows/update.yml"><img src="https://img.shields.io/badge/last%20pipeline%20run-7%20Dec%202026%2C%2019%3A55%20UTC%20%C2%B7%20303%2F303%20checks%20passed-FDE100?style=for-the-badge&labelColor=111111" alt="last pipeline run: 7 Dec 2026, 19:55 UTC · 303/303 checks passed"></a></p>
+<p align="center"><a href="../../actions/workflows/update.yml"><img src="https://img.shields.io/badge/last%20pipeline%20run-7%20Dec%202026%2C%2021%3A58%20UTC%20%C2%B7%20304%2F304%20checks%20passed-FDE100?style=for-the-badge&labelColor=111111" alt="last pipeline run: 7 Dec 2026, 21:58 UTC · 304/304 checks passed"></a></p>
 <!-- /generated:lastrun -->
 
 An open data product that forecasts **every Borussia Dortmund match** of the 2026/27 season (Bundesliga,
@@ -24,7 +24,7 @@ Champions League, DFB-Pokal) and **updates itself every day at 11:00**.
 
 <!-- generated:expected -->
 <table>
-  <tr><td colspan="2" align="center"><sub>As of 7 Dec 2026, 19:55 UTC (after Bundesliga matchday 12) · 10,000 simulated seasons</sub></td></tr>
+  <tr><td colspan="2" align="center"><sub>As of 7 Dec 2026, 21:58 UTC (after Bundesliga matchday 12) · 10,000 simulated seasons</sub></td></tr>
   <tr>
     <td align="center"><a href="#expected-outcome"><img src="https://img.shields.io/badge/Bundesliga-expected%203rd%20%C2%B7%2066%20pts-FDE100?style=for-the-badge&labelColor=111111" alt="Bundesliga: expected 3rd · 66 pts"></a></td>
     <td align="center"><a href="#expected-outcome"><img src="https://img.shields.io/badge/UCL%20league%20phase-expected%2012th%20%C2%B7%2014%20pts-1F4E9C?style=for-the-badge&labelColor=111111" alt="UCL league phase: expected 12th · 14 pts"></a></td>
@@ -87,7 +87,7 @@ BVB's chances after 90 minutes: 🟩 win · ⬜ draw · 🟥 loss, one square = 
 |---|---|---|---|---|
 | Wed&nbsp;9&nbsp;Dec | ⭐ **BVB** – Inter | 🟩⁠🟩⁠🟩⁠🟩⁠⬜⁠⬜⁠🟥⁠🟥⁠🟥⁠🟥<br>37% · 22% · 42% | 1.50&nbsp;:&nbsp;1.61 | **1:2**<br>9% |
 | Sat&nbsp;12&nbsp;Dec | 🇩🇪 **BVB** – Augsburg | 🟩⁠🟩⁠🟩⁠🟩⁠🟩⁠🟩⁠⬜⁠⬜⁠🟥⁠🟥<br>58% · 23% · 20% | 2.00&nbsp;:&nbsp;1.09 | **2:1**<br>10% |
-| Sat&nbsp;19&nbsp;Dec | 🇩🇪 RB Leipzig – **BVB** | 🟩⁠🟩⁠🟩⁠⬜⁠⬜⁠⬜⁠🟥⁠🟥⁠🟥⁠🟥<br>32% · 27% · 41% | 1.76&nbsp;:&nbsp;1.53 | **2:1**<br>8% |
+| Sat&nbsp;19&nbsp;Dec | 🇩🇪 RB Leipzig – **BVB** | 🟩⁠🟩⁠🟩⁠⬜⁠⬜⁠⬜⁠🟥⁠🟥⁠🟥⁠🟥<br>32% · 27% · 41% | 1.75&nbsp;:&nbsp;1.53 | **2:1**<br>8% |
 
 ### Absences against Inter
 
@@ -114,24 +114,24 @@ From the injury feed. Together they lower BVB's expected goals by 4% (half of th
 ## How good is the model?
 
 <!-- generated:accuracy -->
-Log loss on the 2026/27 season so far: lower is better, and these matches were never used for training or tuning. Best value per row in bold.
+Log loss on the 2026/27 season so far: lower is better, and these matches were never used for training or tuning. The blend is the forecast shown everywhere else; the other columns are the single models it is made from, the bookmakers and the base rate. Best value per row in bold.
 
-| Segment | Matches | Model | Bookmakers | Base rates |
-|---|---:|---:|---:|---:|
-| All matches (incl. 10 foreign leagues) | 1,534 | **0.947** | – | 1.066 |
-| Matches with odds | 1,388 | 0.961 | **0.953** | 1.066 |
-| 🇩🇪 Bundesliga | 108 | 0.987 | **0.982** | 1.044 |
-| ⭐ Champions League | 90 | **0.836** | – | 1.010 |
-| 🏆 DFB-Pokal | 56 | **0.796** | – | 1.144 |
-| BVB matches | 20 | **0.882** | – | 1.060 |
+| Segment | Matches | Blend | Bookmakers | Base rates | Elo | Logistic reg. | Random forest | Gradient boost. | Goals model |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| All matches (incl. 10 foreign leagues) | 1,534 | 0.947 | – | 1.066 | 0.947 | **0.945** | 0.949 | 0.949 | 0.961 |
+| Matches with odds | 1,388 | 0.961 | **0.953** | 1.066 | 0.963 | 0.960 | 0.961 | 0.962 | 0.974 |
+| 🇩🇪 Bundesliga | 108 | 0.987 | 0.982 | 1.044 | **0.974** | 0.979 | 0.997 | 0.995 | 0.982 |
+| ⭐ Champions League | 90 | 0.836 | – | 1.010 | **0.806** | 0.841 | 0.843 | 0.830 | 0.860 |
+| 🏆 DFB-Pokal | 56 | 0.796 | – | 1.144 | 0.770 | **0.758** | 0.822 | 0.826 | 0.790 |
+| BVB matches | 20 | 0.882 | – | 1.060 | 0.872 | **0.861** | 0.895 | 0.900 | 0.880 |
 
-The model clearly beats the base rates. It is 0.008 behind the bookmakers, as expected for a model without line-ups.
+The model clearly beats the base rates. On the 254 Bundesliga, DFB-Pokal and Champions League matches of the test season, the best single model is the Elo (0.870) and the blend is +0.022 against it (95% interval +0.000 to +0.042). It is 0.008 behind the bookmakers on matches with odds, as expected for a model without line-ups.
 <!-- /generated:accuracy -->
 
 ## Tips vs results
 
 <!-- generated:tips -->
-**13 of 20 outcomes right (65%), 4 exact scores, 40 points**: 2.0 per match, where the model expected 1.5. Always tipping a BVB win would have got 13 of 20 outcomes right.
+**13 of 20 outcomes right (65%), 4 exact scores, 39 points**: 1.9 per match. Always tipping a BVB win would have got 13 of 20 outcomes right. Tips up to 6 Dec 2026 are the ones published at the time (rule v1: the most likely score within the most likely outcome). From 7 Dec the tip maximises expected points (rule v2).
 
 All matches with tip, result and points: **[docs/HISTORY.md](docs/HISTORY.md)**
 <!-- /generated:tips -->
@@ -153,8 +153,13 @@ flowchart LR
 2. **Predict goals** ([match models](docs/methods/match-models.md)). Each side scores like a Poisson process:
    $`P(k \text{ goals}) = \lambda^k e^{-\lambda} / k!`$, where $`\lambda`$ grows with own attack and the
    opponent's weak defence.
-3. **Blend five models.** Goals model, Elo, logistic regression, random forest and gradient boosting:
-   $`p = \sum_m w_m p_m`$, with the weights that scored best on 2025/26.
+3. **Blend five models.** Goals model, Elo, logistic regression, random forest and gradient boosting are fitted
+   on the seasons before 2025/26. The blend $`p = \sum_m w_m p_m`$ uses the weights that scored best on 2025/26
+   (a 0.1 grid, searched on that season only). A weight of zero means the model adds nothing to the blend.
+<!-- generated:weights -->
+Current weights: goals model 0.20, Elo 0.10, logistic regression 0.10, random forest 0.50, gradient boosting 0.10.
+<!-- /generated:weights -->
+
 4. **Account for absences** ([players](docs/methods/players-and-absences.md)). A missing player costs half of
    his share of the club's goals: $`\lambda' = \lambda\,(1 - \tfrac12 \sum s_i)`$, at most −30%.
 5. **Tip the score.** The tip is the score with the most expected Kicktipp points:
@@ -214,8 +219,8 @@ uv run --group pdf bvb-predict gameday    # one-page PDF for the next BVB match 
 ```
 
 <!-- generated:quickstart -->
-The repository contains published outputs as of 7 Dec 2026, 19:55 UTC, so the app runs without a pipeline run.
-`uv run bvb-predict run --as-of 2026-12-07T19:55:22Z` reproduces them; without `--as-of` the run uses the
+The repository contains published outputs as of 7 Dec 2026, 21:58 UTC, so the app runs without a pipeline run.
+`uv run bvb-predict run --as-of 2026-12-07T21:58:04Z` reproduces them; without `--as-of` the run uses the
 current time.
 <!-- /generated:quickstart -->
 

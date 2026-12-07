@@ -12,7 +12,7 @@ Requirements: [uv](https://docs.astral.sh/uv/) (it installs the Python version f
 
 ```bash
 uv sync                    # create .venv and install the locked dependencies
-uv run pytest              # run the test suite (48 tests, a few seconds)
+uv run pytest              # run the test suite (a few seconds)
 uv run streamlit run app/streamlit_app.py   # the app, on the published data
 ```
 
@@ -31,6 +31,8 @@ See the [layout section of the README](README.md#project-layout) and the [archit
 2. New behaviour has a test in `tests/`. Bug fixes get a regression test that fails without the fix.
 3. Changed outputs still satisfy their contracts: `uv run bvb-predict quality` must report no new failures.
 4. Documentation that describes a method, a column or a contract is updated in the same pull request.
+5. If you changed data or the code that writes the README, run `uv run bvb-predict card` and commit the
+   regenerated README and `docs/` together with the data. CI fails when they disagree.
 
 ## Things to know before changing data or generated files
 
