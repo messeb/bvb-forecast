@@ -45,8 +45,8 @@ quick-start sentence. `uv run bvb-predict card` does only this step, from the pu
   quality results and user activities (the app logs page views).
 * **Sidecar** (`uv run bvb-predict sidecar`): `/products`, `/contracts`, `/pipelines` (GET status, POST start a
   run) and `/user-activities`.
-* **Reproducible backfills**: `--as-of` treats every result after that instant as unknown, drops goal events
-  from then on and hides cup rounds that had not been drawn yet (a DFB-Pokal or UCL knockout round counts as
+* **Reproducible backfills**: `--as-of` treats every result that was not final at that instant as unknown
+  (a match counts as decided 2.5 hours after kickoff, so games still in play stay open), drops their goal events and hides cup rounds that had not been drawn yet (a DFB-Pokal or UCL knockout round counts as
   drawn once the previous round is complete). `--no-feed-fetch` reads the injury feed from the cache only,
   so a backfill never mixes today's injury reports into an old date. The git history of `main` holds one
   such backfill: a snapshot before every BVB match of 2026/27 (see `git log -- README.md`).

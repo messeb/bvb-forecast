@@ -13,6 +13,9 @@ METADB_PATH = DATA_DIR / "metadb.sqlite"
 PRODUCT_DIR = ROOT / "data_product"
 CONTRACTS_DIR = PRODUCT_DIR / "contracts"
 
+# A match counts as decided only this long after kickoff (90 minutes, half time, stoppage, extra time
+# and penalties). Matches that kicked off within this window before ``as_of`` are still open.
+RESULT_DELAY_HOURS = 2.5
 FOCUS_TEAM = "Borussia Dortmund"
 
 # Season label -> calendar year the season starts in (OpenLigaDB convention).
