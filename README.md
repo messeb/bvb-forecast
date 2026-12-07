@@ -1,5 +1,9 @@
 # BVB Match Prediction · 2026/27
 
+<!-- generated:lastrun -->
+<p align="center"><a href="../../actions/workflows/update.yml"><img src="https://img.shields.io/badge/last%20pipeline%20run-7%20Dec%202026%2C%2016%3A06%20UTC%20%C2%B7%20287%2F287%20checks%20passed-FDE100?style=for-the-badge&labelColor=111111" alt="last pipeline run: 7 Dec 2026, 16:06 UTC · 287/287 checks passed"></a></p>
+<!-- /generated:lastrun -->
+
 Forecasts for **Borussia Dortmund's season** in the Bundesliga, the Champions League and the DFB-Pokal.
 It is a Python data product with contract-checked outputs and a Streamlit app. It gives match probabilities
 for every open fixture, Monte Carlo projections of the final tables and the knockout rounds, player

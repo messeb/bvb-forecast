@@ -42,12 +42,26 @@ def _read(curated: Path, name: str) -> pd.DataFrame | None:
     return df
 
 
-def _badge(label: str, message: str, color: str) -> str:
+def _badge(label: str, message: str, color: str, href: str = "#expected-outcome") -> str:
     def esc(s: str) -> str:
         return quote(s.replace("-", "--").replace("_", "__"), safe="")
     url = f"https://img.shields.io/badge/{esc(label)}-{esc(message)}-{color}?style=for-the-badge&labelColor=111111"
     alt = f"{label}: {message}".replace('"', "&quot;")
-    return f'<a href="#expected-outcome"><img src="{url}" alt="{alt}"></a>'
+    return f'<a href="{href}"><img src="{url}" alt="{alt}"></a>'
+
+
+RUNS_URL = "../../actions/workflows/update.yml"  # relative to README.md on GitHub: the workflow's runs
+
+
+def last_run_block(manifest: dict) -> str:
+    """Black-and-yellow badge with the time and result of the last pipeline run (red if it failed)."""
+    at = pd.Timestamp(manifest.get("generated_at") or manifest["as_of"])
+    at = at.tz_localize("UTC") if at.tzinfo is None else at.tz_convert("UTC")
+    q = manifest.get("quality", {})
+    ok = manifest.get("status") == "succeeded" and not q.get("failed")
+    result = f"{q.get('passed', 0)}/{q.get('checks', 0)} checks passed" if ok else "failed"
+    badge = _badge("last pipeline run", f"{at:%-d %b %Y, %H:%M} UTC · {result}", "FDE100" if ok else "DC3C3D", RUNS_URL)
+    return f'<p align="center">{badge}</p>'
 
 
 def _bar(win: float, draw: float, loss: float, squares: int = 10) -> str:
@@ -400,6 +414,7 @@ def write_readme(curated: Path = CURATED_DIR, path: Path = README) -> Path | Non
     as_of = pd.Timestamp(manifest["as_of"])
     as_of = as_of.tz_localize("UTC") if as_of.tzinfo is None else as_of
     text = path.read_text(encoding="utf-8")
+    text = replace_block(text, "lastrun", last_run_block(manifest))
     text = replace_block(text, "expected", expected_block(curated, as_of, int(manifest.get("simulations", 0))))
     text = replace_block(text, "snapshot", snapshot_block(curated))
     _, summary = tips_table(curated)

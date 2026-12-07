@@ -321,3 +321,13 @@ def test_readme_absence_and_scorer_tables(tmp_path):
 
     none = absence_table(tmp_path, pd.Series({"match_id": "m1", "absences_home": None}), "home", "Inter")
     assert none[0] == "🩹 No BVB absences reported for the match against Inter."
+
+
+def test_last_run_badge():
+    from bvb_predict.readme import last_run_block
+
+    ok = last_run_block({"as_of": "2026-12-07T16:05:53+00:00", "generated_at": "2026-12-07T16:06:58+00:00",
+                         "status": "succeeded", "quality": {"checks": 287, "passed": 287, "failed": []}})
+    assert "FDE100" in ok and "labelColor=111111" in ok and "16:06 UTC · 287/287 checks passed" in ok
+    bad = last_run_block({"as_of": "2026-12-07T16:05:53Z", "status": "failed", "quality": {}})
+    assert "DC3C3D" in bad and "failed" in bad
