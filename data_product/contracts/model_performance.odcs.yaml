@@ -1,0 +1,68 @@
+apiVersion: v3.2.0
+kind: DataContract
+id: urn:datacontract:bvb-prediction:model-performance
+name: model_performance
+version: 1.0.0
+status: active
+domain: football-analytics
+dataProduct: bvb-match-prediction
+tenant: messeb
+description:
+  purpose: >-
+    Out-of-sample evaluation of every model: log loss, Brier score, ranked probability score and
+    accuracy on the 2025/26 validation season and the 2026/27 test season, against a home-win
+    baseline and the betting market; reliability (calibration) data; feature importance.
+  limitations: >-
+    The market comparison only covers matches with odds (league matches). BVB-only segments are
+    small (tens of matches) and noisy.
+  usage: Model performance page; trust signal for consumers.
+servers:
+  - {server: local, type: local, format: csv, path: data/curated/}
+schema:
+  - name: backtest_metrics
+    physicalName: data/curated/backtest_metrics.csv
+    physicalType: file
+    logicalType: object
+    properties:
+      - {name: split, logicalType: string, required: true}
+      - {name: segment, logicalType: string, required: true}
+      - {name: model, logicalType: string, required: true}
+      - {name: n, logicalType: integer, required: true, logicalTypeOptions: {minimum: 1}}
+      - {name: log_loss, logicalType: number, required: true, logicalTypeOptions: {minimum: 0, maximum: 3}}
+      - {name: brier, logicalType: number, required: true, logicalTypeOptions: {minimum: 0, maximum: 2}}
+      - {name: rps, logicalType: number, required: true, logicalTypeOptions: {minimum: 0, maximum: 1}}
+      - {name: accuracy, logicalType: number, required: true, logicalTypeOptions: {minimum: 0, maximum: 1}}
+    quality:
+      - {type: library, metric: duplicateValues, dimension: uniqueness, arguments: {properties: [split, segment, model]}, mustBe: 0}
+  - name: backtest_predictions
+    physicalName: data/curated/backtest_predictions.csv
+    physicalType: file
+    logicalType: object
+    properties:
+      - {name: match_id, logicalType: string, required: true, unique: true}
+      - {name: result, logicalType: string, required: true, logicalTypeOptions: {enum: [H, D, A]}}
+      - {name: p_ensemble_home, logicalType: number, required: true, logicalTypeOptions: {minimum: 0, maximum: 1}}
+    quality:
+      - {type: custom, engine: bvb_predict, implementation: probabilities_sum_to_one, dimension: validity,
+         name: ensemble sums to 1, arguments: {columns: [p_ensemble_home, p_ensemble_draw, p_ensemble_away], tolerance: 0.00001}, mustBe: 0}
+  - name: calibration
+    physicalName: data/curated/calibration.csv
+    physicalType: file
+    logicalType: object
+    properties:
+      - {name: outcome, logicalType: string, required: true, logicalTypeOptions: {enum: [H, D, A]}}
+      - {name: predicted, logicalType: number, required: true, logicalTypeOptions: {minimum: 0, maximum: 1}}
+      - {name: observed, logicalType: number, required: true, logicalTypeOptions: {minimum: 0, maximum: 1}}
+      - {name: n, logicalType: integer, required: true, logicalTypeOptions: {minimum: 1}}
+  - name: feature_importance
+    physicalName: data/curated/feature_importance.csv
+    physicalType: file
+    logicalType: object
+    properties:
+      - {name: feature, logicalType: string, required: true, unique: true}
+      - {name: importance, logicalType: number, required: true}
+team:
+  name: bvb-prediction
+  members:
+    - {username: messeb, role: data product owner}
+contractCreatedTs: "2026-12-06T22:00:00Z"

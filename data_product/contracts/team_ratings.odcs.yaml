@@ -1,0 +1,54 @@
+apiVersion: v3.2.0
+kind: DataContract
+id: urn:datacontract:bvb-prediction:team-ratings
+name: team_ratings
+version: 1.0.0
+status: active
+domain: football-analytics
+dataProduct: bvb-match-prediction
+tenant: messeb
+description:
+  purpose: >-
+    Current strength ratings for every club of the current Bundesliga, DFB-Pokal and Champions
+    League season (Elo, Poisson attack/defence multipliers, Colley and PageRank within the
+    Bundesliga) and the Elo history of those clubs since 2023/24.
+  limitations: Clubs without a domestic feed are rated from European matches only (league "OTHER").
+  usage: Ratings page of the app and the match explorer.
+servers:
+  - {server: local, type: local, format: csv, path: data/curated/team_ratings.csv}
+schema:
+  - name: team_ratings
+    physicalName: data/curated/team_ratings.csv
+    physicalType: file
+    logicalType: object
+    properties:
+      - {name: team, logicalType: string, required: true, unique: true, primaryKey: true}
+      - {name: league, logicalType: string, required: true}
+      - {name: elo, logicalType: number, required: true, logicalTypeOptions: {minimum: 900, maximum: 2300}}
+      - {name: attack, logicalType: number, required: true, logicalTypeOptions: {minimum: 0.05, maximum: 10},
+         description: Multiplicative scoring rate (team + league effect).}
+      - {name: defence, logicalType: number, required: true, logicalTypeOptions: {minimum: 0.05, maximum: 10},
+         description: Multiplier on the opponent's scoring rate; lower is better.}
+      - {name: colley, logicalType: number, logicalTypeOptions: {minimum: -1, maximum: 2}}
+      - {name: pagerank, logicalType: number, logicalTypeOptions: {minimum: 0}}
+      - {name: elo_rank, logicalType: integer, required: true, logicalTypeOptions: {minimum: 1}}
+      - {name: as_of, logicalType: timestamp, required: true}
+    quality:
+      - {type: library, metric: rowCount, dimension: completeness, mustBeGreaterThan: 50}
+  - name: elo_history
+    physicalName: data/curated/elo_history.csv
+    physicalType: file
+    logicalType: object
+    properties:
+      - {name: match_id, logicalType: string, required: true}
+      - {name: kickoff_utc, logicalType: timestamp, required: true}
+      - {name: team, logicalType: string, required: true}
+      - {name: elo, logicalType: number, required: true, logicalTypeOptions: {minimum: 900, maximum: 2300}}
+      - {name: competition, logicalType: string, required: true}
+    quality:
+      - {type: library, metric: duplicateValues, dimension: uniqueness, arguments: {properties: [match_id, team]}, mustBe: 0}
+team:
+  name: bvb-prediction
+  members:
+    - {username: messeb, role: data product owner}
+contractCreatedTs: "2026-12-06T22:00:00Z"

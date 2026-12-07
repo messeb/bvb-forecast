@@ -1,0 +1,91 @@
+apiVersion: v3.2.0
+kind: DataContract
+id: urn:datacontract:bvb-prediction:matches
+name: matches
+version: 1.0.0
+status: active
+domain: football-analytics
+dataProduct: bvb-match-prediction
+tenant: messeb
+description:
+  purpose: >-
+    Curated, source-aligned match results and fixtures across the Bundesliga, 2. Bundesliga,
+    DFB-Pokal, UEFA Champions League and ten foreign top divisions. One row per match, canonical
+    team names, 90-minute score plus extra time and penalties for cup ties, shots/xG/odds where
+    the source provides them.
+  limitations: >-
+    xG is only available from 2026/27 onwards and only for league matches. UCL and DFB-Pokal rows
+    have no shots, xG or odds. Foreign leagues contain finished matches only. Kick-off times of
+    foreign league matches are set to 15:00 UTC on the match date.
+  usage: Input for feature engineering, rating models and the season simulation.
+tags: [football, bundesliga, ucl, dfb-pokal, results, curated]
+servers:
+  - server: local
+    type: local
+    format: csv
+    path: data/curated/matches.csv
+schema:
+  - name: matches
+    physicalName: data/curated/matches.csv
+    physicalType: file
+    logicalType: object
+    description: One row per match (finished or scheduled).
+    properties:
+      - {name: match_id, logicalType: string, required: true, unique: true, primaryKey: true,
+         description: "<competition>-<season>-<source id or teams>"}
+      - name: competition
+        logicalType: string
+        required: true
+        logicalTypeOptions: {enum: [BL1, BL2, DFB, UCL, E0, SP1, I1, F1, N1, P1, B1, T1, G1, SC0]}
+      - {name: competition_name, logicalType: string, required: true}
+      - {name: season, logicalType: integer, required: true, logicalTypeOptions: {minimum: 2023, maximum: 2030},
+         description: Calendar year the season starts in.}
+      - {name: round, logicalType: string, required: false}
+      - {name: date, logicalType: date, required: true, description: Local match date (Europe/Berlin for German feeds).}
+      - {name: kickoff_utc, logicalType: timestamp, required: true}
+      - {name: home_team, logicalType: string, required: true, description: Canonical team name (see teams.py).}
+      - {name: away_team, logicalType: string, required: true}
+      - {name: neutral, logicalType: boolean, required: true, description: True for finals at neutral venues.}
+      - {name: finished, logicalType: boolean, required: true}
+      - {name: home_goals, logicalType: integer, logicalTypeOptions: {minimum: 0, maximum: 20}, description: 90-minute score.}
+      - {name: away_goals, logicalType: integer, logicalTypeOptions: {minimum: 0, maximum: 20}}
+      - {name: home_goals_aet, logicalType: integer, logicalTypeOptions: {minimum: 0, maximum: 20}}
+      - {name: away_goals_aet, logicalType: integer, logicalTypeOptions: {minimum: 0, maximum: 20}}
+      - {name: home_pens, logicalType: integer, logicalTypeOptions: {minimum: 0, maximum: 30}}
+      - {name: away_pens, logicalType: integer, logicalTypeOptions: {minimum: 0, maximum: 30}}
+      - {name: home_shots, logicalType: integer, logicalTypeOptions: {minimum: 0}}
+      - {name: away_shots, logicalType: integer, logicalTypeOptions: {minimum: 0}}
+      - {name: home_sot, logicalType: integer, logicalTypeOptions: {minimum: 0}}
+      - {name: away_sot, logicalType: integer, logicalTypeOptions: {minimum: 0}}
+      - {name: home_xg, logicalType: number, logicalTypeOptions: {minimum: 0, maximum: 10}}
+      - {name: away_xg, logicalType: number, logicalTypeOptions: {minimum: 0, maximum: 10}}
+      - {name: odds_home, logicalType: number, logicalTypeOptions: {minimum: 1.0}, description: Pre-match average decimal odds.}
+      - {name: odds_draw, logicalType: number, logicalTypeOptions: {minimum: 1.0}}
+      - {name: odds_away, logicalType: number, logicalTypeOptions: {minimum: 1.0}}
+      - {name: closing_odds_home, logicalType: number, logicalTypeOptions: {minimum: 1.0}}
+      - {name: closing_odds_draw, logicalType: number, logicalTypeOptions: {minimum: 1.0}}
+      - {name: closing_odds_away, logicalType: number, logicalTypeOptions: {minimum: 1.0}}
+      - name: source
+        logicalType: string
+        required: true
+        logicalTypeOptions: {enum: [openligadb, football-data]}
+    quality:
+      - {type: library, metric: rowCount, dimension: completeness, mustBeGreaterThan: 10000}
+      - {type: library, metric: duplicateValues, dimension: uniqueness,
+         arguments: {properties: [competition, season, home_team, away_team, date]}, mustBe: 0}
+      - {type: custom, engine: bvb_predict, implementation: finished_have_scores, dimension: consistency,
+         name: finished matches have a score, mustBe: 0}
+      - {type: custom, engine: bvb_predict, implementation: no_self_matches, dimension: validity,
+         name: no team plays itself, mustBe: 0}
+slaProperties:
+  - {property: frequency, value: 1, unit: d, description: Refreshed daily during the season.}
+  - {property: latency, value: 10, unit: d, element: matches.kickoff_utc,
+     description: The latest finished match is at most 10 days old (covers international breaks).}
+  - {property: retention, value: 4, unit: y}
+team:
+  name: bvb-prediction
+  members:
+    - {username: messeb, role: data product owner}
+support:
+  - {channel: repository-issues, tool: github, url: "https://github.com/messeb/2026-12-06-bvb-prediction/issues"}
+contractCreatedTs: "2026-12-06T22:00:00Z"

@@ -1,0 +1,65 @@
+apiVersion: v3.2.0
+kind: DataContract
+id: urn:datacontract:bvb-prediction:season-simulation
+name: season_simulation
+version: 1.0.0
+status: active
+domain: football-analytics
+dataProduct: bvb-match-prediction
+tenant: messeb
+description:
+  purpose: >-
+    Monte Carlo projection of the final Bundesliga table and the Champions League league-phase
+    table: expected points, position probabilities and zone probabilities (title, top 4,
+    relegation; UCL top 8, play-offs, elimination), plus BVB's final points distribution.
+  limitations: >-
+    Ties are broken by goal difference, goals scored and then randomly (no head-to-head).
+    Strengths are frozen at the as-of date.
+  usage: Season page of the app.
+servers:
+  - {server: local, type: local, format: csv, path: data/curated/}
+schema:
+  - name: sim_bundesliga
+    physicalName: data/curated/sim_bundesliga.csv
+    physicalType: file
+    logicalType: object
+    properties:
+      - {name: team, logicalType: string, required: true, unique: true, primaryKey: true}
+      - {name: current_points, logicalType: integer, required: true, logicalTypeOptions: {minimum: 0, maximum: 102}}
+      - {name: exp_points, logicalType: number, required: true, logicalTypeOptions: {minimum: 0, maximum: 102}}
+      - {name: exp_position, logicalType: number, required: true, logicalTypeOptions: {minimum: 1, maximum: 18}}
+      - {name: p_Champion, logicalType: number, required: true, logicalTypeOptions: {minimum: 0, maximum: 1}}
+      - {name: "p_Top 4 (Champions League)", logicalType: number, required: true, logicalTypeOptions: {minimum: 0, maximum: 1}}
+    quality:
+      - {type: library, metric: rowCount, dimension: completeness, mustBe: 18}
+      - {type: custom, engine: bvb_predict, implementation: probabilities_sum_to_one, dimension: validity,
+         name: position probabilities sum to 1 per team,
+         arguments: {columns: [pos_1, pos_2, pos_3, pos_4, pos_5, pos_6, pos_7, pos_8, pos_9, pos_10, pos_11, pos_12,
+                               pos_13, pos_14, pos_15, pos_16, pos_17, pos_18], tolerance: 0.000001}, mustBe: 0}
+  - name: sim_ucl
+    physicalName: data/curated/sim_ucl.csv
+    physicalType: file
+    logicalType: object
+    properties:
+      - {name: team, logicalType: string, required: true, unique: true, primaryKey: true}
+      - {name: exp_points, logicalType: number, required: true, logicalTypeOptions: {minimum: 0, maximum: 24}}
+      - {name: "p_Top 8 (direct to round of 16)", logicalType: number, required: true, logicalTypeOptions: {minimum: 0, maximum: 1}}
+    quality:
+      - {type: library, metric: rowCount, dimension: completeness, mustBe: 36}
+  - name: sim_points_distribution
+    physicalName: data/curated/sim_points_distribution.csv
+    physicalType: file
+    logicalType: object
+    properties:
+      - {name: team, logicalType: string, required: true}
+      - {name: points, logicalType: integer, required: true, logicalTypeOptions: {minimum: 0}}
+      - {name: probability, logicalType: number, required: true, logicalTypeOptions: {minimum: 0, maximum: 1}}
+      - {name: competition, logicalType: string, required: true, logicalTypeOptions: {enum: [BL1, UCL]}}
+    quality:
+      - {type: custom, engine: bvb_predict, implementation: distribution_sums_to_one, dimension: validity,
+         name: points distribution sums to 1, arguments: {group: competition, column: probability, tolerance: 0.000001}, mustBe: 0}
+team:
+  name: bvb-prediction
+  members:
+    - {username: messeb, role: data product owner}
+contractCreatedTs: "2026-12-06T22:00:00Z"

@@ -1,0 +1,75 @@
+{
+ "run_id": "12e3ee077d4f",
+ "as_of": "2026-12-06T23:00:00+00:00",
+ "product_version": "1.1.0",
+ "status": "succeeded",
+ "steps": [
+  {
+   "step": "ingest+transform",
+   "seconds": 139.8,
+   "status": "ok"
+  },
+  {
+   "step": "features",
+   "seconds": 26.8,
+   "status": "ok"
+  },
+  {
+   "step": "poisson walk-forward",
+   "seconds": 157.2,
+   "status": "ok"
+  },
+  {
+   "step": "backtest",
+   "seconds": 12.7,
+   "status": "ok"
+  },
+  {
+   "step": "predict fixtures",
+   "seconds": 5.1,
+   "status": "ok"
+  },
+  {
+   "step": "players & absences",
+   "seconds": 0.9,
+   "status": "ok"
+  },
+  {
+   "step": "simulate",
+   "seconds": 0.9,
+   "status": "ok"
+  },
+  {
+   "step": "publish",
+   "seconds": 0.6,
+   "status": "ok"
+  },
+  {
+   "step": "quality",
+   "seconds": 0.3,
+   "status": "ok"
+  }
+ ],
+ "simulations": 10000,
+ "ensemble_weights": {
+  "poisson": 0.2,
+  "elo": 0.1,
+  "logreg": 0.0,
+  "forest": 0.5,
+  "gbm": 0.19999999999999996
+ },
+ "quality": {
+  "checks": 241,
+  "passed": 241,
+  "failed": []
+ },
+ "absences": {
+  "entries": 0,
+  "file": "data/manual/absences.csv"
+ },
+ "sources": {
+  "openligadb": "https://api.openligadb.de",
+  "football-data": "https://www.football-data.co.uk"
+ },
+ "generated_at": "2026-12-07T05:59:28+00:00"
+}
