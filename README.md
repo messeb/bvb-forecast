@@ -18,12 +18,17 @@ redraws it from the published data). Probabilities are for 90 minutes and includ
 ## Expected outcome
 
 <!-- generated:expected -->
-<sub>As of 6 Dec 2026, 23:00 UTC (after Bundesliga matchday 12) · 10,000 simulated seasons</sub>
-
-[![Bundesliga](https://img.shields.io/badge/Bundesliga-expected%203rd%20%C2%B7%2066%20pts-FDE100?style=for-the-badge&labelColor=111111)](#expected-outcome)
-[![UCL league phase](https://img.shields.io/badge/UCL%20league%20phase-expected%2012th%20%C2%B7%2014%20pts-1F4E9C?style=for-the-badge&labelColor=111111)](#expected-outcome)
-[![UCL knockouts](https://img.shields.io/badge/UCL%20knockouts-likely%20exit%20round%20of%2016-1F4E9C?style=for-the-badge&labelColor=111111)](#expected-outcome)
-[![DFB-Pokal](https://img.shields.io/badge/DFB--Pokal-out%20%28round%20of%2016%29-DC3C3D?style=for-the-badge&labelColor=111111)](#expected-outcome)
+<table>
+  <tr><td colspan="2" align="center"><sub>As of 6 Dec 2026, 23:00 UTC (after Bundesliga matchday 12) · 10,000 simulated seasons</sub></td></tr>
+  <tr>
+    <td align="center"><a href="#expected-outcome"><img src="https://img.shields.io/badge/Bundesliga-expected%203rd%20%C2%B7%2066%20pts-FDE100?style=for-the-badge&labelColor=111111" alt="Bundesliga: expected 3rd · 66 pts"></a></td>
+    <td align="center"><a href="#expected-outcome"><img src="https://img.shields.io/badge/UCL%20league%20phase-expected%2012th%20%C2%B7%2014%20pts-1F4E9C?style=for-the-badge&labelColor=111111" alt="UCL league phase: expected 12th · 14 pts"></a></td>
+  </tr>
+  <tr>
+    <td align="center"><a href="#expected-outcome"><img src="https://img.shields.io/badge/UCL%20knockouts-likely%20exit%20round%20of%2016-1F4E9C?style=for-the-badge&labelColor=111111" alt="UCL knockouts: likely exit round of 16"></a></td>
+    <td align="center"><a href="#expected-outcome"><img src="https://img.shields.io/badge/DFB--Pokal-out%20%28round%20of%2016%29-DC3C3D?style=for-the-badge&labelColor=111111" alt="DFB-Pokal: out (round of 16)"></a></td>
+  </tr>
+</table>
 <!-- /generated:expected -->
 
 <table>

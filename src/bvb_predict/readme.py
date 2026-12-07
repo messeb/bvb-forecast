@@ -46,7 +46,8 @@ def _badge(label: str, message: str, color: str) -> str:
     def esc(s: str) -> str:
         return quote(s.replace("-", "--").replace("_", "__"), safe="")
     url = f"https://img.shields.io/badge/{esc(label)}-{esc(message)}-{color}?style=for-the-badge&labelColor=111111"
-    return f"[![{label}]({url})](#expected-outcome)"
+    alt = f"{label}: {message}".replace('"', "&quot;")
+    return f'<a href="#expected-outcome"><img src="{url}" alt="{alt}"></a>'
 
 
 def _bar(win: float, draw: float, loss: float, squares: int = 10) -> str:
@@ -84,7 +85,7 @@ def expected_block(curated: Path, as_of: pd.Timestamp, sims: int) -> str:
     done = bvb[bvb.finished.astype(bool)] if bvb is not None else pd.DataFrame()
     md = int((done.competition == "BL1").sum()) if len(done) else 0
     where = f"after Bundesliga matchday {md}" if md else "before the first Bundesliga matchday"
-    lines = [f"<sub>As of {_as_of_text(as_of)} ({where}) · {sims:,} simulated seasons</sub>", ""]
+    caption = f"<sub>As of {_as_of_text(as_of)} ({where}) · {sims:,} simulated seasons</sub>"
 
     badges = []
     sim_bl, sim_ucl, ko = _read(curated, "sim_bundesliga"), _read(curated, "sim_ucl"), _read(curated, "sim_ucl_knockout")
@@ -110,7 +111,10 @@ def expected_block(curated: Path, as_of: pd.Timestamp, sims: int) -> str:
             badges.append(_badge("DFB-Pokal", f"still in · next {round_label(nxt['round']).lower()}", "0AAC23"))
         elif len(cup_done):
             badges.append(_badge("DFB-Pokal", "still in · awaiting the draw", "0AAC23"))
-    return "\n".join(lines + badges)
+    # Same 2 x 2 order as the outlook cards below: Bundesliga, UCL league phase / UCL knockouts, DFB-Pokal.
+    cells = [f'    <td align="center">{b}</td>' for b in badges]
+    rows = ["  <tr>\n" + "\n".join(cells[k:k + 2]) + "\n  </tr>" for k in range(0, len(cells), 2)]
+    return "\n".join(["<table>", f'  <tr><td colspan="2" align="center">{caption}</td></tr>', *rows, "</table>"])
 
 
 def snapshot_block(curated: Path) -> str:
