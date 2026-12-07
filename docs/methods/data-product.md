@@ -54,7 +54,7 @@ BVB's last five results, the season outlook and the tips' record so far. It is H
 Chrome (Playwright, dependency group `pdf`).
 
 `uv run --group pdf bvb-predict gameday` builds it for the next BVB match (`--if-matchday`: only on match day;
-`--curated DIR`: from another data snapshot, used to build the pages of the replay snapshots).
+`--curated DIR`: from another data snapshot, e.g. an old commit).
 
 ## Operations
 
