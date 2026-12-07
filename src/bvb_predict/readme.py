@@ -147,19 +147,27 @@ def snapshot_block(curated: Path) -> str:
     if preds is not None:
         nxt = preds[(preds.home_team == FOCUS_TEAM) | (preds.away_team == FOCUS_TEAM)].sort_values("kickoff_utc").head(3)
     out.append("**Next three matches** (90 minutes, BVB perspective; 🟩 win · ⬜ draw · 🟥 loss, one square ≈ 10%; "
-               "expected goals home : away)")
+               "expected goals home : away; tip = the score with the most expected Kicktipp points, "
+               "with the chance of that exact score)")
     out.append("")
     if nxt.empty:
         out.append("No open BVB fixture.")
     else:
-        out += ["| Date | Match | BVB win · draw · loss | Expected goals |", "|---|---|---|---|"]
+        tips = _read(curated, "bvb_tips")
+        tips = tips.set_index("match_id") if tips is not None else pd.DataFrame()
+        out += ["| Date | Match | BVB win · draw · loss | Expected goals | Tip |", "|---|---|---|---|---|"]
         for r in nxt.itertuples(index=False):
+            if r.match_id in tips.index:
+                t = tips.loc[r.match_id]
+                tip = f"**{int(t.tip_home)}:{int(t.tip_away)}**<br>{t.p_tip:.0%}"
+            else:
+                tip = "–"
             home = r.home_team == FOCUS_TEAM
             win, draw, loss = (r.p_home, r.p_draw, r.p_away) if home else (r.p_away, r.p_draw, r.p_home)
             match = f"**BVB** – {short(r.away_team)}" if home else f"{short(r.home_team)} – **BVB**"
             out.append(f"| {_when(r.kickoff_utc, nbsp=True)} | {COMP_ICON.get(r.competition, '')} {match} | "
                        f"{_bar(win, draw, loss)}<br>{win:.0%} · {draw:.0%} · {loss:.0%} | "
-                       f"{r.exp_home_goals:.2f}&nbsp;:&nbsp;{r.exp_away_goals:.2f} |")
+                       f"{r.exp_home_goals:.2f}&nbsp;:&nbsp;{r.exp_away_goals:.2f} | {tip} |")
         out.append("")
         first = nxt.iloc[0]
         side = "home" if first.home_team == FOCUS_TEAM else "away"

@@ -59,13 +59,13 @@ The knockout card continues every simulated league phase through the seeded brac
 | ➖ | Tue 24 Nov | Champions League | Arsenal – **BVB** | 1:1 |
 | ✅ | Sat 21 Nov | Bundesliga | Gladbach – **BVB** | 0:1 |
 
-**Next three matches** (90 minutes, BVB perspective; 🟩 win · ⬜ draw · 🟥 loss, one square ≈ 10%; expected goals home : away)
+**Next three matches** (90 minutes, BVB perspective; 🟩 win · ⬜ draw · 🟥 loss, one square ≈ 10%; expected goals home : away; tip = the score with the most expected Kicktipp points, with the chance of that exact score)
 
-| Date | Match | BVB win · draw · loss | Expected goals |
-|---|---|---|---|
-| Wed&nbsp;9&nbsp;Dec | ⭐ **BVB** – Inter | 🟩⁠🟩⁠🟩⁠🟩⁠⬜⁠⬜⁠🟥⁠🟥⁠🟥⁠🟥<br>36% · 21% · 42% | 1.49&nbsp;:&nbsp;1.63 |
-| Sat&nbsp;12&nbsp;Dec | 🇩🇪 **BVB** – Augsburg | 🟩⁠🟩⁠🟩⁠🟩⁠🟩⁠🟩⁠⬜⁠⬜⁠🟥⁠🟥<br>58% · 22% · 20% | 1.99&nbsp;:&nbsp;1.09 |
-| Sat&nbsp;19&nbsp;Dec | 🇩🇪 RB Leipzig – **BVB** | 🟩⁠🟩⁠🟩⁠⬜⁠⬜⁠⬜⁠🟥⁠🟥⁠🟥⁠🟥<br>33% · 26% · 41% | 1.75&nbsp;:&nbsp;1.54 |
+| Date | Match | BVB win · draw · loss | Expected goals | Tip |
+|---|---|---|---|---|
+| Wed&nbsp;9&nbsp;Dec | ⭐ **BVB** – Inter | 🟩⁠🟩⁠🟩⁠🟩⁠⬜⁠⬜⁠🟥⁠🟥⁠🟥⁠🟥<br>36% · 21% · 42% | 1.49&nbsp;:&nbsp;1.63 | **1:2**<br>9% |
+| Sat&nbsp;12&nbsp;Dec | 🇩🇪 **BVB** – Augsburg | 🟩⁠🟩⁠🟩⁠🟩⁠🟩⁠🟩⁠⬜⁠⬜⁠🟥⁠🟥<br>58% · 22% · 20% | 1.99&nbsp;:&nbsp;1.09 | **2:1**<br>10% |
+| Sat&nbsp;19&nbsp;Dec | 🇩🇪 RB Leipzig – **BVB** | 🟩⁠🟩⁠🟩⁠⬜⁠⬜⁠⬜⁠🟥⁠🟥⁠🟥⁠🟥<br>33% · 26% · 41% | 1.75&nbsp;:&nbsp;1.54 | **2:1**<br>8% |
 
 🩹 **BVB absences against Inter** (from the injury feed; BVB expected goals −4%)
 
