@@ -309,6 +309,8 @@ def test_readme_absence_and_scorer_tables(tmp_path):
         {"match_id": "m1", "team": "Borussia Dortmund", "player": "Samuele Inácio", "player_key": "s inacio",
          "share": 0.04, "absent": True, "p_score": 0.0, "p_two_plus": 0.0},
     ]).to_csv(tmp_path / "player_forecasts.csv", index=False)
+    pd.DataFrame([{"team": "Borussia Dortmund", "player_key": "s inacio", "share": 0.04}]).to_csv(
+        tmp_path / "scoring_shares.csv", index=False)
     match = pd.Series({"match_id": "m1", "absences_home": "S. Inacio (injury)", "absence_factor_home": 0.96})
 
     absences = absence_table(tmp_path, match, "home", "Inter")

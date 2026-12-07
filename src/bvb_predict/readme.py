@@ -191,11 +191,10 @@ def absence_table(curated: Path, match: pd.Series, side: str, opp: str) -> list[
     effect = f"{factor - 1:+.0%}".replace("-", "−")
     feed = _read(curated, "absences")
     feed = feed[feed.team == FOCUS_TEAM].assign(_k=lambda d: d.player.map(player_key)) if feed is not None else None
-    pf = _read(curated, "player_forecasts")
+    sh = _read(curated, "scoring_shares")
     shares = {}
-    if pf is not None:
-        rows = pf[(pf.match_id == match.match_id) & (pf.team == FOCUS_TEAM)]
-        shares = dict(zip(rows.player_key, rows.share))
+    if sh is not None:
+        shares = dict(zip(sh[sh.team == FOCUS_TEAM].player_key, sh[sh.team == FOCUS_TEAM].share))
     out = [f"🩹 **BVB absences against {opp}** (from the injury feed; BVB expected goals {effect})", "",
            "| Player | Status | Injury | Share of BVB goals |", "|---|---|---|---:|"]
     for entry in entries:

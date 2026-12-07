@@ -71,10 +71,10 @@ The knockout card continues every simulated league phase through the seeded brac
 
 | Player | Status | Injury | Share of BVB goals |
 |---|---|---|---:|
-| Can | out | Knee Injury | – |
-| Konstantelias | out | Knee Injury - ACL | – |
+| Can | out | Knee Injury | 2% |
+| Konstantelias | out | Knee Injury - ACL | 1% |
 | Lerma | out | Muscle Injury | – |
-| Karetsas | out | Ankle Injury | – |
+| Karetsas | out | Ankle Injury | 2% |
 | Inacio | out | Knee Injury | 4% |
 
 ⚽ **Most likely BVB scorers against Inter**
