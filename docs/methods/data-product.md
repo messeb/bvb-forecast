@@ -39,8 +39,9 @@ quick-start sentence, and the tips summary. The full tips-vs-results table is wr
 `docs/HISTORY.md`.
 
 `bvb_tips.csv` is the one stateful output: each run rewrites the tips of BVB fixtures after the as-of
-instant and keeps the rest, so a played match shows the last tip before its kickoff. A tip is the most
-likely score within the most likely outcome (`tips.py`); the next-game card shows the same tip. `uv run bvb-predict card` does only this step, from the published data.
+instant and keeps the rest, so a played match shows the last tip before its kickoff. A tip is the score
+with the most expected Kicktipp points under the ensemble forecast (`tips.py`); the next-game card shows the
+same tip. `uv run bvb-predict card` does only this step, from the published data.
 
 ## Operations
 

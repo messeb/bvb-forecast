@@ -56,7 +56,7 @@ def next_game_svg(match: pd.Series, scorer: pd.Series | None, as_of: pd.Timestam
 
     from .tips import tip
 
-    th, ta, p_score = tip(float(match.lam_home), float(match.lam_away), float(match.rho),
+    th, ta, p_score, _ = tip(float(match.lam_home), float(match.lam_away), float(match.rho),
                           float(match.p_home), float(match.p_draw), float(match.p_away))
     score = f"{th}:{ta}"
     p = {"home": float(match.p_home), "draw": float(match.p_draw), "away": float(match.p_away)}
@@ -68,7 +68,7 @@ def next_game_svg(match: pd.Series, scorer: pd.Series | None, as_of: pd.Timestam
            _text(24, 34, header_left, 12.5, MUTED, "600", "start", 1.2),
            _text(w - 24, 34, header_right, 12.5, MUTED, "600", "end", 1.2)]
 
-    # Team blocks and the tip (most likely score of the most likely outcome) in between.
+    # Team blocks and the tip (most expected Kicktipp points) in between.
     block_w, block_y, block_h = 280, 50, 66
     for x, name, is_bvb, tag in ((24, home, bvb_home, "HOME"), (w - 24 - block_w, away, not bvb_home, "AWAY")):
         fill, ink = (YELLOW, INK) if is_bvb else (PANEL, "#FFFFFF")

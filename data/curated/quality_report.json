@@ -443,6 +443,24 @@
  {
   "contract": "bvb_matches",
   "dataset": "bvb_tips",
+  "rule": "exp_points: required",
+  "dimension": "completeness",
+  "status": "passed",
+  "observed": 0,
+  "expected": "0 nulls"
+ },
+ {
+  "contract": "bvb_matches",
+  "dataset": "bvb_tips",
+  "rule": "exp_points: range",
+  "dimension": "accuracy",
+  "status": "passed",
+  "observed": 0,
+  "expected": "[0, 4]"
+ },
+ {
+  "contract": "bvb_matches",
+  "dataset": "bvb_tips",
   "rule": "p_win: required",
   "dimension": "completeness",
   "status": "passed",

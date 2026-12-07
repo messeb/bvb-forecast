@@ -44,8 +44,8 @@ schema:
     physicalType: file
     logicalType: object
     description: >-
-      Ledger of the model's last pre-kickoff tip per BVB match (most likely score within the most likely
-      outcome). Stateful: each run rewrites tips of fixtures after as_of only, so played matches keep the
+      Ledger of the model's last pre-kickoff tip per BVB match (the score with the most expected Kicktipp
+      points under the ensemble forecast; inputs lam_home, lam_away, rho stored for recomputation). Stateful: each run rewrites tips of fixtures after as_of only, so played matches keep the
       forecast of the last run before kickoff.
     properties:
       - {name: match_id, logicalType: string, required: true, unique: true, primaryKey: true}
@@ -54,6 +54,7 @@ schema:
       - {name: tip_home, logicalType: integer, required: true, logicalTypeOptions: {minimum: 0}}
       - {name: tip_away, logicalType: integer, required: true, logicalTypeOptions: {minimum: 0}}
       - {name: p_tip, logicalType: number, required: true, logicalTypeOptions: {minimum: 0, maximum: 1}}
+      - {name: exp_points, logicalType: number, required: true, logicalTypeOptions: {minimum: 0, maximum: 4}}
       - {name: p_win, logicalType: number, required: true, logicalTypeOptions: {minimum: 0, maximum: 1}}
       - {name: p_draw, logicalType: number, required: true, logicalTypeOptions: {minimum: 0, maximum: 1}}
       - {name: p_loss, logicalType: number, required: true, logicalTypeOptions: {minimum: 0, maximum: 1}}

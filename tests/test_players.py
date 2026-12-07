@@ -242,14 +242,24 @@ def test_readme_blocks_replace_only_marked_text():
         assert _bar(*probs).count("🟩") + _bar(*probs).count("⬜") + _bar(*probs).count("🟥") == 10
 
 
-def test_tip_agrees_with_the_forecast_and_points():
-    from bvb_predict.tips import kicktipp_points, tip
+def test_tip_maximises_expected_kicktipp_points():
+    import itertools
 
-    # Away side favoured although 1:1 is the single most likely score: the tip must be an away win.
-    h, a, p = tip(1.49, 1.67, -0.017, 0.356, 0.205, 0.439)
-    assert h < a and 0 < p < 1
-    h, a, _ = tip(2.2, 0.9, -0.017, 0.65, 0.2, 0.15)
-    assert h > a
+    from bvb_predict.tips import forecast_matrix, kicktipp_points, tip
+
+    # BVB-Inter, 6 Dec: 1:1 is the single most likely score, but an Inter win is likelier than a draw.
+    args = (1.486645, 1.674652, -0.016762, 0.35585, 0.205409, 0.438741)
+    h, a, p, ev = tip(*args)
+    assert (h, a) == (1, 2) and 0 < p < 1
+    m = forecast_matrix(*args)
+    brute = {t: sum(m[i, j] * kicktipp_points(*t, i, j) for i in range(m.shape[0]) for j in range(m.shape[1]))
+             for t in itertools.product(range(6), range(6))}
+    assert abs(ev - max(brute.values())) < 1e-9
+    assert brute[(1, 1)] < ev
+    # The rescaled matrix keeps the ensemble's win / draw / loss totals.
+    import numpy as np
+    i, j = np.indices(m.shape)
+    assert abs(m[i > j].sum() - 0.35585) < 1e-9 and abs(m[i == j].sum() - 0.205409) < 1e-9
     assert kicktipp_points(2, 1, 2, 1) == 4
     assert kicktipp_points(2, 1, 3, 2) == 3
     assert kicktipp_points(2, 0, 3, 2) == 2
@@ -275,3 +285,6 @@ def test_tip_ledger_freezes_played_matches(tmp_path):
     first = led.set_index("match_id")
     assert first.loc["a", "forecast_as_of"].startswith("2026-08-31")   # frozen at kickoff
     assert first.loc["b", "forecast_as_of"].startswith("2026-09-02")   # refreshed
+    # An older backfill must not overwrite the newer tip for b.
+    led = update_ledger(preds(1.0), pd.Timestamp("2026-08-30T00:00Z"), path).set_index("match_id")
+    assert led.loc["b", "forecast_as_of"].startswith("2026-09-02")

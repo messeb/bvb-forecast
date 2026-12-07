@@ -9,7 +9,7 @@ scoring odds with known absences, and an honest backtest against the betting mar
 
 <p align="center">
   <img src="docs/images/next-game.svg" width="800"
-       alt="Next game forecast card: kickoff, most likely score, BVB win / draw / loss probabilities, expected goals and the most likely BVB scorer">
+       alt="Next game forecast card: kickoff, the model's tip, BVB win / draw / loss probabilities, expected goals and the most likely BVB scorer">
 </p>
 
 <sub>Rebuilt on every pipeline run from `predictions.csv` and `player_forecasts.csv` (`uv run bvb-predict card`
@@ -82,10 +82,11 @@ The ensemble clearly beats the base rates. It comes within 0.009 of the bookmake
 ## Tips vs results
 
 The model's tip for each BVB match, two hours before kickoff, against the real result
-(Kicktipp points: 4 exact score, 3 goal difference, 2 tendency).
+(Kicktipp points: 4 exact score, 3 goal difference, 2 tendency). The tip is the score with the most expected
+points, which is not always the single most likely score.
 
 <!-- generated:tips -->
-**13 of 20 tendencies right (65%), 4 exact scores, 39 points** (1.9 per match). Tipping a BVB win every time would have got 13 of 20 tendencies right.
+**13 of 20 tendencies right (65%), 4 exact scores, 40 points** (2.0 per match; the model expected 1.5). Tipping a BVB win every time would have got 13 of 20 tendencies right.
 
 All matches with tip, result and points: **[docs/HISTORY.md](docs/HISTORY.md)**
 <!-- /generated:tips -->
