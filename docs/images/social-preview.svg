@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b0b0b"/>
+      <stop offset="1" stop-color="#1c1c1c"/>
+    </linearGradient>
+    <clipPath id="pill"><rect x="840" y="440" width="360" height="60" rx="30"/></clipPath>
+  </defs>
+  <rect width="1280" height="640" fill="url(#bg)"/>
+  <!-- yellow band on the left edge -->
+  <rect x="0" y="0" width="14" height="640" fill="#FDE100"/>
+
+  <text x="80" y="170" font-family="Helvetica, Arial, sans-serif" font-size="30" font-weight="600" fill="#FDE100" letter-spacing="3">OPEN DATA PRODUCT · 2026/27</text>
+  <text x="80" y="275" font-family="Helvetica, Arial, sans-serif" font-size="92" font-weight="700" fill="#ffffff">Borussia Dortmund</text>
+  <text x="80" y="370" font-family="Helvetica, Arial, sans-serif" font-size="92" font-weight="700" fill="#FDE100">Forecast</text>
+  <text x="80" y="440" font-family="Helvetica, Arial, sans-serif" font-size="32" fill="#d4d4d4">Win, draw and loss chances for every match,</text>
+  <text x="80" y="480" font-family="Helvetica, Arial, sans-serif" font-size="32" fill="#d4d4d4">and 10,000 simulated seasons.</text>
+  <text x="80" y="535" font-family="Helvetica, Arial, sans-serif" font-size="24" fill="#9a9a9a">Updated daily · contract-checked CSV · Streamlit app</text>
+
+  <!-- abstract motif: three outcome segments, no numbers -->
+  <g clip-path="url(#pill)">
+    <rect x="840" y="440" width="360" height="60" fill="#2a2a2a"/>
+    <rect x="840" y="440" width="250" height="60" fill="#FDE100"/>
+    <rect x="1090" y="440" width="60" height="60" fill="#7a7a7a"/>
+  </g>
+
+  <line x1="80" y1="578" x2="1200" y2="578" stroke="#333333" stroke-width="2"/>
+  <text x="80" y="612" font-family="Helvetica, Arial, sans-serif" font-size="21" fill="#9a9a9a">Unofficial project: not affiliated with, endorsed by or sponsored by Borussia Dortmund or any league. Not betting advice.</text>
+</svg>
