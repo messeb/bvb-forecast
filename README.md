@@ -22,16 +22,17 @@ matchday 12, Schalke 0:1 BVB), so the app runs without a pipeline run.
 | **Bundesliga** | 1st, 27 points from 12 matches (Bayern 26, Leverkusen 25) |
 | Projected final points | 66.0 (80% range 58–74) |
 | Top 4 / title | **87%** / 7% (Bayern 83%, Leverkusen 8%) |
-| **Champions League** | 10 points after 5 matchdays; top 8 **32%**, play-offs 68%, out 0.4% |
+| **Champions League** | 10 points after 5 matchdays; top 8 **31%**, play-offs 68%, out 0.5% |
 | **DFB-Pokal** | Out in the round of 16 (Frankfurt 5:2 BVB, 2 Dec 2026) |
 
-**Next three matches** (ensemble, 90 minutes, BVB perspective):
+**Next three matches** (ensemble, 90 minutes, BVB perspective, including the injury feed's absences:
+Can, Konstantelias, Lerma, Karetsas and Inácio for BVB):
 
-| Date | Match | BVB win | Draw | BVB loss | Expected goals |
+| Date | Match | BVB win | Draw | BVB loss | Expected goals (home : away) |
 |---|---|---|---|---|---|
-| Wed 9 Dec | BVB – Inter (UCL) | 38% | 21% | 41% | 1.55 : 1.63 |
-| Sat 12 Dec | BVB – Augsburg | 60% | 22% | 19% | 2.08 : 1.10 |
-| Sat 19 Dec | RB Leipzig – BVB | 34% | 26% | 40% | 1.61 : 1.75 |
+| Wed 9 Dec | BVB – Inter (UCL) | 36% | 22% | 42% | 1.49 : 1.63 |
+| Sat 12 Dec | BVB – Augsburg | 58% | 22% | 20% | 2.00 : 1.09 |
+| Sat 19 Dec | RB Leipzig – BVB | 33% | 26% | 41% | 1.75 : 1.54 |
 
 **Backtest on the 2026/27 test season so far** (log loss, lower is better; not used for training or tuning):
 

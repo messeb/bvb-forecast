@@ -166,3 +166,10 @@ def test_openligadb_parse_handles_cup_extra_time_and_penalties():
     assert (row.home_goals, row.away_goals) == (1, 1)
     assert (row.home_pens, row.away_pens) == (3, 5)
     assert row.finished
+
+
+def test_foreign_match_id_parts_are_ascii_and_stable():
+    from bvb_predict.transform import _id_part
+    assert _id_part("Atlético Madrid") == "AtleticoMadrid"
+    assert _id_part("Fenerbahçe") == "Fenerbahce"
+    assert _id_part("Paris Saint-Germain") == "ParisSaintGermain"
