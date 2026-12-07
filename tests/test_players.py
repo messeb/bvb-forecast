@@ -296,3 +296,26 @@ def test_api_key_is_stripped(monkeypatch):
 
     monkeypatch.setenv("API_FOOTBALL_KEY", "abc123\n")
     assert apifootball._key() == "abc123"
+
+
+def test_readme_absence_and_scorer_tables(tmp_path):
+    from bvb_predict.readme import absence_table, scorer_table
+
+    pd.DataFrame([{"team": "Borussia Dortmund", "player": "S. Inacio", "status": "out", "reason": "injury",
+                   "note": "Knee Injury", "origin": "feed"}]).to_csv(tmp_path / "absences.csv", index=False)
+    pd.DataFrame([
+        {"match_id": "m1", "team": "Borussia Dortmund", "player": "S. Guirassy", "player_key": "s guirassy",
+         "share": 0.24, "absent": False, "p_score": 0.32, "p_two_plus": 0.06},
+        {"match_id": "m1", "team": "Borussia Dortmund", "player": "Samuele Inácio", "player_key": "s inacio",
+         "share": 0.04, "absent": True, "p_score": 0.0, "p_two_plus": 0.0},
+    ]).to_csv(tmp_path / "player_forecasts.csv", index=False)
+    match = pd.Series({"match_id": "m1", "absences_home": "S. Inacio (injury)", "absence_factor_home": 0.96})
+
+    absences = absence_table(tmp_path, match, "home", "Inter")
+    assert "BVB expected goals −4%" in absences[0]
+    assert "| Inacio | out | Knee Injury | 4% |" in absences
+    scorers = scorer_table(tmp_path, match, "Inter")
+    assert "| Guirassy | 32% | 6% | 24% |" in scorers and not any("Inacio" in line for line in scorers)
+
+    none = absence_table(tmp_path, pd.Series({"match_id": "m1", "absences_home": None}), "home", "Inter")
+    assert none[0] == "🩹 No BVB absences reported for the match against Inter."

@@ -164,27 +164,58 @@ def snapshot_block(curated: Path) -> str:
         first = nxt.iloc[0]
         side = "home" if first.home_team == FOCUS_TEAM else "away"
         opp = short(first.away_team if side == "home" else first.home_team)
-        absent = str(first.get(f"absences_{side}") or "")
-        names = [_surname(a) for a in absent.split(";") if a.strip()] if absent != "nan" else []
-        if names:
-            factor = float(first.get(f"absence_factor_{side}") or 1)
-            effect = f"{factor - 1:+.0%}".replace("-", "−")
-            out.append(f"🩹 Absences applied from the injury feed: {_and(names)} (BVB attack {effect}).")
-        else:
-            out.append(f"🩹 No BVB absences reported for the match against {opp}.")
-        pf = _read(curated, "player_forecasts")
-        if pf is not None:
-            pf = pf[(pf.match_id == first.match_id) & (pf.team == FOCUS_TEAM) & ~pf.absent.astype(bool)]
-            top = pf.sort_values("p_score", ascending=False).head(3)
-            if len(top):
-                lead, rest = top.iloc[0], top.iloc[1:]
-                line = f"Most likely BVB scorer against {opp}: {_surname(lead.player)} ({lead.p_score:.0%})"
-                if len(rest):
-                    line += ", then " + " and ".join(f"{_surname(r.player)} ({r.p_score:.0%})" for r in rest.itertuples())
-                out.append(line + ".")
+        out += absence_table(curated, first, side, opp)
+        out += scorer_table(curated, first, opp)
     out.append("")
     out += backtest_lines(curated)
     return "\n".join(out)
+
+
+def absence_table(curated: Path, match: pd.Series, side: str, opp: str) -> list[str]:
+    """BVB players the injury feed lists for the next match, with what they mean for the forecast."""
+    from .players import player_key
+
+    absent = str(match.get(f"absences_{side}") or "")
+    entries = [a.strip() for a in absent.split(";") if a.strip()] if absent != "nan" else []
+    if not entries:
+        return [f"🩹 No BVB absences reported for the match against {opp}.", ""]
+    factor = float(match.get(f"absence_factor_{side}") or 1)
+    effect = f"{factor - 1:+.0%}".replace("-", "−")
+    feed = _read(curated, "absences")
+    feed = feed[feed.team == FOCUS_TEAM].assign(_k=lambda d: d.player.map(player_key)) if feed is not None else None
+    pf = _read(curated, "player_forecasts")
+    shares = {}
+    if pf is not None:
+        rows = pf[(pf.match_id == match.match_id) & (pf.team == FOCUS_TEAM)]
+        shares = dict(zip(rows.player_key, rows.share))
+    out = [f"🩹 **BVB absences against {opp}** (from the injury feed; BVB expected goals {effect})", "",
+           "| Player | Status | Injury | Share of BVB goals |", "|---|---|---|---:|"]
+    for entry in entries:
+        name = entry.split("(")[0].strip()
+        key = player_key(name)
+        info = feed[feed._k == key].iloc[-1] if feed is not None and (feed._k == key).any() else None
+        status = str(info.status) if info is not None else "out"
+        detail = info.note if info is not None and pd.notna(info.note) else (
+            info.reason if info is not None else entry[len(name):].strip(" ()"))
+        share = shares.get(key)
+        out.append(f"| {_surname(name)} | {status} | {detail} | {f'{share:.0%}' if share else '–'} |")
+    return out + [""]
+
+
+def scorer_table(curated: Path, match: pd.Series, opp: str, n: int = 3) -> list[str]:
+    """The BVB players most likely to score in the next match (absent players excluded)."""
+    pf = _read(curated, "player_forecasts")
+    if pf is None:
+        return []
+    pf = pf[(pf.match_id == match.match_id) & (pf.team == FOCUS_TEAM) & ~pf.absent.astype(bool)]
+    top = pf.sort_values("p_score", ascending=False).head(n)
+    if top.empty:
+        return []
+    out = [f"⚽ **Most likely BVB scorers against {opp}**", "",
+           "| Player | Scores | Scores twice or more | Share of BVB goals |", "|---|---:|---:|---:|"]
+    for r in top.itertuples(index=False):
+        out.append(f"| {_surname(r.player)} | {r.p_score:.0%} | {r.p_two_plus:.0%} | {r.share:.0%} |")
+    return out
 
 
 SEGMENTS = [("all", "All matches (incl. 10 foreign leagues)"), ("with market odds", "Matches with odds"),

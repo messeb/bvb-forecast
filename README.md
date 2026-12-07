@@ -67,8 +67,23 @@ The knockout card continues every simulated league phase through the seeded brac
 | Sat&nbsp;12&nbsp;Dec | 🇩🇪 **BVB** – Augsburg | 🟩⁠🟩⁠🟩⁠🟩⁠🟩⁠🟩⁠⬜⁠⬜⁠🟥⁠🟥<br>58% · 22% · 20% | 1.99&nbsp;:&nbsp;1.09 |
 | Sat&nbsp;19&nbsp;Dec | 🇩🇪 RB Leipzig – **BVB** | 🟩⁠🟩⁠🟩⁠⬜⁠⬜⁠⬜⁠🟥⁠🟥⁠🟥⁠🟥<br>33% · 26% · 41% | 1.75&nbsp;:&nbsp;1.54 |
 
-🩹 Absences applied from the injury feed: Can, Konstantelias, Lerma, Karetsas and Inacio (BVB attack −4%).
-Most likely BVB scorer against Inter: Guirassy (32%), then Nmecha (19%) and Fabio Silva (18%).
+🩹 **BVB absences against Inter** (from the injury feed; BVB expected goals −4%)
+
+| Player | Status | Injury | Share of BVB goals |
+|---|---|---|---:|
+| Can | out | Knee Injury | – |
+| Konstantelias | out | Knee Injury - ACL | – |
+| Lerma | out | Muscle Injury | – |
+| Karetsas | out | Ankle Injury | – |
+| Inacio | out | Knee Injury | 4% |
+
+⚽ **Most likely BVB scorers against Inter**
+
+| Player | Scores | Scores twice or more | Share of BVB goals |
+|---|---:|---:|---:|
+| Guirassy | 32% | 6% | 24% |
+| Nmecha | 19% | 2% | 13% |
+| Fabio Silva | 18% | 2% | 12% |
 
 **How good are the forecasts?** Log loss on the 2026/27 test season so far (lower is better; never used for training or tuning):
 
