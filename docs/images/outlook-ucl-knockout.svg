@@ -4,30 +4,30 @@
 <text x="32.0" y="31.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.0" font-weight="700" fill="#FFFFFF" text-anchor="start" letter-spacing="1.2">CHAMPIONS LEAGUE</text>
 <text x="380.0" y="31.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.0" font-weight="600" fill="#9AA4B2" text-anchor="end" letter-spacing="1.0">KNOCKOUT ROUNDS</text>
 <text x="20.0" y="80.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30.0" font-weight="800" fill="#FFFFFF" text-anchor="start" letter-spacing="0.0">Round of 16</text>
-<text x="20.0" y="100.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.0" font-weight="normal" fill="#9AA4B2" text-anchor="start" letter-spacing="0.0">most likely exit (42%) · median stage round of 16</text>
+<text x="20.0" y="100.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.0" font-weight="normal" fill="#9AA4B2" text-anchor="start" letter-spacing="0.0">most likely exit (41%) · median stage round of 16</text>
 <text x="20.0" y="124.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.0" font-weight="700" fill="#9AA4B2" text-anchor="start" letter-spacing="1.2">CHANCE TO REACH EACH STAGE</text>
 <text x="20.0" y="144.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#C9D1D9" text-anchor="start" letter-spacing="0.0">Knockout phase</text>
 <rect x="132" y="134" width="200" height="13" rx="4" fill="#2A3038"/>
-<rect x="132" y="134" width="199.3" height="13" rx="4" fill="#FDE100"/>
+<rect x="132" y="134" width="199.2" height="13" rx="4" fill="#FDE100"/>
 <text x="380.0" y="145.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.0" font-weight="700" fill="#FFFFFF" text-anchor="end" letter-spacing="0.0">&gt;99%</text>
 <text x="20.0" y="162.5" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#C9D1D9" text-anchor="start" letter-spacing="0.0">Round of 16</text>
 <rect x="132" y="152.5" width="200" height="13" rx="4" fill="#2A3038"/>
-<rect x="132" y="152.5" width="151.6" height="13" rx="4" fill="#FDE100"/>
-<text x="380.0" y="163.5" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.0" font-weight="700" fill="#FFFFFF" text-anchor="end" letter-spacing="0.0">76%</text>
+<rect x="132" y="152.5" width="146.3" height="13" rx="4" fill="#FDE100"/>
+<text x="380.0" y="163.5" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.0" font-weight="700" fill="#FFFFFF" text-anchor="end" letter-spacing="0.0">73%</text>
 <text x="20.0" y="181.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#C9D1D9" text-anchor="start" letter-spacing="0.0">Quarter-finals</text>
 <rect x="132" y="171.0" width="200" height="13" rx="4" fill="#2A3038"/>
-<rect x="132" y="171.0" width="68.3" height="13" rx="4" fill="#FDE100"/>
-<text x="380.0" y="182.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.0" font-weight="700" fill="#FFFFFF" text-anchor="end" letter-spacing="0.0">34%</text>
+<rect x="132" y="171.0" width="63.7" height="13" rx="4" fill="#FDE100"/>
+<text x="380.0" y="182.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.0" font-weight="700" fill="#FFFFFF" text-anchor="end" letter-spacing="0.0">32%</text>
 <text x="20.0" y="199.5" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#C9D1D9" text-anchor="start" letter-spacing="0.0">Semi-finals</text>
 <rect x="132" y="189.5" width="200" height="13" rx="4" fill="#2A3038"/>
-<rect x="132" y="189.5" width="26.8" height="13" rx="4" fill="#FDE100"/>
+<rect x="132" y="189.5" width="25.5" height="13" rx="4" fill="#FDE100"/>
 <text x="380.0" y="200.5" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.0" font-weight="700" fill="#FFFFFF" text-anchor="end" letter-spacing="0.0">13%</text>
 <text x="20.0" y="218.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#C9D1D9" text-anchor="start" letter-spacing="0.0">Final</text>
 <rect x="132" y="208.0" width="200" height="13" rx="4" fill="#2A3038"/>
-<rect x="132" y="208.0" width="9.3" height="13" rx="4" fill="#FDE100"/>
-<text x="380.0" y="219.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.0" font-weight="700" fill="#FFFFFF" text-anchor="end" letter-spacing="0.0">4.7%</text>
+<rect x="132" y="208.0" width="9.1" height="13" rx="4" fill="#FDE100"/>
+<text x="380.0" y="219.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.0" font-weight="700" fill="#FFFFFF" text-anchor="end" letter-spacing="0.0">4.5%</text>
 <text x="20.0" y="236.5" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#C9D1D9" text-anchor="start" letter-spacing="0.0">Winner</text>
 <rect x="132" y="226.5" width="200" height="13" rx="4" fill="#2A3038"/>
-<rect x="132" y="226.5" width="3.7" height="13" rx="4" fill="#FDE100"/>
-<text x="380.0" y="237.5" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.0" font-weight="700" fill="#FFFFFF" text-anchor="end" letter-spacing="0.0">1.8%</text>
+<rect x="132" y="226.5" width="4.0" height="13" rx="4" fill="#FDE100"/>
+<text x="380.0" y="237.5" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.0" font-weight="700" fill="#FFFFFF" text-anchor="end" letter-spacing="0.0">2.0%</text>
 </svg>
