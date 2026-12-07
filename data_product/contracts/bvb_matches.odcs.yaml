@@ -2,7 +2,7 @@ apiVersion: v3.2.0
 kind: DataContract
 id: urn:datacontract:bvb-prediction:bvb-matches
 name: bvb_matches
-version: 1.0.0
+version: 1.1.0
 status: active
 domain: football-analytics
 dataProduct: bvb-match-prediction
@@ -14,9 +14,9 @@ description:
     win/draw/loss probabilities (out-of-sample for played matches, forecasts for fixtures) next to
     the market's implied probabilities.
   limitations: Probabilities and goals are for 90 minutes; cup ties also list extra time and penalties.
-  usage: Overview and BVB pages of the app.
+  usage: Overview and BVB pages of the app; the README's tips-vs-results table (bvb_tips).
 servers:
-  - {server: local, type: local, format: csv, path: data/curated/bvb_matches.csv}
+  - {server: local, type: local, format: csv, path: data/curated/}
 schema:
   - name: bvb_matches
     physicalName: data/curated/bvb_matches.csv
@@ -39,6 +39,30 @@ schema:
       - {type: library, metric: rowCount, dimension: completeness, mustBeGreaterThan: 30}
       - {type: library, metric: nullValues, dimension: completeness, arguments: {properties: [p_win, p_draw, p_loss]},
          mustBe: 0, name: every BVB match has an ex-ante probability}
+  - name: bvb_tips
+    physicalName: data/curated/bvb_tips.csv
+    physicalType: file
+    logicalType: object
+    description: >-
+      Ledger of the model's last pre-kickoff tip per BVB match (most likely score within the most likely
+      outcome). Stateful: each run rewrites tips of fixtures after as_of only, so played matches keep the
+      forecast of the last run before kickoff.
+    properties:
+      - {name: match_id, logicalType: string, required: true, unique: true, primaryKey: true}
+      - {name: kickoff_utc, logicalType: timestamp, required: true}
+      - {name: forecast_as_of, logicalType: timestamp, required: true}
+      - {name: tip_home, logicalType: integer, required: true, logicalTypeOptions: {minimum: 0}}
+      - {name: tip_away, logicalType: integer, required: true, logicalTypeOptions: {minimum: 0}}
+      - {name: p_tip, logicalType: number, required: true, logicalTypeOptions: {minimum: 0, maximum: 1}}
+      - {name: p_win, logicalType: number, required: true, logicalTypeOptions: {minimum: 0, maximum: 1}}
+      - {name: p_draw, logicalType: number, required: true, logicalTypeOptions: {minimum: 0, maximum: 1}}
+      - {name: p_loss, logicalType: number, required: true, logicalTypeOptions: {minimum: 0, maximum: 1}}
+    quality:
+      - {type: library, metric: rowCount, dimension: completeness, mustBeGreaterThan: 0}
+      - {type: custom, engine: bvb_predict, implementation: probabilities_sum_to_one, dimension: validity,
+         name: tip forecast sums to 1, arguments: {columns: [p_win, p_draw, p_loss], tolerance: 0.00001}, mustBe: 0}
+      - {type: custom, engine: bvb_predict, implementation: ordered_dates, dimension: validity,
+         name: tip made before kickoff, arguments: {start: forecast_as_of, end: kickoff_utc}, mustBe: 0}
 slaProperties:
   - {property: latency, value: 10, unit: d, element: bvb_matches.kickoff_utc}
 team:

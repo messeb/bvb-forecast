@@ -240,3 +240,38 @@ def test_readme_blocks_replace_only_marked_text():
     assert replace_block(text, "x", "new") == "a\n<!-- generated:x -->\nnew\n<!-- /generated:x -->\nb\n"
     for probs in [(0.36, 0.21, 0.43), (0.65, 0.2, 0.15), (0.333, 0.333, 0.334)]:
         assert _bar(*probs).count("🟩") + _bar(*probs).count("⬜") + _bar(*probs).count("🟥") == 10
+
+
+def test_tip_agrees_with_the_forecast_and_points():
+    from bvb_predict.tips import kicktipp_points, tip
+
+    # Away side favoured although 1:1 is the single most likely score: the tip must be an away win.
+    h, a, p = tip(1.49, 1.67, -0.017, 0.356, 0.205, 0.439)
+    assert h < a and 0 < p < 1
+    h, a, _ = tip(2.2, 0.9, -0.017, 0.65, 0.2, 0.15)
+    assert h > a
+    assert kicktipp_points(2, 1, 2, 1) == 4
+    assert kicktipp_points(2, 1, 3, 2) == 3
+    assert kicktipp_points(2, 0, 3, 2) == 2
+    assert kicktipp_points(1, 1, 0, 0) == 2
+    assert kicktipp_points(2, 1, 1, 2) == 0
+
+
+def test_tip_ledger_freezes_played_matches(tmp_path):
+    import pandas as pd
+    from bvb_predict.config import FOCUS_TEAM
+    from bvb_predict.tips import update_ledger
+
+    def preds(lam):
+        return pd.DataFrame([{"match_id": m, "kickoff_utc": k, "competition": "BL1", "round": "1. Spieltag",
+                              "home_team": FOCUS_TEAM, "away_team": "X", "lam_home": lam, "lam_away": 1.0,
+                              "rho": 0.0, "p_home": 0.6, "p_draw": 0.2, "p_away": 0.2,
+                              "exp_home_goals": lam, "exp_away_goals": 1.0}
+                             for m, k in (("a", "2026-09-01T18:00Z"), ("b", "2026-09-08T18:00Z"))])
+
+    path = tmp_path / "tips.csv"
+    update_ledger(preds(2.0), pd.Timestamp("2026-08-31T00:00Z"), path)
+    led = update_ledger(preds(4.0), pd.Timestamp("2026-09-02T00:00Z"), path)
+    first = led.set_index("match_id")
+    assert first.loc["a", "forecast_as_of"].startswith("2026-08-31")   # frozen at kickoff
+    assert first.loc["b", "forecast_as_of"].startswith("2026-09-02")   # refreshed

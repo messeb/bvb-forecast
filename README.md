@@ -79,6 +79,17 @@ Most likely BVB scorer against Inter: Guirassy (32%), then Nmecha (19%) and Fabi
 The ensemble clearly beats the base rates. It comes within 0.009 of the bookmakers' average pre-match odds, which is what to expect from a model without line-up information.
 <!-- /generated:snapshot -->
 
+## Tips vs results
+
+The model's tip for each BVB match, two hours before kickoff, against the real result
+(Kicktipp points: 4 exact score, 3 goal difference, 2 tendency).
+
+<!-- generated:tips -->
+**13 of 20 tendencies right (65%), 4 exact scores, 39 points** (1.9 per match). Tipping a BVB win every time would have got 13 of 20 tendencies right.
+
+All matches with tip, result and points: **[docs/HISTORY.md](docs/HISTORY.md)**
+<!-- /generated:tips -->
+
 ## Data sources
 
 | Source | What | Access |
@@ -150,6 +161,8 @@ src/bvb_predict/
   modeling.py     walk-forward Poisson, backtest, fixture predictions
   players.py      player stats, scoring shares, absences, anytime-scorer forecasts
   cards.py        README cards: next game and season outlook (docs/images/*.svg)
+  readme.py       generated README blocks between <!-- generated:… --> markers
+  tips.py         tip per BVB match (ledger data/curated/bvb_tips.csv) and Kicktipp points
   simulation.py   Monte Carlo tables and the UCL knockout bracket
   quality.py      ODCS contract checks
   metadb.py       embedded state

@@ -343,6 +343,186 @@
  },
  {
   "contract": "bvb_matches",
+  "dataset": "bvb_tips",
+  "rule": "dataset exists",
+  "dimension": "completeness",
+  "status": "passed",
+  "observed": 45,
+  "expected": "file present"
+ },
+ {
+  "contract": "bvb_matches",
+  "dataset": "bvb_tips",
+  "rule": "match_id: required",
+  "dimension": "completeness",
+  "status": "passed",
+  "observed": 0,
+  "expected": "0 nulls"
+ },
+ {
+  "contract": "bvb_matches",
+  "dataset": "bvb_tips",
+  "rule": "match_id: unique",
+  "dimension": "uniqueness",
+  "status": "passed",
+  "observed": 0,
+  "expected": "0 duplicates"
+ },
+ {
+  "contract": "bvb_matches",
+  "dataset": "bvb_tips",
+  "rule": "kickoff_utc: required",
+  "dimension": "completeness",
+  "status": "passed",
+  "observed": 0,
+  "expected": "0 nulls"
+ },
+ {
+  "contract": "bvb_matches",
+  "dataset": "bvb_tips",
+  "rule": "forecast_as_of: required",
+  "dimension": "completeness",
+  "status": "passed",
+  "observed": 0,
+  "expected": "0 nulls"
+ },
+ {
+  "contract": "bvb_matches",
+  "dataset": "bvb_tips",
+  "rule": "tip_home: required",
+  "dimension": "completeness",
+  "status": "passed",
+  "observed": 0,
+  "expected": "0 nulls"
+ },
+ {
+  "contract": "bvb_matches",
+  "dataset": "bvb_tips",
+  "rule": "tip_home: range",
+  "dimension": "accuracy",
+  "status": "passed",
+  "observed": 0,
+  "expected": "[0, inf]"
+ },
+ {
+  "contract": "bvb_matches",
+  "dataset": "bvb_tips",
+  "rule": "tip_away: required",
+  "dimension": "completeness",
+  "status": "passed",
+  "observed": 0,
+  "expected": "0 nulls"
+ },
+ {
+  "contract": "bvb_matches",
+  "dataset": "bvb_tips",
+  "rule": "tip_away: range",
+  "dimension": "accuracy",
+  "status": "passed",
+  "observed": 0,
+  "expected": "[0, inf]"
+ },
+ {
+  "contract": "bvb_matches",
+  "dataset": "bvb_tips",
+  "rule": "p_tip: required",
+  "dimension": "completeness",
+  "status": "passed",
+  "observed": 0,
+  "expected": "0 nulls"
+ },
+ {
+  "contract": "bvb_matches",
+  "dataset": "bvb_tips",
+  "rule": "p_tip: range",
+  "dimension": "accuracy",
+  "status": "passed",
+  "observed": 0,
+  "expected": "[0, 1]"
+ },
+ {
+  "contract": "bvb_matches",
+  "dataset": "bvb_tips",
+  "rule": "p_win: required",
+  "dimension": "completeness",
+  "status": "passed",
+  "observed": 0,
+  "expected": "0 nulls"
+ },
+ {
+  "contract": "bvb_matches",
+  "dataset": "bvb_tips",
+  "rule": "p_win: range",
+  "dimension": "accuracy",
+  "status": "passed",
+  "observed": 0,
+  "expected": "[0, 1]"
+ },
+ {
+  "contract": "bvb_matches",
+  "dataset": "bvb_tips",
+  "rule": "p_draw: required",
+  "dimension": "completeness",
+  "status": "passed",
+  "observed": 0,
+  "expected": "0 nulls"
+ },
+ {
+  "contract": "bvb_matches",
+  "dataset": "bvb_tips",
+  "rule": "p_draw: range",
+  "dimension": "accuracy",
+  "status": "passed",
+  "observed": 0,
+  "expected": "[0, 1]"
+ },
+ {
+  "contract": "bvb_matches",
+  "dataset": "bvb_tips",
+  "rule": "p_loss: required",
+  "dimension": "completeness",
+  "status": "passed",
+  "observed": 0,
+  "expected": "0 nulls"
+ },
+ {
+  "contract": "bvb_matches",
+  "dataset": "bvb_tips",
+  "rule": "p_loss: range",
+  "dimension": "accuracy",
+  "status": "passed",
+  "observed": 0,
+  "expected": "[0, 1]"
+ },
+ {
+  "contract": "bvb_matches",
+  "dataset": "bvb_tips",
+  "rule": "rowCount",
+  "dimension": "completeness",
+  "status": "passed",
+  "observed": 45,
+  "expected": "mustBeGreaterThan 0"
+ },
+ {
+  "contract": "bvb_matches",
+  "dataset": "bvb_tips",
+  "rule": "tip forecast sums to 1",
+  "dimension": "validity",
+  "status": "passed",
+  "observed": 0.0,
+  "expected": "mustBe 0"
+ },
+ {
+  "contract": "bvb_matches",
+  "dataset": "bvb_tips",
+  "rule": "tip made before kickoff",
+  "dimension": "validity",
+  "status": "passed",
+  "observed": 0.0,
+  "expected": "mustBe 0"
+ },
+ {
+  "contract": "bvb_matches",
   "dataset": "bvb_matches",
   "rule": "freshness: kickoff_utc age <= 10d",
   "dimension": "timeliness",

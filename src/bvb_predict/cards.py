@@ -14,7 +14,6 @@ from zoneinfo import ZoneInfo
 import pandas as pd
 
 from .config import COMPETITION_NAMES, CURATED_DIR, FOCUS_TEAM, ROOT
-from .models.poisson import score_matrix, top_scores
 from .teams import short
 
 CARD_PATH = ROOT / "docs" / "images" / "next-game.svg"
@@ -55,8 +54,11 @@ def next_game_svg(match: pd.Series, scorer: pd.Series | None, as_of: pd.Timestam
     header_left = f"{comp} · {round_label(match['round'])}".upper()
     header_right = f"{kickoff:%a %-d %b %Y · %H:%M} {kickoff.tzname()}".upper()
 
-    mat = score_matrix(float(match.lam_home), float(match.lam_away), float(match.rho))
-    (score, p_score), = top_scores(mat, 1)
+    from .tips import tip
+
+    th, ta, p_score = tip(float(match.lam_home), float(match.lam_away), float(match.rho),
+                          float(match.p_home), float(match.p_draw), float(match.p_away))
+    score = f"{th}:{ta}"
     p = {"home": float(match.p_home), "draw": float(match.p_draw), "away": float(match.p_away)}
 
     w, h = 800, 222
@@ -66,7 +68,7 @@ def next_game_svg(match: pd.Series, scorer: pd.Series | None, as_of: pd.Timestam
            _text(24, 34, header_left, 12.5, MUTED, "600", "start", 1.2),
            _text(w - 24, 34, header_right, 12.5, MUTED, "600", "end", 1.2)]
 
-    # Team blocks and the most likely score in between.
+    # Team blocks and the tip (most likely score of the most likely outcome) in between.
     block_w, block_y, block_h = 280, 50, 66
     for x, name, is_bvb, tag in ((24, home, bvb_home, "HOME"), (w - 24 - block_w, away, not bvb_home, "AWAY")):
         fill, ink = (YELLOW, INK) if is_bvb else (PANEL, "#FFFFFF")
@@ -76,7 +78,7 @@ def next_game_svg(match: pd.Series, scorer: pd.Series | None, as_of: pd.Timestam
         out.append(_text(x + block_w / 2, block_y + 58, tag, 9.5, ink if is_bvb else MUTED, "700", spacing=1.5))
     cx = w / 2
     out.append(_text(cx, block_y + 42, score.replace(":", " : "), 38, "#FFFFFF", "800"))
-    out.append(_text(cx, block_y + 62, f"most likely score · {p_score:.1%}", 11, MUTED))
+    out.append(_text(cx, block_y + 62, f"model tip · {p_score:.1%}", 11, MUTED))
 
     # Win / draw / loss strip (home perspective, left to right).
     bar_x, bar_y, bar_w, bar_h, gap = 24, 134, w - 48, 30, 3

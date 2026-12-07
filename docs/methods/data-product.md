@@ -26,7 +26,7 @@ The project is packaged as a data product following the Bitol standards: an **OD
 | team_ratings | `team_ratings.csv`, `elo_history.csv` |
 | season_simulation | `sim_bundesliga.csv`, `sim_ucl.csv`, `sim_ucl_knockout.csv`, `sim_points_distribution.csv` |
 | model_performance | `backtest_metrics.csv`, `backtest_predictions.csv`, `calibration.csv`, `feature_importance.csv` |
-| bvb_matches | `bvb_matches.csv` |
+| bvb_matches | `bvb_matches.csv`, `bvb_tips.csv` (tip ledger) |
 | players | `player_stats.csv`, `scoring_shares.csv`, `player_forecasts.csv` |
 | absences | `absences.csv` (feed + manual, as applied) |
 
@@ -35,7 +35,12 @@ Plus `model_params.json` (Poisson coefficients for the match explorer), `run_man
 and `player_forecasts.csv`, and the four season-outlook cards from the simulation outputs and
 `bvb_matches.csv`. It also rewrites the README blocks between `<!-- generated:… -->` markers: the as-of
 line and badges, the snapshot tables (recent form, next three matches, absences, backtest) and the
-quick-start sentence. `uv run bvb-predict card` does only this step, from the published data.
+quick-start sentence, and the tips summary. The full tips-vs-results table is written to
+`docs/HISTORY.md`.
+
+`bvb_tips.csv` is the one stateful output: each run rewrites the tips of BVB fixtures after the as-of
+instant and keeps the rest, so a played match shows the last tip before its kickoff. A tip is the most
+likely score within the most likely outcome (`tips.py`); the next-game card shows the same tip. `uv run bvb-predict card` does only this step, from the published data.
 
 ## Operations
 

@@ -22,7 +22,7 @@ import numpy as np
 import pandas as pd
 import yaml
 
-from . import cards, metadb, players, quality, readme
+from . import cards, metadb, players, quality, readme, tips
 from .config import CURATED_DIR, CURRENT_SEASON, FOCUS_TEAM, PRODUCT_DIR, RESULT_DELAY_HOURS, ROOT, SIMULATIONS
 from .features import build_features, implied_probabilities
 from .modeling import backtest, predict_fixtures, walkforward_poisson
@@ -280,6 +280,8 @@ def run(refresh: bool = False, as_of: str | None = None, sims: int = SIMULATIONS
             eh = elo_hist[elo_hist.team.isin(focus_teams)]
             _write(eh, "elo_history", run_id)
             _write(preds, "predictions", run_id)
+            ledger = tips.update_ledger(preds, as_of_ts)  # stateful: tips freeze at kickoff
+            log.info("tip ledger: %d BVB matches", len(ledger))
             _write(bt.metrics, "backtest_metrics", run_id)
             btp = bt.predictions[bt.predictions.competition.isin(["BL1", "DFB", "UCL"])]
             _write(btp, "backtest_predictions", run_id)
