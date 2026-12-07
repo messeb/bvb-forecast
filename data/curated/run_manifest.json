@@ -1,47 +1,47 @@
 {
- "run_id": "e591a2905f45",
- "as_of": "2026-12-07T16:05:53+00:00",
+ "run_id": "9756dc86b667",
+ "as_of": "2026-12-07T17:03:35+00:00",
  "product_version": "2.0.0",
  "status": "succeeded",
  "steps": [
   {
    "step": "ingest+transform",
-   "seconds": 16.6,
+   "seconds": 10.9,
    "status": "ok"
   },
   {
    "step": "features",
-   "seconds": 19.0,
+   "seconds": 30.9,
    "status": "ok"
   },
   {
    "step": "poisson walk-forward",
-   "seconds": 8.2,
+   "seconds": 13.6,
    "status": "ok"
   },
   {
    "step": "backtest",
-   "seconds": 12.6,
+   "seconds": 18.5,
    "status": "ok"
   },
   {
    "step": "predict fixtures",
-   "seconds": 5.1,
+   "seconds": 7.6,
    "status": "ok"
   },
   {
    "step": "players & absences",
-   "seconds": 1.7,
+   "seconds": 2.1,
    "status": "ok"
   },
   {
    "step": "simulate",
-   "seconds": 0.8,
+   "seconds": 1.4,
    "status": "ok"
   },
   {
    "step": "publish",
-   "seconds": 0.5,
+   "seconds": 0.6,
    "status": "ok"
   },
   {
@@ -72,5 +72,5 @@
   "football-data": "https://www.football-data.co.uk",
   "api-football": "https://v3.football.api-sports.io/injuries"
  },
- "generated_at": "2026-12-07T16:06:58+00:00"
+ "generated_at": "2026-12-07T17:05:01+00:00"
 }
