@@ -2,6 +2,8 @@
 
 from __future__ import annotations
 
+from pathlib import Path
+
 import numpy as np
 import pandas as pd
 import pytest
@@ -331,3 +333,19 @@ def test_last_run_badge():
     assert "FDE100" in ok and "labelColor=111111" in ok and "16:06 UTC · 287/287 checks passed" in ok
     bad = last_run_block({"as_of": "2026-12-07T16:05:53Z", "status": "failed", "quality": {}})
     assert "DC3C3D" in bad and "failed" in bad
+
+
+def test_gameday_page_from_published_data(tmp_path):
+    from bvb_predict.config import CURATED_DIR
+    from bvb_predict.gameday import build, gameday_context, gameday_html, release_notes, slug
+
+    ctx = gameday_context(CURATED_DIR)
+    if ctx is None:  # season over: nothing to show
+        return
+    assert abs(ctx["p_win"] + ctx["p_draw"] + ctx["p_loss"] - 1) < 1e-6
+    assert ctx["kickoff"] > ctx["as_of"] and slug(ctx).startswith(f"gameday-{ctx['kickoff']:%Y-%m-%d}-")
+    page = gameday_html(ctx)
+    assert page.startswith("<!DOCTYPE html>") and f"{ctx['tip'][0]}:{ctx['tip'][1]}" in page
+    assert "Tip" in release_notes(ctx)
+    res = build(CURATED_DIR, tmp_path, html_only=True)
+    assert res["tag"] == slug(ctx) and Path(res["file"]).exists() and Path(res["notes"]).exists()

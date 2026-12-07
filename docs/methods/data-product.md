@@ -45,6 +45,17 @@ kicked off. A played match keeps the last tip made before its kickoff.
 
 `uv run bvb-predict card` redraws cards, README and HISTORY from the published data only.
 
+## Gameday PDF
+
+`gameday.py`. On a BVB match day the daily run prints a one-page A4 preview of the match and publishes it as a
+GitHub release (tag `gameday-YYYY-MM-DD-<opponent>`, pointing at the commit with that morning's data). The page
+shows the forecast and the tip, the score chances (0–4 goals each), likely scorers and absences of both teams,
+BVB's last five results, the season outlook and the tips' record so far. It is HTML printed with headless
+Chrome (Playwright, dependency group `pdf`).
+
+`uv run --group pdf bvb-predict gameday` builds it for the next BVB match (`--if-matchday`: only on match day;
+`--curated DIR`: from another data snapshot, used to build the pages of the replay snapshots).
+
 ## Operations
 
 | Part | What it does |

@@ -5,6 +5,9 @@
 #   * once a day at 05:17 UTC (so a match's tip is made on the morning of match day)
 #   * by hand (Actions tab -> "Update forecasts" -> Run workflow), optionally with an as-of time
 #
+# On a BVB match day it also prints the one-page gameday PDF and publishes it as a GitHub release
+# (tag gameday-YYYY-MM-DD-<opponent>).
+#
 # Needs the repository secret API_FOOTBALL_KEY for the injury feed (see docs/data-sources.md).
 # Without it the run still works, but applies no absences.
 name: Update forecasts
@@ -22,6 +25,10 @@ on:
         description: "Commit and push the results"
         type: boolean
         default: true
+      gameday:
+        description: "Publish the gameday PDF for the next BVB match, even if it is not today"
+        type: boolean
+        default: false
 
 concurrency:
   group: update-forecasts
@@ -42,7 +49,7 @@ jobs:
           enable-cache: true
 
       - name: Install dependencies
-        run: uv sync --locked
+        run: uv sync --locked --group pdf
 
       # Raw source files are not committed; keep them (above all the daily injury reports)
       # between runs. Each run saves a new cache entry and restores the latest one.
@@ -92,6 +99,25 @@ jobs:
             sleep $((attempt * 5))
           done
           exit 1
+
+      - name: Gameday PDF and release
+        if: github.event_name == 'schedule' || inputs.gameday
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ANY_DAY: ${{ inputs.gameday && 'true' || 'false' }}
+        run: |
+          flag="--if-matchday"; [ "$ANY_DAY" = "true" ] && flag=""
+          out=$(uv run --frozen --group pdf bvb-predict gameday $flag)
+          if [ -z "$out" ]; then echo "No BVB match today."; exit 0; fi
+          get() { python3 -c "import json,sys; print(json.loads(sys.argv[1])[sys.argv[2]])" "$out" "$1"; }
+          tag=$(get tag); file=$(get file); notes=$(get notes); title=$(get title)
+          if gh release view "$tag" >/dev/null 2>&1; then
+            gh release upload "$tag" "$file" --clobber
+            gh release edit "$tag" --title "$title" --notes-file "$notes"
+          else
+            gh release create "$tag" "$file" --title "$title" --notes-file "$notes" --target "$(git rev-parse HEAD)"
+          fi
+          echo "- gameday release: [$tag](${{ github.server_url }}/${{ github.repository }}/releases/tag/$tag)" >> "$GITHUB_STEP_SUMMARY"
 
       - name: Summary
         if: always()

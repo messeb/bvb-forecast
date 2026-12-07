@@ -11,6 +11,7 @@ Champions League, DFB-Pokal) and **updates itself every morning**.
 * **Season outlook:** where BVB will finish, from 10,000 simulated seasons.
 * **Players:** who is missing, and who is likely to score.
 * **Honest check:** every forecast is scored against the real results and the bookmakers.
+* **Gameday PDF:** a one-page preview for every BVB match, published as a [release](../../releases).
 
 ## Next game
 
@@ -160,6 +161,7 @@ All method pages: [docs/methods](docs/methods/README.md).
 | **Contracts** | One [ODCS](https://github.com/bitol-io/open-data-contract-standard) contract per output in [`data_product/contracts/`](data_product/contracts), described by the [ODPS](https://github.com/bitol-io/open-data-product-standard) file [`data_product/odps.yaml`](data_product/odps.yaml) |
 | **Quality** | Every run checks every output against its contract (types, ranges, "probabilities sum to 1", freshness …) |
 | **Updates** | [GitHub Actions](.github/workflows/update.yml) every day at 05:17 UTC: run, test, check, commit |
+| **Gameday PDF** | On a BVB match day the same run prints a one-page A4 preview (forecast, tip, score chances, scorers, absences, form, season outlook) and publishes it as a [GitHub release](../../releases) |
 
 Every output is a plain CSV file, so any tool can read it:
 
@@ -194,6 +196,7 @@ uv sync                                   # Python 3.13 and the locked dependenc
 uv run bvb-predict run                    # about 4 minutes: download, model, simulate, publish, check
 uv run streamlit run app/streamlit_app.py # the app
 uv run pytest                             # tests
+uv run --group pdf bvb-predict gameday    # one-page PDF for the next BVB match (dist/)
 ```
 
 <!-- generated:quickstart -->
@@ -215,6 +218,7 @@ src/bvb_predict/
   modeling.py     backtest and forecasts
   players.py      scorers, absences, scorer odds
   tips.py         score tips and Kicktipp points
+  gameday.py      one-page gameday PDF
   simulation.py   season and knockout simulation
   quality.py      contract checks
   cards.py        SVG cards for this README

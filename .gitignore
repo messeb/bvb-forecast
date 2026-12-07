@@ -7,3 +7,4 @@ __pycache__/
 data/raw/
 # metaDb is local operational state of the product
 data/metadb.sqlite
+dist/

@@ -343,6 +343,12 @@ def main(argv: list[str] | None = None) -> None:
                    help="read the injury feed from the cache only (for backfills); no API requests")
     sub.add_parser("quality", help="run contract checks against the published datasets")
     sub.add_parser("card", help="rebuild the README's cards and generated sections from the published datasets")
+    g = sub.add_parser("gameday", help="one-page PDF for BVB's next match (dist/), with release notes")
+    g.add_argument("--out", default=str(ROOT / "dist"), help="output folder")
+    g.add_argument("--curated", default=str(CURATED_DIR), help="published data to read (e.g. an old snapshot)")
+    g.add_argument("--tips", default=None, help="tip ledger for the record line (default: the one in --curated)")
+    g.add_argument("--if-matchday", action="store_true", help="only if the match is on the as-of date (Berlin)")
+    g.add_argument("--html", action="store_true", help="write HTML instead of PDF")
     s = sub.add_parser("sidecar", help="serve the product's discovery/observability/control ports")
     s.add_argument("--port", type=int, default=8765)
     args = parser.parse_args(argv)
@@ -366,6 +372,13 @@ def main(argv: list[str] | None = None) -> None:
             print(p.relative_to(ROOT))
         path = readme.write_readme()
         print(path.relative_to(ROOT) if path else "no README")
+    elif args.cmd == "gameday":
+        from pathlib import Path
+
+        from .gameday import build
+        res = build(Path(args.curated), Path(args.out), Path(args.tips) if args.tips else None,
+                    if_matchday=args.if_matchday, html_only=args.html)
+        print(json.dumps(res) if res else "")
     elif args.cmd == "sidecar":
         from .sidecar import serve
         serve(args.port)

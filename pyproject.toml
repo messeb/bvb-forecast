@@ -22,6 +22,9 @@ dependencies = [
 
 [dependency-groups]
 dev = ["pytest>=8"]
+pdf = [
+    "playwright>=1.65.3",
+]
 
 [project.scripts]
 bvb-predict = "bvb_predict.pipeline:main"
