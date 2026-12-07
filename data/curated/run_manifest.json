@@ -1,52 +1,52 @@
 {
- "run_id": "d78feefe56bd",
- "as_of": "2026-12-07T21:58:04+00:00",
+ "run_id": "30f180bd191d",
+ "as_of": "2026-12-07T22:01:03+00:00",
  "product_version": "2.0.0",
  "status": "succeeded",
  "steps": [
   {
    "step": "ingest+transform",
-   "seconds": 2.7,
+   "seconds": 11.8,
    "status": "ok"
   },
   {
    "step": "features",
-   "seconds": 11.0,
+   "seconds": 26.9,
    "status": "ok"
   },
   {
    "step": "poisson walk-forward",
-   "seconds": 5.1,
+   "seconds": 48.2,
    "status": "ok"
   },
   {
    "step": "backtest",
-   "seconds": 4.5,
+   "seconds": 16.3,
    "status": "ok"
   },
   {
    "step": "predict fixtures",
-   "seconds": 1.4,
+   "seconds": 5.5,
    "status": "ok"
   },
   {
    "step": "players & absences",
-   "seconds": 0.7,
+   "seconds": 2.6,
    "status": "ok"
   },
   {
    "step": "simulate",
-   "seconds": 0.6,
+   "seconds": 1.4,
    "status": "ok"
   },
   {
    "step": "publish",
-   "seconds": 0.3,
+   "seconds": 0.6,
    "status": "ok"
   },
   {
    "step": "quality",
-   "seconds": 0.1,
+   "seconds": 0.2,
    "status": "ok"
   }
  ],
@@ -54,9 +54,9 @@
  "ensemble_weights": {
   "poisson": 0.2,
   "elo": 0.1,
-  "logreg": 0.1,
+  "logreg": 0.0,
   "forest": 0.5,
-  "gbm": 0.09999999999999998
+  "gbm": 0.19999999999999996
  },
  "quality": {
   "checks": 304,
@@ -64,13 +64,13 @@
   "failed": []
  },
  "absences": {
-  "applied": 271,
-  "feed": 271
+  "applied": 267,
+  "feed": 267
  },
  "sources": {
   "openligadb": "https://api.openligadb.de",
   "football-data": "https://www.football-data.co.uk",
   "api-football": "https://v3.football.api-sports.io/injuries"
  },
- "generated_at": "2026-12-07T21:58:30+00:00"
+ "generated_at": "2026-12-07T22:02:57+00:00"
 }

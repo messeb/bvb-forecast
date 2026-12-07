@@ -1,7 +1,7 @@
 # BVB Forecast · 2026/27
 
 <!-- generated:lastrun -->
-<p align="center"><a href="../../actions/workflows/update.yml"><img src="https://img.shields.io/badge/last%20pipeline%20run-7%20Dec%202026%2C%2021%3A58%20UTC%20%C2%B7%20304%2F304%20checks%20passed-FDE100?style=for-the-badge&labelColor=111111" alt="last pipeline run: 7 Dec 2026, 21:58 UTC · 304/304 checks passed"></a></p>
+<p align="center"><a href="../../actions/workflows/update.yml"><img src="https://img.shields.io/badge/last%20pipeline%20run-7%20Dec%202026%2C%2022%3A02%20UTC%20%C2%B7%20304%2F304%20checks%20passed-FDE100?style=for-the-badge&labelColor=111111" alt="last pipeline run: 7 Dec 2026, 22:02 UTC · 304/304 checks passed"></a></p>
 <!-- /generated:lastrun -->
 
 An open data product that forecasts **every Borussia Dortmund match** of the 2026/27 season (Bundesliga,
@@ -24,7 +24,7 @@ Champions League, DFB-Pokal) and **updates itself every day at 11:00**.
 
 <!-- generated:expected -->
 <table>
-  <tr><td colspan="2" align="center"><sub>As of 7 Dec 2026, 21:58 UTC (after Bundesliga matchday 12) · 10,000 simulated seasons</sub></td></tr>
+  <tr><td colspan="2" align="center"><sub>As of 7 Dec 2026, 22:01 UTC (after Bundesliga matchday 12) · 10,000 simulated seasons</sub></td></tr>
   <tr>
     <td align="center"><a href="#expected-outcome"><img src="https://img.shields.io/badge/Bundesliga-expected%203rd%20%C2%B7%2066%20pts-FDE100?style=for-the-badge&labelColor=111111" alt="Bundesliga: expected 3rd · 66 pts"></a></td>
     <td align="center"><a href="#expected-outcome"><img src="https://img.shields.io/badge/UCL%20league%20phase-expected%2012th%20%C2%B7%2014%20pts-1F4E9C?style=for-the-badge&labelColor=111111" alt="UCL league phase: expected 12th · 14 pts"></a></td>
@@ -85,9 +85,9 @@ BVB's chances after 90 minutes: 🟩 win · ⬜ draw · 🟥 loss, one square = 
 
 | Date | Match | BVB win · draw · loss | Expected goals | Tip |
 |---|---|---|---|---|
-| Wed&nbsp;9&nbsp;Dec | ⭐ **BVB** – Inter | 🟩⁠🟩⁠🟩⁠🟩⁠⬜⁠⬜⁠🟥⁠🟥⁠🟥⁠🟥<br>37% · 22% · 42% | 1.50&nbsp;:&nbsp;1.61 | **1:2**<br>9% |
-| Sat&nbsp;12&nbsp;Dec | 🇩🇪 **BVB** – Augsburg | 🟩⁠🟩⁠🟩⁠🟩⁠🟩⁠🟩⁠⬜⁠⬜⁠🟥⁠🟥<br>58% · 23% · 20% | 2.00&nbsp;:&nbsp;1.09 | **2:1**<br>10% |
-| Sat&nbsp;19&nbsp;Dec | 🇩🇪 RB Leipzig – **BVB** | 🟩⁠🟩⁠🟩⁠⬜⁠⬜⁠⬜⁠🟥⁠🟥⁠🟥⁠🟥<br>32% · 27% · 41% | 1.75&nbsp;:&nbsp;1.53 | **2:1**<br>8% |
+| Wed&nbsp;9&nbsp;Dec | ⭐ **BVB** – Inter | 🟩⁠🟩⁠🟩⁠🟩⁠⬜⁠⬜⁠🟥⁠🟥⁠🟥⁠🟥<br>36% · 21% · 43% | 1.48&nbsp;:&nbsp;1.63 | **1:2**<br>9% |
+| Sat&nbsp;12&nbsp;Dec | 🇩🇪 **BVB** – Augsburg | 🟩⁠🟩⁠🟩⁠🟩⁠🟩⁠🟩⁠⬜⁠⬜⁠🟥⁠🟥<br>58% · 22% · 20% | 1.99&nbsp;:&nbsp;1.09 | **2:1**<br>10% |
+| Sat&nbsp;19&nbsp;Dec | 🇩🇪 RB Leipzig – **BVB** | 🟩⁠🟩⁠🟩⁠⬜⁠⬜⁠⬜⁠🟥⁠🟥⁠🟥⁠🟥<br>33% · 26% · 41% | 1.74&nbsp;:&nbsp;1.54 | **2:1**<br>8% |
 
 ### Absences against Inter
 
@@ -107,7 +107,7 @@ From the injury feed. Together they lower BVB's expected goals by 4% (half of th
 |---|---:|---:|---:|
 | Guirassy | 32% | 6% | 24% |
 | Nmecha | 19% | 2% | 13% |
-| Fabio Silva | 18% | 2% | 12% |
+| Fabio Silva | 17% | 2% | 12% |
 
 <!-- /generated:snapshot -->
 
@@ -118,14 +118,14 @@ Log loss on the 2026/27 season so far: lower is better, and these matches were n
 
 | Segment | Matches | Blend | Bookmakers | Base rates | Elo | Logistic reg. | Random forest | Gradient boost. | Goals model |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| All matches (incl. 10 foreign leagues) | 1,534 | 0.947 | – | 1.066 | 0.947 | **0.945** | 0.949 | 0.949 | 0.961 |
-| Matches with odds | 1,388 | 0.961 | **0.953** | 1.066 | 0.963 | 0.960 | 0.961 | 0.962 | 0.974 |
-| 🇩🇪 Bundesliga | 108 | 0.987 | 0.982 | 1.044 | **0.974** | 0.979 | 0.997 | 0.995 | 0.982 |
+| All matches (incl. 10 foreign leagues) | 1,534 | 0.949 | – | 1.066 | 0.947 | **0.945** | 0.949 | 0.950 | 0.961 |
+| Matches with odds | 1,388 | 0.962 | **0.953** | 1.066 | 0.963 | 0.960 | 0.961 | 0.962 | 0.974 |
+| 🇩🇪 Bundesliga | 108 | 0.989 | 0.982 | 1.044 | **0.974** | 0.979 | 0.997 | 0.994 | 0.982 |
 | ⭐ Champions League | 90 | 0.836 | – | 1.010 | **0.806** | 0.841 | 0.843 | 0.830 | 0.860 |
-| 🏆 DFB-Pokal | 56 | 0.796 | – | 1.144 | 0.770 | **0.758** | 0.822 | 0.826 | 0.790 |
-| BVB matches | 20 | 0.882 | – | 1.060 | 0.872 | **0.861** | 0.895 | 0.900 | 0.880 |
+| 🏆 DFB-Pokal | 56 | 0.804 | – | 1.144 | 0.770 | **0.758** | 0.822 | 0.825 | 0.790 |
+| BVB matches | 20 | 0.886 | – | 1.060 | 0.872 | **0.861** | 0.895 | 0.899 | 0.880 |
 
-The model clearly beats the base rates. On the 254 Bundesliga, DFB-Pokal and Champions League matches of the test season, the best single model is the Elo (0.870) and the blend is +0.022 against it (95% interval +0.000 to +0.042). It is 0.008 behind the bookmakers on matches with odds, as expected for a model without line-ups.
+The model clearly beats the base rates. On the 254 Bundesliga, DFB-Pokal and Champions League matches of the test season, the best single model is the Elo (0.870) and the blend is +0.024 against it (95% interval +0.002 to +0.045). It is 0.009 behind the bookmakers on matches with odds, as expected for a model without line-ups.
 <!-- /generated:accuracy -->
 
 ## Tips vs results
@@ -157,7 +157,7 @@ flowchart LR
    on the seasons before 2025/26. The blend $`p = \sum_m w_m p_m`$ uses the weights that scored best on 2025/26
    (a 0.1 grid, searched on that season only). A weight of zero means the model adds nothing to the blend.
 <!-- generated:weights -->
-Current weights: goals model 0.20, Elo 0.10, logistic regression 0.10, random forest 0.50, gradient boosting 0.10.
+Current weights: goals model 0.20, Elo 0.10, logistic regression 0.00, random forest 0.50, gradient boosting 0.20. Logistic regression gets no weight in this run.
 <!-- /generated:weights -->
 
 4. **Account for absences** ([players](docs/methods/players-and-absences.md)). A missing player costs half of
@@ -219,8 +219,8 @@ uv run --group pdf bvb-predict gameday    # one-page PDF for the next BVB match 
 ```
 
 <!-- generated:quickstart -->
-The repository contains published outputs as of 7 Dec 2026, 21:58 UTC, so the app runs without a pipeline run.
-`uv run bvb-predict run --as-of 2026-12-07T21:58:04Z` reproduces them; without `--as-of` the run uses the
+The repository contains published outputs as of 7 Dec 2026, 22:01 UTC, so the app runs without a pipeline run.
+`uv run bvb-predict run --as-of 2026-12-07T22:01:03Z` reproduces them; without `--as-of` the run uses the
 current time.
 <!-- /generated:quickstart -->
 
