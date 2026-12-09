@@ -1,24 +1,24 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="222" viewBox="0 0 800 222" role="img" aria-label="Next game: BVB v Inter">
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="222" viewBox="0 0 800 222" role="img" aria-label="Next game: BVB v Augsburg">
 <rect x="0.5" y="0.5" width="799" height="221" rx="14" fill="#161B22" stroke="#30363D"/>
-<text x="24.0" y="34.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#9AA4B2" text-anchor="start" letter-spacing="1.2">UEFA CHAMPIONS LEAGUE · MATCHDAY 6</text>
-<text x="776.0" y="34.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#9AA4B2" text-anchor="end" letter-spacing="1.2">WED 9 DEC 2026 · 21:00 CET</text>
+<text x="24.0" y="34.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#9AA4B2" text-anchor="start" letter-spacing="1.2">BUNDESLIGA · MATCHDAY 13</text>
+<text x="776.0" y="34.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#9AA4B2" text-anchor="end" letter-spacing="1.2">SAT 12 DEC 2026 · 15:30 CET</text>
 <rect x="24" y="50" width="280" height="66" rx="8" fill="#FDE100"/>
 <text x="164.0" y="90.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30.0" font-weight="800" fill="#111418" text-anchor="middle" letter-spacing="0.5">BVB</text>
 <text x="164.0" y="108.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9.5" font-weight="700" fill="#111418" text-anchor="middle" letter-spacing="1.5">HOME</text>
 <rect x="496" y="50" width="280" height="66" rx="8" fill="#2A3038"/>
-<text x="636.0" y="90.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30.0" font-weight="800" fill="#FFFFFF" text-anchor="middle" letter-spacing="0.5">INTER</text>
+<text x="636.0" y="90.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30.0" font-weight="800" fill="#FFFFFF" text-anchor="middle" letter-spacing="0.5">AUGSBURG</text>
 <text x="636.0" y="108.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9.5" font-weight="700" fill="#9AA4B2" text-anchor="middle" letter-spacing="1.5">AWAY</text>
-<text x="400.0" y="92.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="38.0" font-weight="800" fill="#FFFFFF" text-anchor="middle" letter-spacing="0.0">1 : 2</text>
-<text x="400.0" y="112.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.0" font-weight="normal" fill="#9AA4B2" text-anchor="middle" letter-spacing="0.0">model tip · 8.8%</text>
+<text x="400.0" y="92.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="38.0" font-weight="800" fill="#FFFFFF" text-anchor="middle" letter-spacing="0.0">2 : 1</text>
+<text x="400.0" y="112.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.0" font-weight="normal" fill="#9AA4B2" text-anchor="middle" letter-spacing="0.0">model tip · 9.8%</text>
 <clipPath id="bar"><rect x="24" y="134" width="752" height="30" rx="6"/></clipPath>
 <g clip-path="url(#bar)">
-<rect x="24.0" y="134" width="256.6" height="30" fill="#0AAC23"/>
-<rect x="283.6" y="134" width="184.0" height="30" fill="#9C9C9C"/>
-<rect x="470.6" y="134" width="305.4" height="30" fill="#DC3C3D"/>
+<rect x="24.0" y="134" width="404.7" height="30" fill="#0AAC23"/>
+<rect x="431.7" y="134" width="174.5" height="30" fill="#9C9C9C"/>
+<rect x="609.2" y="134" width="166.8" height="30" fill="#DC3C3D"/>
 </g>
-<text x="152.3" y="154.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.0" font-weight="700" fill="#FFFFFF" text-anchor="middle" letter-spacing="0.0">BVB 34%</text>
-<text x="375.6" y="154.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.0" font-weight="700" fill="#111418" text-anchor="middle" letter-spacing="0.0">Draw 25%</text>
-<text x="623.3" y="154.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.0" font-weight="700" fill="#FFFFFF" text-anchor="middle" letter-spacing="0.0">Inter 41%</text>
-<text x="24.0" y="196.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.0" font-weight="normal" fill="#C9D1D9" text-anchor="start" letter-spacing="0.0">Expected goals 1.40 : 1.54 · likely BVB scorer S. Guirassy 34% · 9 BVB absences applied</text>
-<text x="776.0" y="196.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.0" font-weight="normal" fill="#9AA4B2" text-anchor="end" letter-spacing="0.0">data as of 9 Dec 2026, 10:16 UTC</text>
+<text x="226.4" y="154.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.0" font-weight="700" fill="#FFFFFF" text-anchor="middle" letter-spacing="0.0">BVB 54%</text>
+<text x="518.9" y="154.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.0" font-weight="700" fill="#111418" text-anchor="middle" letter-spacing="0.0">Draw 23%</text>
+<text x="692.6" y="154.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.0" font-weight="700" fill="#FFFFFF" text-anchor="middle" letter-spacing="0.0">Augsburg 22%</text>
+<text x="24.0" y="196.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.0" font-weight="normal" fill="#C9D1D9" text-anchor="start" letter-spacing="0.0">Expected goals 1.85 : 1.11 · likely BVB scorer S. Guirassy 43% · 9 BVB absences applied</text>
+<text x="776.0" y="196.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.0" font-weight="normal" fill="#9AA4B2" text-anchor="end" letter-spacing="0.0">data as of 9 Dec 2026, 23:03 UTC</text>
 </svg>

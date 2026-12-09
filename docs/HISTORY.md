@@ -14,10 +14,11 @@ winner or draw · ❌ 0 otherwise.
 1:1 is often the most likely single score, but if one side is more likely to win than the match is to
 end level, a win tip earns more ([formula](methods/match-models.md#6-the-tip)).
 
-**13 of 20 outcomes right (65%), 4 exact scores, 39 points**: 1.9 per match. Always tipping a BVB win would have got 13 of 20 outcomes right. Tips up to 6 Dec 2026 are the ones published at the time (rule v1: the most likely score within the most likely outcome). From 7 Dec the tip maximises expected points (rule v2).
+**13 of 21 outcomes right (62%), 4 exact scores, 39 points**: 1.9 per match. Where expected points were recorded (1 tips), the model expected 1.1 per match. Always tipping a BVB win would have got 14 of 21 outcomes right. Tips up to 6 Dec 2026 are the ones published at the time (rule v1: the most likely score within the most likely outcome). From 7 Dec the tip maximises expected points (rule v2).
 
 | Date | Match | Tip | Result | Forecast: BVB win · draw · loss | Points |
 |---|---|:---:|:---:|---|:---:|
+| Wed&nbsp;9&nbsp;Dec | ⭐ **BVB** – Inter | 1:2 | 2:1 | 🟩⁠🟩⁠🟩⁠⬜⁠⬜⁠⬜⁠🟥⁠🟥⁠🟥⁠🟥<br>34% · 25% · 41% | ❌ 0 |
 | Sun&nbsp;6&nbsp;Dec | 🇩🇪 Schalke – **BVB** | 0:1 | 0:1 | 🟩⁠🟩⁠🟩⁠🟩⁠🟩⁠🟩⁠⬜⁠⬜⁠🟥⁠🟥<br>55% · 25% · 20% | 🎯 4 |
 | Wed&nbsp;2&nbsp;Dec | 🏆 Frankfurt – **BVB** | 1:2 | 5:2 | 🟩⁠🟩⁠🟩⁠🟩⁠⬜⁠⬜⁠⬜⁠🟥⁠🟥⁠🟥<br>45% · 25% · 30% | ❌ 0 |
 | Sun&nbsp;29&nbsp;Nov | 🇩🇪 **BVB** – Leverkusen | 2:1 | 1:2 | 🟩⁠🟩⁠🟩⁠🟩⁠🟩⁠🟩⁠⬜⁠⬜⁠🟥⁠🟥<br>54% · 24% · 23% | ❌ 0 |
@@ -39,7 +40,7 @@ end level, a win tip earns more ([formula](methods/match-models.md#6-the-tip)).
 | Tue&nbsp;1&nbsp;Sep | 🏆 Hamburg Eimsbütteler BC – **BVB** | 1:3 | 0:5 | 🟩⁠🟩⁠🟩⁠🟩⁠🟩⁠🟩⁠🟩⁠🟩⁠⬜⁠🟥<br>82% · 11% · 7% | ✅ 2 |
 | Sat&nbsp;29&nbsp;Aug | 🇩🇪 **BVB** – HSV | 2:0 | 2:0 | 🟩⁠🟩⁠🟩⁠🟩⁠🟩⁠🟩⁠⬜⁠⬜⁠🟥⁠🟥<br>64% · 21% · 15% | 🎯 4 |
 
-<sub>As of 9 Dec 2026, 10:16 UTC.</sub>
+<sub>As of 9 Dec 2026, 23:03 UTC.</sub>
 
 ## Where the tips come from
 

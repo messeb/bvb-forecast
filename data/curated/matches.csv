@@ -12116,6 +12116,7 @@ SC0-2026-Rangers-Kilmarnock,SC0,Scottish Premiership,2026,,,2026-10-10,2026-10-1
 SP1-2026-Alaves-AtleticoMadrid,SP1,LaLiga,2026,,,2026-10-10,2026-10-10 15:00:00+00:00,Alaves,Atlético Madrid,False,True,1,2,,,,,8,22,3,7,1.3,2.05,4.23,3.69,1.8,4.37,3.6,1.8,football-data
 SP1-2026-FCBarcelona-Getafe,SP1,LaLiga,2026,,,2026-10-10,2026-10-10 15:00:00+00:00,FC Barcelona,Getafe,False,True,3,0,,,,,23,4,8,1,1.93,0.14,1.08,11.73,23.81,1.12,9.17,17.38,football-data
 SP1-2026-RealMadrid-Villarreal,SP1,LaLiga,2026,,,2026-10-10,2026-10-10 15:00:00+00:00,Real Madrid,Villarreal,False,True,1,0,,,,,11,15,4,4,1.43,0.59,1.36,5.61,6.69,1.32,5.81,7.57,football-data
+SP1-2026-Vallecano-AthleticBilbao,SP1,LaLiga,2026,,,2026-10-10,2026-10-10 15:00:00+00:00,Vallecano,Athletic Bilbao,False,True,0,5,,,,,15,9,6,6,0.81,2,2.7,3.34,2.55,2.94,3.23,2.44,football-data
 T1-2026-Alanyaspor-Erzurumspor,T1,Süper Lig,2026,,,2026-10-10,2026-10-10 15:00:00+00:00,Alanyaspor,Erzurumspor,False,True,0,0,,,,,15,15,5,5,0.98,1.69,1.96,3.24,3.76,1.95,3.09,4.06,football-data
 T1-2026-Genclerbirligi-Amedspor,T1,Süper Lig,2026,,,2026-10-10,2026-10-10 15:00:00+00:00,Genclerbirligi,Amedspor,False,True,2,2,,,,,11,19,4,5,0.5,2.16,2.99,3.46,2.17,3.57,3.37,1.97,football-data
 T1-2026-Rizespor-Fenerbahce,T1,Süper Lig,2026,,,2026-10-10,2026-10-10 15:00:00+00:00,Rizespor,Fenerbahçe,False,True,0,3,,,,,19,13,5,5,1.52,0.96,4.36,3.88,1.67,4.56,4.09,1.62,football-data
@@ -13011,15 +13012,15 @@ UCL-2026-87483,UCL,UEFA Champions League,2026,6.Spieltag,6,2026-12-08,2026-12-08
 UCL-2026-87484,UCL,UEFA Champions League,2026,6.Spieltag,6,2026-12-08,2026-12-08 20:00:00+00:00,AS Roma,Sporting CP,False,True,0,0,,,,,,,,,,,,,,,,,openligadb
 UCL-2026-87485,UCL,UEFA Champions League,2026,6.Spieltag,6,2026-12-08,2026-12-08 20:00:00+00:00,Manchester United,RB Leipzig,False,True,1,1,,,,,,,,,,,,,,,,,openligadb
 UCL-2026-87486,UCL,UEFA Champions League,2026,6.Spieltag,6,2026-12-08,2026-12-08 20:00:00+00:00,AEK Athens,Galatasaray,False,True,3,3,,,,,,,,,,,,,,,,,openligadb
-UCL-2026-87487,UCL,UEFA Champions League,2026,6.Spieltag,6,2026-12-09,2026-12-09 17:45:00+00:00,Real Betis,Como,False,False,,,,,,,,,,,,,,,,,,,openligadb
-UCL-2026-87488,UCL,UEFA Champions League,2026,6.Spieltag,6,2026-12-09,2026-12-09 17:45:00+00:00,Slovan Bratislava,Shakhtar Donetsk,False,False,,,,,,,,,,,,,,,,,,,openligadb
-UCL-2026-87489,UCL,UEFA Champions League,2026,6.Spieltag,6,2026-12-09,2026-12-09 20:00:00+00:00,Arsenal,Real Madrid,False,False,,,,,,,,,,,,,,,,,,,openligadb
-UCL-2026-87490,UCL,UEFA Champions League,2026,6.Spieltag,6,2026-12-09,2026-12-09 20:00:00+00:00,Borussia Dortmund,Inter,False,False,,,,,,,,,,,,,,,,,,,openligadb
-UCL-2026-87491,UCL,UEFA Champions League,2026,6.Spieltag,6,2026-12-09,2026-12-09 20:00:00+00:00,PSV Eindhoven,Atlético Madrid,False,False,,,,,,,,,,,,,,,,,,,openligadb
-UCL-2026-87492,UCL,UEFA Champions League,2026,6.Spieltag,6,2026-12-09,2026-12-09 20:00:00+00:00,Liverpool,FC Porto,False,False,,,,,,,,,,,,,,,,,,,openligadb
-UCL-2026-87493,UCL,UEFA Champions League,2026,6.Spieltag,6,2026-12-09,2026-12-09 20:00:00+00:00,RC Lens,Bodø/Glimt,False,False,,,,,,,,,,,,,,,,,,,openligadb
-UCL-2026-87494,UCL,UEFA Champions League,2026,6.Spieltag,6,2026-12-09,2026-12-09 20:00:00+00:00,LASK,Fenerbahçe,False,False,,,,,,,,,,,,,,,,,,,openligadb
-UCL-2026-87495,UCL,UEFA Champions League,2026,6.Spieltag,6,2026-12-09,2026-12-09 20:00:00+00:00,VfB Stuttgart,Lille,False,False,,,,,,,,,,,,,,,,,,,openligadb
+UCL-2026-87487,UCL,UEFA Champions League,2026,6.Spieltag,6,2026-12-09,2026-12-09 17:45:00+00:00,Real Betis,Como,False,True,0,0,,,,,,,,,,,,,,,,,openligadb
+UCL-2026-87488,UCL,UEFA Champions League,2026,6.Spieltag,6,2026-12-09,2026-12-09 17:45:00+00:00,Slovan Bratislava,Shakhtar Donetsk,False,True,0,3,,,,,,,,,,,,,,,,,openligadb
+UCL-2026-87489,UCL,UEFA Champions League,2026,6.Spieltag,6,2026-12-09,2026-12-09 20:00:00+00:00,Arsenal,Real Madrid,False,True,2,4,,,,,,,,,,,,,,,,,openligadb
+UCL-2026-87490,UCL,UEFA Champions League,2026,6.Spieltag,6,2026-12-09,2026-12-09 20:00:00+00:00,Borussia Dortmund,Inter,False,True,2,1,,,,,,,,,,,,,,,,,openligadb
+UCL-2026-87491,UCL,UEFA Champions League,2026,6.Spieltag,6,2026-12-09,2026-12-09 20:00:00+00:00,PSV Eindhoven,Atlético Madrid,False,True,1,1,,,,,,,,,,,,,,,,,openligadb
+UCL-2026-87492,UCL,UEFA Champions League,2026,6.Spieltag,6,2026-12-09,2026-12-09 20:00:00+00:00,Liverpool,FC Porto,False,True,1,2,,,,,,,,,,,,,,,,,openligadb
+UCL-2026-87493,UCL,UEFA Champions League,2026,6.Spieltag,6,2026-12-09,2026-12-09 20:00:00+00:00,RC Lens,Bodø/Glimt,False,True,4,0,,,,,,,,,,,,,,,,,openligadb
+UCL-2026-87494,UCL,UEFA Champions League,2026,6.Spieltag,6,2026-12-09,2026-12-09 20:00:00+00:00,LASK,Fenerbahçe,False,True,2,2,,,,,,,,,,,,,,,,,openligadb
+UCL-2026-87495,UCL,UEFA Champions League,2026,6.Spieltag,6,2026-12-09,2026-12-09 20:00:00+00:00,VfB Stuttgart,Lille,False,True,0,1,,,,,,,,,,,,,,,,,openligadb
 BL2-2026-83747,BL2,2. Bundesliga,2026,15. Spieltag,15,2026-12-11,2026-12-11 17:30:00+00:00,DSC Arminia Bielefeld,1. FC Kaiserslautern,False,False,,,,,,,,,,,,,,,,,,,openligadb
 BL2-2026-83748,BL2,2. Bundesliga,2026,15. Spieltag,15,2026-12-11,2026-12-11 17:30:00+00:00,1. FC Magdeburg,1. FC Nürnberg,False,False,,,,,,,,,,,,,,,,,,,openligadb
 BL1-2026-83269,BL1,Bundesliga,2026,13. Spieltag,13,2026-12-11,2026-12-11 19:30:00+00:00,Hamburger SV,FC Schalke 04,False,False,,,,,,,,,,,,,,,,,,,openligadb

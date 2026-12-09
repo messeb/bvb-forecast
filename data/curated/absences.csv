@@ -1,16 +1,27 @@
 team,player,status,reason,from_date,until_date,attack_impact,defence_impact,source,note,origin
-AC Milan,A. Saelemaekers,out,injury,2026-12-06,,,,api-football: Serie A fixture 1550217,Ankle Injury,feed
-AC Milan,D. Bartesaghi,out,injury,2026-12-06,,,,api-football: Serie A fixture 1550217,Leg Injury,feed
-AC Milan,M. Gabbia,out,injury,2026-12-06,,,,api-football: Serie A fixture 1550217,Thigh Injury,feed
-AC Milan,M. Gila,out,injury,2026-12-06,,,,api-football: Serie A fixture 1550217,Knee Injury,feed
-AC Milan,R. Loftus-Cheek,out,injury,2026-12-06,,,,api-football: Serie A fixture 1550217,Thigh Injury,feed
-AC Milan,S. Chukwueze,out,injury,2026-12-06,,,,api-football: Serie A fixture 1550217,Hip Injury,feed
+AC Milan,A. Rabiot,out,injury,2026-12-10,,,,api-football: UEFA Europa League fixture 1636209,Thigh Injury,feed
+AC Milan,A. Saelemaekers,out,injury,2026-12-10,,,,api-football: UEFA Europa League fixture 1636209,Ankle Injury,feed
+AC Milan,M. Gabbia,out,injury,2026-12-10,,,,api-football: UEFA Europa League fixture 1636209,Thigh Injury,feed
+AC Milan,M. Gila,out,injury,2026-12-10,,,,api-football: UEFA Europa League fixture 1636209,Knee Injury,feed
+AC Milan,N. Perera,out,suspension,2026-12-10,,,,api-football: UEFA Europa League fixture 1636209,Suspended,feed
+AC Milan,R. Loftus-Cheek,out,injury,2026-12-10,,,,api-football: UEFA Europa League fixture 1636209,Thigh Injury,feed
+AC Milan,S. Chukwueze,out,injury,2026-12-10,,,,api-football: UEFA Europa League fixture 1636209,Hip Injury,feed
+AC Milan,W. Bondo,out,other,2026-12-10,,,,api-football: UEFA Europa League fixture 1636209,Off the Roster,feed
 AS Roma,D. Rensch,out,injury,2026-12-08,,,,api-football: UEFA Champions League fixture 1635615,Muscle Injury,feed
 AS Roma,L. Pellegrini,out,injury,2026-12-08,,,,api-football: UEFA Champions League fixture 1635615,Thigh Injury,feed
 AS Roma,Wesley Franca,out,injury,2026-12-08,,,,api-football: UEFA Champions League fixture 1635615,Groin Injury,feed
+AZ Alkmaar,A. Oufkir,doubtful,injury,2026-12-10,,,,api-football: UEFA Europa League fixture 1636221,Injury,feed
+AZ Alkmaar,J. Hornkamp,out,injury,2026-12-10,,,,api-football: UEFA Europa League fixture 1636221,Injury,feed
+AZ Alkmaar,K. Smit,out,injury,2026-12-10,,,,api-football: UEFA Europa League fixture 1636221,Groin Injury,feed
+AZ Alkmaar,L. Schouten,out,injury,2026-12-10,,,,api-football: UEFA Europa League fixture 1636221,Injury,feed
+AZ Alkmaar,S. Resink,out,injury,2026-12-10,,,,api-football: UEFA Europa League fixture 1636221,Knee Injury - ACL,feed
+AZ Alkmaar,Weslley Patati,out,injury,2026-12-10,,,,api-football: UEFA Europa League fixture 1636221,Injury,feed
 Ajax,Caio Henrique,doubtful,injury,2026-12-06,,,,api-football: Eredivisie fixture 1552243,Thigh Injury,feed
 Ajax,J. Mokio,out,injury,2026-12-06,,,,api-football: Eredivisie fixture 1552243,Broken Leg,feed
 Ajax,K. Dolberg,out,injury,2026-12-06,,,,api-football: Eredivisie fixture 1552243,Knee Injury - ACL,feed
+Anderlecht,I. Camara,out,injury,2026-12-10,,,,api-football: UEFA Europa League fixture 1636214,Foot Injury,feed
+Anderlecht,I. Koutsoupias,out,other,2026-12-10,,,,api-football: UEFA Europa League fixture 1636214,Off the Roster,feed
+Anderlecht,L. Hey,out,injury,2026-12-10,,,,api-football: UEFA Europa League fixture 1636214,Broken Leg,feed
 Arsenal,B. Saka,out,injury,2026-12-09,,,,api-football: UEFA Champions League fixture 1635610,Thigh Injury,feed
 Arsenal,M. Zubimendi,out,injury,2026-12-09,,,,api-football: UEFA Champions League fixture 1635610,Muscle Injury,feed
 Aston Villa,A. Onana,out,injury,2026-12-08,,,,api-football: UEFA Champions League fixture 1635618,Knee Injury - ACL,feed
@@ -29,6 +40,19 @@ Athletic Bilbao,U. Egiluz,out,injury,2026-12-06,,,,api-football: La Liga fixture
 Atlético Madrid,A. Lookman,out,injury,2026-12-09,,,,api-football: UEFA Champions League fixture 1635706,Knee Injury,feed
 Atlético Madrid,A. Sorloth,out,injury,2026-12-09,,,,api-football: UEFA Champions League fixture 1635706,Calf Injury,feed
 Atlético Madrid,C. Romero,out,personal,2026-12-09,,,,api-football: UEFA Champions League fixture 1635706,Personal Reasons,feed
+Bayer 04 Leverkusen,K. Eichhorn,out,illness,2026-12-10,,,,api-football: UEFA Europa League fixture 1636226,Illness,feed
+Bayer 04 Leverkusen,M. Diaby,doubtful,injury,2026-12-10,,,,api-football: UEFA Europa League fixture 1636226,Knock,feed
+Bayer 04 Leverkusen,M. Terrier,out,injury,2026-12-10,,,,api-football: UEFA Europa League fixture 1636226,Muscle Injury,feed
+Bayer 04 Leverkusen,R. Andrich,out,injury,2026-12-10,,,,api-football: UEFA Europa League fixture 1636226,Calf Injury,feed
+Bayer 04 Leverkusen,T. Oermann,out,other,2026-12-10,,,,api-football: UEFA Europa League fixture 1636226,Off the Roster,feed
+Bayer 04 Leverkusen,V. Boniface,out,other,2026-12-10,,,,api-football: UEFA Europa League fixture 1636226,Off the Roster,feed
+Benfica,E. Barrenechea,out,injury,2026-12-10,,,,api-football: UEFA Europa League fixture 1636230,Knee Injury,feed
+Benfica,J. Duran,out,injury,2026-12-10,,,,api-football: UEFA Europa League fixture 1636230,Leg Injury,feed
+Benfica,L. Barreiro,out,injury,2026-12-10,,,,api-football: UEFA Europa League fixture 1636230,Thigh Injury,feed
+Besiktas,C. Keles,out,other,2026-12-10,,,,api-football: UEFA Europa League fixture 1636226,Off the Roster,feed
+Besiktas,D. Vlahovic,out,injury,2026-12-10,,,,api-football: UEFA Europa League fixture 1636226,Muscle Injury,feed
+Besiktas,E. Agbadou,out,injury,2026-12-10,,,,api-football: UEFA Europa League fixture 1636226,Broken Ankle,feed
+Besiktas,M. Murillo,out,injury,2026-12-10,,,,api-football: UEFA Europa League fixture 1636226,Muscle Injury,feed
 Bodø/Glimt,A. Mikkelsen,out,injury,2026-12-09,,,,api-football: UEFA Champions League fixture 1635680,Groin Injury,feed
 Bodø/Glimt,H. Evjen,out,injury,2026-12-09,,,,api-football: UEFA Champions League fixture 1635680,Knee Injury,feed
 Borussia Dortmund,D. Svensson,out,injury,2026-12-09,,,,api-football: UEFA Champions League fixture 1635650,Hip Injury,feed
@@ -40,6 +64,15 @@ Borussia Dortmund,L. Reggiani,out,injury,2026-12-09,,,,api-football: UEFA Champi
 Borussia Dortmund,M. Beier,doubtful,illness,2026-12-09,,,,api-football: UEFA Champions League fixture 1635650,Illness,feed
 Borussia Dortmund,S. Inacio,out,injury,2026-12-09,,,,api-football: UEFA Champions League fixture 1635650,Knee Injury,feed
 Borussia Dortmund,W. Anton,out,illness,2026-12-09,,,,api-football: UEFA Champions League fixture 1635650,Illness,feed
+Bournemouth,A. Toth,out,injury,2026-12-10,,,,api-football: UEFA Europa League fixture 1636237,Muscle Injury,feed
+Bournemouth,B. Diakite,out,suspension,2026-12-10,,,,api-football: UEFA Europa League fixture 1636237,Red Card,feed
+Bournemouth,B. Gannon-Doak,out,other,2026-12-10,,,,api-football: UEFA Europa League fixture 1636237,Off the Roster,feed
+Bournemouth,D. Jebbison,out,other,2026-12-10,,,,api-football: UEFA Europa League fixture 1636237,Off the Roster,feed
+Bournemouth,F. Forster,out,other,2026-12-10,,,,api-football: UEFA Europa League fixture 1636237,Off the Roster,feed
+Bournemouth,J. Araujo,out,injury,2026-12-10,,,,api-football: UEFA Europa League fixture 1636237,Thigh Injury,feed
+Bournemouth,J. Sanchez,out,injury,2026-12-10,,,,api-football: UEFA Europa League fixture 1636237,Ankle Injury,feed
+Bournemouth,M. Aarons,out,other,2026-12-10,,,,api-football: UEFA Europa League fixture 1636237,Off the Roster,feed
+Bournemouth,V. Milosavljevic,out,other,2026-12-10,,,,api-football: UEFA Europa League fixture 1636237,Off the Roster,feed
 Burnley,A. Barnes,out,injury,2026-12-09,,,,api-football: Championship fixture 1563322,Muscle Injury,feed
 Burnley,A. Broja,out,injury,2026-12-09,,,,api-football: Championship fixture 1563322,Muscle Injury,feed
 Burnley,D. Satpaev,out,injury,2026-12-09,,,,api-football: Championship fixture 1563322,Muscle Injury,feed
@@ -54,6 +87,13 @@ Cagliari,R. Kofler,out,injury,2026-12-07,,,,api-football: Serie A fixture 155021
 Cagliari,Y. Mina,out,injury,2026-12-07,,,,api-football: Serie A fixture 1550219,Thigh Injury,feed
 Cambuur,J. Amofa,out,injury,2026-12-06,,,,api-football: Eredivisie fixture 1552247,Knee Injury - ACL,feed
 Cambuur,S. Vink,out,injury,2026-12-06,,,,api-football: Eredivisie fixture 1552247,Injury,feed
+Celtic,A. Johnston,out,injury,2026-12-10,,,,api-football: UEFA Europa League fixture 1636313,Leg Injury,feed
+Celtic,C. Osmand,out,injury,2026-12-10,,,,api-football: UEFA Europa League fixture 1636313,Hamstring Injury,feed
+Celtic,J. van den Berg,out,other,2026-12-10,,,,api-football: UEFA Europa League fixture 1636313,Off the Roster,feed
+Celtic,K. Hogh,doubtful,injury,2026-12-10,,,,api-football: UEFA Europa League fixture 1636313,Head Injury,feed
+Celtic,L. Emenalo,out,other,2026-12-10,,,,api-football: UEFA Europa League fixture 1636313,Off the Roster,feed
+Celtic,M. Baur,out,injury,2026-12-10,,,,api-football: UEFA Europa League fixture 1636313,Ankle Injury,feed
+Celtic,S. Mheuka,out,other,2026-12-10,,,,api-football: UEFA Europa League fixture 1636313,Off the Roster,feed
 Club Brugge,J. Ordonez,out,injury,2026-12-08,,,,api-football: UEFA Champions League fixture 1635699,Foot Injury,feed
 Como,A. Lahdo,out,other,2026-12-09,,,,api-football: UEFA Champions League fixture 1635637,Off the Roster,feed
 Como,E. Goldaniga,out,other,2026-12-09,,,,api-football: UEFA Champions League fixture 1635637,Off the Roster,feed
@@ -63,6 +103,20 @@ Como,L. Milla,out,injury,2026-12-09,,,,api-football: UEFA Champions League fixtu
 Como,M. Kean,out,injury,2026-12-09,,,,api-football: UEFA Champions League fixture 1635637,Leg Injury,feed
 Como,W. Kambwala,out,other,2026-12-09,,,,api-football: UEFA Champions League fixture 1635637,Off the Roster,feed
 Corum,M. Diomande,out,suspension,2026-12-06,,,,api-football: Süper Lig fixture 1584492,Yellow Cards,feed
+Crystal Palace,C. Doucoure,out,other,2026-12-10,,,,api-football: UEFA Europa League fixture 1636271,Off the Roster,feed
+Crystal Palace,C. Riad,out,injury,2026-12-10,,,,api-football: UEFA Europa League fixture 1636271,Knee Injury - ACL,feed
+Crystal Palace,E. Guessand,out,other,2026-12-10,,,,api-football: UEFA Europa League fixture 1636271,Off the Roster,feed
+Crystal Palace,I. Sarr,out,injury,2026-12-10,,,,api-football: UEFA Europa League fixture 1636271,Groin Injury,feed
+Crystal Palace,J. Lerma,out,other,2026-12-10,,,,api-football: UEFA Europa League fixture 1636271,Off the Roster,feed
+Crystal Palace,T. Mitchell,doubtful,injury,2026-12-10,,,,api-football: UEFA Europa League fixture 1636271,Injury,feed
+Crystal Palace,T. Tomiyasu,out,injury,2026-12-10,,,,api-football: UEFA Europa League fixture 1636271,Calf Injury,feed
+Crystal Palace,Y. Pino,out,suspension,2026-12-10,,,,api-football: UEFA Europa League fixture 1636271,Yellow Cards,feed
+Crystal Palace,Z. Gozo,out,other,2026-12-10,,,,api-football: UEFA Europa League fixture 1636271,Off the Roster,feed
+Dinamo Zagreb,A. Stojakovic,out,other,2026-12-10,,,,api-football: UEFA Europa League fixture 1636323,Off the Roster,feed
+Dinamo Zagreb,F. Topic,out,other,2026-12-10,,,,api-football: UEFA Europa League fixture 1636323,Off the Roster,feed
+Dinamo Zagreb,I. Nevistic,out,other,2026-12-10,,,,api-football: UEFA Europa League fixture 1636323,Off the Roster,feed
+Dinamo Zagreb,N. Nsoki,out,other,2026-12-10,,,,api-football: UEFA Europa League fixture 1636323,Off the Roster,feed
+Dinamo Zagreb,P. Tabinas,out,other,2026-12-10,,,,api-football: UEFA Europa League fixture 1636323,Off the Roster,feed
 Elche,F. Buonanotte,out,suspension,2026-12-06,,,,api-football: La Liga fixture 1570478,Suspended,feed
 Elche,R. Sanchez,out,injury,2026-12-06,,,,api-football: La Liga fixture 1570478,Groin Injury,feed
 Elche,T. Lemar,doubtful,injury,2026-12-06,,,,api-football: La Liga fixture 1570478,Hamstring Injury,feed
@@ -132,12 +186,13 @@ Goztep,F. Bayir,out,injury,2026-12-07,,,,api-football: Süper Lig fixture 158449
 Inter,A. Bastoni,out,injury,2026-12-09,,,,api-football: UEFA Champions League fixture 1635650,Muscle Injury,feed
 Inter,C. Augusto,out,injury,2026-12-09,,,,api-football: UEFA Champions League fixture 1635650,Calf Injury,feed
 Inter,H. Calhanoglu,out,injury,2026-12-09,,,,api-football: UEFA Champions League fixture 1635650,Muscle Injury,feed
-Juventus,J. Cabal,out,injury,2026-12-06,,,,api-football: Serie A fixture 1550222,Thigh Injury,feed
-Juventus,K. Grabara,out,injury,2026-12-06,,,,api-football: Serie A fixture 1550222,Knee Injury - ACL,feed
-Juventus,K. Thuram,out,injury,2026-12-06,,,,api-football: Serie A fixture 1550222,Knee Injury,feed
-Juventus,K. Yildiz,out,injury,2026-12-06,,,,api-football: Serie A fixture 1550222,Foot Injury,feed
-Juventus,M. Locatelli,out,injury,2026-12-06,,,,api-football: Serie A fixture 1550222,Knee Injury,feed
-Juventus,R. Kolo Muani,out,suspension,2026-12-06,,,,api-football: Serie A fixture 1550222,Red Card,feed
+Juventus,D. Rugani,out,other,2026-12-10,,,,api-football: UEFA Europa League fixture 1636263,Off the Roster,feed
+Juventus,E. Zhegrova,out,other,2026-12-10,,,,api-football: UEFA Europa League fixture 1636263,Off the Roster,feed
+Juventus,J. Cabal,out,injury,2026-12-10,,,,api-football: UEFA Europa League fixture 1636263,Thigh Injury,feed
+Juventus,K. Grabara,out,injury,2026-12-10,,,,api-football: UEFA Europa League fixture 1636263,Knee Injury - ACL,feed
+Juventus,K. Thuram,out,injury,2026-12-10,,,,api-football: UEFA Europa League fixture 1636263,Knee Injury,feed
+Juventus,K. Yildiz,out,injury,2026-12-10,,,,api-football: UEFA Europa League fixture 1636263,Foot Injury,feed
+Juventus,M. Locatelli,out,injury,2026-12-10,,,,api-football: UEFA Europa League fixture 1636263,Knee Injury,feed
 Kasimpasa,A. Kol,out,suspension,2026-12-07,,,,api-football: Süper Lig fixture 1584490,Yellow Cards,feed
 Kasimpasa,G. Frimpong,out,injury,2026-12-07,,,,api-football: Süper Lig fixture 1584490,Injury,feed
 Kasimpasa,K. Corekci,out,injury,2026-12-07,,,,api-football: Süper Lig fixture 1584490,Achilles Tendon Injury,feed
@@ -150,6 +205,8 @@ Lazio,A. Marusic,out,injury,2026-12-06,,,,api-football: Serie A fixture 1550223,
 Lazio,J. Sutalo,out,injury,2026-12-06,,,,api-football: Serie A fixture 1550223,Muscle Injury,feed
 Lazio,K. Taylor,out,injury,2026-12-06,,,,api-football: Serie A fixture 1550223,Thigh Injury,feed
 Lazio,N. Tavares,out,injury,2026-12-06,,,,api-football: Serie A fixture 1550223,Muscle Injury,feed
+Leicester,B. Nelson,out,other,2026-12-10,,,,api-football: League One fixture 1564455,Jumpers Knee,feed
+Leicester,J. Stolarczyk,out,other,2026-12-10,,,,api-football: League One fixture 1564455,Jumpers Knee,feed
 Lille,H. Igamane,out,injury,2026-12-09,,,,api-football: UEFA Champions League fixture 1635740,Knee Injury - ACL,feed
 Lille,T. Nianzou,out,injury,2026-12-09,,,,api-football: UEFA Champions League fixture 1635740,Leg Injury,feed
 Lille,T. Santos,out,injury,2026-12-09,,,,api-football: UEFA Champions League fixture 1635740,Knee Injury - ACL,feed
@@ -161,13 +218,14 @@ Liverpool,G. Leoni,out,injury,2026-12-09,,,,api-football: UEFA Champions League 
 Liverpool,H. Ekitike,out,injury,2026-12-09,,,,api-football: UEFA Champions League fixture 1635687,Achilles Tendon Injury,feed
 Liverpool,R. Gravenberch,out,injury,2026-12-09,,,,api-football: UEFA Champions League fixture 1635687,Heel Injury,feed
 Liverpool,W. Endo,out,other,2026-12-09,,,,api-football: UEFA Champions League fixture 1635687,Off the Roster,feed
-Lyon,C. Mata,out,injury,2026-12-06,,,,api-football: Ligue 1 fixture 1552845,Muscle Injury,feed
-Lyon,L. Diarra,out,injury,2026-12-06,,,,api-football: Ligue 1 fixture 1552845,Injury,feed
-Lyon,L. Openda,out,injury,2026-12-06,,,,api-football: Ligue 1 fixture 1552845,Leg Injury,feed
-Lyon,M. Bidstrup,out,injury,2026-12-06,,,,api-football: Ligue 1 fixture 1552845,Foot Injury,feed
-Lyon,M. Ouedraogo,out,injury,2026-12-06,,,,api-football: Ligue 1 fixture 1552845,Knee Injury - ACL,feed
-Lyon,P. Sulc,out,injury,2026-12-06,,,,api-football: Ligue 1 fixture 1552845,Knee Injury,feed
-Lyon,T. Morton,out,injury,2026-12-06,,,,api-football: Ligue 1 fixture 1552845,Groin Injury,feed
+Lyon,A. Gomes Rodriguez,out,injury,2026-12-10,,,,api-football: UEFA Europa League fixture 1636292,Muscle Injury,feed
+Lyon,C. Mata,out,injury,2026-12-10,,,,api-football: UEFA Europa League fixture 1636292,Muscle Injury,feed
+Lyon,L. Diarra,out,injury,2026-12-10,,,,api-football: UEFA Europa League fixture 1636292,Injury,feed
+Lyon,L. Openda,out,injury,2026-12-10,,,,api-football: UEFA Europa League fixture 1636292,Leg Injury,feed
+Lyon,M. Bidstrup,out,injury,2026-12-10,,,,api-football: UEFA Europa League fixture 1636292,Foot Injury,feed
+Lyon,M. Ouedraogo,out,injury,2026-12-10,,,,api-football: UEFA Europa League fixture 1636292,Knee Injury - ACL,feed
+Lyon,P. Sulc,out,injury,2026-12-10,,,,api-football: UEFA Europa League fixture 1636292,Knee Injury,feed
+Lyon,T. Morton,out,injury,2026-12-10,,,,api-football: UEFA Europa League fixture 1636292,Groin Injury,feed
 Malaga,A. Ochoa,out,injury,2026-12-07,,,,api-football: La Liga fixture 1570481,Knee Injury,feed
 Malaga,C. Dotor,out,injury,2026-12-07,,,,api-football: La Liga fixture 1570481,Muscle Injury,feed
 Malaga,J. Lobete,out,injury,2026-12-07,,,,api-football: La Liga fixture 1570481,Knee Injury - ACL,feed
@@ -181,8 +239,8 @@ Manchester United,L. Yoro,out,injury,2026-12-08,,,,api-football: UEFA Champions 
 Manchester United,M. Rashford,out,injury,2026-12-08,,,,api-football: UEFA Champions League fixture 1635696,Hip Injury,feed
 Manchester United,M. Ugarte,out,injury,2026-12-08,,,,api-football: UEFA Champions League fixture 1635696,Knee Injury - ACL,feed
 Manchester United,Y. Tielemans,out,suspension,2026-12-08,,,,api-football: UEFA Champions League fixture 1635696,Red Card,feed
-Marseille,D. Cornelius,out,injury,2026-12-06,,,,api-football: Ligue 1 fixture 1552839,Hip Injury,feed
-Marseille,Emerson,out,injury,2026-12-06,,,,api-football: Ligue 1 fixture 1552839,Knee Injury,feed
+Marseille,D. Cornelius,out,injury,2026-12-10,,,,api-football: UEFA Europa League fixture 1636297,Hip Injury,feed
+Marseille,Emerson,out,injury,2026-12-10,,,,api-football: UEFA Europa League fixture 1636297,Knee Injury,feed
 Napoli,A. Buongiorno,out,injury,2026-12-08,,,,api-football: UEFA Champions League fixture 1635699,Knee Injury,feed
 Napoli,A. Meret,out,injury,2026-12-08,,,,api-football: UEFA Champions League fixture 1635699,Back Injury,feed
 Napoli,A. Vergara,out,injury,2026-12-08,,,,api-football: UEFA Champions League fixture 1635699,Injury,feed
@@ -226,9 +284,14 @@ Real Betis,H. Bellerin,out,injury,2026-12-09,,,,api-football: UEFA Champions Lea
 Real Madrid,F. Mendy,out,other,2026-12-09,,,,api-football: UEFA Champions League fixture 1635610,Off the Roster,feed
 Real Madrid,R. Asencio,out,injury,2026-12-09,,,,api-football: UEFA Champions League fixture 1635610,Broken Leg,feed
 Real Madrid,Rodrygo,out,injury,2026-12-09,,,,api-football: UEFA Champions League fixture 1635610,Knee Injury - ACL,feed
-Rennes,B. Samba,out,injury,2026-12-06,,,,api-football: Ligue 1 fixture 1552842,Injury,feed
-Rennes,M. Camara,out,injury,2026-12-06,,,,api-football: Ligue 1 fixture 1552842,Ankle Injury,feed
-Rennes,Q. Merlin,out,injury,2026-12-06,,,,api-football: Ligue 1 fixture 1552842,Groin Injury,feed
+Real Sociedad,A. Barrenetxea,out,injury,2026-12-10,,,,api-football: UEFA Europa League fixture 1636322,Hamstring Injury,feed
+Real Sociedad,A. Odriozola,out,injury,2026-12-10,,,,api-football: UEFA Europa League fixture 1636322,Knee Injury - ACL,feed
+Real Sociedad,J. Martin,out,suspension,2026-12-10,,,,api-football: UEFA Europa League fixture 1636322,Red Card,feed
+Real Sociedad,Y. Herrera,out,injury,2026-12-10,,,,api-football: UEFA Europa League fixture 1636322,Foot Injury,feed
+Rennes,A. Sishuba,out,other,2026-12-10,,,,api-football: UEFA Europa League fixture 1636323,Off the Roster,feed
+Rennes,B. Samba,out,injury,2026-12-10,,,,api-football: UEFA Europa League fixture 1636323,Injury,feed
+Rennes,M. Camara,out,injury,2026-12-10,,,,api-football: UEFA Europa League fixture 1636323,Ankle Injury,feed
+Rennes,Q. Merlin,out,injury,2026-12-10,,,,api-football: UEFA Europa League fixture 1636323,Groin Injury,feed
 SV 07 Elversberg,C. Campbell,out,injury,2026-12-06,,,,api-football: Bundesliga fixture 1575247,Ankle Injury,feed
 SV 07 Elversberg,N. Mickelson,out,injury,2026-12-06,,,,api-football: Bundesliga fixture 1575247,Knee Injury,feed
 Sabah,A. McCarthy,out,suspension,2026-12-08,,,,api-football: UEFA Champions League fixture 1635749,Red Card,feed
@@ -266,14 +329,30 @@ Sporting CP,N. Santos,out,injury,2026-12-08,,,,api-football: UEFA Champions Leag
 Sporting CP,S. Alexandropoulos,out,other,2026-12-08,,,,api-football: UEFA Champions League fixture 1635615,Off the Roster,feed
 Stade Brest,M. Diambou,out,injury,2026-12-06,,,,api-football: Ligue 1 fixture 1552842,Muscle Injury,feed
 Stade Brest,R. Le Guen,out,injury,2026-12-06,,,,api-football: Ligue 1 fixture 1552842,Broken Leg,feed
-Sunderland,B. Brobbey,out,injury,2026-12-06,,,,api-football: Premier League fixture 1557504,Muscle Injury,feed
-Sunderland,D. Ballard,out,injury,2026-12-06,,,,api-football: Premier League fixture 1557504,Muscle Injury,feed
-Sunderland,E. Le Fee,out,injury,2026-12-06,,,,api-football: Premier League fixture 1557504,Muscle Injury,feed
-Sunderland,G. Xhaka,out,injury,2026-12-06,,,,api-football: Premier League fixture 1557504,Calf Injury,feed
-Sunderland,H. Diarra,out,injury,2026-12-06,,,,api-football: Premier League fixture 1557504,Muscle Injury,feed
-Sunderland,N. Mukiele,doubtful,injury,2026-12-06,,,,api-football: Premier League fixture 1557504,Injury,feed
-Sunderland,O. Alderete,doubtful,illness,2026-12-06,,,,api-football: Premier League fixture 1557504,Illness,feed
-Sunderland,R. Mundle,out,injury,2026-12-06,,,,api-football: Premier League fixture 1557504,Knee Injury,feed
+Sturm Graz,A. Kayombo,out,other,2026-12-10,,,,api-football: UEFA Europa League fixture 1636221,Off the Roster,feed
+Sturm Graz,D. Khudyakov,out,injury,2026-12-10,,,,api-football: UEFA Europa League fixture 1636221,Leg Injury,feed
+Sturm Graz,L. Grgic,out,injury,2026-12-10,,,,api-football: UEFA Europa League fixture 1636221,Knee Injury - ACL,feed
+Sturm Graz,N. Geyrhofer,out,other,2026-12-10,,,,api-football: UEFA Europa League fixture 1636221,Off the Roster,feed
+Sturm Graz,S. Wlodarczyk,out,other,2026-12-10,,,,api-football: UEFA Europa League fixture 1636221,Off the Roster,feed
+Sunderland,A. Browne,out,other,2026-12-10,,,,api-football: UEFA Europa League fixture 1636209,Off the Roster,feed
+Sunderland,B. Brobbey,out,injury,2026-12-10,,,,api-football: UEFA Europa League fixture 1636209,Muscle Injury,feed
+Sunderland,D. Ballard,out,injury,2026-12-10,,,,api-football: UEFA Europa League fixture 1636209,Muscle Injury,feed
+Sunderland,E. Le Fee,out,injury,2026-12-10,,,,api-football: UEFA Europa League fixture 1636209,Muscle Injury,feed
+Sunderland,G. Xhaka,out,injury,2026-12-10,,,,api-football: UEFA Europa League fixture 1636209,Calf Injury,feed
+Sunderland,H. Diarra,out,injury,2026-12-10,,,,api-football: UEFA Europa League fixture 1636209,Muscle Injury,feed
+Sunderland,J. Angulo,out,other,2026-12-10,,,,api-football: UEFA Europa League fixture 1636209,Off the Roster,feed
+Sunderland,J. Ta Bi,out,other,2026-12-10,,,,api-football: UEFA Europa League fixture 1636209,Off the Roster,feed
+Sunderland,M. Ellborg,out,other,2026-12-10,,,,api-football: UEFA Europa League fixture 1636209,Off the Roster,feed
+Sunderland,O. Alderete,out,illness,2026-12-10,,,,api-football: UEFA Europa League fixture 1636209,Illness,feed
+Sunderland,R. Mundle,out,injury,2026-12-10,,,,api-football: UEFA Europa League fixture 1636209,Knee Injury,feed
+TSG Hoffenheim,A. Hajdari,out,injury,2026-12-10,,,,api-football: UEFA Europa League fixture 1636214,Foot Injury,feed
+TSG Hoffenheim,Bernardo,doubtful,injury,2026-12-10,,,,api-football: UEFA Europa League fixture 1636214,Eye Injury,feed
+TSG Hoffenheim,K. Gjasula,out,other,2026-12-10,,,,api-football: UEFA Europa League fixture 1636214,Off the Roster,feed
+TSG Hoffenheim,L. Engelns,out,other,2026-12-10,,,,api-football: UEFA Europa League fixture 1636214,Off the Roster,feed
+TSG Hoffenheim,N. De Cat,out,injury,2026-12-10,,,,api-football: UEFA Europa League fixture 1636214,Knee Injury,feed
+TSG Hoffenheim,R. Hranac,out,injury,2026-12-10,,,,api-football: UEFA Europa League fixture 1636214,Knee Injury,feed
+TSG Hoffenheim,V. Gendrey,out,injury,2026-12-10,,,,api-football: UEFA Europa League fixture 1636214,Ankle Injury,feed
+TSG Hoffenheim,W. Burger,doubtful,injury,2026-12-10,,,,api-football: UEFA Europa League fixture 1636214,Rib Injury,feed
 Torino,A. Cacciamani,out,injury,2026-12-06,,,,api-football: Serie A fixture 1550221,Thigh Injury,feed
 Torino,F. Israel,out,injury,2026-12-06,,,,api-football: Serie A fixture 1550221,Shoulder Injury,feed
 Tottenham Hotspur,M. Mudryk,out,injury,2026-12-06,,,,api-football: Premier League fixture 1557506,Ankle Injury,feed
@@ -301,6 +380,10 @@ Udinese,I. Gueye,out,injury,2026-12-06,,,,api-football: Serie A fixture 1550222,
 Udinese,J. Piotrowski,out,injury,2026-12-06,,,,api-football: Serie A fixture 1550222,Calf Injury,feed
 Udinese,K. Davis,out,injury,2026-12-06,,,,api-football: Serie A fixture 1550222,Thigh Injury,feed
 Udinese,N. Bertola,out,injury,2026-12-06,,,,api-football: Serie A fixture 1550222,Thigh Injury,feed
+Union Saint-Gilloise,A. Ait El Hadj,out,other,2026-12-10,,,,api-football: UEFA Europa League fixture 1636292,Off the Roster,feed
+Union Saint-Gilloise,I. Pavlic,out,other,2026-12-10,,,,api-football: UEFA Europa League fixture 1636292,Off the Roster,feed
+Union Saint-Gilloise,K. Mac Allister,out,injury,2026-12-10,,,,api-football: UEFA Europa League fixture 1636292,Knee Injury - ACL,feed
+Union Saint-Gilloise,M. Biondic,out,injury,2026-12-10,,,,api-football: UEFA Europa League fixture 1636292,Knee Injury,feed
 Utrecht,A. Engwanda,out,injury,2026-12-06,,,,api-football: Eredivisie fixture 1552243,Hamstring Injury,feed
 Utrecht,D. de Wit,out,suspension,2026-12-06,,,,api-football: Eredivisie fixture 1552243,Yellow Cards,feed
 Utrecht,K. Paredes,out,injury,2026-12-06,,,,api-football: Eredivisie fixture 1552243,Knee Injury,feed
