@@ -5,7 +5,7 @@
   "rule": "dataset exists",
   "dimension": "completeness",
   "status": "passed",
-  "observed": 551,
+  "observed": 555,
   "expected": "file present"
  },
  {
@@ -95,7 +95,7 @@
   "rule": "dataset exists",
   "dimension": "completeness",
   "status": "passed",
-  "observed": 36,
+  "observed": 37,
   "expected": "file present"
  },
  {
@@ -221,7 +221,7 @@
   "rule": "rowCount",
   "dimension": "completeness",
   "status": "passed",
-  "observed": 36,
+  "observed": 37,
   "expected": "mustBeGreaterThan 0"
  },
  {
@@ -1103,7 +1103,7 @@
   "rule": "dataset exists",
   "dimension": "completeness",
   "status": "passed",
-  "observed": 836,
+  "observed": 839,
   "expected": "file present"
  },
  {
@@ -1292,7 +1292,7 @@
   "rule": "dataset exists",
   "dimension": "completeness",
   "status": "passed",
-  "observed": 1069,
+  "observed": 1073,
   "expected": "file present"
  },
  {
@@ -1400,7 +1400,7 @@
   "rule": "rowCount",
   "dimension": "completeness",
   "status": "passed",
-  "observed": 1069,
+  "observed": 1073,
   "expected": "mustBeGreaterThan 100"
  },
  {
@@ -1418,7 +1418,7 @@
   "rule": "dataset exists",
   "dimension": "completeness",
   "status": "passed",
-  "observed": 1000,
+  "observed": 998,
   "expected": "file present"
  },
  {
@@ -1490,7 +1490,7 @@
   "rule": "dataset exists",
   "dimension": "completeness",
   "status": "passed",
-  "observed": 521,
+  "observed": 519,
   "expected": "file present"
  },
  {
@@ -1607,7 +1607,7 @@
   "rule": "rowCount",
   "dimension": "completeness",
   "status": "passed",
-  "observed": 521,
+  "observed": 519,
   "expected": "mustBeGreaterThan 0"
  },
  {
@@ -1634,7 +1634,7 @@
   "rule": "dataset exists",
   "dimension": "completeness",
   "status": "passed",
-  "observed": 228,
+  "observed": 225,
   "expected": "file present"
  },
  {
@@ -1994,7 +1994,7 @@
   "rule": "rowCount",
   "dimension": "completeness",
   "status": "passed",
-  "observed": 228,
+  "observed": 225,
   "expected": "mustBeGreaterThan 0"
  },
  {
@@ -2669,7 +2669,7 @@
   "rule": "dataset exists",
   "dimension": "completeness",
   "status": "passed",
-  "observed": 22303,
+  "observed": 22315,
   "expected": "file present"
  },
  {

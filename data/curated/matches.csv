@@ -13033,12 +13033,12 @@ BL1-2026-83270,BL1,Bundesliga,2026,13. Spieltag,13,2026-12-12,2026-12-12 14:30:0
 BL1-2026-83272,BL1,Bundesliga,2026,13. Spieltag,13,2026-12-12,2026-12-12 14:30:00+00:00,SC Paderborn 07,SV 07 Elversberg,False,True,1,4,,,,,,,,,,,,,,,,,openligadb
 BL1-2026-83268,BL1,Bundesliga,2026,13. Spieltag,13,2026-12-12,2026-12-12 17:30:00+00:00,Borussia Mönchengladbach,Eintracht Frankfurt,False,True,2,2,,,,,,,,,,,,,,,,,openligadb
 BL2-2026-83745,BL2,2. Bundesliga,2026,15. Spieltag,15,2026-12-12,2026-12-12 19:30:00+00:00,Dynamo Dresden,Energie Cottbus,False,True,3,0,,,,,,,,,,,,,,,,,openligadb
-BL2-2026-83744,BL2,2. Bundesliga,2026,15. Spieltag,15,2026-12-13,2026-12-13 12:30:00+00:00,VfL Bochum,1. FC Heidenheim 1846,False,False,,,,,,,,,,,,,,,,,,,openligadb
-BL2-2026-83750,BL2,2. Bundesliga,2026,15. Spieltag,15,2026-12-13,2026-12-13 12:30:00+00:00,SpVgg Greuther Fürth,VfL Wolfsburg,False,False,,,,,,,,,,,,,,,,,,,openligadb
-BL2-2026-83751,BL2,2. Bundesliga,2026,15. Spieltag,15,2026-12-13,2026-12-13 12:30:00+00:00,VfL Osnabrück,FC St. Pauli,False,False,,,,,,,,,,,,,,,,,,,openligadb
-BL1-2026-83267,BL1,Bundesliga,2026,13. Spieltag,13,2026-12-13,2026-12-13 14:30:00+00:00,1. FSV Mainz 05,SC Freiburg,False,False,,,,,,,,,,,,,,,,,,,openligadb
-BL1-2026-83266,BL1,Bundesliga,2026,13. Spieltag,13,2026-12-13,2026-12-13 16:30:00+00:00,TSG Hoffenheim,FC Bayern München,False,False,,,,,,,,,,,,,,,,,,,openligadb
-BL1-2026-83271,BL1,Bundesliga,2026,13. Spieltag,13,2026-12-13,2026-12-13 18:30:00+00:00,SV Werder Bremen,Bayer 04 Leverkusen,False,False,,,,,,,,,,,,,,,,,,,openligadb
+BL2-2026-83744,BL2,2. Bundesliga,2026,15. Spieltag,15,2026-12-13,2026-12-13 12:30:00+00:00,VfL Bochum,1. FC Heidenheim 1846,False,True,4,2,,,,,,,,,,,,,,,,,openligadb
+BL2-2026-83750,BL2,2. Bundesliga,2026,15. Spieltag,15,2026-12-13,2026-12-13 12:30:00+00:00,SpVgg Greuther Fürth,VfL Wolfsburg,False,True,0,2,,,,,,,,,,,,,,,,,openligadb
+BL2-2026-83751,BL2,2. Bundesliga,2026,15. Spieltag,15,2026-12-13,2026-12-13 12:30:00+00:00,VfL Osnabrück,FC St. Pauli,False,True,0,0,,,,,,,,,,,,,,,,,openligadb
+BL1-2026-83267,BL1,Bundesliga,2026,13. Spieltag,13,2026-12-13,2026-12-13 14:30:00+00:00,1. FSV Mainz 05,SC Freiburg,False,True,1,4,,,,,,,,,,,,,,,,,openligadb
+BL1-2026-83266,BL1,Bundesliga,2026,13. Spieltag,13,2026-12-13,2026-12-13 16:30:00+00:00,TSG Hoffenheim,FC Bayern München,False,True,3,1,,,,,,,,,,,,,,,,,openligadb
+BL1-2026-83271,BL1,Bundesliga,2026,13. Spieltag,13,2026-12-13,2026-12-13 18:30:00+00:00,SV Werder Bremen,Bayer 04 Leverkusen,False,True,0,3,,,,,,,,,,,,,,,,,openligadb
 BL2-2026-83760,BL2,2. Bundesliga,2026,16. Spieltag,16,2026-12-18,2026-12-18 17:30:00+00:00,1. FC Nürnberg,VfL Osnabrück,False,False,,,,,,,,,,,,,,,,,,,openligadb
 BL2-2026-83766,BL2,2. Bundesliga,2026,16. Spieltag,16,2026-12-18,2026-12-18 17:30:00+00:00,Energie Cottbus,Holstein Kiel,False,False,,,,,,,,,,,,,,,,,,,openligadb
 BL1-2026-83273,BL1,Bundesliga,2026,14. Spieltag,14,2026-12-18,2026-12-18 19:30:00+00:00,FC Bayern München,SV Werder Bremen,False,False,,,,,,,,,,,,,,,,,,,openligadb
