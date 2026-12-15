@@ -1,47 +1,47 @@
 {
- "run_id": "d1e9598568a5",
- "as_of": "2026-12-14T10:15:52+00:00",
+ "run_id": "d19f6f09a932",
+ "as_of": "2026-12-15T10:15:33+00:00",
  "product_version": "2.0.0",
  "status": "succeeded",
  "steps": [
   {
    "step": "ingest+transform",
-   "seconds": 16.5,
+   "seconds": 10.9,
    "status": "ok"
   },
   {
    "step": "features",
-   "seconds": 21.0,
+   "seconds": 22.9,
    "status": "ok"
   },
   {
    "step": "poisson walk-forward",
-   "seconds": 47.5,
+   "seconds": 55.3,
    "status": "ok"
   },
   {
    "step": "backtest",
-   "seconds": 12.5,
+   "seconds": 13.0,
    "status": "ok"
   },
   {
    "step": "predict fixtures",
-   "seconds": 5.9,
+   "seconds": 5.7,
    "status": "ok"
   },
   {
    "step": "players & absences",
-   "seconds": 2.8,
+   "seconds": 2.5,
    "status": "ok"
   },
   {
    "step": "simulate",
-   "seconds": 1.0,
+   "seconds": 0.9,
    "status": "ok"
   },
   {
    "step": "publish",
-   "seconds": 0.6,
+   "seconds": 0.5,
    "status": "ok"
   },
   {
@@ -64,13 +64,13 @@
   "failed": []
  },
  "absences": {
-  "applied": 555,
-  "feed": 555
+  "applied": 552,
+  "feed": 552
  },
  "sources": {
   "openligadb": "https://api.openligadb.de",
   "football-data": "https://www.football-data.co.uk",
   "api-football": "https://v3.football.api-sports.io/injuries"
  },
- "generated_at": "2026-12-14T10:17:40+00:00"
+ "generated_at": "2026-12-15T10:17:25+00:00"
 }
