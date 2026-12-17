@@ -12430,7 +12430,7 @@ DFB-2026-87627,DFB,DFB-Pokal,2026,2. Runde,2,2026-10-28,2026-10-28 19:45:00+00:0
 DFB-2026-87628,DFB,DFB-Pokal,2026,2. Runde,2,2026-10-28,2026-10-28 19:45:00+00:00,Bayer 04 Leverkusen,1. FC Nürnberg,False,True,5,2,,,,,,,,,,,,,,,,,openligadb
 DFB-2026-87629,DFB,DFB-Pokal,2026,2. Runde,2,2026-10-28,2026-10-28 19:45:00+00:00,Hannover 96,1. FC Kaiserslautern,False,True,0,2,,,,,,,,,,,,,,,,,openligadb
 DFB-2026-87633,DFB,DFB-Pokal,2026,2. Runde,2,2026-10-28,2026-10-28 19:45:00+00:00,FC Bayern München,1. FC Magdeburg,False,True,6,1,,,,,,,,,,,,,,,,,openligadb
-I1-2026-Fiorentina-Atalanta,I1,Serie A,2026,,,2026-10-29,2026-10-29 15:00:00+00:00,Fiorentina,Atalanta,False,True,2,2,,,,,14,2,4,5,1.64,1.14,2.18,3.62,3.01,2.32,3.7,2.8,football-data
+I1-2026-Fiorentina-Atalanta,I1,Serie A,2026,,,2026-10-29,2026-10-29 15:00:00+00:00,Fiorentina,Atalanta,False,True,2,2,,,,,,,,,,,2.18,3.62,3.01,2.32,3.7,2.8,football-data
 I1-2026-Frosinone-Lecce,I1,Serie A,2026,,,2026-10-29,2026-10-29 15:00:00+00:00,Frosinone,Lecce,False,True,5,1,,,,,26,15,9,6,3.08,1.45,1.66,4.13,4.49,1.72,4.17,4.19,football-data
 B1-2026-Waregem-ClubBrugge,B1,Belgian Pro League,2026,,,2026-10-30,2026-10-30 15:00:00+00:00,Waregem,Club Brugge,False,True,2,4,,,,,8,17,3,8,1.6,1.4,6.55,4.96,1.38,6.38,4.96,1.4,football-data
 F1-2026-LeHavre-ParisSaintGermain,F1,Ligue 1,2026,,,2026-10-30,2026-10-30 15:00:00+00:00,Le Havre,Paris Saint-Germain,False,True,1,5,,,,,14,15,5,10,2.01,3.97,8.33,5.83,1.31,8.82,6.13,1.28,football-data
@@ -13124,6 +13124,7 @@ I1-2026-Juventus-Monza,I1,Serie A,2026,,,2026-12-14,2026-12-14 15:00:00+00:00,Ju
 P1-2026-Benfica-SportingBraga,P1,Primeira Liga,2026,,,2026-12-14,2026-12-14 15:00:00+00:00,Benfica,Sporting Braga,False,True,3,2,,,,,27,12,10,5,4.32,0.45,1.44,4.48,6.17,1.35,5.01,7.45,football-data
 SP1-2026-Espanol-Celta,SP1,LaLiga,2026,,,2026-12-14,2026-12-14 15:00:00+00:00,Espanol,Celta,False,True,1,1,,,,,21,13,6,4,2.6,1.28,2.55,3.15,2.8,2.86,3.2,2.49,football-data
 T1-2026-Gaziantep-Besiktas,T1,Süper Lig,2026,,,2026-12-14,2026-12-14 15:00:00+00:00,Gaziantep,Besiktas,False,True,1,3,,,,,9,20,2,8,1.09,2.92,5.48,4.45,1.47,5.85,4.55,1.44,football-data
+G1-2026-Atromitos-AEKAthens,G1,Greek Super League,2026,,,2026-12-16,2026-12-16 15:00:00+00:00,Atromitos,AEK Athens,False,True,0,3,,,,,,,,,,,1.46,6.8,4.6,1.38,7.8,5,football-data
 BL2-2026-83760,BL2,2. Bundesliga,2026,16. Spieltag,16,2026-12-18,2026-12-18 17:30:00+00:00,1. FC Nürnberg,VfL Osnabrück,False,False,,,,,,,,,,,,,,,,,,,openligadb
 BL2-2026-83766,BL2,2. Bundesliga,2026,16. Spieltag,16,2026-12-18,2026-12-18 17:30:00+00:00,Energie Cottbus,Holstein Kiel,False,False,,,,,,,,,,,,,,,,,,,openligadb
 BL1-2026-83273,BL1,Bundesliga,2026,14. Spieltag,14,2026-12-18,2026-12-18 19:30:00+00:00,FC Bayern München,SV Werder Bremen,False,False,,,,,,,,,,,,,,,,,,,openligadb
@@ -13250,10 +13251,8 @@ BL2-2026-83877,BL2,2. Bundesliga,2026,19. Spieltag,19,2027-01-31,2027-01-31 12:3
 BL2-2026-83879,BL2,2. Bundesliga,2026,19. Spieltag,19,2027-01-31,2027-01-31 12:30:00+00:00,Karlsruher SC,1. FC Kaiserslautern,False,False,,,,,,,,,,,,,,,,,,,openligadb
 BL2-2026-83881,BL2,2. Bundesliga,2026,19. Spieltag,19,2027-01-31,2027-01-31 12:30:00+00:00,1. FC Magdeburg,VfL Osnabrück,False,False,,,,,,,,,,,,,,,,,,,openligadb
 BL2-2026-83882,BL2,2. Bundesliga,2026,19. Spieltag,19,2027-01-31,2027-01-31 12:30:00+00:00,Energie Cottbus,DSC Arminia Bielefeld,False,False,,,,,,,,,,,,,,,,,,,openligadb
-DFB-2026-89500,DFB,DFB-Pokal,2026,Viertelfinale,4,2027-02-02,2027-02-02 14:30:00+00:00,FC Augsburg,FC Bayern München,False,False,,,,,,,,,,,,,,,,,,,openligadb
-DFB-2026-89501,DFB,DFB-Pokal,2026,Viertelfinale,4,2027-02-02,2027-02-02 14:30:00+00:00,SV Darmstadt 98,RB Leipzig,False,False,,,,,,,,,,,,,,,,,,,openligadb
-DFB-2026-89502,DFB,DFB-Pokal,2026,Viertelfinale,4,2027-02-02,2027-02-02 14:30:00+00:00,Holstein Kiel,VfB Stuttgart,False,False,,,,,,,,,,,,,,,,,,,openligadb
-DFB-2026-89503,DFB,DFB-Pokal,2026,Viertelfinale,4,2027-02-02,2027-02-02 14:30:00+00:00,Eintracht Frankfurt,SC Freiburg,False,False,,,,,,,,,,,,,,,,,,,openligadb
+DFB-2026-89503,DFB,DFB-Pokal,2026,Viertelfinale,4,2027-02-02,2027-02-02 19:45:00+00:00,Eintracht Frankfurt,SC Freiburg,False,False,,,,,,,,,,,,,,,,,,,openligadb
+DFB-2026-89500,DFB,DFB-Pokal,2026,Viertelfinale,4,2027-02-03,2027-02-03 19:45:00+00:00,FC Augsburg,FC Bayern München,False,False,,,,,,,,,,,,,,,,,,,openligadb
 BL1-2026-83327,BL1,Bundesliga,2026,20. Spieltag,20,2027-02-06,2027-02-06 14:30:00+00:00,FC Bayern München,SV 07 Elversberg,False,False,,,,,,,,,,,,,,,,,,,openligadb
 BL1-2026-83328,BL1,Bundesliga,2026,20. Spieltag,20,2027-02-06,2027-02-06 14:30:00+00:00,VfB Stuttgart,TSG Hoffenheim,False,False,,,,,,,,,,,,,,,,,,,openligadb
 BL1-2026-83329,BL1,Bundesliga,2026,20. Spieltag,20,2027-02-06,2027-02-06 14:30:00+00:00,Bayer 04 Leverkusen,FC Augsburg,False,False,,,,,,,,,,,,,,,,,,,openligadb
@@ -13272,6 +13271,8 @@ BL2-2026-83892,BL2,2. Bundesliga,2026,20. Spieltag,20,2027-02-07,2027-02-07 12:3
 BL2-2026-83893,BL2,2. Bundesliga,2026,20. Spieltag,20,2027-02-07,2027-02-07 12:30:00+00:00,DSC Arminia Bielefeld,1. FC Nürnberg,False,False,,,,,,,,,,,,,,,,,,,openligadb
 BL2-2026-83894,BL2,2. Bundesliga,2026,20. Spieltag,20,2027-02-07,2027-02-07 12:30:00+00:00,SpVgg Greuther Fürth,Energie Cottbus,False,False,,,,,,,,,,,,,,,,,,,openligadb
 BL2-2026-83895,BL2,2. Bundesliga,2026,20. Spieltag,20,2027-02-07,2027-02-07 12:30:00+00:00,VfL Osnabrück,VfL Bochum,False,False,,,,,,,,,,,,,,,,,,,openligadb
+DFB-2026-89502,DFB,DFB-Pokal,2026,Viertelfinale,4,2027-02-09,2027-02-09 19:45:00+00:00,Holstein Kiel,VfB Stuttgart,False,False,,,,,,,,,,,,,,,,,,,openligadb
+DFB-2026-89501,DFB,DFB-Pokal,2026,Viertelfinale,4,2027-02-10,2027-02-10 19:45:00+00:00,SV Darmstadt 98,RB Leipzig,False,False,,,,,,,,,,,,,,,,,,,openligadb
 BL1-2026-83336,BL1,Bundesliga,2026,21. Spieltag,21,2027-02-13,2027-02-13 14:30:00+00:00,Borussia Dortmund,VfB Stuttgart,False,False,,,,,,,,,,,,,,,,,,,openligadb
 BL1-2026-83337,BL1,Bundesliga,2026,21. Spieltag,21,2027-02-13,2027-02-13 14:30:00+00:00,RB Leipzig,Bayer 04 Leverkusen,False,False,,,,,,,,,,,,,,,,,,,openligadb
 BL1-2026-83338,BL1,Bundesliga,2026,21. Spieltag,21,2027-02-13,2027-02-13 14:30:00+00:00,TSG Hoffenheim,SC Paderborn 07,False,False,,,,,,,,,,,,,,,,,,,openligadb
