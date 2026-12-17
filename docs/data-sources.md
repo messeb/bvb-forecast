@@ -37,6 +37,10 @@ and refresh the current season on every run. `src/bvb_predict/teams.py` maps eve
 * **Foreign leagues** (`E0`, `SP1`, `I1`, `F1`, `N1`, `P1`, `B1`, `T1`, `G1`, `SC0`): results only. They
   rate BVB's European opponents from 30+ league matches instead of 6–10 Champions League games.
 * Rows are matched to OpenLigaDB by date and team names.
+* **Implausible rows are cleaned:** if a row's statistics contradict each other (more shots on target than
+  shots, or xG outside 0–10), its shots, corners and xG are blanked and a warning is logged. The result and
+  odds stay. Example: Atromitos–AEK (`G1`, 16 Dec 2026) was published with 14/19 shots on target from 1/6
+  shots and xG 10.0/11.0.
 
 ## API-Football (injuries)
 

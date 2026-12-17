@@ -7,6 +7,7 @@ divisions contribute domestic results for European opponents.
 from __future__ import annotations
 
 import io
+import logging
 
 import numpy as np
 import pandas as pd
@@ -20,6 +21,8 @@ from ..config import (
 )
 from ..teams import canonical
 from . import fetch_cached
+
+log = logging.getLogger(__name__)
 
 BASE = "https://football-data.co.uk/mmz4281/{code}/{div}.csv"
 FIXTURES = "https://football-data.co.uk/fixtures.csv"
@@ -64,6 +67,28 @@ PRE_MATCH = [("AvgH", "AvgD", "AvgA"), ("BbAvH", "BbAvD", "BbAvA"), ("B365H", "B
 CLOSING = [("AvgCH", "AvgCD", "AvgCA"), ("B365CH", "B365CD", "B365CA")]
 
 
+XG_MAX = 10.0  # same bound as the matches contract
+
+
+def implausible_stats(out: pd.DataFrame) -> pd.Series:
+    """Rows whose match statistics contradict each other (an upstream typo or
+    shifted columns), e.g. more shots on target than shots, or xG outside [0, 10]."""
+    bad = pd.Series(False, index=out.index)
+    for side in ("home", "away"):
+        shots, sot, xg = out[f"{side}_shots"], out[f"{side}_sot"], out[f"{side}_xg"]
+        bad |= (sot > shots) | (shots < 0) | (sot < 0) | (xg < 0) | (xg > XG_MAX)
+    return bad
+
+
+def _drop_implausible_stats(out: pd.DataFrame, division: str) -> None:
+    """Blank the statistics of implausible rows; result and odds stay."""
+    bad = implausible_stats(out)
+    for _, row in out[bad].iterrows():
+        log.warning("football-data %s %s %s v %s: implausible match statistics dropped",
+                    division, row["date"], row["home_team"], row["away_team"])
+    out.loc[bad, list(KEEP.values())] = np.nan
+
+
 def parse(df: pd.DataFrame, division: str, season: int) -> pd.DataFrame:
     date = pd.to_datetime(df["Date"], dayfirst=True, errors="coerce")
     out = pd.DataFrame(
@@ -81,6 +106,7 @@ def parse(df: pd.DataFrame, division: str, season: int) -> pd.DataFrame:
     )
     for src, dst in KEEP.items():
         out[dst] = pd.to_numeric(df[src], errors="coerce") if src in df.columns else np.nan
+    _drop_implausible_stats(out, division)
     pre = _odds(df, PRE_MATCH)
     close = _odds(df, CLOSING).add_prefix("closing_")
     return pd.concat([out, pre, close], axis=1)

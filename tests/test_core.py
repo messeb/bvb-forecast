@@ -211,3 +211,20 @@ def test_hide_undrawn_rounds_keeps_only_drawn_cup_rounds():
     later = hide_undrawn_rounds(m, ts("2026-09-01"))
     assert "2. Runde" in set(later["round"]) and "Achtelfinale" not in set(later["round"])
     assert len(hide_undrawn_rounds(m, ts("2027-02-01"))) == len(m)
+
+
+def test_footballdata_drops_implausible_match_statistics():
+    # Atromitos-AEK (G1, 16 Dec 2026) as published: shots on target above shots, xG 10/11.
+    from bvb_predict.sources import footballdata as fd
+
+    raw = pd.DataFrame({
+        "Date": ["16/12/2026", "16/12/2026"], "HomeTeam": ["Atromitos", "Aris"], "AwayTeam": ["AEK", "PAOK"],
+        "FTHG": [0, 1], "FTAG": [3, 1], "HS": [1, 12], "AS": [6, 9], "HST": [14, 4], "AST": [19, 3],
+        "HxG": [10.0, 1.4], "AxG": [11.0, 0.9], "AvgH": [4.5, 2.6], "AvgD": [3.6, 3.2], "AvgA": [1.8, 2.8],
+    })
+    out = fd.parse(raw, "G1", 2026)
+    stats = list(fd.KEEP.values())
+    assert out.loc[0, stats].isna().all()          # bad row: statistics blanked
+    assert out.loc[0, ["home_goals", "away_goals"]].tolist() == [0, 3]   # result kept
+    assert out.loc[0, "odds_away"] == 1.8                                # odds kept
+    assert out.loc[1, ["home_shots", "away_xg"]].tolist() == [12, 0.9]   # good row untouched
