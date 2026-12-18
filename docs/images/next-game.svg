@@ -12,13 +12,13 @@
 <text x="400.0" y="112.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.0" font-weight="normal" fill="#9AA4B2" text-anchor="middle" letter-spacing="0.0">model tip · 8.2%</text>
 <clipPath id="bar"><rect x="24" y="134" width="752" height="30" rx="6"/></clipPath>
 <g clip-path="url(#bar)">
-<rect x="24.0" y="134" width="285.0" height="30" fill="#DC3C3D"/>
-<rect x="312.0" y="134" width="193.8" height="30" fill="#9C9C9C"/>
-<rect x="508.7" y="134" width="267.3" height="30" fill="#0AAC23"/>
+<rect x="24.0" y="134" width="285.1" height="30" fill="#DC3C3D"/>
+<rect x="312.1" y="134" width="193.8" height="30" fill="#9C9C9C"/>
+<rect x="508.9" y="134" width="267.1" height="30" fill="#0AAC23"/>
 </g>
-<text x="166.5" y="154.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.0" font-weight="700" fill="#FFFFFF" text-anchor="middle" letter-spacing="0.0">RB Leipzig 38%</text>
-<text x="408.9" y="154.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.0" font-weight="700" fill="#111418" text-anchor="middle" letter-spacing="0.0">Draw 26%</text>
-<text x="642.4" y="154.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.0" font-weight="700" fill="#FFFFFF" text-anchor="middle" letter-spacing="0.0">BVB 36%</text>
+<text x="166.6" y="154.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.0" font-weight="700" fill="#FFFFFF" text-anchor="middle" letter-spacing="0.0">RB Leipzig 38%</text>
+<text x="409.0" y="154.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.0" font-weight="700" fill="#111418" text-anchor="middle" letter-spacing="0.0">Draw 26%</text>
+<text x="642.5" y="154.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.0" font-weight="700" fill="#FFFFFF" text-anchor="middle" letter-spacing="0.0">BVB 36%</text>
 <text x="24.0" y="196.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.0" font-weight="normal" fill="#C9D1D9" text-anchor="start" letter-spacing="0.0">Expected goals 1.65 : 1.60 · likely BVB scorer S. Guirassy 37% · 11 BVB absences applied</text>
-<text x="776.0" y="196.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.0" font-weight="normal" fill="#9AA4B2" text-anchor="end" letter-spacing="0.0">data as of 17 Dec 2026, 14:11 UTC</text>
+<text x="776.0" y="196.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.0" font-weight="normal" fill="#9AA4B2" text-anchor="end" letter-spacing="0.0">data as of 18 Dec 2026, 10:11 UTC</text>
 </svg>
