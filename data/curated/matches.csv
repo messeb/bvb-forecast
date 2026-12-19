@@ -13124,17 +13124,17 @@ I1-2026-Juventus-Monza,I1,Serie A,2026,,,2026-12-14,2026-12-14 15:00:00+00:00,Ju
 P1-2026-Benfica-SportingBraga,P1,Primeira Liga,2026,,,2026-12-14,2026-12-14 15:00:00+00:00,Benfica,Sporting Braga,False,True,3,2,,,,,27,12,10,5,4.32,0.45,1.44,4.48,6.17,1.35,5.01,7.45,football-data
 SP1-2026-Espanol-Celta,SP1,LaLiga,2026,,,2026-12-14,2026-12-14 15:00:00+00:00,Espanol,Celta,False,True,1,1,,,,,21,13,6,4,2.6,1.28,2.55,3.15,2.8,2.86,3.2,2.49,football-data
 T1-2026-Gaziantep-Besiktas,T1,Süper Lig,2026,,,2026-12-14,2026-12-14 15:00:00+00:00,Gaziantep,Besiktas,False,True,1,3,,,,,9,20,2,8,1.09,2.92,5.48,4.45,1.47,5.85,4.55,1.44,football-data
-G1-2026-Atromitos-AEKAthens,G1,Greek Super League,2026,,,2026-12-16,2026-12-16 15:00:00+00:00,Atromitos,AEK Athens,False,True,0,3,,,,,,,,,,,1.46,6.8,4.6,1.38,7.8,5,football-data
+G1-2026-Atromitos-AEKAthens,G1,Greek Super League,2026,,,2026-12-16,2026-12-16 15:00:00+00:00,Atromitos,AEK Athens,False,True,0,3,,,,,10,11,1,6,0.63,2.25,5.79,4.26,1.46,6.57,4.53,1.38,football-data
 BL2-2026-83760,BL2,2. Bundesliga,2026,16. Spieltag,16,2026-12-18,2026-12-18 17:30:00+00:00,1. FC Nürnberg,VfL Osnabrück,False,True,2,2,,,,,,,,,,,,,,,,,openligadb
 BL2-2026-83766,BL2,2. Bundesliga,2026,16. Spieltag,16,2026-12-18,2026-12-18 17:30:00+00:00,Energie Cottbus,Holstein Kiel,False,True,1,0,,,,,,,,,,,,,,,,,openligadb
 BL1-2026-83273,BL1,Bundesliga,2026,14. Spieltag,14,2026-12-18,2026-12-18 19:30:00+00:00,FC Bayern München,SV Werder Bremen,False,True,2,0,,,,,,,,,,,,,,,,,openligadb
-BL2-2026-83752,BL2,2. Bundesliga,2026,16. Spieltag,16,2026-12-19,2026-12-19 12:00:00+00:00,VfL Wolfsburg,DSC Arminia Bielefeld,False,False,,,,,,,,,,,,,,,,,,,openligadb
-BL2-2026-83753,BL2,2. Bundesliga,2026,16. Spieltag,16,2026-12-19,2026-12-19 12:00:00+00:00,FC St. Pauli,Hertha BSC,False,False,,,,,,,,,,,,,,,,,,,openligadb
-BL2-2026-83765,BL2,2. Bundesliga,2026,16. Spieltag,16,2026-12-19,2026-12-19 12:00:00+00:00,Karlsruher SC,Dynamo Dresden,False,False,,,,,,,,,,,,,,,,,,,openligadb
-BL1-2026-83275,BL1,Bundesliga,2026,14. Spieltag,14,2026-12-19,2026-12-19 14:30:00+00:00,Bayer 04 Leverkusen,Eintracht Frankfurt,False,False,,,,,,,,,,,,,,,,,,,openligadb
-BL1-2026-83277,BL1,Bundesliga,2026,14. Spieltag,14,2026-12-19,2026-12-19 14:30:00+00:00,FC Augsburg,SC Paderborn 07,False,False,,,,,,,,,,,,,,,,,,,openligadb
-BL1-2026-83278,BL1,Bundesliga,2026,14. Spieltag,14,2026-12-19,2026-12-19 14:30:00+00:00,1. FSV Mainz 05,1. FC Köln,False,False,,,,,,,,,,,,,,,,,,,openligadb
-BL1-2026-83281,BL1,Bundesliga,2026,14. Spieltag,14,2026-12-19,2026-12-19 14:30:00+00:00,SV 07 Elversberg,Hamburger SV,False,False,,,,,,,,,,,,,,,,,,,openligadb
+BL2-2026-83752,BL2,2. Bundesliga,2026,16. Spieltag,16,2026-12-19,2026-12-19 12:00:00+00:00,VfL Wolfsburg,DSC Arminia Bielefeld,False,True,1,1,,,,,,,,,,,,,,,,,openligadb
+BL2-2026-83753,BL2,2. Bundesliga,2026,16. Spieltag,16,2026-12-19,2026-12-19 12:00:00+00:00,FC St. Pauli,Hertha BSC,False,True,1,4,,,,,,,,,,,,,,,,,openligadb
+BL2-2026-83765,BL2,2. Bundesliga,2026,16. Spieltag,16,2026-12-19,2026-12-19 12:00:00+00:00,Karlsruher SC,Dynamo Dresden,False,True,3,4,,,,,,,,,,,,,,,,,openligadb
+BL1-2026-83275,BL1,Bundesliga,2026,14. Spieltag,14,2026-12-19,2026-12-19 14:30:00+00:00,Bayer 04 Leverkusen,Eintracht Frankfurt,False,True,4,1,,,,,,,,,,,,,,,,,openligadb
+BL1-2026-83277,BL1,Bundesliga,2026,14. Spieltag,14,2026-12-19,2026-12-19 14:30:00+00:00,FC Augsburg,SC Paderborn 07,False,True,3,2,,,,,,,,,,,,,,,,,openligadb
+BL1-2026-83278,BL1,Bundesliga,2026,14. Spieltag,14,2026-12-19,2026-12-19 14:30:00+00:00,1. FSV Mainz 05,1. FC Köln,False,True,2,2,,,,,,,,,,,,,,,,,openligadb
+BL1-2026-83281,BL1,Bundesliga,2026,14. Spieltag,14,2026-12-19,2026-12-19 14:30:00+00:00,SV 07 Elversberg,Hamburger SV,False,True,1,1,,,,,,,,,,,,,,,,,openligadb
 BL1-2026-83274,BL1,Bundesliga,2026,14. Spieltag,14,2026-12-19,2026-12-19 17:30:00+00:00,RB Leipzig,Borussia Dortmund,False,False,,,,,,,,,,,,,,,,,,,openligadb
 BL2-2026-83762,BL2,2. Bundesliga,2026,16. Spieltag,16,2026-12-19,2026-12-19 19:30:00+00:00,VfL Bochum,1. FC Magdeburg,False,False,,,,,,,,,,,,,,,,,,,openligadb
 BL2-2026-83755,BL2,2. Bundesliga,2026,16. Spieltag,16,2026-12-20,2026-12-20 12:30:00+00:00,1. FC Heidenheim 1846,Eintracht Braunschweig,False,False,,,,,,,,,,,,,,,,,,,openligadb
@@ -13233,82 +13233,82 @@ UCL-2026-87528,UCL,UEFA Champions League,2026,8. Spieltag,8,2027-01-27,2027-01-2
 UCL-2026-87529,UCL,UEFA Champions League,2026,8. Spieltag,8,2027-01-27,2027-01-27 20:00:00+00:00,PSV Eindhoven,VfB Stuttgart,False,False,,,,,,,,,,,,,,,,,,,openligadb
 UCL-2026-87530,UCL,UEFA Champions League,2026,8. Spieltag,8,2027-01-27,2027-01-27 20:00:00+00:00,Feyenoord,RB Leipzig,False,False,,,,,,,,,,,,,,,,,,,openligadb
 UCL-2026-87531,UCL,UEFA Champions League,2026,8. Spieltag,8,2027-01-27,2027-01-27 20:00:00+00:00,Napoli,Viking,False,False,,,,,,,,,,,,,,,,,,,openligadb
-BL1-2026-83318,BL1,Bundesliga,2026,19. Spieltag,19,2027-01-30,2027-01-30 14:30:00+00:00,FC Bayern München,FC Schalke 04,False,False,,,,,,,,,,,,,,,,,,,openligadb
-BL1-2026-83319,BL1,Bundesliga,2026,19. Spieltag,19,2027-01-30,2027-01-30 14:30:00+00:00,Borussia Dortmund,TSG Hoffenheim,False,False,,,,,,,,,,,,,,,,,,,openligadb
+BL2-2026-83872,BL2,2. Bundesliga,2026,19. Spieltag,19,2027-01-29,2027-01-29 17:30:00+00:00,SV Darmstadt 98,Dynamo Dresden,False,False,,,,,,,,,,,,,,,,,,,openligadb
+BL2-2026-83881,BL2,2. Bundesliga,2026,19. Spieltag,19,2027-01-29,2027-01-29 17:30:00+00:00,1. FC Magdeburg,VfL Osnabrück,False,False,,,,,,,,,,,,,,,,,,,openligadb
+BL1-2026-83322,BL1,Bundesliga,2026,19. Spieltag,19,2027-01-29,2027-01-29 19:30:00+00:00,FC Augsburg,Eintracht Frankfurt,False,False,,,,,,,,,,,,,,,,,,,openligadb
+BL2-2026-83874,BL2,2. Bundesliga,2026,19. Spieltag,19,2027-01-30,2027-01-30 12:00:00+00:00,1. FC Nürnberg,SpVgg Greuther Fürth,False,False,,,,,,,,,,,,,,,,,,,openligadb
+BL2-2026-83877,BL2,2. Bundesliga,2026,19. Spieltag,19,2027-01-30,2027-01-30 12:00:00+00:00,VfL Bochum,Eintracht Braunschweig,False,False,,,,,,,,,,,,,,,,,,,openligadb
+BL2-2026-83882,BL2,2. Bundesliga,2026,19. Spieltag,19,2027-01-30,2027-01-30 12:00:00+00:00,Energie Cottbus,DSC Arminia Bielefeld,False,False,,,,,,,,,,,,,,,,,,,openligadb
 BL1-2026-83320,BL1,Bundesliga,2026,19. Spieltag,19,2027-01-30,2027-01-30 14:30:00+00:00,RB Leipzig,SV Werder Bremen,False,False,,,,,,,,,,,,,,,,,,,openligadb
 BL1-2026-83321,BL1,Bundesliga,2026,19. Spieltag,19,2027-01-30,2027-01-30 14:30:00+00:00,SC Freiburg,SC Paderborn 07,False,False,,,,,,,,,,,,,,,,,,,openligadb
-BL1-2026-83322,BL1,Bundesliga,2026,19. Spieltag,19,2027-01-30,2027-01-30 14:30:00+00:00,FC Augsburg,Eintracht Frankfurt,False,False,,,,,,,,,,,,,,,,,,,openligadb
 BL1-2026-83323,BL1,Bundesliga,2026,19. Spieltag,19,2027-01-30,2027-01-30 14:30:00+00:00,1. FSV Mainz 05,Hamburger SV,False,False,,,,,,,,,,,,,,,,,,,openligadb
-BL1-2026-83324,BL1,Bundesliga,2026,19. Spieltag,19,2027-01-30,2027-01-30 14:30:00+00:00,1. FC Union Berlin,Bayer 04 Leverkusen,False,False,,,,,,,,,,,,,,,,,,,openligadb
-BL1-2026-83325,BL1,Bundesliga,2026,19. Spieltag,19,2027-01-30,2027-01-30 14:30:00+00:00,1. FC Köln,VfB Stuttgart,False,False,,,,,,,,,,,,,,,,,,,openligadb
 BL1-2026-83326,BL1,Bundesliga,2026,19. Spieltag,19,2027-01-30,2027-01-30 14:30:00+00:00,SV 07 Elversberg,Borussia Mönchengladbach,False,False,,,,,,,,,,,,,,,,,,,openligadb
+BL1-2026-83318,BL1,Bundesliga,2026,19. Spieltag,19,2027-01-30,2027-01-30 17:30:00+00:00,FC Bayern München,FC Schalke 04,False,False,,,,,,,,,,,,,,,,,,,openligadb
+BL2-2026-83870,BL2,2. Bundesliga,2026,19. Spieltag,19,2027-01-30,2027-01-30 19:30:00+00:00,FC St. Pauli,Holstein Kiel,False,False,,,,,,,,,,,,,,,,,,,openligadb
 BL2-2026-83869,BL2,2. Bundesliga,2026,19. Spieltag,19,2027-01-31,2027-01-31 12:30:00+00:00,VfL Wolfsburg,Hannover 96,False,False,,,,,,,,,,,,,,,,,,,openligadb
-BL2-2026-83870,BL2,2. Bundesliga,2026,19. Spieltag,19,2027-01-31,2027-01-31 12:30:00+00:00,FC St. Pauli,Holstein Kiel,False,False,,,,,,,,,,,,,,,,,,,openligadb
 BL2-2026-83871,BL2,2. Bundesliga,2026,19. Spieltag,19,2027-01-31,2027-01-31 12:30:00+00:00,1. FC Heidenheim 1846,Hertha BSC,False,False,,,,,,,,,,,,,,,,,,,openligadb
-BL2-2026-83872,BL2,2. Bundesliga,2026,19. Spieltag,19,2027-01-31,2027-01-31 12:30:00+00:00,SV Darmstadt 98,Dynamo Dresden,False,False,,,,,,,,,,,,,,,,,,,openligadb
-BL2-2026-83874,BL2,2. Bundesliga,2026,19. Spieltag,19,2027-01-31,2027-01-31 12:30:00+00:00,1. FC Nürnberg,SpVgg Greuther Fürth,False,False,,,,,,,,,,,,,,,,,,,openligadb
-BL2-2026-83877,BL2,2. Bundesliga,2026,19. Spieltag,19,2027-01-31,2027-01-31 12:30:00+00:00,VfL Bochum,Eintracht Braunschweig,False,False,,,,,,,,,,,,,,,,,,,openligadb
 BL2-2026-83879,BL2,2. Bundesliga,2026,19. Spieltag,19,2027-01-31,2027-01-31 12:30:00+00:00,Karlsruher SC,1. FC Kaiserslautern,False,False,,,,,,,,,,,,,,,,,,,openligadb
-BL2-2026-83881,BL2,2. Bundesliga,2026,19. Spieltag,19,2027-01-31,2027-01-31 12:30:00+00:00,1. FC Magdeburg,VfL Osnabrück,False,False,,,,,,,,,,,,,,,,,,,openligadb
-BL2-2026-83882,BL2,2. Bundesliga,2026,19. Spieltag,19,2027-01-31,2027-01-31 12:30:00+00:00,Energie Cottbus,DSC Arminia Bielefeld,False,False,,,,,,,,,,,,,,,,,,,openligadb
+BL1-2026-83324,BL1,Bundesliga,2026,19. Spieltag,19,2027-01-31,2027-01-31 14:30:00+00:00,1. FC Union Berlin,Bayer 04 Leverkusen,False,False,,,,,,,,,,,,,,,,,,,openligadb
+BL1-2026-83319,BL1,Bundesliga,2026,19. Spieltag,19,2027-01-31,2027-01-31 16:30:00+00:00,Borussia Dortmund,TSG Hoffenheim,False,False,,,,,,,,,,,,,,,,,,,openligadb
+BL1-2026-83325,BL1,Bundesliga,2026,19. Spieltag,19,2027-01-31,2027-01-31 18:30:00+00:00,1. FC Köln,VfB Stuttgart,False,False,,,,,,,,,,,,,,,,,,,openligadb
 DFB-2026-89503,DFB,DFB-Pokal,2026,Viertelfinale,4,2027-02-02,2027-02-02 19:45:00+00:00,Eintracht Frankfurt,SC Freiburg,False,False,,,,,,,,,,,,,,,,,,,openligadb
 DFB-2026-89500,DFB,DFB-Pokal,2026,Viertelfinale,4,2027-02-03,2027-02-03 19:45:00+00:00,FC Augsburg,FC Bayern München,False,False,,,,,,,,,,,,,,,,,,,openligadb
-BL1-2026-83327,BL1,Bundesliga,2026,20. Spieltag,20,2027-02-06,2027-02-06 14:30:00+00:00,FC Bayern München,SV 07 Elversberg,False,False,,,,,,,,,,,,,,,,,,,openligadb
+BL2-2026-83888,BL2,2. Bundesliga,2026,20. Spieltag,20,2027-02-05,2027-02-05 17:30:00+00:00,Hannover 96,SV Darmstadt 98,False,False,,,,,,,,,,,,,,,,,,,openligadb
+BL2-2026-83892,BL2,2. Bundesliga,2026,20. Spieltag,20,2027-02-05,2027-02-05 17:30:00+00:00,Holstein Kiel,1. FC Magdeburg,False,False,,,,,,,,,,,,,,,,,,,openligadb
+BL1-2026-83333,BL1,Bundesliga,2026,20. Spieltag,20,2027-02-05,2027-02-05 19:30:00+00:00,SV Werder Bremen,1. FC Köln,False,False,,,,,,,,,,,,,,,,,,,openligadb
+BL2-2026-83887,BL2,2. Bundesliga,2026,20. Spieltag,20,2027-02-06,2027-02-06 12:00:00+00:00,VfL Wolfsburg,Karlsruher SC,False,False,,,,,,,,,,,,,,,,,,,openligadb
+BL2-2026-83889,BL2,2. Bundesliga,2026,20. Spieltag,20,2027-02-06,2027-02-06 12:00:00+00:00,1. FC Kaiserslautern,FC St. Pauli,False,False,,,,,,,,,,,,,,,,,,,openligadb
+BL2-2026-83890,BL2,2. Bundesliga,2026,20. Spieltag,20,2027-02-06,2027-02-06 12:00:00+00:00,Hertha BSC,Eintracht Braunschweig,False,False,,,,,,,,,,,,,,,,,,,openligadb
 BL1-2026-83328,BL1,Bundesliga,2026,20. Spieltag,20,2027-02-06,2027-02-06 14:30:00+00:00,VfB Stuttgart,TSG Hoffenheim,False,False,,,,,,,,,,,,,,,,,,,openligadb
 BL1-2026-83329,BL1,Bundesliga,2026,20. Spieltag,20,2027-02-06,2027-02-06 14:30:00+00:00,Bayer 04 Leverkusen,FC Augsburg,False,False,,,,,,,,,,,,,,,,,,,openligadb
 BL1-2026-83330,BL1,Bundesliga,2026,20. Spieltag,20,2027-02-06,2027-02-06 14:30:00+00:00,Eintracht Frankfurt,1. FSV Mainz 05,False,False,,,,,,,,,,,,,,,,,,,openligadb
 BL1-2026-83331,BL1,Bundesliga,2026,20. Spieltag,20,2027-02-06,2027-02-06 14:30:00+00:00,Borussia Mönchengladbach,SC Freiburg,False,False,,,,,,,,,,,,,,,,,,,openligadb
-BL1-2026-83332,BL1,Bundesliga,2026,20. Spieltag,20,2027-02-06,2027-02-06 14:30:00+00:00,Hamburger SV,RB Leipzig,False,False,,,,,,,,,,,,,,,,,,,openligadb
-BL1-2026-83333,BL1,Bundesliga,2026,20. Spieltag,20,2027-02-06,2027-02-06 14:30:00+00:00,SV Werder Bremen,1. FC Köln,False,False,,,,,,,,,,,,,,,,,,,openligadb
 BL1-2026-83334,BL1,Bundesliga,2026,20. Spieltag,20,2027-02-06,2027-02-06 14:30:00+00:00,FC Schalke 04,1. FC Union Berlin,False,False,,,,,,,,,,,,,,,,,,,openligadb
-BL1-2026-83335,BL1,Bundesliga,2026,20. Spieltag,20,2027-02-06,2027-02-06 14:30:00+00:00,SC Paderborn 07,Borussia Dortmund,False,False,,,,,,,,,,,,,,,,,,,openligadb
-BL2-2026-83887,BL2,2. Bundesliga,2026,20. Spieltag,20,2027-02-07,2027-02-07 12:30:00+00:00,VfL Wolfsburg,Karlsruher SC,False,False,,,,,,,,,,,,,,,,,,,openligadb
-BL2-2026-83888,BL2,2. Bundesliga,2026,20. Spieltag,20,2027-02-07,2027-02-07 12:30:00+00:00,Hannover 96,SV Darmstadt 98,False,False,,,,,,,,,,,,,,,,,,,openligadb
-BL2-2026-83889,BL2,2. Bundesliga,2026,20. Spieltag,20,2027-02-07,2027-02-07 12:30:00+00:00,1. FC Kaiserslautern,FC St. Pauli,False,False,,,,,,,,,,,,,,,,,,,openligadb
-BL2-2026-83890,BL2,2. Bundesliga,2026,20. Spieltag,20,2027-02-07,2027-02-07 12:30:00+00:00,Hertha BSC,Eintracht Braunschweig,False,False,,,,,,,,,,,,,,,,,,,openligadb
+BL1-2026-83332,BL1,Bundesliga,2026,20. Spieltag,20,2027-02-06,2027-02-06 17:30:00+00:00,Hamburger SV,RB Leipzig,False,False,,,,,,,,,,,,,,,,,,,openligadb
+BL2-2026-83893,BL2,2. Bundesliga,2026,20. Spieltag,20,2027-02-06,2027-02-06 19:30:00+00:00,DSC Arminia Bielefeld,1. FC Nürnberg,False,False,,,,,,,,,,,,,,,,,,,openligadb
 BL2-2026-83891,BL2,2. Bundesliga,2026,20. Spieltag,20,2027-02-07,2027-02-07 12:30:00+00:00,Dynamo Dresden,1. FC Heidenheim 1846,False,False,,,,,,,,,,,,,,,,,,,openligadb
-BL2-2026-83892,BL2,2. Bundesliga,2026,20. Spieltag,20,2027-02-07,2027-02-07 12:30:00+00:00,Holstein Kiel,1. FC Magdeburg,False,False,,,,,,,,,,,,,,,,,,,openligadb
-BL2-2026-83893,BL2,2. Bundesliga,2026,20. Spieltag,20,2027-02-07,2027-02-07 12:30:00+00:00,DSC Arminia Bielefeld,1. FC Nürnberg,False,False,,,,,,,,,,,,,,,,,,,openligadb
 BL2-2026-83894,BL2,2. Bundesliga,2026,20. Spieltag,20,2027-02-07,2027-02-07 12:30:00+00:00,SpVgg Greuther Fürth,Energie Cottbus,False,False,,,,,,,,,,,,,,,,,,,openligadb
 BL2-2026-83895,BL2,2. Bundesliga,2026,20. Spieltag,20,2027-02-07,2027-02-07 12:30:00+00:00,VfL Osnabrück,VfL Bochum,False,False,,,,,,,,,,,,,,,,,,,openligadb
+BL1-2026-83327,BL1,Bundesliga,2026,20. Spieltag,20,2027-02-07,2027-02-07 14:30:00+00:00,FC Bayern München,SV 07 Elversberg,False,False,,,,,,,,,,,,,,,,,,,openligadb
+BL1-2026-83335,BL1,Bundesliga,2026,20. Spieltag,20,2027-02-07,2027-02-07 16:30:00+00:00,SC Paderborn 07,Borussia Dortmund,False,False,,,,,,,,,,,,,,,,,,,openligadb
 DFB-2026-89502,DFB,DFB-Pokal,2026,Viertelfinale,4,2027-02-09,2027-02-09 19:45:00+00:00,Holstein Kiel,VfB Stuttgart,False,False,,,,,,,,,,,,,,,,,,,openligadb
 DFB-2026-89501,DFB,DFB-Pokal,2026,Viertelfinale,4,2027-02-10,2027-02-10 19:45:00+00:00,SV Darmstadt 98,RB Leipzig,False,False,,,,,,,,,,,,,,,,,,,openligadb
+BL2-2026-83897,BL2,2. Bundesliga,2026,21. Spieltag,21,2027-02-12,2027-02-12 17:30:00+00:00,1. FC Heidenheim 1846,SpVgg Greuther Fürth,False,False,,,,,,,,,,,,,,,,,,,openligadb
+BL2-2026-83901,BL2,2. Bundesliga,2026,21. Spieltag,21,2027-02-12,2027-02-12 17:30:00+00:00,Karlsruher SC,Hannover 96,False,False,,,,,,,,,,,,,,,,,,,openligadb
+BL1-2026-83344,BL1,Bundesliga,2026,21. Spieltag,21,2027-02-12,2027-02-12 19:30:00+00:00,SV 07 Elversberg,FC Schalke 04,False,False,,,,,,,,,,,,,,,,,,,openligadb
+BL2-2026-83899,BL2,2. Bundesliga,2026,21. Spieltag,21,2027-02-13,2027-02-13 12:00:00+00:00,1. FC Nürnberg,Holstein Kiel,False,False,,,,,,,,,,,,,,,,,,,openligadb
+BL2-2026-83902,BL2,2. Bundesliga,2026,21. Spieltag,21,2027-02-13,2027-02-13 12:00:00+00:00,1. FC Magdeburg,Hertha BSC,False,False,,,,,,,,,,,,,,,,,,,openligadb
+BL2-2026-83904,BL2,2. Bundesliga,2026,21. Spieltag,21,2027-02-13,2027-02-13 12:00:00+00:00,Energie Cottbus,VfL Wolfsburg,False,False,,,,,,,,,,,,,,,,,,,openligadb
 BL1-2026-83336,BL1,Bundesliga,2026,21. Spieltag,21,2027-02-13,2027-02-13 14:30:00+00:00,Borussia Dortmund,VfB Stuttgart,False,False,,,,,,,,,,,,,,,,,,,openligadb
 BL1-2026-83337,BL1,Bundesliga,2026,21. Spieltag,21,2027-02-13,2027-02-13 14:30:00+00:00,RB Leipzig,Bayer 04 Leverkusen,False,False,,,,,,,,,,,,,,,,,,,openligadb
 BL1-2026-83338,BL1,Bundesliga,2026,21. Spieltag,21,2027-02-13,2027-02-13 14:30:00+00:00,TSG Hoffenheim,SC Paderborn 07,False,False,,,,,,,,,,,,,,,,,,,openligadb
-BL1-2026-83339,BL1,Bundesliga,2026,21. Spieltag,21,2027-02-13,2027-02-13 14:30:00+00:00,SC Freiburg,Eintracht Frankfurt,False,False,,,,,,,,,,,,,,,,,,,openligadb
-BL1-2026-83340,BL1,Bundesliga,2026,21. Spieltag,21,2027-02-13,2027-02-13 14:30:00+00:00,FC Augsburg,SV Werder Bremen,False,False,,,,,,,,,,,,,,,,,,,openligadb
 BL1-2026-83341,BL1,Bundesliga,2026,21. Spieltag,21,2027-02-13,2027-02-13 14:30:00+00:00,1. FSV Mainz 05,Borussia Mönchengladbach,False,False,,,,,,,,,,,,,,,,,,,openligadb
 BL1-2026-83342,BL1,Bundesliga,2026,21. Spieltag,21,2027-02-13,2027-02-13 14:30:00+00:00,1. FC Union Berlin,FC Bayern München,False,False,,,,,,,,,,,,,,,,,,,openligadb
-BL1-2026-83343,BL1,Bundesliga,2026,21. Spieltag,21,2027-02-13,2027-02-13 14:30:00+00:00,1. FC Köln,Hamburger SV,False,False,,,,,,,,,,,,,,,,,,,openligadb
-BL1-2026-83344,BL1,Bundesliga,2026,21. Spieltag,21,2027-02-13,2027-02-13 14:30:00+00:00,SV 07 Elversberg,FC Schalke 04,False,False,,,,,,,,,,,,,,,,,,,openligadb
-BL2-2026-83896,BL2,2. Bundesliga,2026,21. Spieltag,21,2027-02-14,2027-02-14 12:30:00+00:00,FC St. Pauli,DSC Arminia Bielefeld,False,False,,,,,,,,,,,,,,,,,,,openligadb
-BL2-2026-83897,BL2,2. Bundesliga,2026,21. Spieltag,21,2027-02-14,2027-02-14 12:30:00+00:00,1. FC Heidenheim 1846,SpVgg Greuther Fürth,False,False,,,,,,,,,,,,,,,,,,,openligadb
+BL1-2026-83343,BL1,Bundesliga,2026,21. Spieltag,21,2027-02-13,2027-02-13 17:30:00+00:00,1. FC Köln,Hamburger SV,False,False,,,,,,,,,,,,,,,,,,,openligadb
+BL2-2026-83896,BL2,2. Bundesliga,2026,21. Spieltag,21,2027-02-13,2027-02-13 19:30:00+00:00,FC St. Pauli,DSC Arminia Bielefeld,False,False,,,,,,,,,,,,,,,,,,,openligadb
 BL2-2026-83898,BL2,2. Bundesliga,2026,21. Spieltag,21,2027-02-14,2027-02-14 12:30:00+00:00,SV Darmstadt 98,1. FC Kaiserslautern,False,False,,,,,,,,,,,,,,,,,,,openligadb
-BL2-2026-83899,BL2,2. Bundesliga,2026,21. Spieltag,21,2027-02-14,2027-02-14 12:30:00+00:00,1. FC Nürnberg,Holstein Kiel,False,False,,,,,,,,,,,,,,,,,,,openligadb
 BL2-2026-83900,BL2,2. Bundesliga,2026,21. Spieltag,21,2027-02-14,2027-02-14 12:30:00+00:00,VfL Bochum,Dynamo Dresden,False,False,,,,,,,,,,,,,,,,,,,openligadb
-BL2-2026-83901,BL2,2. Bundesliga,2026,21. Spieltag,21,2027-02-14,2027-02-14 12:30:00+00:00,Karlsruher SC,Hannover 96,False,False,,,,,,,,,,,,,,,,,,,openligadb
-BL2-2026-83902,BL2,2. Bundesliga,2026,21. Spieltag,21,2027-02-14,2027-02-14 12:30:00+00:00,1. FC Magdeburg,Hertha BSC,False,False,,,,,,,,,,,,,,,,,,,openligadb
 BL2-2026-83903,BL2,2. Bundesliga,2026,21. Spieltag,21,2027-02-14,2027-02-14 12:30:00+00:00,Eintracht Braunschweig,VfL Osnabrück,False,False,,,,,,,,,,,,,,,,,,,openligadb
-BL2-2026-83904,BL2,2. Bundesliga,2026,21. Spieltag,21,2027-02-14,2027-02-14 12:30:00+00:00,Energie Cottbus,VfL Wolfsburg,False,False,,,,,,,,,,,,,,,,,,,openligadb
+BL1-2026-83340,BL1,Bundesliga,2026,21. Spieltag,21,2027-02-14,2027-02-14 14:30:00+00:00,FC Augsburg,SV Werder Bremen,False,False,,,,,,,,,,,,,,,,,,,openligadb
+BL1-2026-83339,BL1,Bundesliga,2026,21. Spieltag,21,2027-02-14,2027-02-14 16:30:00+00:00,SC Freiburg,Eintracht Frankfurt,False,False,,,,,,,,,,,,,,,,,,,openligadb
+BL2-2026-83905,BL2,2. Bundesliga,2026,22. Spieltag,22,2027-02-19,2027-02-19 17:30:00+00:00,VfL Wolfsburg,FC St. Pauli,False,False,,,,,,,,,,,,,,,,,,,openligadb
+BL2-2026-83908,BL2,2. Bundesliga,2026,22. Spieltag,22,2027-02-19,2027-02-19 17:30:00+00:00,Hertha BSC,VfL Osnabrück,False,False,,,,,,,,,,,,,,,,,,,openligadb
+BL1-2026-83352,BL1,Bundesliga,2026,22. Spieltag,22,2027-02-19,2027-02-19 19:30:00+00:00,FC Schalke 04,SC Freiburg,False,False,,,,,,,,,,,,,,,,,,,openligadb
+BL2-2026-83909,BL2,2. Bundesliga,2026,22. Spieltag,22,2027-02-20,2027-02-20 12:00:00+00:00,Dynamo Dresden,Eintracht Braunschweig,False,False,,,,,,,,,,,,,,,,,,,openligadb
+BL2-2026-83912,BL2,2. Bundesliga,2026,22. Spieltag,22,2027-02-20,2027-02-20 12:00:00+00:00,SpVgg Greuther Fürth,VfL Bochum,False,False,,,,,,,,,,,,,,,,,,,openligadb
+BL2-2026-83913,BL2,2. Bundesliga,2026,22. Spieltag,22,2027-02-20,2027-02-20 12:00:00+00:00,Energie Cottbus,Karlsruher SC,False,False,,,,,,,,,,,,,,,,,,,openligadb
 BL1-2026-83345,BL1,Bundesliga,2026,22. Spieltag,22,2027-02-20,2027-02-20 14:30:00+00:00,FC Bayern München,FC Augsburg,False,False,,,,,,,,,,,,,,,,,,,openligadb
 BL1-2026-83346,BL1,Bundesliga,2026,22. Spieltag,22,2027-02-20,2027-02-20 14:30:00+00:00,VfB Stuttgart,SC Paderborn 07,False,False,,,,,,,,,,,,,,,,,,,openligadb
-BL1-2026-83347,BL1,Bundesliga,2026,22. Spieltag,22,2027-02-20,2027-02-20 14:30:00+00:00,Bayer 04 Leverkusen,1. FSV Mainz 05,False,False,,,,,,,,,,,,,,,,,,,openligadb
-BL1-2026-83348,BL1,Bundesliga,2026,22. Spieltag,22,2027-02-20,2027-02-20 14:30:00+00:00,Eintracht Frankfurt,RB Leipzig,False,False,,,,,,,,,,,,,,,,,,,openligadb
-BL1-2026-83349,BL1,Bundesliga,2026,22. Spieltag,22,2027-02-20,2027-02-20 14:30:00+00:00,Borussia Mönchengladbach,1. FC Köln,False,False,,,,,,,,,,,,,,,,,,,openligadb
-BL1-2026-83350,BL1,Bundesliga,2026,22. Spieltag,22,2027-02-20,2027-02-20 14:30:00+00:00,Hamburger SV,TSG Hoffenheim,False,False,,,,,,,,,,,,,,,,,,,openligadb
 BL1-2026-83351,BL1,Bundesliga,2026,22. Spieltag,22,2027-02-20,2027-02-20 14:30:00+00:00,SV Werder Bremen,Borussia Dortmund,False,False,,,,,,,,,,,,,,,,,,,openligadb
-BL1-2026-83352,BL1,Bundesliga,2026,22. Spieltag,22,2027-02-20,2027-02-20 14:30:00+00:00,FC Schalke 04,SC Freiburg,False,False,,,,,,,,,,,,,,,,,,,openligadb
 BL1-2026-83353,BL1,Bundesliga,2026,22. Spieltag,22,2027-02-20,2027-02-20 14:30:00+00:00,SV 07 Elversberg,1. FC Union Berlin,False,False,,,,,,,,,,,,,,,,,,,openligadb
-BL2-2026-83905,BL2,2. Bundesliga,2026,22. Spieltag,22,2027-02-21,2027-02-21 12:30:00+00:00,VfL Wolfsburg,FC St. Pauli,False,False,,,,,,,,,,,,,,,,,,,openligadb
-BL2-2026-83906,BL2,2. Bundesliga,2026,22. Spieltag,22,2027-02-21,2027-02-21 12:30:00+00:00,Hannover 96,1. FC Nürnberg,False,False,,,,,,,,,,,,,,,,,,,openligadb
+BL1-2026-83348,BL1,Bundesliga,2026,22. Spieltag,22,2027-02-20,2027-02-20 17:30:00+00:00,Eintracht Frankfurt,RB Leipzig,False,False,,,,,,,,,,,,,,,,,,,openligadb
+BL2-2026-83906,BL2,2. Bundesliga,2026,22. Spieltag,22,2027-02-20,2027-02-20 19:30:00+00:00,Hannover 96,1. FC Nürnberg,False,False,,,,,,,,,,,,,,,,,,,openligadb
 BL2-2026-83907,BL2,2. Bundesliga,2026,22. Spieltag,22,2027-02-21,2027-02-21 12:30:00+00:00,1. FC Kaiserslautern,1. FC Magdeburg,False,False,,,,,,,,,,,,,,,,,,,openligadb
-BL2-2026-83908,BL2,2. Bundesliga,2026,22. Spieltag,22,2027-02-21,2027-02-21 12:30:00+00:00,Hertha BSC,VfL Osnabrück,False,False,,,,,,,,,,,,,,,,,,,openligadb
-BL2-2026-83909,BL2,2. Bundesliga,2026,22. Spieltag,22,2027-02-21,2027-02-21 12:30:00+00:00,Dynamo Dresden,Eintracht Braunschweig,False,False,,,,,,,,,,,,,,,,,,,openligadb
 BL2-2026-83910,BL2,2. Bundesliga,2026,22. Spieltag,22,2027-02-21,2027-02-21 12:30:00+00:00,Holstein Kiel,1. FC Heidenheim 1846,False,False,,,,,,,,,,,,,,,,,,,openligadb
 BL2-2026-83911,BL2,2. Bundesliga,2026,22. Spieltag,22,2027-02-21,2027-02-21 12:30:00+00:00,DSC Arminia Bielefeld,SV Darmstadt 98,False,False,,,,,,,,,,,,,,,,,,,openligadb
-BL2-2026-83912,BL2,2. Bundesliga,2026,22. Spieltag,22,2027-02-21,2027-02-21 12:30:00+00:00,SpVgg Greuther Fürth,VfL Bochum,False,False,,,,,,,,,,,,,,,,,,,openligadb
-BL2-2026-83913,BL2,2. Bundesliga,2026,22. Spieltag,22,2027-02-21,2027-02-21 12:30:00+00:00,Energie Cottbus,Karlsruher SC,False,False,,,,,,,,,,,,,,,,,,,openligadb
+BL1-2026-83349,BL1,Bundesliga,2026,22. Spieltag,22,2027-02-21,2027-02-21 14:30:00+00:00,Borussia Mönchengladbach,1. FC Köln,False,False,,,,,,,,,,,,,,,,,,,openligadb
+BL1-2026-83350,BL1,Bundesliga,2026,22. Spieltag,22,2027-02-21,2027-02-21 16:30:00+00:00,Hamburger SV,TSG Hoffenheim,False,False,,,,,,,,,,,,,,,,,,,openligadb
+BL1-2026-83347,BL1,Bundesliga,2026,22. Spieltag,22,2027-02-21,2027-02-21 18:30:00+00:00,Bayer 04 Leverkusen,1. FSV Mainz 05,False,False,,,,,,,,,,,,,,,,,,,openligadb
 BL1-2026-83354,BL1,Bundesliga,2026,23. Spieltag,23,2027-02-27,2027-02-27 14:30:00+00:00,Borussia Dortmund,1. FC Union Berlin,False,False,,,,,,,,,,,,,,,,,,,openligadb
 BL1-2026-83355,BL1,Bundesliga,2026,23. Spieltag,23,2027-02-27,2027-02-27 14:30:00+00:00,RB Leipzig,FC Bayern München,False,False,,,,,,,,,,,,,,,,,,,openligadb
 BL1-2026-83356,BL1,Bundesliga,2026,23. Spieltag,23,2027-02-27,2027-02-27 14:30:00+00:00,VfB Stuttgart,Hamburger SV,False,False,,,,,,,,,,,,,,,,,,,openligadb
