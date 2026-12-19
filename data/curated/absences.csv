@@ -58,9 +58,9 @@ Angers,M. Gernigon,out,injury,2026-12-12,,,,api-football: Ligue 1 fixture 155284
 Arsenal,B. Saka,out,injury,2026-12-20,,,,api-football: Premier League fixture 1557517,Thigh Injury,feed
 Arsenal,M. Zubimendi,out,injury,2026-12-20,,,,api-football: Premier League fixture 1557517,Muscle Injury,feed
 Aston Villa,A. Onana,out,injury,2026-12-13,,,,api-football: Premier League fixture 1557509,Knee Injury - ACL,feed
-Atalanta,G. Raspadori,out,injury,2026-12-14,,,,api-football: Serie A fixture 1550227,Muscle Injury,feed
-Atalanta,I. Hien,out,injury,2026-12-14,,,,api-football: Serie A fixture 1550227,Muscle Injury,feed
-Atalanta,M. Carnesecchi,out,injury,2026-12-14,,,,api-football: Serie A fixture 1550227,Knee Injury,feed
+Atalanta,G. Raspadori,out,injury,2026-12-20,,,,api-football: Serie A fixture 1550239,Muscle Injury,feed
+Atalanta,I. Hien,out,injury,2026-12-20,,,,api-football: Serie A fixture 1550239,Muscle Injury,feed
+Atalanta,M. Carnesecchi,out,injury,2026-12-20,,,,api-football: Serie A fixture 1550239,Knee Injury,feed
 Athletic Bilbao,B. Gerenabarrena,out,suspension,2026-12-13,,,,api-football: La Liga fixture 1570485,Yellow Cards,feed
 Athletic Bilbao,G. Guruzeta,out,injury,2026-12-13,,,,api-football: La Liga fixture 1570485,Knee Injury - ACL,feed
 Athletic Bilbao,U. Egiluz,out,injury,2026-12-13,,,,api-football: La Liga fixture 1570485,Knee Injury,feed
@@ -88,7 +88,6 @@ Bodø/Glimt,A. Mikkelsen,out,injury,2026-12-13,,,,api-football: Eliteserien fixt
 Bodø/Glimt,H. Evjen,out,injury,2026-12-13,,,,api-football: Eliteserien fixture 1494828,Knee Injury,feed
 Bologna,A. Dovbyk,out,injury,2026-12-20,,,,api-football: Serie A fixture 1550240,Muscle Injury,feed
 Bologna,E. Holm,out,injury,2026-12-20,,,,api-football: Serie A fixture 1550240,Thigh Injury,feed
-Bologna,F. Bernardeschi,doubtful,injury,2026-12-20,,,,api-football: Serie A fixture 1550240,Ankle Injury,feed
 Bologna,J. Enem,out,injury,2026-12-20,,,,api-football: Serie A fixture 1550240,Achilles Tendon Injury,feed
 Bologna,L. Ferguson,out,injury,2026-12-20,,,,api-football: Serie A fixture 1550240,Muscle Injury,feed
 Bologna,R. Orsolini,out,injury,2026-12-20,,,,api-football: Serie A fixture 1550240,Chest Injury,feed
@@ -208,7 +207,6 @@ FC Porto,V. Sousa,out,injury,2026-12-09,,,,api-football: UEFA Champions League f
 FC Schalke 04,B. Lasme,out,injury,2026-12-20,,,,api-football: Bundesliga fixture 1575263,Thigh Injury,feed
 FC Schalke 04,J. Dina Ebimbe,out,injury,2026-12-20,,,,api-football: Bundesliga fixture 1575263,Thigh Injury,feed
 FC Schalke 04,M. Wober,out,injury,2026-12-20,,,,api-football: Bundesliga fixture 1575263,Muscle Injury,feed
-FC Schalke 04,R. Schallenberg,out,injury,2026-12-20,,,,api-football: Bundesliga fixture 1575263,Leg Injury,feed
 Fenerbahçe,J. Oosterwolde,out,injury,2026-12-18,,,,api-football: Süper Lig fixture 1584507,Achilles Tendon Injury,feed
 Fenerbahçe,M. Asensio,out,injury,2026-12-18,,,,api-football: Süper Lig fixture 1584507,Knee Injury,feed
 Feyenoord,B. Nieuwkoop,out,injury,2026-12-20,,,,api-football: Eredivisie fixture 1552263,Knee Injury,feed
@@ -311,7 +309,6 @@ Leicester,J. Stolarczyk,out,other,2026-12-19,,,,api-football: League One fixture
 Leicester,L. Hutchinson,out,other,2026-12-19,,,,api-football: League One fixture 1564470,Wound,feed
 Leicester,L. Thomas,out,other,2026-12-19,,,,api-football: League One fixture 1564470,Wound,feed
 Levante,D. Requena,out,suspension,2026-12-20,,,,api-football: La Liga fixture 1570498,Yellow Cards,feed
-Levante,I. Romero,doubtful,injury,2026-12-20,,,,api-football: La Liga fixture 1570498,Injury,feed
 Levante,J. Toljan,out,injury,2026-12-20,,,,api-football: La Liga fixture 1570498,Hamstring Injury,feed
 Levante,M. Sanchez,out,injury,2026-12-20,,,,api-football: La Liga fixture 1570498,Knee Injury,feed
 Levante,O. Rey,out,injury,2026-12-20,,,,api-football: La Liga fixture 1570498,Groin Injury,feed
@@ -342,9 +339,9 @@ Lyon,T. Morton,out,injury,2026-12-13,,,,api-football: Ligue 1 fixture 1552854,Gr
 Malaga,A. Ochoa,out,injury,2026-12-20,,,,api-football: La Liga fixture 1570500,Knee Injury,feed
 Malaga,C. Dotor,out,injury,2026-12-20,,,,api-football: La Liga fixture 1570500,Muscle Injury,feed
 Malaga,C. Puga,out,suspension,2026-12-20,,,,api-football: La Liga fixture 1570500,Yellow Cards,feed
-Malaga,D. Lorenzo,doubtful,injury,2026-12-20,,,,api-football: La Liga fixture 1570500,Calf Injury,feed
+Malaga,D. Lorenzo,out,injury,2026-12-20,,,,api-football: La Liga fixture 1570500,Calf Injury,feed
 Malaga,J. Lobete,out,injury,2026-12-20,,,,api-football: La Liga fixture 1570500,Knee Injury - ACL,feed
-Malaga,J. Salinas,doubtful,injury,2026-12-20,,,,api-football: La Liga fixture 1570500,Broken Nose,feed
+Malaga,J. Salinas,out,injury,2026-12-20,,,,api-football: La Liga fixture 1570500,Broken Nose,feed
 Malaga,R. Garrido,out,injury,2026-12-20,,,,api-football: La Liga fixture 1570500,Hamstring Injury,feed
 Manchester City,R. Cherki,doubtful,illness,2026-12-08,,,,api-football: UEFA Champions League fixture 1635626,Illness,feed
 Manchester United,B. Sesko,out,injury,2026-12-20,,,,api-football: Premier League fixture 1557517,Leg Injury,feed
@@ -359,10 +356,12 @@ Marseille,Emerson,out,injury,2026-12-13,,,,api-football: Ligue 1 fixture 1552854
 Monza,C. Ngonge,out,injury,2026-12-20,,,,api-football: Serie A fixture 1550246,Injury,feed
 Monza,P. Ciurria,out,injury,2026-12-20,,,,api-football: Serie A fixture 1550246,Injury,feed
 Monza,S. Birindelli,out,injury,2026-12-20,,,,api-football: Serie A fixture 1550246,Broken Ankle,feed
-Napoli,A. Buongiorno,out,injury,2026-12-13,,,,api-football: Serie A fixture 1550234,Knee Injury,feed
-Napoli,A. Meret,out,injury,2026-12-13,,,,api-football: Serie A fixture 1550234,Back Injury,feed
-Napoli,A. Vergara,out,injury,2026-12-13,,,,api-football: Serie A fixture 1550234,Injury,feed
-Napoli,David Neres,out,injury,2026-12-13,,,,api-football: Serie A fixture 1550234,Muscle Injury,feed
+Napoli,A. Buongiorno,out,injury,2026-12-20,,,,api-football: Serie A fixture 1550239,Knee Injury,feed
+Napoli,A. Meret,out,injury,2026-12-20,,,,api-football: Serie A fixture 1550239,Back Injury,feed
+Napoli,A. Vergara,out,injury,2026-12-20,,,,api-football: Serie A fixture 1550239,Injury,feed
+Napoli,Giovane,out,injury,2026-12-20,,,,api-football: Serie A fixture 1550239,Muscle Injury,feed
+Napoli,K. De Bruyne,out,injury,2026-12-20,,,,api-football: Serie A fixture 1550239,Ankle Injury,feed
+Napoli,S. Beukema,out,injury,2026-12-20,,,,api-football: Serie A fixture 1550239,Muscle Injury,feed
 Newcastle United,E. Jaouen,out,injury,2026-12-19,,,,api-football: Premier League fixture 1557519,Muscle Injury,feed
 Newcastle United,V. Livramento,out,injury,2026-12-19,,,,api-football: Premier League fixture 1557519,Hamstring Injury,feed
 Nice,A. Mendy,out,injury,2026-12-12,,,,api-football: Ligue 1 fixture 1552851,Knee Injury - ACL,feed
@@ -395,9 +394,9 @@ Real Betis,D. Ceballos,out,injury,2026-12-12,,,,api-football: La Liga fixture 15
 Real Betis,G. Lo Celso,out,injury,2026-12-12,,,,api-football: La Liga fixture 1570484,Knee Injury,feed
 Real Betis,Natan,out,injury,2026-12-12,,,,api-football: La Liga fixture 1570484,Muscle Injury,feed
 Real Betis,P. Fornals,out,injury,2026-12-12,,,,api-football: La Liga fixture 1570484,Muscle Injury,feed
-Real Madrid,A. Tchouameni,out,suspension,2026-12-13,,,,api-football: La Liga fixture 1570490,Red Card,feed
-Real Madrid,R. Asencio,out,injury,2026-12-13,,,,api-football: La Liga fixture 1570490,Broken Leg,feed
-Real Madrid,Rodrygo,out,injury,2026-12-13,,,,api-football: La Liga fixture 1570490,Knee Injury - ACL,feed
+Real Madrid,D. Huijsen,out,injury,2026-12-20,,,,api-football: La Liga fixture 1570497,Knee Injury,feed
+Real Madrid,R. Asencio,out,injury,2026-12-20,,,,api-football: La Liga fixture 1570497,Broken Leg,feed
+Real Madrid,Rodrygo,out,injury,2026-12-20,,,,api-football: La Liga fixture 1570497,Knee Injury - ACL,feed
 Real Sociedad,A. Barrenetxea,out,injury,2026-12-19,,,,api-football: La Liga fixture 1570495,Hamstring Injury,feed
 Real Sociedad,A. Odriozola,out,injury,2026-12-19,,,,api-football: La Liga fixture 1570495,Knee Injury - ACL,feed
 Real Sociedad,J. Ochieng,out,injury,2026-12-19,,,,api-football: La Liga fixture 1570495,Ankle Injury,feed
