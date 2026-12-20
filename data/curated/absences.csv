@@ -90,6 +90,7 @@ Bologna,A. Dovbyk,out,injury,2026-12-20,,,,api-football: Serie A fixture 1550240
 Bologna,E. Holm,out,injury,2026-12-20,,,,api-football: Serie A fixture 1550240,Thigh Injury,feed
 Bologna,J. Enem,out,injury,2026-12-20,,,,api-football: Serie A fixture 1550240,Achilles Tendon Injury,feed
 Bologna,L. Ferguson,out,injury,2026-12-20,,,,api-football: Serie A fixture 1550240,Muscle Injury,feed
+Bologna,R. Alhassane,out,illness,2026-12-20,,,,api-football: Serie A fixture 1550240,Illness,feed
 Bologna,R. Orsolini,out,injury,2026-12-20,,,,api-football: Serie A fixture 1550240,Chest Injury,feed
 Bologna,T. Pobega,out,suspension,2026-12-20,,,,api-football: Serie A fixture 1550240,Yellow Cards,feed
 Borussia Dortmund,D. Svensson,doubtful,injury,2026-12-19,,,,api-football: Bundesliga fixture 1575258,Hip Injury,feed
@@ -126,6 +127,7 @@ Burnley,J. Bruun Larsen,out,injury,2026-12-12,,,,api-football: Championship fixt
 Burnley,M. Trésor,out,other,2026-12-12,,,,api-football: Championship fixture 1563331,Fitness,feed
 Burnley,S. Sambo,out,injury,2026-12-12,,,,api-football: Championship fixture 1563331,Hand Injury,feed
 Cagliari,J. Liteta,out,injury,2026-12-20,,,,api-football: Serie A fixture 1550245,Knee Injury,feed
+Cagliari,K. Carlos,out,injury,2026-12-20,,,,api-football: Serie A fixture 1550245,Thigh Injury,feed
 Cagliari,M. Felici,out,injury,2026-12-20,,,,api-football: Serie A fixture 1550245,Knee Injury - ACL,feed
 Cagliari,P. Mendy,out,suspension,2026-12-20,,,,api-football: Serie A fixture 1550245,Red Card,feed
 Cagliari,R. Kofler,out,injury,2026-12-20,,,,api-football: Serie A fixture 1550245,Knee Injury,feed
@@ -167,7 +169,6 @@ Dinamo Zagreb,P. Tabinas,out,other,2026-12-10,,,,api-football: UEFA Europa Leagu
 Eintracht Frankfurt,M. Gotze,out,illness,2026-12-19,,,,api-football: Bundesliga fixture 1575259,Illness,feed
 Eintracht Frankfurt,N. Atubolu,out,illness,2026-12-19,,,,api-football: Bundesliga fixture 1575259,Illness,feed
 Eintracht Frankfurt,R. Koch,out,injury,2026-12-19,,,,api-football: Bundesliga fixture 1575259,Muscle Injury,feed
-Elche,A. Boayar,out,injury,2026-12-20,,,,api-football: La Liga fixture 1570493,Injury,feed
 Elche,F. Buonanotte,out,suspension,2026-12-20,,,,api-football: La Liga fixture 1570493,Suspended,feed
 Elche,F. Redondo Solari,out,suspension,2026-12-20,,,,api-football: La Liga fixture 1570493,Yellow Cards,feed
 Elche,T. Lemar,out,injury,2026-12-20,,,,api-football: La Liga fixture 1570493,Muscle Injury,feed
@@ -354,6 +355,7 @@ Manchester United,M. de Ligt,doubtful,injury,2026-12-20,,,,api-football: Premier
 Marseille,D. Cornelius,out,injury,2026-12-13,,,,api-football: Ligue 1 fixture 1552854,Hip Injury,feed
 Marseille,Emerson,out,injury,2026-12-13,,,,api-football: Ligue 1 fixture 1552854,Knee Injury,feed
 Monza,C. Ngonge,out,injury,2026-12-20,,,,api-football: Serie A fixture 1550246,Injury,feed
+Monza,M. Folorunsho,out,injury,2026-12-20,,,,api-football: Serie A fixture 1550246,Injury,feed
 Monza,P. Ciurria,out,injury,2026-12-20,,,,api-football: Serie A fixture 1550246,Injury,feed
 Monza,S. Birindelli,out,injury,2026-12-20,,,,api-football: Serie A fixture 1550246,Broken Ankle,feed
 Napoli,A. Buongiorno,out,injury,2026-12-20,,,,api-football: Serie A fixture 1550239,Knee Injury,feed
@@ -492,6 +494,7 @@ Telstar,E. Demircan,doubtful,injury,2026-12-18,,,,api-football: Eredivisie fixtu
 Telstar,G. Caschili,out,injury,2026-12-18,,,,api-football: Eredivisie fixture 1552268,Injury,feed
 Telstar,J. Seedorf,doubtful,injury,2026-12-18,,,,api-football: Eredivisie fixture 1552268,Injury,feed
 Telstar,T. Owusu,out,injury,2026-12-18,,,,api-football: Eredivisie fixture 1552268,Injury,feed
+Torino,D. Zapata,out,injury,2026-12-20,,,,api-football: Serie A fixture 1550245,Injury,feed
 Torino,F. Israel,out,injury,2026-12-20,,,,api-football: Serie A fixture 1550245,Shoulder Injury,feed
 Torino,P. Comuzzo,out,suspension,2026-12-20,,,,api-football: Serie A fixture 1550245,Red Card,feed
 Torino,R. Belghali,out,injury,2026-12-20,,,,api-football: Serie A fixture 1550245,Shoulder Injury,feed

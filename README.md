@@ -1,7 +1,7 @@
 # BVB Forecast · 2026/27
 
 <!-- generated:lastrun -->
-<p align="center"><a href="../../actions/workflows/update.yml"><img src="https://img.shields.io/badge/last%20pipeline%20run-19%20Dec%202026%2C%2023%3A15%20UTC%20%C2%B7%20304%2F304%20checks%20passed-FDE100?style=for-the-badge&labelColor=111111" alt="last pipeline run: 19 Dec 2026, 23:15 UTC · 304/304 checks passed"></a></p>
+<p align="center"><a href="../../actions/workflows/update.yml"><img src="https://img.shields.io/badge/last%20pipeline%20run-20%20Dec%202026%2C%2010%3A12%20UTC%20%C2%B7%20304%2F304%20checks%20passed-FDE100?style=for-the-badge&labelColor=111111" alt="last pipeline run: 20 Dec 2026, 10:12 UTC · 304/304 checks passed"></a></p>
 <!-- /generated:lastrun -->
 
 An open data product that forecasts **every Borussia Dortmund match** of the 2026/27 season (Bundesliga,
@@ -26,7 +26,7 @@ Champions League, DFB-Pokal) and **updates itself every day at 11:00**.
 
 <!-- generated:expected -->
 <table>
-  <tr><td colspan="2" align="center"><sub>As of 19 Dec 2026, 23:13 UTC (after Bundesliga matchday 14) · 10,000 simulated seasons</sub></td></tr>
+  <tr><td colspan="2" align="center"><sub>As of 20 Dec 2026, 10:10 UTC (after Bundesliga matchday 14) · 10,000 simulated seasons</sub></td></tr>
   <tr>
     <td align="center"><a href="#expected-outcome"><img src="https://img.shields.io/badge/Bundesliga-expected%203rd%20%C2%B7%2066%20pts-FDE100?style=for-the-badge&labelColor=111111" alt="Bundesliga: expected 3rd · 66 pts"></a></td>
     <td align="center"><a href="#expected-outcome"><img src="https://img.shields.io/badge/UCL%20league%20phase-expected%207th%20%C2%B7%2016%20pts-1F4E9C?style=for-the-badge&labelColor=111111" alt="UCL league phase: expected 7th · 16 pts"></a></td>
@@ -117,7 +117,7 @@ Log loss on the 2026/27 season so far: lower is better, and these matches were n
 | 🇩🇪 Bundesliga | 123 | 0.989 | – | 1.042 | **0.982** | 0.983 | 0.996 | 0.989 | 0.985 |
 | ⭐ Champions League | 108 | 0.903 | – | 1.032 | **0.896** | 0.919 | 0.905 | 0.900 | 0.931 |
 | 🏆 DFB-Pokal | 56 | 0.804 | – | 1.144 | 0.770 | **0.758** | 0.822 | 0.824 | 0.790 |
-| BVB matches | 23 | 0.882 | – | 1.023 | 0.882 | **0.844** | 0.889 | 0.897 | 0.869 |
+| BVB matches | 23 | 0.882 | – | 1.023 | 0.882 | **0.845** | 0.889 | 0.897 | 0.869 |
 
 The model clearly beats the base rates. On the 287 Bundesliga, DFB-Pokal and Champions League matches of the test season, the best single model is the Elo (0.908) and the blend is +0.012 against it (95% interval -0.010 to +0.032), within the noise. It is 0.007 behind the bookmakers on matches with odds, as expected for a model without line-ups.
 <!-- /generated:accuracy -->
@@ -213,8 +213,8 @@ uv run --group pdf bvb-predict gameday    # one-page PDF for the next BVB match 
 ```
 
 <!-- generated:quickstart -->
-The repository contains published outputs as of 19 Dec 2026, 23:13 UTC, so the app runs without a pipeline run.
-`uv run bvb-predict run --as-of 2026-12-19T23:13:24Z` reproduces them; without `--as-of` the run uses the
+The repository contains published outputs as of 20 Dec 2026, 10:10 UTC, so the app runs without a pipeline run.
+`uv run bvb-predict run --as-of 2026-12-20T10:10:10Z` reproduces them; without `--as-of` the run uses the
 current time.
 <!-- /generated:quickstart -->
 
