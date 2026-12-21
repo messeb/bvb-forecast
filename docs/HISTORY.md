@@ -42,7 +42,7 @@ end level, a win tip earns more ([formula](methods/match-models.md#6-the-tip)).
 | Tue&nbsp;1&nbsp;Sep | 🏆 Hamburg Eimsbütteler BC – **BVB** | 1:3 | 0:5 | 🟩⁠🟩⁠🟩⁠🟩⁠🟩⁠🟩⁠🟩⁠🟩⁠⬜⁠🟥<br>82% · 11% · 7% | ✅ 2 |
 | Sat&nbsp;29&nbsp;Aug | 🇩🇪 **BVB** – HSV | 2:0 | 2:0 | 🟩⁠🟩⁠🟩⁠🟩⁠🟩⁠🟩⁠⬜⁠⬜⁠🟥⁠🟥<br>64% · 21% · 15% | 🎯 4 |
 
-<sub>As of 20 Dec 2026, 10:10 UTC.</sub>
+<sub>As of 21 Dec 2026, 10:12 UTC.</sub>
 
 ## Where the tips come from
 
