@@ -143,6 +143,7 @@ Celtic,M. Baur,out,injury,2026-12-10,,,,api-football: UEFA Europa League fixture
 Celtic,S. Mheuka,out,other,2026-12-10,,,,api-football: UEFA Europa League fixture 1636313,Off the Roster,feed
 Chelsea,A. Anselmino,out,injury,2026-12-21,,,,api-football: Premier League fixture 1557521,Thigh Injury,feed
 Chelsea,E. Emegha,out,injury,2026-12-21,,,,api-football: Premier League fixture 1557521,Hamstring Injury,feed
+Chelsea,J. Gittens,doubtful,injury,2026-12-21,,,,api-football: Premier League fixture 1557521,Ankle Injury,feed
 Chelsea,J. Hato,out,injury,2026-12-21,,,,api-football: Premier League fixture 1557521,Back Injury,feed
 Chelsea,R. James,out,injury,2026-12-21,,,,api-football: Premier League fixture 1557521,Knee Injury,feed
 Club Brugge,J. Ordonez,out,injury,2026-12-08,,,,api-football: UEFA Champions League fixture 1635699,Foot Injury,feed
@@ -275,7 +276,7 @@ Kasimpasa,G. Frimpong,out,injury,2026-12-18,,,,api-football: Süper Lig fixture 
 Kasimpasa,K. Corekci,out,injury,2026-12-18,,,,api-football: Süper Lig fixture 1584507,Achilles Tendon Injury,feed
 Kasimpasa,K. Demirbay,out,suspension,2026-12-18,,,,api-football: Süper Lig fixture 1584507,Yellow Cards,feed
 Kasimpasa,K. Mouanga,out,injury,2026-12-18,,,,api-football: Süper Lig fixture 1584507,Muscle Injury,feed
-Kocaelispor,D. Agyei,doubtful,injury,2026-12-21,,,,api-football: Süper Lig fixture 1584510,Hamstring Injury,feed
+Kocaelispor,D. Agyei,out,injury,2026-12-21,,,,api-football: Süper Lig fixture 1584510,Hamstring Injury,feed
 Kocaelispor,M. Haidara,out,injury,2026-12-21,,,,api-football: Süper Lig fixture 1584510,Muscle Injury,feed
 Kocaelispor,Show,out,injury,2026-12-21,,,,api-football: Süper Lig fixture 1584510,Muscle Injury,feed
 Konyaspor,A. Bosluk,out,suspension,2026-12-19,,,,api-football: Süper Lig fixture 1584508,Red Card,feed
@@ -504,9 +505,7 @@ Tottenham Hotspur,T. Adarabioyo,out,injury,2026-12-19,,,,api-football: Premier L
 Tottenham Hotspur,W. Odobert,out,injury,2026-12-19,,,,api-football: Premier League fixture 1557523,Knee Injury - ACL,feed
 Tottenham Hotspur,X. Simons,out,injury,2026-12-19,,,,api-football: Premier League fixture 1557523,Knee Injury - ACL,feed
 Toulouse,R. Nicolaisen,out,injury,2026-12-11,,,,api-football: Ligue 1 fixture 1552847,Knee Injury,feed
-Trabzonspor,A. Batagov,out,injury,2026-12-21,,,,api-football: Süper Lig fixture 1584510,Knee Injury,feed
 Trabzonspor,Fabinho,out,suspension,2026-12-21,,,,api-football: Süper Lig fixture 1584510,Yellow Cards,feed
-Trabzonspor,M. Salah,out,injury,2026-12-21,,,,api-football: Süper Lig fixture 1584510,Hamstring Injury,feed
 Trabzonspor,O. Yokuslu,out,injury,2026-12-21,,,,api-football: Süper Lig fixture 1584510,Knee Injury,feed
 Troyes,A. Phliponeau,out,injury,2026-12-12,,,,api-football: Ligue 1 fixture 1552848,Hip Injury,feed
 Troyes,I. Boura,out,injury,2026-12-12,,,,api-football: Ligue 1 fixture 1552848,Muscle Injury,feed
