@@ -54,10 +54,10 @@ Anderlecht,L. Hey,out,injury,2026-12-10,,,,api-football: UEFA Europa League fixt
 Angers,B. Diatta,out,injury,2026-12-12,,,,api-football: Ligue 1 fixture 1552846,Ankle Injury,feed
 Angers,M. Gernigon,out,injury,2026-12-12,,,,api-football: Ligue 1 fixture 1552846,Muscle Injury,feed
 Arsenal,B. Saka,out,injury,2026-12-20,,,,api-football: Premier League fixture 1557517,Thigh Injury,feed
-Aston Villa,A. Garnacho,out,other,2026-12-21,,,,api-football: Premier League fixture 1557521,Loan Agreement,feed
-Aston Villa,A. Onana,out,injury,2026-12-21,,,,api-football: Premier League fixture 1557521,Knee Injury - ACL,feed
-Aston Villa,L. Goretzka,out,injury,2026-12-21,,,,api-football: Premier League fixture 1557521,Muscle Injury,feed
-Aston Villa,V. Lindelof,out,injury,2026-12-21,,,,api-football: Premier League fixture 1557521,Muscle Injury,feed
+Aston Villa,A. Onana,out,injury,2026-12-26,,,,api-football: Premier League fixture 1557527,Knee Injury - ACL,feed
+Aston Villa,Joao Gomes,out,suspension,2026-12-26,,,,api-football: Premier League fixture 1557527,Red Card,feed
+Aston Villa,L. Goretzka,out,injury,2026-12-26,,,,api-football: Premier League fixture 1557527,Muscle Injury,feed
+Aston Villa,V. Lindelof,out,injury,2026-12-26,,,,api-football: Premier League fixture 1557527,Hamstring Injury,feed
 Atalanta,G. Raspadori,out,injury,2026-12-20,,,,api-football: Serie A fixture 1550239,Muscle Injury,feed
 Atalanta,I. Hien,out,injury,2026-12-20,,,,api-football: Serie A fixture 1550239,Muscle Injury,feed
 Atalanta,M. Carnesecchi,out,injury,2026-12-20,,,,api-football: Serie A fixture 1550239,Knee Injury,feed
@@ -103,22 +103,20 @@ Borussia Dortmund,S. Inacio,out,injury,2026-12-19,,,,api-football: Bundesliga fi
 Borussia Mönchengladbach,D. Hashioka,out,injury,2026-12-20,,,,api-football: Bundesliga fixture 1575263,Muscle Injury,feed
 Borussia Mönchengladbach,E. Leopold,out,injury,2026-12-20,,,,api-football: Bundesliga fixture 1575263,Knee Injury - ACL,feed
 Borussia Mönchengladbach,L. Ullrich,out,injury,2026-12-20,,,,api-football: Bundesliga fixture 1575263,Broken Collarbone,feed
-Bournemouth,A. Toth,out,injury,2026-12-19,,,,api-football: Premier League fixture 1557518,Muscle Injury,feed
-Bournemouth,J. Araujo,out,injury,2026-12-19,,,,api-football: Premier League fixture 1557518,Thigh Injury,feed
-Bournemouth,J. Sanchez,out,injury,2026-12-19,,,,api-football: Premier League fixture 1557518,Ankle Injury,feed
-Brentford,A. Hickey,out,injury,2026-12-19,,,,api-football: Premier League fixture 1557519,Hamstring Injury,feed
-Brentford,C. Wilson,out,injury,2026-12-19,,,,api-football: Premier League fixture 1557519,Foot Injury,feed
-Brentford,J. Schuster,out,injury,2026-12-19,,,,api-football: Premier League fixture 1557519,Foot Injury,feed
-Brentford,K. Furo,out,injury,2026-12-19,,,,api-football: Premier League fixture 1557519,Surgery,feed
-Brentford,N. Collins,out,injury,2026-12-19,,,,api-football: Premier League fixture 1557519,Knee Injury,feed
-Brentford,R. Henry,out,injury,2026-12-19,,,,api-football: Premier League fixture 1557519,Hip Injury,feed
-Brighton,E. Ferguson,out,injury,2026-12-20,,,,api-football: Premier League fixture 1557520,Ankle Injury,feed
-Brighton,K. Mitoma,out,injury,2026-12-20,,,,api-football: Premier League fixture 1557520,Hamstring Injury,feed
-Brighton,L. Dunk,out,injury,2026-12-20,,,,api-football: Premier League fixture 1557520,Hip Injury,feed
-Brighton,M. Yalcouye,out,injury,2026-12-20,,,,api-football: Premier League fixture 1557520,Knee Injury,feed
-Brighton,P. Struijk,doubtful,injury,2026-12-20,,,,api-football: Premier League fixture 1557520,Injury,feed
-Brighton,S. Tzimas,doubtful,injury,2026-12-20,,,,api-football: Premier League fixture 1557520,Knee Injury,feed
-Brighton,Z. Yohanna,out,injury,2026-12-20,,,,api-football: Premier League fixture 1557520,Thigh Injury,feed
+Bournemouth,A. Toth,out,injury,2026-12-26,,,,api-football: Premier League fixture 1557536,Hamstring Injury,feed
+Bournemouth,J. Sanchez,out,injury,2026-12-26,,,,api-football: Premier League fixture 1557536,Ankle Injury,feed
+Brentford,A. Hickey,out,injury,2026-12-26,,,,api-football: Premier League fixture 1557533,Hamstring Injury,feed
+Brentford,C. Kelleher,out,suspension,2026-12-26,,,,api-football: Premier League fixture 1557533,Red Card,feed
+Brentford,C. Wilson,out,injury,2026-12-26,,,,api-football: Premier League fixture 1557533,Foot Injury,feed
+Brentford,J. Schuster,out,injury,2026-12-26,,,,api-football: Premier League fixture 1557533,Foot Injury,feed
+Brentford,N. Collins,out,injury,2026-12-26,,,,api-football: Premier League fixture 1557533,Knee Injury,feed
+Brentford,R. Henry,out,injury,2026-12-26,,,,api-football: Premier League fixture 1557533,Hip Injury,feed
+Brighton,E. Ferguson,out,injury,2026-12-26,,,,api-football: Premier League fixture 1557531,Ankle Injury,feed
+Brighton,K. Mitoma,out,injury,2026-12-26,,,,api-football: Premier League fixture 1557531,Hamstring Injury,feed
+Brighton,L. Dunk,out,injury,2026-12-26,,,,api-football: Premier League fixture 1557531,Hip Injury,feed
+Brighton,M. Yalcouye,out,injury,2026-12-26,,,,api-football: Premier League fixture 1557531,Knee Injury,feed
+Brighton,S. Tzimas,out,injury,2026-12-26,,,,api-football: Premier League fixture 1557531,Knee Injury,feed
+Brighton,Z. Yohanna,out,injury,2026-12-26,,,,api-football: Premier League fixture 1557531,Thigh Injury,feed
 Burnley,A. Barnes,out,injury,2026-12-12,,,,api-football: Championship fixture 1563331,Muscle Bruise,feed
 Burnley,D. Satpaev,out,injury,2026-12-12,,,,api-football: Championship fixture 1563331,Muscle Bruise,feed
 Burnley,H. Mejbri,out,injury,2026-12-12,,,,api-football: Championship fixture 1563331,Hamstring Injury,feed
@@ -179,8 +177,8 @@ Erzurumspor,N. Mujakic,doubtful,injury,2026-12-19,,,,api-football: Süper Lig fi
 Espanol,A. Calatrava,out,injury,2026-12-19,,,,api-football: La Liga fixture 1570502,Knee Injury - ACL,feed
 Espanol,G. Moscardo,out,injury,2026-12-19,,,,api-football: La Liga fixture 1570502,Knee Injury - ACL,feed
 Espanol,K. Garcia,out,injury,2026-12-19,,,,api-football: La Liga fixture 1570502,Hamstring Injury,feed
-Everton,C. Norgaard,out,injury,2026-12-20,,,,api-football: Premier League fixture 1557525,Achilles Tendon Injury,feed
-Everton,H. Hackney,doubtful,injury,2026-12-20,,,,api-football: Premier League fixture 1557525,Knock,feed
+Everton,C. Norgaard,out,injury,2026-12-26,,,,api-football: Premier League fixture 1557530,Achilles Tendon Injury,feed
+Everton,J. Garner,out,suspension,2026-12-26,,,,api-football: Premier League fixture 1557530,Yellow Cards,feed
 Excelsior,N. Naujoks,out,other,2026-12-19,,,,api-football: Eredivisie fixture 1552262,Health Problems,feed
 Eyupspor,A. Abdullahi,doubtful,injury,2026-12-19,,,,api-football: Süper Lig fixture 1584508,Injury,feed
 Eyupspor,B. Boutobba,doubtful,injury,2026-12-19,,,,api-football: Süper Lig fixture 1584508,Injury,feed
@@ -222,12 +220,12 @@ Fiorentina,R. Sottil,out,injury,2026-12-20,,,,api-football: Serie A fixture 1550
 Fiorentina,V. Valdepenas,out,injury,2026-12-20,,,,api-football: Serie A fixture 1550240,Muscle Injury,feed
 Frosinone,I. Monterisi,out,suspension,2026-12-18,,,,api-football: Serie A fixture 1550241,Yellow Cards,feed
 Frosinone,O. Fayed,out,injury,2026-12-18,,,,api-football: Serie A fixture 1550241,Muscle Injury,feed
-Fulham,B. Lecomte,out,injury,2026-12-19,,,,api-football: Premier League fixture 1557522,Achilles Tendon Injury,feed
-Fulham,E. Smith Rowe,out,injury,2026-12-19,,,,api-football: Premier League fixture 1557522,Injury,feed
-Fulham,H. Larsson,out,injury,2026-12-19,,,,api-football: Premier League fixture 1557522,Muscle Injury,feed
-Fulham,J. King,out,injury,2026-12-19,,,,api-football: Premier League fixture 1557522,Ankle Injury,feed
-Fulham,O. Bobb,out,injury,2026-12-19,,,,api-football: Premier League fixture 1557522,Groin Injury,feed
-Fulham,R. Sessegnon,out,injury,2026-12-19,,,,api-football: Premier League fixture 1557522,Hamstring Injury,feed
+Fulham,A. Robinson,out,suspension,2026-12-26,,,,api-football: Premier League fixture 1557531,Red Card,feed
+Fulham,B. Lecomte,out,injury,2026-12-26,,,,api-football: Premier League fixture 1557531,Achilles Tendon Injury,feed
+Fulham,J. King,out,injury,2026-12-26,,,,api-football: Premier League fixture 1557531,Ankle Injury,feed
+Fulham,O. Bobb,out,injury,2026-12-26,,,,api-football: Premier League fixture 1557531,Groin Injury,feed
+Fulham,R. Sessegnon,out,injury,2026-12-26,,,,api-football: Premier League fixture 1557531,Hamstring Injury,feed
+Fulham,S. Charles,out,suspension,2026-12-26,,,,api-football: Premier League fixture 1557531,Yellow Cards,feed
 Galatasaray,R. Leao,out,injury,2026-12-19,,,,api-football: Süper Lig fixture 1584505,Muscle Injury,feed
 Galatasaray,V. Osimhen,out,injury,2026-12-19,,,,api-football: Süper Lig fixture 1584505,Knee Injury,feed
 Gaziantep,F. Bavuk,out,injury,2026-12-20,,,,api-football: Süper Lig fixture 1584509,Hamstring Injury,feed
@@ -265,8 +263,8 @@ Inter,A. Diouf,out,injury,2026-12-18,,,,api-football: Serie A fixture 1550243,Mu
 Inter,C. Augusto,out,injury,2026-12-18,,,,api-football: Serie A fixture 1550243,Calf Injury,feed
 Inter,H. Calhanoglu,out,injury,2026-12-18,,,,api-football: Serie A fixture 1550243,Muscle Injury,feed
 Inter,P. Zielinski,out,injury,2026-12-18,,,,api-football: Serie A fixture 1550243,Foot Injury,feed
-Ipswich,D. Furlong,out,injury,2026-12-20,,,,api-football: Premier League fixture 1557520,Knee Injury,feed
-Ipswich,E. Palacios,out,injury,2026-12-20,,,,api-football: Premier League fixture 1557520,Hamstring Injury,feed
+Ipswich,D. Furlong,out,injury,2026-12-26,,,,api-football: Premier League fixture 1557533,Knee Injury,feed
+Ipswich,E. Palacios,out,injury,2026-12-26,,,,api-football: Premier League fixture 1557533,Hamstring Injury,feed
 Juventus,J. Cabal,out,injury,2026-12-19,,,,api-football: Serie A fixture 1550238,Thigh Injury,feed
 Juventus,K. Grabara,out,injury,2026-12-19,,,,api-football: Serie A fixture 1550238,Knee Injury - ACL,feed
 Juventus,K. Thuram,out,injury,2026-12-19,,,,api-football: Serie A fixture 1550238,Knee Injury,feed
@@ -300,14 +298,16 @@ Lecce,I. Ilic,out,injury,2026-12-18,,,,api-football: Serie A fixture 1550243,Thi
 Lecce,M. Berisha,out,injury,2026-12-18,,,,api-football: Serie A fixture 1550243,Thigh Injury,feed
 Lecce,O. Gandelman,out,injury,2026-12-18,,,,api-football: Serie A fixture 1550243,Back Injury,feed
 Lecce,S. Pierotti,out,injury,2026-12-18,,,,api-football: Serie A fixture 1550243,Ankle Injury,feed
-Leeds,B. Aaronson,out,injury,2026-12-19,,,,api-football: Premier League fixture 1557522,Foot Injury,feed
-Leeds,M. Joseph,out,injury,2026-12-19,,,,api-football: Premier League fixture 1557522,Knee Injury - ACL,feed
-Leeds,N. Okafor,out,injury,2026-12-19,,,,api-football: Premier League fixture 1557522,Groin Injury,feed
-Leicester,B. Nelson,out,other,2026-12-19,,,,api-football: League One fixture 1564470,Jumpers Knee,feed
-Leicester,C. McFarlane,out,injury,2026-12-19,,,,api-football: League One fixture 1564470,Ankle Injury,feed
-Leicester,J. Stolarczyk,out,other,2026-12-19,,,,api-football: League One fixture 1564470,Jumpers Knee,feed
-Leicester,L. Hutchinson,out,other,2026-12-19,,,,api-football: League One fixture 1564470,Wound,feed
-Leicester,L. Thomas,out,other,2026-12-19,,,,api-football: League One fixture 1564470,Wound,feed
+Leeds,A. Stach,doubtful,injury,2026-12-26,,,,api-football: Premier League fixture 1557527,Rib Injury,feed
+Leeds,B. Aaronson,out,injury,2026-12-26,,,,api-football: Premier League fixture 1557527,Foot Injury,feed
+Leeds,E. Ampadu,out,suspension,2026-12-26,,,,api-football: Premier League fixture 1557527,Yellow Cards,feed
+Leeds,G. Gudmundsson,doubtful,injury,2026-12-26,,,,api-football: Premier League fixture 1557527,Groin Injury,feed
+Leeds,J. Bahoya,doubtful,injury,2026-12-26,,,,api-football: Premier League fixture 1557527,Groin Injury,feed
+Leeds,M. Joseph,out,injury,2026-12-26,,,,api-football: Premier League fixture 1557527,Knee Injury - ACL,feed
+Leicester,B. Nelson,out,other,2026-12-26,,,,api-football: League One fixture 1564479,Jumpers Knee,feed
+Leicester,C. McFarlane,out,other,2026-12-26,,,,api-football: League One fixture 1564479,Sprained Ankle,feed
+Leicester,J. Stolarczyk,out,other,2026-12-26,,,,api-football: League One fixture 1564479,Jumpers Knee,feed
+Leicester,L. Thomas,out,other,2026-12-26,,,,api-football: League One fixture 1564479,Wound,feed
 Levante,D. Requena,out,suspension,2026-12-20,,,,api-football: La Liga fixture 1570498,Yellow Cards,feed
 Levante,J. Toljan,out,injury,2026-12-20,,,,api-football: La Liga fixture 1570498,Hamstring Injury,feed
 Levante,M. Sanchez,out,injury,2026-12-20,,,,api-football: La Liga fixture 1570498,Knee Injury,feed
@@ -323,11 +323,11 @@ Liverpool,R. Gravenberch,out,injury,2026-12-19,,,,api-football: Premier League f
 Liverpool,V. van Dijk,out,injury,2026-12-19,,,,api-football: Premier League fixture 1557523,Knee Injury,feed
 Liverpool,W. Endo,out,injury,2026-12-19,,,,api-football: Premier League fixture 1557523,Injury,feed
 Lorient,N. Adjei,out,injury,2026-12-13,,,,api-football: Ligue 1 fixture 1552850,Foot Injury,feed
-Luton,G. Kodua,out,injury,2026-12-19,,,,api-football: League One fixture 1564471,Hamstring Injury,feed
-Luton,K. Naismith,out,other,2026-12-19,,,,api-football: League One fixture 1564471,Wound,feed
-Luton,K. Palmer,out,suspension,2026-12-19,,,,api-football: League One fixture 1564471,Yellow Card,feed
-Luton,S. Morris,out,injury,2026-12-19,,,,api-football: League One fixture 1564471,Hamstring Injury,feed
-Luton,S. Sandal,out,other,2026-12-19,,,,api-football: League One fixture 1564471,Jumpers Knee,feed
+Luton,G. Kodua,out,injury,2026-12-26,,,,api-football: League One fixture 1564480,Hamstring Injury,feed
+Luton,K. Naismith,out,other,2026-12-26,,,,api-football: League One fixture 1564480,Wound,feed
+Luton,K. Palmer,out,suspension,2026-12-26,,,,api-football: League One fixture 1564480,Yellow Card,feed
+Luton,S. Morris,out,injury,2026-12-26,,,,api-football: League One fixture 1564480,Hamstring Injury,feed
+Luton,S. Sandal,out,other,2026-12-26,,,,api-football: League One fixture 1564480,Jumpers Knee,feed
 Lyon,A. Gomes Rodriguez,out,injury,2026-12-13,,,,api-football: Ligue 1 fixture 1552854,Muscle Injury,feed
 Lyon,C. Mata,out,injury,2026-12-13,,,,api-football: Ligue 1 fixture 1552854,Muscle Injury,feed
 Lyon,L. Diarra,out,injury,2026-12-13,,,,api-football: Ligue 1 fixture 1552854,Injury,feed
@@ -456,7 +456,7 @@ Slovan Bratislava,A. Yirajang,out,injury,2026-12-09,,,,api-football: UEFA Champi
 Slovan Bratislava,J. Medvedev,out,other,2026-12-09,,,,api-football: UEFA Champions League fixture 1635732,Off the Roster,feed
 Slovan Bratislava,M. Kianga,out,other,2026-12-09,,,,api-football: UEFA Champions League fixture 1635732,Off the Roster,feed
 Slovan Bratislava,M. Kukharevych,out,other,2026-12-09,,,,api-football: UEFA Champions League fixture 1635732,Off the Roster,feed
-Southampton,C. Jander,out,suspension,2026-12-19,,,,api-football: Championship fixture 1563342,Red Card,feed
+Southampton,C. Jander,out,suspension,2026-12-26,,,,api-football: Championship fixture 1563350,Red Card,feed
 Sparta Rotterdam,M. Brouwer,out,injury,2026-12-19,,,,api-football: Eredivisie fixture 1552267,Ankle Injury,feed
 Sparta Rotterdam,T. Quintero,out,injury,2026-12-19,,,,api-football: Eredivisie fixture 1552267,Thigh Injury,feed
 Sporting CP,F. Ioannidis,out,injury,2026-12-08,,,,api-football: UEFA Champions League fixture 1635615,Injury,feed
@@ -474,16 +474,16 @@ Sturm Graz,D. Khudyakov,out,injury,2026-12-10,,,,api-football: UEFA Europa Leagu
 Sturm Graz,L. Grgic,out,injury,2026-12-10,,,,api-football: UEFA Europa League fixture 1636221,Knee Injury - ACL,feed
 Sturm Graz,N. Geyrhofer,out,other,2026-12-10,,,,api-football: UEFA Europa League fixture 1636221,Off the Roster,feed
 Sturm Graz,S. Wlodarczyk,out,other,2026-12-10,,,,api-football: UEFA Europa League fixture 1636221,Off the Roster,feed
-Sunderland,A. Browne,out,injury,2026-12-20,,,,api-football: Premier League fixture 1557526,Ankle Injury,feed
-Sunderland,C. Rigg,doubtful,injury,2026-12-20,,,,api-football: Premier League fixture 1557526,Injury,feed
-Sunderland,C. Talbi,out,injury,2026-12-20,,,,api-football: Premier League fixture 1557526,Muscle Injury,feed
-Sunderland,D. Ballard,out,injury,2026-12-20,,,,api-football: Premier League fixture 1557526,Muscle Injury,feed
-Sunderland,E. Le Fee,doubtful,injury,2026-12-20,,,,api-football: Premier League fixture 1557526,Muscle Injury,feed
-Sunderland,G. Xhaka,out,injury,2026-12-20,,,,api-football: Premier League fixture 1557526,Calf Injury,feed
-Sunderland,N. Sadiki,doubtful,injury,2026-12-20,,,,api-football: Premier League fixture 1557526,Calf Injury,feed
-Sunderland,O. Alderete,out,personal,2026-12-20,,,,api-football: Premier League fixture 1557526,Personal Reasons,feed
-Sunderland,R. Mundle,out,injury,2026-12-20,,,,api-football: Premier League fixture 1557526,Knee Injury,feed
-Sunderland,W. Isidor,doubtful,injury,2026-12-20,,,,api-football: Premier League fixture 1557526,Muscle Injury,feed
+Sunderland,A. Browne,out,injury,2026-12-26,,,,api-football: Premier League fixture 1557530,Ankle Injury,feed
+Sunderland,B. Brobbey,out,injury,2026-12-26,,,,api-football: Premier League fixture 1557530,Thigh Injury,feed
+Sunderland,C. Rigg,doubtful,injury,2026-12-26,,,,api-football: Premier League fixture 1557530,Injury,feed
+Sunderland,C. Talbi,out,injury,2026-12-26,,,,api-football: Premier League fixture 1557530,Muscle Injury,feed
+Sunderland,D. Ballard,out,injury,2026-12-26,,,,api-football: Premier League fixture 1557530,Muscle Injury,feed
+Sunderland,E. Le Fee,doubtful,injury,2026-12-26,,,,api-football: Premier League fixture 1557530,Muscle Injury,feed
+Sunderland,G. Xhaka,out,injury,2026-12-26,,,,api-football: Premier League fixture 1557530,Calf Injury,feed
+Sunderland,O. Alderete,out,personal,2026-12-26,,,,api-football: Premier League fixture 1557530,Personal Reasons,feed
+Sunderland,R. Mundle,out,injury,2026-12-26,,,,api-football: Premier League fixture 1557530,Knee Injury,feed
+Sunderland,W. Isidor,doubtful,injury,2026-12-26,,,,api-football: Premier League fixture 1557530,Muscle Injury,feed
 TSG Hoffenheim,A. Hajdari,out,injury,2026-12-20,,,,api-football: Bundesliga fixture 1575262,Foot Injury,feed
 TSG Hoffenheim,Bernardo,out,injury,2026-12-20,,,,api-football: Bundesliga fixture 1575262,Muscle Injury,feed
 TSG Hoffenheim,N. De Cat,out,injury,2026-12-20,,,,api-football: Bundesliga fixture 1575262,Knee Injury,feed
@@ -498,12 +498,11 @@ Torino,D. Zapata,out,injury,2026-12-20,,,,api-football: Serie A fixture 1550245,
 Torino,F. Israel,out,injury,2026-12-20,,,,api-football: Serie A fixture 1550245,Shoulder Injury,feed
 Torino,P. Comuzzo,out,suspension,2026-12-20,,,,api-football: Serie A fixture 1550245,Red Card,feed
 Torino,R. Belghali,out,injury,2026-12-20,,,,api-football: Serie A fixture 1550245,Shoulder Injury,feed
-Tottenham Hotspur,L. Williams-Barnett,out,other,2026-12-19,,,,api-football: Premier League fixture 1557523,Rest,feed
-Tottenham Hotspur,M. Mudryk,out,injury,2026-12-19,,,,api-football: Premier League fixture 1557523,Calf Injury,feed
-Tottenham Hotspur,Savio,out,injury,2026-12-19,,,,api-football: Premier League fixture 1557523,Muscle Injury,feed
-Tottenham Hotspur,T. Adarabioyo,out,injury,2026-12-19,,,,api-football: Premier League fixture 1557523,Calf Injury,feed
-Tottenham Hotspur,W. Odobert,out,injury,2026-12-19,,,,api-football: Premier League fixture 1557523,Knee Injury - ACL,feed
-Tottenham Hotspur,X. Simons,out,injury,2026-12-19,,,,api-football: Premier League fixture 1557523,Knee Injury - ACL,feed
+Tottenham Hotspur,M. Mudryk,out,injury,2026-12-26,,,,api-football: Premier League fixture 1557536,Calf Injury,feed
+Tottenham Hotspur,Savio,out,injury,2026-12-26,,,,api-football: Premier League fixture 1557536,Muscle Injury,feed
+Tottenham Hotspur,T. Adarabioyo,out,injury,2026-12-26,,,,api-football: Premier League fixture 1557536,Calf Injury,feed
+Tottenham Hotspur,W. Odobert,out,injury,2026-12-26,,,,api-football: Premier League fixture 1557536,Knee Injury - ACL,feed
+Tottenham Hotspur,X. Simons,out,injury,2026-12-26,,,,api-football: Premier League fixture 1557536,Knee Injury - ACL,feed
 Toulouse,R. Nicolaisen,out,injury,2026-12-11,,,,api-football: Ligue 1 fixture 1552847,Knee Injury,feed
 Trabzonspor,Fabinho,out,suspension,2026-12-21,,,,api-football: Süper Lig fixture 1584510,Yellow Cards,feed
 Trabzonspor,O. Yokuslu,out,injury,2026-12-21,,,,api-football: Süper Lig fixture 1584510,Knee Injury,feed
@@ -548,12 +547,11 @@ Villarreal,A. Diatta,out,injury,2026-12-19,,,,api-football: La Liga fixture 1570
 Villarreal,N. Saliba,out,injury,2026-12-19,,,,api-football: La Liga fixture 1570499,Ankle Injury,feed
 Villarreal,R. Veiga,out,injury,2026-12-19,,,,api-football: La Liga fixture 1570499,Knee Injury,feed
 Villarreal,T. Buchanan,out,injury,2026-12-19,,,,api-football: La Liga fixture 1570499,Hamstring Injury,feed
-West Ham,E. Austbö,out,injury,2026-12-19,,,,api-football: Championship fixture 1563335,Injury,feed
-West Ham,K. Lamadrid,out,injury,2026-12-19,,,,api-football: Championship fixture 1563335,Knee Injury,feed
+West Ham,K. Lamadrid,out,other,2026-12-26,,,,api-football: Championship fixture 1563357,Jumpers Knee,feed
 Willem II,A. Lachkar,out,injury,2026-12-18,,,,api-football: Eredivisie fixture 1552268,Groin Injury,feed
 Willem II,F. Stam,out,injury,2026-12-18,,,,api-football: Eredivisie fixture 1552268,Leg Injury,feed
 Willem II,J. Hoogma,out,injury,2026-12-18,,,,api-football: Eredivisie fixture 1552268,Knee Injury,feed
 Willem II,M. Delanghe,doubtful,injury,2026-12-18,,,,api-football: Eredivisie fixture 1552268,Injury,feed
 Willem II,T. Didillon Hodl,doubtful,injury,2026-12-18,,,,api-football: Eredivisie fixture 1552268,Hamstring Injury,feed
 Willem II,U. van Aalst,doubtful,injury,2026-12-18,,,,api-football: Eredivisie fixture 1552268,Shoulder Injury,feed
-Wolves,R. Jiménez,out,other,2026-12-19,,,,api-football: Championship fixture 1563341,Jumpers Knee,feed
+Wolves,R. Jiménez,out,other,2026-12-26,,,,api-football: Championship fixture 1563358,Jumpers Knee,feed
