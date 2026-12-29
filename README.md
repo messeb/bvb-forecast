@@ -1,7 +1,7 @@
 # BVB Forecast · 2026/27
 
 <!-- generated:lastrun -->
-<p align="center"><a href="../../actions/workflows/update.yml"><img src="https://img.shields.io/badge/last%20pipeline%20run-28%20Dec%202026%2C%2020%3A45%20UTC%20%C2%B7%20304%2F304%20checks%20passed-FDE100?style=for-the-badge&labelColor=111111" alt="last pipeline run: 28 Dec 2026, 20:45 UTC · 304/304 checks passed"></a></p>
+<p align="center"><a href="../../actions/workflows/update.yml"><img src="https://img.shields.io/badge/last%20pipeline%20run-29%20Dec%202026%2C%2017%3A53%20UTC%20%C2%B7%20304%2F304%20checks%20passed-FDE100?style=for-the-badge&labelColor=111111" alt="last pipeline run: 29 Dec 2026, 17:53 UTC · 304/304 checks passed"></a></p>
 <!-- /generated:lastrun -->
 
 An open data product that forecasts **every Borussia Dortmund match** of the 2026/27 season (Bundesliga,
@@ -26,7 +26,7 @@ Champions League, DFB-Pokal) and **updates itself every day at 11:00**.
 
 <!-- generated:expected -->
 <table>
-  <tr><td colspan="2" align="center"><sub>As of 28 Dec 2026, 20:43 UTC (after Bundesliga matchday 14) · 10,000 simulated seasons</sub></td></tr>
+  <tr><td colspan="2" align="center"><sub>As of 29 Dec 2026, 17:51 UTC (after Bundesliga matchday 14) · 10,000 simulated seasons</sub></td></tr>
   <tr>
     <td align="center"><a href="#expected-outcome"><img src="https://img.shields.io/badge/Bundesliga-expected%203rd%20%C2%B7%2065%20pts-FDE100?style=for-the-badge&labelColor=111111" alt="Bundesliga: expected 3rd · 65 pts"></a></td>
     <td align="center"><a href="#expected-outcome"><img src="https://img.shields.io/badge/UCL%20league%20phase-expected%207th%20%C2%B7%2016%20pts-1F4E9C?style=for-the-badge&labelColor=111111" alt="UCL league phase: expected 7th · 16 pts"></a></td>
@@ -87,9 +87,9 @@ BVB's chances after 90 minutes: 🟩 win · ⬜ draw · 🟥 loss, one square = 
 
 | Date | Match | BVB win · draw · loss | Expected goals | Tip |
 |---|---|---|---|---|
-| Fri&nbsp;8&nbsp;Jan | 🇩🇪 **BVB** – Mainz | 🟩⁠🟩⁠🟩⁠🟩⁠🟩⁠🟩⁠⬜⁠⬜⁠🟥⁠🟥<br>61% · 22% · 17% | 1.98&nbsp;:&nbsp;0.96 | **1:0**<br>10% |
-| Tue&nbsp;12&nbsp;Jan | 🇩🇪 Köln – **BVB** | 🟩⁠🟩⁠🟩⁠🟩⁠⬜⁠⬜⁠⬜⁠🟥⁠🟥⁠🟥<br>45% · 27% · 28% | 1.30&nbsp;:&nbsp;1.68 | **1:2**<br>9% |
-| Sat&nbsp;16&nbsp;Jan | 🇩🇪 **BVB** – Freiburg | 🟩⁠🟩⁠🟩⁠🟩⁠🟩⁠⬜⁠⬜⁠🟥⁠🟥⁠🟥<br>53% · 23% · 24% | 1.82&nbsp;:&nbsp;1.16 | **2:1**<br>10% |
+| Fri&nbsp;8&nbsp;Jan | 🇩🇪 **BVB** – Mainz | 🟩⁠🟩⁠🟩⁠🟩⁠🟩⁠🟩⁠⬜⁠⬜⁠🟥⁠🟥<br>59% · 23% · 18% | 1.97&nbsp;:&nbsp;0.97 | **1:0**<br>10% |
+| Tue&nbsp;12&nbsp;Jan | 🇩🇪 Köln – **BVB** | 🟩⁠🟩⁠🟩⁠🟩⁠⬜⁠⬜⁠⬜⁠🟥⁠🟥⁠🟥<br>45% · 26% · 29% | 1.31&nbsp;:&nbsp;1.67 | **1:2**<br>9% |
+| Sat&nbsp;16&nbsp;Jan | 🇩🇪 **BVB** – Freiburg | 🟩⁠🟩⁠🟩⁠🟩⁠🟩⁠⬜⁠⬜⁠🟥⁠🟥⁠🟥<br>52% · 23% · 25% | 1.80&nbsp;:&nbsp;1.19 | **2:1**<br>10% |
 
 ### Absences against Mainz
 
@@ -122,8 +122,8 @@ Log loss on the 2026/27 season so far: lower is better, and these matches were n
 
 | Segment | Matches | Blend | Bookmakers | Base rates | Elo | Logistic reg. | Random forest | Gradient boost. | Goals model |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| All matches (incl. 10 foreign leagues) | 1,832 | 0.956 | – | 1.067 | 0.957 | **0.954** | 0.956 | 0.956 | 0.967 |
-| Matches with odds | 1,668 | 0.964 | **0.956** | 1.067 | 0.968 | 0.963 | 0.963 | 0.964 | 0.976 |
+| All matches (incl. 10 foreign leagues) | 1,861 | 0.957 | – | 1.069 | 0.958 | **0.954** | 0.956 | 0.957 | 0.968 |
+| Matches with odds | 1,697 | 0.965 | **0.957** | 1.068 | 0.968 | 0.963 | 0.964 | 0.965 | 0.976 |
 | 🇩🇪 Bundesliga | 126 | 0.984 | **0.970** | 1.039 | 0.977 | 0.978 | 0.992 | 0.985 | 0.981 |
 | ⭐ Champions League | 108 | 0.903 | – | 1.032 | **0.896** | 0.919 | 0.905 | 0.900 | 0.931 |
 | 🏆 DFB-Pokal | 56 | 0.804 | – | 1.144 | 0.770 | **0.758** | 0.822 | 0.824 | 0.790 |
@@ -223,8 +223,8 @@ uv run --group pdf bvb-predict gameday    # one-page PDF for the next BVB match 
 ```
 
 <!-- generated:quickstart -->
-The repository contains published outputs as of 28 Dec 2026, 20:43 UTC, so the app runs without a pipeline run.
-`uv run bvb-predict run --as-of 2026-12-28T20:43:35Z` reproduces them; without `--as-of` the run uses the
+The repository contains published outputs as of 29 Dec 2026, 17:51 UTC, so the app runs without a pipeline run.
+`uv run bvb-predict run --as-of 2026-12-29T17:51:45Z` reproduces them; without `--as-of` the run uses the
 current time.
 <!-- /generated:quickstart -->
 

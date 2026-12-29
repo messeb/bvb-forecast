@@ -301,9 +301,9 @@ Lecce,I. Ilic,out,injury,2026-12-18,,,,api-football: Serie A fixture 1550243,Thi
 Lecce,M. Berisha,out,injury,2026-12-18,,,,api-football: Serie A fixture 1550243,Thigh Injury,feed
 Lecce,O. Gandelman,out,injury,2026-12-18,,,,api-football: Serie A fixture 1550243,Back Injury,feed
 Lecce,S. Pierotti,out,injury,2026-12-18,,,,api-football: Serie A fixture 1550243,Ankle Injury,feed
-Leeds,A. Stach,out,injury,2026-12-29,,,,api-football: Premier League fixture 1557542,Rib Injury,feed
+Leeds,A. Stach,doubtful,injury,2026-12-29,,,,api-football: Premier League fixture 1557542,Rib Injury,feed
 Leeds,B. Aaronson,out,injury,2026-12-29,,,,api-football: Premier League fixture 1557542,Foot Injury,feed
-Leeds,G. Gudmundsson,out,injury,2026-12-29,,,,api-football: Premier League fixture 1557542,Groin Injury,feed
+Leeds,G. Gudmundsson,doubtful,injury,2026-12-29,,,,api-football: Premier League fixture 1557542,Groin Injury,feed
 Leeds,M. Joseph,out,injury,2026-12-29,,,,api-football: Premier League fixture 1557542,Knee Injury - ACL,feed
 Leicester,B. De Cordova-Reid,out,illness,2026-12-29,,,,api-football: League One fixture 1564492,Illness,feed
 Leicester,B. Nelson,out,other,2026-12-29,,,,api-football: League One fixture 1564492,Jumpers Knee,feed
@@ -430,7 +430,6 @@ SV Werder Bremen,O. Deman,out,injury,2026-12-18,,,,api-football: Bundesliga fixt
 SV Werder Bremen,S. Alvero,out,illness,2026-12-18,,,,api-football: Bundesliga fixture 1575257,Illness,feed
 SV Werder Bremen,S. Musah,out,injury,2026-12-18,,,,api-football: Bundesliga fixture 1575257,Muscle Injury,feed
 SV Werder Bremen,Y. Regeer,out,injury,2026-12-18,,,,api-football: Bundesliga fixture 1575257,Concussion,feed
-Sabah,A. McCarthy,out,suspension,2026-12-08,,,,api-football: UEFA Champions League fixture 1635749,Red Card,feed
 Samsunspor,C. Yuksel,out,injury,2026-12-20,,,,api-football: Süper Lig fixture 1584509,Hamstring Injury,feed
 Samsunspor,J. Mendes,out,suspension,2026-12-20,,,,api-football: Süper Lig fixture 1584509,Red Card,feed
 Samsunspor,Y. E. Cift,out,injury,2026-12-20,,,,api-football: Süper Lig fixture 1584509,Muscle Injury,feed
@@ -558,4 +557,4 @@ Willem II,J. Hoogma,out,injury,2026-12-18,,,,api-football: Eredivisie fixture 15
 Willem II,M. Delanghe,doubtful,injury,2026-12-18,,,,api-football: Eredivisie fixture 1552268,Injury,feed
 Willem II,T. Didillon Hodl,doubtful,injury,2026-12-18,,,,api-football: Eredivisie fixture 1552268,Hamstring Injury,feed
 Willem II,U. van Aalst,doubtful,injury,2026-12-18,,,,api-football: Eredivisie fixture 1552268,Shoulder Injury,feed
-Wolves,R. Jiménez,out,other,2026-12-26,,,,api-football: Championship fixture 1563358,Jumpers Knee,feed
+Wolves,R. Jiménez,out,other,2026-12-29,,,,api-football: Championship fixture 1563368,Jumpers Knee,feed
